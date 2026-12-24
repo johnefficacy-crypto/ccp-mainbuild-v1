@@ -9,10 +9,11 @@
  * note, sticky on wide screens and a disclosure on narrow ones.
  * Read-only: nothing here records progress.
  */
-import React, { useEffect } from "react";
+import React, { useEffect, useMemo } from "react";
 import PropTypes from "prop-types";
 import { useLocation } from "react-router-dom";
 import { NoteBlockList } from "./NoteBlocks";
+import { NoteMediaContext } from "./NoteImage";
 import { noteAnchor, resolveHashTarget, sectionAnchor } from "./paths";
 
 export function scrollToHash(hash, notes) {
@@ -102,32 +103,38 @@ function RememberBox({ items }) {
 }
 RememberBox.propTypes = { items: PropTypes.array };
 
-function Note({ note, multi }) {
+function Note({ note, multi, topicId }) {
+  const media = useMemo(
+    () => (topicId ? { topicId, cardCode: note.card_code } : null),
+    [topicId, note.card_code],
+  );
   return (
-    <article id={noteAnchor(note.card_code)} className="scroll-mt-4 space-y-4" data-testid={`note-${note.card_code}`}>
-      <header>
-        <h2 className="font-heading text-2xl text-clay-900">{note.title}</h2>
-        {note.one_line ? <p className="mt-1 text-[15px] text-clay-800">{note.one_line}</p> : null}
-        {note.est_minutes ? (
-          <p className="mt-1 text-[12px] text-clay-700">{note.est_minutes} min read</p>
-        ) : null}
-      </header>
-      <RememberBox items={note.remember} />
-      {note.sections.map((s) => {
-        const id = sectionAnchor(note.card_code, s.key, multi);
-        return (
-          <section key={id} id={id} className="scroll-mt-4 space-y-3" data-testid="note-section">
-            <h3 className="font-heading text-xl text-clay-900">{s.title}</h3>
-            <NoteBlockList blocks={s.blocks} />
-          </section>
-        );
-      })}
-    </article>
+    <NoteMediaContext.Provider value={media}>
+      <article id={noteAnchor(note.card_code)} className="scroll-mt-4 space-y-4" data-testid={`note-${note.card_code}`}>
+        <header>
+          <h2 className="font-heading text-2xl text-clay-900">{note.title}</h2>
+          {note.one_line ? <p className="mt-1 text-[15px] text-clay-800">{note.one_line}</p> : null}
+          {note.est_minutes ? (
+            <p className="mt-1 text-[12px] text-clay-700">{note.est_minutes} min read</p>
+          ) : null}
+        </header>
+        <RememberBox items={note.remember} />
+        {note.sections.map((s) => {
+          const id = sectionAnchor(note.card_code, s.key, multi);
+          return (
+            <section key={id} id={id} className="scroll-mt-4 space-y-3" data-testid="note-section">
+              <h3 className="font-heading text-xl text-clay-900">{s.title}</h3>
+              <NoteBlockList blocks={s.blocks} />
+            </section>
+          );
+        })}
+      </article>
+    </NoteMediaContext.Provider>
   );
 }
-Note.propTypes = { note: PropTypes.object.isRequired, multi: PropTypes.bool };
+Note.propTypes = { note: PropTypes.object.isRequired, multi: PropTypes.bool, topicId: PropTypes.string };
 
-export default function LearnView({ notes, footer }) {
+export default function LearnView({ notes, footer, topicId = null }) {
   const { hash } = useLocation();
   const multi = notes.length > 1;
   useEffect(() => {
@@ -138,7 +145,7 @@ export default function LearnView({ notes, footer }) {
     <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_14rem]" data-testid="learn-view">
       <div className="order-2 space-y-10 lg:order-1">
         {notes.map((note) => (
-          <Note key={note.card_id} note={note} multi={multi} />
+          <Note key={note.card_id} note={note} multi={multi} topicId={topicId} />
         ))}
         {footer}
       </div>
@@ -161,4 +168,6 @@ LearnView.propTypes = {
     }),
   ).isRequired,
   footer: PropTypes.node,
+  // The page's topic: lets image blocks read their files (NOTES-IMG-1).
+  topicId: PropTypes.string,
 };

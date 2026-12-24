@@ -21,6 +21,9 @@ Semantic rules (locked decisions N1, N2, N4-b, N4-c, N4-f) are enforced here:
   * figures: as_of <= stale_by, revised_at >= as_of; stale_by in the past -> warn "re-check"
   * table rows match column count
   * svg_figure: strict element/attribute allowlist, viewBox required, no scripts/links/events
+  * image (NOTES-IMG-1): ``asset`` is exactly ``notes/<card_code>/<key>.webp`` — a path in
+    the private ``topic-note-media`` bucket, never a URL; its key shares the figure/svg
+    key space. Whether the object exists is the loader's check, not this module's
   * --mcqs: metadata.source_note.{card_code, section_key} resolves (N4-c);
     mcq_angles.question_refs resolve to an MCQ external_id (warning)
   * provenance ai_drafted -> warning (never publishes)
@@ -74,6 +77,27 @@ SVG_ATTRS = {
     "id", "class", "marker-end", "marker-start", "markerwidth", "markerheight", "refx",
     "refy", "orient", "role", "aria-label", "preserveaspectratio",
 }
+# NOTES-IMG-1: raster images of a note live in one private bucket, written only
+# by the service role. An ``image`` block names the full rendition; the
+# thumbnail is its sibling. Limits are what ``prepare_media.py`` produces and
+# what the loader re-checks against storage.
+MEDIA_BUCKET = "topic-note-media"
+IMAGE_FULL_MAX_BYTES = 300 * 1024
+IMAGE_THUMB_MAX_BYTES = 60 * 1024
+IMAGE_FULL_MAX_WIDTH = 1280
+IMAGE_THUMB_MAX_WIDTH = 480
+
+
+def image_asset_path(card_code: str, key: str) -> str:
+    """Storage path of an image block's full rendition."""
+    return f"notes/{card_code}/{key}.webp"
+
+
+def image_thumb_path(asset: str) -> str:
+    """Storage path of the thumbnail beside a full rendition."""
+    return asset[: -len(".webp")] + ".thumb.webp"
+
+
 WORD_RE = re.compile(r"[A-Za-z0-9₹%$]+(?:[.,'’\-][A-Za-z0-9]+)*")
 
 
@@ -172,7 +196,7 @@ def _block_texts(block: dict) -> Iterable[str]:
         for it in block.get("items", []):
             yield it.get("q", "")
             yield it.get("a", "")
-    elif t == "svg_figure":
+    elif t in ("svg_figure", "image"):
         yield block.get("caption", "")
     elif t == "subsection":
         yield block.get("title", "")
@@ -275,10 +299,10 @@ def validate_note(
         for b in _iter_blocks(s["blocks"]):
             if b["type"] == "figures":
                 asset_keys.extend(f["key"] for f in b["items"])
-            elif b["type"] == "svg_figure":
+            elif b["type"] in ("svg_figure", "image"):
                 asset_keys.append(b["key"])
     for k in sorted({k for k in asset_keys if asset_keys.count(k) > 1}):
-        rep.err(f"figures/svg: duplicate key {k!r}")
+        rep.err(f"figures/svg/image: duplicate key {k!r}")
 
     # ---- immutability against previous version (N1) -------------------
     if previous is not None:
@@ -339,6 +363,10 @@ def validate_note(
                         rep.warn(f"{fw}: stale since {stale_by}; shows 're-check' until revised")
             elif b["type"] == "svg_figure":
                 check_svg(b["svg"], f"{where}[{b['key']}]", rep)
+            elif b["type"] == "image":
+                expected = image_asset_path(note["card_code"], b["key"])
+                if b["asset"] != expected:
+                    rep.err(f"{where}[{b['key']}]: asset must be {expected!r}, got {b['asset']!r}")
 
     # ---- length and est_minutes ---------------------------------------
     words = note_word_count(note)
@@ -362,12 +390,21 @@ def validate_note(
         rep.warn("provenance ai_drafted: never publishes until reviewed")
 
     rep.info["card_code"] = note["card_code"]
+    rep.info["image_assets"] = [b["asset"] for b in image_blocks(note)]
     rep.info["section_keys"] = section_keys
     rep.info["mcq_refs"] = sorted(
         {ref for s in note["sections"] for b in _iter_blocks(s["blocks"]) if b["type"] == "mcq_angles"
          for it in b["items"] for ref in it.get("question_refs", [])}
     )
     return rep
+
+
+def image_blocks(note: dict) -> list[dict]:
+    """Every ``image`` block of a note, in document order."""
+    return [
+        b for s in note.get("sections", []) for b in _iter_blocks(s.get("blocks", []))
+        if b.get("type") == "image"
+    ]
 
 
 def validate_mcqs(mcqs: Any, notes: dict[str, dict], path: str = "<mcqs>") -> Report:

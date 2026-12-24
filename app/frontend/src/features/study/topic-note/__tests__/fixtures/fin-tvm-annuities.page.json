@@ -257,6 +257,17 @@
               "caption": "Payments at the end of each year"
             },
             {
+              "type": "image",
+              "key": "rbi-building",
+              "alt": "Front of the Reserve Bank of India central office",
+              "caption": "The central office in Mumbai, where the policy rate is announced.",
+              "credit": "Reserve Bank of India",
+              "licence": "GODL-India",
+              "width": 1280,
+              "height": 853,
+              "kind": "photo"
+            },
+            {
               "type": "subsection",
               "title": "In short",
               "blocks": [

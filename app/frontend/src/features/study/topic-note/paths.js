@@ -46,3 +46,8 @@ export function resolveHashTarget(hash, notes) {
   }
   return null;
 }
+
+// NOTES-IMG-1 — signed URLs for one photo or map of a note on this topic page.
+export function noteImageApiPath(topicId, cardCode, key) {
+  return `${topicNoteApiPath(topicId)}/media/${encodeURIComponent(cardCode)}/${encodeURIComponent(key)}`;
+}

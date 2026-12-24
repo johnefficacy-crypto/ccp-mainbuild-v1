@@ -11,6 +11,7 @@ import {
 } from "../../../../pages/study/components/roadmap/SyllabusRoadmap";
 import { setAttemptReturnContext } from "../../../../pages/study/mocks/attemptReturnContext";
 import { NoteBlockList } from "../../topic-note/NoteBlocks";
+import { NoteMediaContext } from "../../topic-note/NoteImage";
 import useTopicNote from "../../topic-note/useTopicNote";
 import { PLEX } from "./TopicPicker";
 import { PRACTICE_NONE, attemptRoute, resolveTopicPractice } from "./topicPractice";
@@ -131,7 +132,7 @@ Action.propTypes = {
   tone: PropTypes.oneOf(["default", "danger"]),
 };
 
-function AuthoredNotes({ notes }) {
+function AuthoredNotes({ notes, topicId = null }) {
   return (
     <div data-testid="sheet-authored-notes" className="space-y-6">
       {notes.map((note) => (
@@ -141,7 +142,9 @@ function AuthoredNotes({ notes }) {
           {(note.sections || []).map((section) => (
             <section key={section.key} className="space-y-2">
               <h5 className="font-heading text-[15px] text-[#2E2218]">{section.title}</h5>
-              <NoteBlockList blocks={section.blocks} />
+              <NoteMediaContext.Provider value={topicId ? { topicId, cardCode: note.card_code } : null}>
+                <NoteBlockList blocks={section.blocks} />
+              </NoteMediaContext.Provider>
             </section>
           ))}
         </article>
@@ -149,7 +152,7 @@ function AuthoredNotes({ notes }) {
     </div>
   );
 }
-AuthoredNotes.propTypes = { notes: PropTypes.array.isRequired };
+AuthoredNotes.propTypes = { notes: PropTypes.array.isRequired, topicId: PropTypes.string };
 
 function PersonalNotes({ notes }) {
   return (
@@ -373,7 +376,7 @@ export default function TopicCardSheet({ task, days, busy, onMove, onRemove, onC
 
           {panel === "authored" && authored.length > 0 ? (
             <section aria-label="Revision notes" className="mt-4 border-t border-[#E7DECB] pt-4">
-              <AuthoredNotes notes={authored} />
+              <AuthoredNotes notes={authored} topicId={topicId} />
             </section>
           ) : null}
           {panel === "personal" && personal.notes.length > 0 ? (

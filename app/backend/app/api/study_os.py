@@ -1615,6 +1615,22 @@ async def delete_self_mark(
 
 
 # ─────────────────────────── Topic page (NOTES-3) ───────────────────────────
+def _topic_page_exam_or_raise(supabase: Any, user_id: str) -> str:
+    """The caller's planner-ready target exam id, or the topic page's 404/409/503."""
+    from app.study_os.planner import resolve_target_exam_or_none
+
+    exam = resolve_target_exam_or_none(supabase, user_id, surface="topic_page")
+    if not exam or not exam.get("id"):
+        raise HTTPException(status_code=404, detail={"reason": "topic_not_in_plan_coverage"})
+    exam_key = str(exam["id"])
+    counts = _locked_coverage_counts(supabase, [exam_key])
+    if counts is None:
+        raise HTTPException(status_code=503, detail={"reason": "topic_page_read_failed"})
+    if not _is_planner_ready(exam, counts):
+        raise HTTPException(status_code=409, detail={"reason": "not_planner_ready"})
+    return exam_key
+
+
 @router.get("/topics/{topic_id}/note")
 async def get_topic_note(
     topic_id: UUID,
@@ -1635,17 +1651,7 @@ async def get_topic_note(
     supabase = get_supabase_admin()
     topic_key = str(topic_id)
 
-    from app.study_os.planner import resolve_target_exam_or_none
-
-    exam = resolve_target_exam_or_none(supabase, user_id, surface="topic_page")
-    if not exam or not exam.get("id"):
-        raise HTTPException(status_code=404, detail={"reason": "topic_not_in_plan_coverage"})
-    exam_key = str(exam["id"])
-    counts = _locked_coverage_counts(supabase, [exam_key])
-    if counts is None:
-        raise HTTPException(status_code=503, detail={"reason": "topic_page_read_failed"})
-    if not _is_planner_ready(exam, counts):
-        raise HTTPException(status_code=409, detail={"reason": "not_planner_ready"})
+    exam_key = _topic_page_exam_or_raise(supabase, user_id)
 
     try:
         page = topic_page_service.build_topic_page(supabase, user_id, exam_key, topic_key)
@@ -1655,6 +1661,39 @@ async def get_topic_note(
     if page is None:
         raise HTTPException(status_code=404, detail={"reason": "topic_not_in_plan_coverage"})
     return page
+
+
+@router.get("/topics/{topic_id}/note/media/{card_code}/{image_key}")
+async def get_topic_note_image(
+    topic_id: UUID,
+    card_code: str,
+    image_key: str,
+    user: dict = Depends(get_current_user),
+) -> dict[str, Any]:
+    """NOTES-IMG-1 — short-lived signed URLs for one photo or map of a note on
+    the caller's topic page: ``{thumb_url, full_url, expires_in}``.
+
+    Same gate as the page itself (plan coverage, planner-ready exam, verified
+    active note). 404 for anything else; the file is never public and no
+    storage path is accepted from the client.
+    """
+    from app.core.config import get_settings
+    from app.study_os import topic_note_media
+
+    user_id = user.get("id")
+    supabase = get_supabase_admin()
+    exam_key = _topic_page_exam_or_raise(supabase, user_id)
+    try:
+        return topic_note_media.get_note_image(
+            supabase, user_id, exam_key, str(topic_id), card_code, image_key,
+            ttl_seconds=int(get_settings().LIBRARY_DOWNLOAD_URL_TTL_SECONDS),
+        )
+    except LookupError:
+        raise HTTPException(status_code=404, detail={"reason": "media_not_found"})
+    except topic_note_media.MediaReadError:
+        raise HTTPException(status_code=503, detail={"reason": "media_unavailable"})
+    except topic_note_media.MediaStorageError:
+        raise HTTPException(status_code=502, detail={"reason": "media_storage_error"})
 
 
 # ───────────────────────────── Subjects ─────────────────────────────────────

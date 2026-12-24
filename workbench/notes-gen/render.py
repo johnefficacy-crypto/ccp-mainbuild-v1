@@ -1,4 +1,15 @@
-import json, glob, html, re, sys, datetime
+import base64, json, glob, html, pathlib, re, sys, datetime
+MEDIA = pathlib.Path(sys.argv[1]).resolve().parent / "media"  # <folder>/media beside <folder>/notes
+def image(b):
+    """Thumbnail from the local media/ folder, embedded so the preview works offline and wherever it is opened."""
+    f = MEDIA / (b["asset"][:-len(".webp")] + ".thumb.webp")
+    w, h = b["width"], b["height"]
+    credit = md(b["credit"]) + (" · " + md(b["licence"]) if b.get("licence") else "")
+    cap = f'<figcaption>{md(b["caption"])}<span class="credit">{credit}</span></figcaption>'
+    if not f.exists():
+        return f'<figure class="img"><div class="missing">Image not in media/: {html.escape(b["asset"])}</div>{cap}</figure>'
+    src = "data:image/webp;base64," + base64.b64encode(f.read_bytes()).decode()
+    return f'<figure class="img"><img src="{src}" alt="{html.escape(b["alt"], quote=True)}" width="{w}" height="{h}" loading="lazy">{cap}</figure>'
 TODAY = datetime.date(2026,12,12)
 def md(t):
     t = html.escape(t or "")
@@ -49,6 +60,7 @@ def block(b):
         return "".join(f"<details><summary>{md(i['q'])}</summary><p>{md(i['a'])}</p></details>" for i in b["items"])
     if k=="svg_figure":
         return f'<figure>{b["svg"]}<figcaption>{md(b.get("caption",""))}</figcaption></figure>'
+    if k=="image": return image(b)
     if k=="subsection":
         return f"<h4>{md(b['title'])}</h4>"+"".join(block(x) for x in b["blocks"])
     return ""
@@ -104,6 +116,7 @@ article{{border-top:3px solid var(--ink);margin-top:44px;padding-top:14px}} .cru
 .figs{{display:grid;gap:10px;margin:14px 0}} .fig{{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start;background:var(--soft);border-radius:10px;padding:12px 16px}} .figv{{font-size:24px;font-weight:700;line-height:1.2;max-width:14ch}} .figm{{font-size:13px;color:var(--mut)}} .stale{{background:var(--hl);color:#101418;font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px}}
 .formula{{margin:14px 0}} .fx{{font-size:18px;overflow-x:auto;padding:6px 0}} .where{{font-size:15px}}
 .flow ol{{counter-reset:s;list-style:none;padding:0;margin:8px 0;display:grid;gap:6px}} .flow li{{border-left:3px solid var(--ink);padding:4px 12px}} .flow li span{{display:block;color:var(--mut);font-size:15px}}
+figure.img{{margin:14px 0}} figure.img img{{display:block;width:auto;height:auto;max-width:100%;max-height:33vh;border-radius:8px}} figure.img figcaption{{font-size:14px;margin-top:6px}} .credit{{display:block;font-size:12px;color:var(--mut)}} .missing{{border:1px dashed var(--line);border-radius:8px;padding:18px;color:var(--mut);font-size:14px}}
 details{{border-bottom:1px solid var(--line);padding:8px 0}} summary{{font-weight:600;cursor:pointer;min-height:32px}} dl.terms dt{{font-weight:700;margin-top:8px}} dl.terms dd{{margin:2px 0 0}}
 </style>
 <main>{body}</main>

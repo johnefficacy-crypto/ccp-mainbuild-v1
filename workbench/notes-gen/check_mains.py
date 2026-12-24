@@ -25,7 +25,8 @@ def texts(o):
         yield o
     elif isinstance(o, dict):
         for k, v in o.items():
-            if k not in ("svg", "key", "type", "section_key", "source_url", "as_of", "revised_at", "stale_by"):
+            if k not in ("svg", "key", "type", "section_key", "source_url", "as_of", "revised_at", "stale_by",
+                         "asset", "credit", "licence", "kind"):
                 yield from texts(v)
     elif isinstance(o, list):
         for v in o:
@@ -82,10 +83,13 @@ def check(note, requests):
 
     svgs = [b for b in allb if b["type"] == "svg_figure"]
     allowed = 3 if note["topic_ref"]["topic_name"] in GEO_TOPICS else 2
-    if len(svgs) + requests > allowed:
-        errs.append(f"{len(svgs)} drawn + {requests} requested visuals; allowance is {allowed}")
+    images = [b for b in allb if b["type"] == "image"]
+    # A request that has been fulfilled is an image block; it is counted once.
+    open_requests = max(0, requests - len(images))
+    if len(svgs) + len(images) + open_requests > allowed:
+        errs.append(f"{len(svgs)} drawn + {len(images)} image + {open_requests} requested visuals; allowance is {allowed}")
     first = note["sections"][0]["blocks"][0] if note["sections"][0]["blocks"] else {}
-    if first.get("type") == "svg_figure":
+    if first.get("type") in ("svg_figure", "image"):
         errs.append("a visual must not open the note")
     for b in svgs:
         if len(b["svg"]) > MAX_SVG_CHARS:

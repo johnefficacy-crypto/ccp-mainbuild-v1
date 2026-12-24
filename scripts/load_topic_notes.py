@@ -22,6 +22,12 @@ PHASES
                  card's topic
    Zero matches or more than one is an error. Resolved ids are written into a
    COPY of the body that is stored; source files are never modified.
+   Media (NOTES-IMG-1, reads only): every ``image`` block's ``asset`` and its
+   thumbnail must already exist in the private ``topic-note-media`` bucket as
+   WebP within the size limits. A missing or oversized object, or a failed
+   storage read, blocks the row, so a note never loads pointing at a missing
+   image. Upload the renditions first (``workbench/notes-gen/prepare_media.py``
+   writes them; the upload is an operator step).
 3. Plan one row per note: insert / update / unchanged / blocked (with reason).
    An update is refused when the existing card
      * belongs to another content_type,
@@ -292,11 +298,63 @@ def resolve(cache: _Topics, note: dict, row: PlanRow) -> dict | None:
     return body
 
 
+# ── phase 2b: media (reads only) ────────────────────────────────────────────
+class _Media:
+    """Per-run read cache over the note-media bucket listing. Reads only."""
+
+    def __init__(self, sb: Any) -> None:
+        self.sb = sb
+        self._folders: dict[str, dict[str, dict] | None] = {}
+
+    def folder(self, path: str) -> dict[str, dict] | None:
+        """``{object name: row}`` for one folder; ``None`` when it cannot be read."""
+        if path not in self._folders:
+            try:
+                rows = self.sb.storage.from_(vtn.MEDIA_BUCKET).list(path, {"limit": 1000})
+                self._folders[path] = {
+                    str(r.get("name")): r for r in (rows or []) if isinstance(r, dict) and r.get("name")
+                }
+            except Exception:  # noqa: BLE001 - reported as a blocked row
+                self._folders[path] = None
+        return self._folders[path]
+
+
+def _object_size(row: dict) -> int | None:
+    meta = row.get("metadata") if isinstance(row.get("metadata"), dict) else {}
+    try:
+        return int(meta.get("size"))
+    except (TypeError, ValueError):
+        return None
+
+
+def check_media(media: _Media, note: dict, row: PlanRow) -> None:
+    """Block ``row`` unless both renditions of every image block are in storage."""
+    for block in vtn.image_blocks(note):
+        asset = block["asset"]
+        for path, limit in (
+            (asset, vtn.IMAGE_FULL_MAX_BYTES),
+            (vtn.image_thumb_path(asset), vtn.IMAGE_THUMB_MAX_BYTES),
+        ):
+            folder, _, name = path.rpartition("/")
+            listing = media.folder(folder)
+            if listing is None:
+                row.block(f"image {block['key']!r}: storage could not be read for {path}")
+                continue
+            obj = listing.get(name)
+            if obj is None:
+                row.block(f"image {block['key']!r}: {path} not found in bucket {vtn.MEDIA_BUCKET!r}")
+                continue
+            size = _object_size(obj)
+            if size is not None and size > limit:
+                row.block(f"image {block['key']!r}: {path} is {size} bytes; limit {limit}")
+
+
 # ── phase 3: plan ───────────────────────────────────────────────────────────
 def build_plan(
     sb: Any, notes: list[tuple[str, dict, vtn.Report]], today: dt.date | None = None
 ) -> list[PlanRow]:
     cache = _Topics(sb)
+    media = _Media(sb)
     codes = [n["card_code"] for _p, n, _r in notes]
     existing: dict[str, dict] = {}
     if codes:
@@ -318,6 +376,7 @@ def build_plan(
         )
         plan.append(row)
         body = resolve(cache, note, row)
+        check_media(media, note, row)
 
         # Stored body is re-validated so a resolved id can never smuggle in an
         # invalid envelope.

@@ -54,6 +54,15 @@ def S(key, title, *blocks): return {"key": key, "title": title, "blocks": list(b
 def SVG(key, svg, alt, caption):
     """A small drawn figure (guide 9.8). svg: one <svg viewBox=...> element using only the allowed tags and attributes."""
     return {"type": "svg_figure", "key": key, "svg": svg, "alt": alt, "caption": caption}
+def IMG(card_code, key, kind, alt, caption, credit, width, height, source_url=None, licence=None):
+    """A photo or map (guide 9.8). Normally written by prepare_media.py from credits.csv, not by hand.
+    width/height are the full rendition's pixels; the file is notes/<card_code>/<key>.webp in storage."""
+    assert kind in ('photo', 'map'), kind
+    d = {"type": "image", "key": key, "asset": f"notes/{card_code}/{key}.webp", "alt": alt, "caption": caption,
+         "credit": credit, "width": int(width), "height": int(height), "kind": kind}
+    if source_url: d["source_url"] = source_url
+    if licence: d["licence"] = licence
+    return d
 
 VISUALS = []
 def visual(card_code, section_key, kind, shows, source, caption):
