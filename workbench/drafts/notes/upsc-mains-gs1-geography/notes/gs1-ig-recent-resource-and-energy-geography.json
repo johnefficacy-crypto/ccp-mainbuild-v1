@@ -1,0 +1,354 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-ig-recent-resource-and-energy-geography",
+  "title": "Recent developments: resource and energy geography",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Physical Geography of India, Human Geography, and Economic Geography",
+    "topic_id": "8be4831e-7647-4927-bc24-11040d38e4df",
+    "microtopic_id": "612af828-a8fa-41fb-8b98-deed0f04b758",
+    "microtopic_name": "Recent developments: resource & energy geography"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Central Electricity Authority, Installed Capacity Reports; National Electricity Plan (2023)",
+    "Ministry of Mines, Critical Minerals for India (2023); National Critical Mineral Mission (2025)",
+    "Mines and Minerals (Development and Regulation) Amendment Act, 2023",
+    "Ministry of New and Renewable Energy, National Green Hydrogen Mission (2023)"
+  ],
+  "one_line": "India's energy map is shifting from the eastern coal belt toward the sunny, windy west and south, while a new search for critical minerals at home and abroad reshapes its resource geography.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "half",
+      "prompt": "When did non-fossil sources cross half of installed power capacity?",
+      "answer": "In mid-2025, five years ahead of the 2030 pledge; coal still generates most electricity.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "thirty",
+      "prompt": "How many minerals are on India's critical list?",
+      "answer": "Thirty, including lithium, cobalt, nickel, graphite and rare earths (June 2023).",
+      "section_key": "core"
+    },
+    {
+      "key": "reasi",
+      "prompt": "Where was lithium reported in 2023?",
+      "answer": "At Salal-Haimana, Reasi district, Jammu and Kashmir: 5.9 million tonnes of inferred resources, at a preliminary stage.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ncmm",
+      "prompt": "What does the National Critical Mineral Mission do?",
+      "answer": "Funds exploration, overseas acquisition, processing parks, recycling and a stockpile; approved in January 2025.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "h2",
+      "prompt": "What is the green hydrogen target?",
+      "answer": "At least 5 million tonnes a year by 2030 under the National Green Hydrogen Mission (2023), with an outlay of ₹19,744 crore.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "nuclear",
+      "prompt": "What is the nuclear target?",
+      "answer": "100 GW by 2047, with a Nuclear Energy Mission for small modular reactors announced in the Union Budget 2025-26.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Standing background",
+              "text": "Coal in the Gondwana east; oil and gas in western and offshore basins; hydropower in the Himalaya and Western Ghats; solar and wind in Rajasthan, Gujarat, Tamil Nadu, Karnataka and Ladakh."
+            },
+            {
+              "label": "Shift under way",
+              "text": "Generation capacity is growing fastest where sun and wind are, far from the coal belt and from some demand centres; transmission corridors follow."
+            },
+            {
+              "label": "Critical minerals",
+              "text": "**Thirty** identified in 2023; the Union may auction blocks after the **2023 MMDR amendment**; exploration licences opened for deep minerals."
+            },
+            {
+              "label": "Pledges",
+              "text": "**500 GW** non-fossil capacity and 50 per cent non-fossil share by 2030; net zero by 2070."
+            },
+            {
+              "label": "Geography of supply chains",
+              "text": "Mining, refining and manufacturing of transition metals are concentrated in a few countries."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Mineral and energy resources of India: belts, mines and fuels\" holds the standing distribution of minerals and fuels; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Renewables",
+              "Capacity concentrated in the west and south",
+              "Rajasthan, Gujarat, Tamil Nadu, Karnataka; Khavda and Bhadla parks"
+            ],
+            [
+              "Coal",
+              "Record output; still the base of generation",
+              "Odisha, Chhattisgarh, Jharkhand; commercial mining since 2020"
+            ],
+            [
+              "Critical minerals at home",
+              "New finds and auctions",
+              "Reasi lithium; Katghora, Chhattisgarh lithium block; graphite and rare-earth blocks"
+            ],
+            [
+              "Critical minerals abroad",
+              "Assets through KABIL",
+              "Lithium brine blocks in Catamarca, Argentina (2024)"
+            ],
+            [
+              "Nuclear",
+              "Fleet-mode 700 MW reactors; small modular reactors planned",
+              "Kakrapar, Rawatbhata; sites at Gorakhpur (Haryana), Mahi Banswara"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nonfossil",
+              "claim": "Non-fossil installed capacity",
+              "value": "300.5 GW of about 552 GW on 31 July 2026 (over 54 per cent); 50 per cent crossed in June 2025",
+              "as_of": "2026-07-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Central Electricity Authority; Ministry of New and Renewable Energy"
+            },
+            {
+              "key": "coal",
+              "claim": "Annual coal production",
+              "value": "Crossed 1 billion tonnes for the first time in 2024-25",
+              "as_of": "2025-03-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Ministry of Coal"
+            },
+            {
+              "key": "ncmm",
+              "claim": "National Critical Mineral Mission",
+              "value": "Approved in January 2025; ₹16,300 crore outlay over seven years, plus expected investment by public undertakings",
+              "as_of": "2025-01-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Ministry of Mines"
+            },
+            {
+              "key": "kabil",
+              "claim": "KABIL in Argentina",
+              "value": "Agreement of January 2024 for five lithium brine blocks in Catamarca province",
+              "as_of": "2024-01-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Ministry of Mines"
+            },
+            {
+              "key": "nuclear",
+              "claim": "Installed nuclear capacity",
+              "value": "8,780 MW from 24 operating reactors",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Department of Atomic Energy; Nuclear Power Corporation of India Ltd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Panchamrit pledges at Glasgow",
+              "2021",
+              "500 GW, net zero 2070"
+            ],
+            [
+              "National Green Hydrogen Mission",
+              "2023",
+              "5 million tonnes a year"
+            ],
+            [
+              "MMDR Amendment Act",
+              "2023",
+              "Union auctions critical minerals"
+            ],
+            [
+              "PM Surya Ghar",
+              "2024",
+              "Rooftop solar for one crore households"
+            ],
+            [
+              "National Critical Mineral Mission",
+              "2025",
+              "Exploration to recycling"
+            ],
+            [
+              "Nuclear Energy Mission",
+              "2025",
+              "Small modular reactors; 100 GW by 2047"
+            ],
+            [
+              "Ethanol blending",
+              "2025",
+              "About 20 per cent average blending in petrol"
+            ],
+            [
+              "Rare-earth magnet scheme",
+              "2025",
+              "Incentive to make sintered permanent magnets at home"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Capacity is not generation",
+              "text": "Solar and wind run part of the day; coal still supplies about three-quarters of electricity."
+            },
+            {
+              "label": "Grid and storage",
+              "text": "Evacuation lines and storage lag behind renewable additions; curtailment occurs in rich-resource States."
+            },
+            {
+              "label": "Land and ecology",
+              "text": "Large parks need land used by pastoralists and wildlife; the bustard habitat case shows the conflict."
+            },
+            {
+              "label": "Mineral gaps",
+              "text": "Indian finds are at an early stage; the Reasi block drew no bids in early auctions; processing capacity is missing."
+            },
+            {
+              "label": "Coal regions",
+              "text": "Eastern States depend on coal revenue and jobs; transition plans are thin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Production-linked incentives for solar modules and battery cells; green energy corridors; viability funding for battery storage."
+            },
+            {
+              "label": "Done",
+              "text": "Critical-mineral auctions; KABIL agreements; customs-duty relief on critical minerals and scrap."
+            },
+            {
+              "label": "National Electricity Plan (2023)",
+              "text": "Storage, pumped hydro and flexible coal to integrate renewables."
+            },
+            {
+              "label": "National Critical Mineral Mission (2025)",
+              "text": "Geological Survey of India exploration projects, overseas assets, recycling incentives, stockpile."
+            },
+            {
+              "label": "Just transition (NITI Aayog; Ministry of Coal)",
+              "text": "Repurpose closed mines; diversify coal-district economies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"India's energy transition is also a geographical transition.\" Examine with reference to recent developments in renewable energy and critical minerals. (15 marks)",
+          "steps": [
+            "Intro: energy geography so far, coal in the east, demand in the west and south; pledges of 500 GW and net zero 2070.",
+            "Renewable shift: capacity in Rajasthan, Gujarat, Tamil Nadu, Karnataka; non-fossil share above half of capacity in 2025.",
+            "Continuing coal: one billion tonnes in 2024-25; still most generation.",
+            "Critical minerals: thirty listed; Reasi and Katghora; KABIL in Argentina; National Critical Mineral Mission.",
+            "Consequences: new transmission corridors, land and wildlife conflicts, fiscal stress in coal States, new import dependence.",
+            "Way forward: storage, grid, processing capacity, just transition.",
+            "Conclusion: plan regions, not only megawatts. For 10 marks: shift, minerals, two consequences."
+          ],
+          "answer": "Renewable growth is moving India's energy base west and south and creating demand for imported critical minerals; grids, storage, mineral processing and a plan for coal regions must follow."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: changing geography of energy production; wants regions, data, consequences."
+            },
+            {
+              "angle": "Discuss: critical minerals and India's strategy; wants list, finds, overseas assets, mission."
+            },
+            {
+              "angle": "Analyse: constraints on renewable energy expansion; wants storage, grid, land, ecology."
+            },
+            {
+              "angle": "Comment: future of coal regions in the transition; wants jobs, revenue, just transition."
+            },
+            {
+              "angle": "Evaluate: nuclear or green hydrogen as part of the mix; wants targets, sites, challenges."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

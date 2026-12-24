@@ -82,12 +82,13 @@ def build():
 
     # ---- Tsunami -----------------------------------------------------------
     d = D(580, 190, "Tsunami shoaling")
-    d.path("M20,165 L250,165 L560,70 L560,180 L20,180 Z", fill=LO, stroke=GREY)
-    d.path("M20,60 Q60,52 100,60 T180,60 T260,60 Q330,58 380,52 Q430,30 470,20 Q500,40 510,88", stroke=BLUE, w=2.5)
-    d.line(120, 165, 150, 150, color=ORG, w=2).arr(135, 150, 135, 120, ORG, w=2)
-    d.t(135, 180, "Sea bed displaced by thrust fault", 10)
-    d.t(140, 44, "Open sea: under 1 m high,", 10).t(140, 30, "700 to 800 km per hour", 10)
-    d.t(440, 150, "Shelf slows the wave", 10).t(400, 14, "Coast: wave piles up", 11, anchor="end")
+    d.path("M20,60 Q60,52 100,60 T180,60 T260,60 Q330,58 380,52 Q430,30 470,20 Q500,40 510,86 L250,150 L20,150 Z", fill=LB, stroke="none")
+    d.path("M20,150 L250,150 L560,70 L560,186 L20,186 Z", fill=LO, stroke=GREY)
+    d.path("M20,60 Q60,52 100,60 T180,60 T260,60 Q330,58 380,52 Q430,30 470,20 Q500,40 510,86", stroke=BLUE, w=2.5)
+    d.line(110, 150, 150, 136, color=ORG, w=2).arr(130, 138, 130, 108, ORG, w=2)
+    d.t(135, 174, "Sea bed displaced by thrust fault", 10)
+    d.t(140, 30, "Open sea: under 1 m high,", 10).t(140, 44, "700 to 800 km per hour", 10)
+    d.t(440, 160, "Shelf slows the wave", 10).t(400, 14, "Coast: wave piles up", 11, anchor="end")
     d.arr(200, 100, 330, 100, BLUE).t(265, 92, "long wavelength, 100 to 200 km", 10)
     ts = d.fig("shoaling", "A sea-floor fault lifts the water column; the wave is low and fast in deep water and rises steeply as the sea bed shallows near the coast.",
                "Speed depends on depth: as the wave slows on the shelf its height multiplies.")
@@ -156,12 +157,13 @@ def build():
     d = D(580, 220, "Volcano and intrusive forms")
     d.rect(20, 110, 540, 100, fill=LO).line(20, 110, 560, 110, w=2)
     d.poly("200,110 280,30 300,30 380,110", fill=LG)
+    d.path("M400,210 Q420,165 480,170 Q540,172 555,210 Z", fill=ORG, stroke=GREY, op=0.7)
     d.ell(290, 185, 90, 20, fill=ORG, stroke=GREY).line(290, 165, 290, 32, color=ORG, w=4)
     d.rect(400, 140, 120, 8, fill=ORG, stroke=GREY).rect(150, 112, 8, 70, fill=ORG, stroke=GREY)
     d.path("M60,160 Q100,125 140,160 Z", fill=ORG, stroke=GREY)
     d.t(290, 22, "Crater", 11).t(395, 70, "Cone of lava and ash", 11, anchor="start").t(302, 90, "Vent", 10, anchor="start")
     d.t(290, 189, "Magma chamber", 11).t(460, 134, "Sill (horizontal)", 10).t(165, 200, "Dyke (vertical)", 10)
-    d.t(100, 176, "Laccolith (dome)", 10).t(470, 200, "Batholith: large, deep mass", 10)
+    d.t(100, 176, "Laccolith (dome)", 10).t(478, 198, "Batholith: large, deep mass", 10)
     vo = d.fig("volcano", "Section through a volcano showing crater, vent and magma chamber, with a sill, a dyke and a laccolith intruded in the surrounding rock.",
                "Extrusive forms above the surface, intrusive forms below; sills lie along beds, dykes cut across them.")
     visual("gs1-wg-volcanism", "dimensions", "map", "World distribution of active volcanoes showing the Pacific Ring of Fire, the Mid-Atlantic Ridge and Iceland, the Mediterranean volcanoes, the East African Rift and the Hawaii and Réunion hotspots; Barren Island and Narcondam marked",

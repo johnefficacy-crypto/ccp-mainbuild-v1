@@ -133,7 +133,7 @@ def build():
       Critically examine: caste enumeration in the census; wants arguments of both sides and the 1931 baseline.
       Comment: delimitation after the next census; wants Article 82, the freeze and each side's case.""",
      extra={"core": [FIG(F("census-2027", "Census 2027 schedule", "House-listing April to September 2026; enumeration February 2027; reference date 1 March 2027", "2026-01-07", "Office of the Registrar General and Census Commissioner"))]},
-     pre=("pre-eco-population-and-demography", "the Prelims Economy note on population and demography", "the 2011 tables and SRS indicators",
+     pre=("pre-eco-population-and-demography", "Population: Census facts, vital rates and demographic transition", "the 2011 tables and SRS indicators",
           "Mains: the census as a governance instrument; delay, delimitation, caste enumeration"),
      contested="Caste enumeration and post-census delimitation (north-south seat shares): both positions stated."))
 
@@ -284,7 +284,7 @@ def build():
       Explain: demographic transition theory and India's stage; wants the diagram and evidence.""",
      extra={"core": [dt], "dimensions": [FIG(F("srs", "Sample Registration System 2023", "TFR 1.9; crude birth rate 18.4; crude death rate 6.4; infant mortality rate 25", "2025-09-03", "Office of the Registrar General of India"),
                                               F("wpp", "India's population, mid-2024", "About 1.45 billion", "2024-07-11", "United Nations, World Population Prospects 2024"))]},
-     pre=("pre-eco-population-and-demography", "the Prelims Economy note on population and demography", "indicator definitions and the latest SRS values",
+     pre=("pre-eco-population-and-demography", "Population: Census facts, vital rates and demographic transition", "indicator definitions and the latest SRS values",
           "Mains: transition, dividend, ageing and the coercion debate"),
      contested="Population-control law and two-child norms: both positions stated."))
 

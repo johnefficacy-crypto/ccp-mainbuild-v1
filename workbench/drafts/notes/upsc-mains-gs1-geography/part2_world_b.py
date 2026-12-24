@@ -215,8 +215,8 @@ def build():
     d.t(100, 22, "Divergent", 12, bold=True).t(100, 38, "new crust at ridge", 10, fill=GREY).t(100, 150, "Mid-Atlantic Ridge", 10)
     # convergent
     d.rect(300, 70, 80, 30, fill=LB, stroke=GREY).poly("220,74 300,74 345,130 330,140 290,100 220,100", fill=LO)
-    d.arr(235, 60, 280, 60, BLUE).arr(370, 60, 325, 60, BLUE)
-    d.poly("330,70 340,50 350,70", fill=ORG, stroke=GREY)
+    d.arr(235, 60, 280, 60, BLUE).arr(345, 60, 318, 60, BLUE)
+    d.poly("352,70 362,50 372,70", fill=ORG, stroke=GREY)
     d.t(300, 22, "Convergent", 12, bold=True).t(300, 38, "subduction; trench, volcano", 10, fill=GREY).t(300, 158, "Andes; Japan; Himalaya", 10)
     # transform
     d.rect(430, 55, 140, 26, fill=LB, stroke=GREY).rect(430, 85, 140, 26, fill=LO, stroke=GREY)

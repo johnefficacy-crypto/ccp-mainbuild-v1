@@ -484,12 +484,12 @@ def build():
 
     # ---- Interior of the Earth -------------------------------------------
     d = D(540, 220, "Layers of the earth")
-    for y, h, nm, sub, f in ((14, 26, "Crust", "5 to 70 km thick; sial over sima", LG), (40, 62, "Mantle", "to 2,900 km; asthenosphere in upper part", LB),
-                             (102, 56, "Outer core (liquid)", "to about 5,150 km; nickel-iron", LO), (158, 48, "Inner core (solid)", "to 6,371 km", LG)):
+    for y, h, nm, sub, f in ((10, 40, "Crust", "5 to 70 km thick; sial over sima", LG), (50, 56, "Mantle", "to 2,900 km; asthenosphere in upper part", LB),
+                             (106, 54, "Outer core (liquid)", "to about 5,150 km; nickel-iron", LO), (160, 46, "Inner core (solid)", "to 6,371 km", LG)):
         d.rect(20, y, 330, h, fill=f, stroke=GREY).t(185, y + h / 2 - 1, nm, 12).t(185, y + h / 2 + 13, sub, 10, fill=GREY)
-    d.line(350, 40, 370, 40).t(375, 44, "Moho", 11, anchor="start")
-    d.line(350, 102, 370, 102).t(375, 100, "Gutenberg, 2,900 km:", 11, anchor="start").t(375, 114, "S-waves stop", 10, anchor="start", fill=ORG)
-    d.line(350, 158, 370, 158).t(375, 162, "Lehmann", 11, anchor="start")
+    d.line(350, 50, 370, 50).t(375, 54, "Moho", 11, anchor="start")
+    d.line(350, 106, 370, 106).t(375, 104, "Gutenberg, 2,900 km:", 11, anchor="start").t(375, 118, "S-waves stop", 10, anchor="start", fill=ORG)
+    d.line(350, 160, 370, 160).t(375, 164, "Lehmann", 11, anchor="start")
     lay = d.fig("layers", "Four stacked bands for crust, mantle, liquid outer core and solid inner core, with the Moho, Gutenberg and Lehmann discontinuities marked.",
                 "Three boundaries to label in any sketch; the S-wave stop at 2,900 km is the proof of a liquid outer core.")
     notes.append(N("gs1-wg-interior-of-the-earth", "Interior of the earth: evidence, layers and why it matters", "0d347d2a",
@@ -558,9 +558,9 @@ def build():
     d.line(40, 170, 545, 170, w=2)
     d.path("M40,40 L200,40 M215,70 L370,70 M385,105 L545,105", stroke=BLUE, w=2)
     d.circ(207, 55, 11, fill=LO, stroke=ORG).circ(377, 88, 11, fill=LO, stroke=ORG)
-    d.t(207, 30, "Subtropical jet", 11).t(377, 60, "Polar front jet", 11)
-    d.t(120, 34, "Tropopause, about 16 km", 10, fill=BLUE).t(470, 99, "about 9 km", 10, fill=BLUE)
-    d.line(377, 100, 420, 170, color=GREY, dash=True).t(432, 150, "polar front", 10, anchor="start", fill=GREY)
+    d.t(207, 86, "Subtropical jet", 11).t(377, 60, "Polar front jet", 11)
+    d.t(120, 32, "Tropopause, about 16 km", 10, fill=BLUE).t(470, 99, "about 9 km", 10, fill=BLUE)
+    d.line(377, 100, 420, 170, color=GREY, dash=True).t(385, 160, "polar front", 10, anchor="end", fill=GREY)
     d.t(120, 120, "Warm tropical air", 11, fill=ORG).t(490, 140, "Cold polar air", 11, fill=BLUE)
     d.t(40, 188, "Equator", 10, anchor="start").t(207, 188, "30°", 10).t(377, 188, "60°", 10).t(545, 188, "Pole", 10, anchor="end")
     js = d.fig("jets", "Section from equator to pole showing the tropopause stepping down and the subtropical and polar front jets at the two breaks.",
@@ -634,8 +634,8 @@ def build():
     d.t(128, 40, "V-valley, gorge,", 10, fill=GREY).t(128, 53, "waterfall, rapids", 10, fill=GREY)
     d.t(300, 80, "meanders, fans,", 10, fill=GREY).t(300, 93, "terraces", 10, fill=GREY)
     d.t(470, 110, "floodplain, levee,", 10, fill=GREY).t(470, 123, "oxbow lake, delta", 10, fill=GREY)
-    d.arr(60, 192, 520, 192, BLUE).t(290, 188, "erosion dominant            deposition dominant", 10, fill=BLUE)
-    d.t(34, 28, "Source", 10, anchor="start").t(552, 152, "Base level", 10, anchor="end")
+    d.arr(60, 192, 520, 192, BLUE).t(130, 188, "erosion dominant", 10, fill=BLUE).t(450, 188, "deposition dominant", 10, fill=BLUE)
+    d.t(552, 152, "Base level", 10, anchor="end")
     rp = d.fig("profile", "Concave long profile of a river from source to mouth divided into upper, middle and lower courses with the landforms of each.",
                "A graded river: vertical erosion upstream, lateral erosion mid-way, deposition near base level.")
     notes.append(N("gs1-wg-landform-evolution-by-agent", "Landform evolution by agent: rivers, glaciers, wind, waves and groundwater", "bcaa8337",

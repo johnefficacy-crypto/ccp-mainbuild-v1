@@ -1,0 +1,360 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-ig-recent-human-development-and-regional-disparity",
+  "title": "Recent developments: human development and regional disparity",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Physical Geography of India, Human Geography, and Economic Geography",
+    "topic_id": "8be4831e-7647-4927-bc24-11040d38e4df",
+    "microtopic_id": "e639b66e-27b5-4f64-a8bd-63b99acff2e5",
+    "microtopic_name": "Recent developments: human development & regional disparity"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "United Nations Development Programme, Human Development Report 2025",
+    "NITI Aayog, National Multidimensional Poverty Index: A Progress Review 2023; SDG India Index 2023-24",
+    "Ministry of Statistics and Programme Implementation, Household Consumption Expenditure Survey 2023-24",
+    "NCERT Class XII, India: People and Economy, Chapter 3 (Human Development)"
+  ],
+  "one_line": "India's human development and multidimensional poverty numbers have improved steadily, but the gap between a southern-western group of States and the central-eastern belt persists and shapes fiscal debates.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "hdi",
+      "prompt": "What are the three dimensions of the HDI?",
+      "answer": "A long and healthy life (life expectancy), knowledge (mean and expected years of schooling) and a decent standard of living (GNI per capita, PPP).",
+      "section_key": "core"
+    },
+    {
+      "key": "mpi",
+      "prompt": "What does the national MPI measure?",
+      "answer": "Deprivation in health, education and standard of living across twelve indicators, using NFHS data.",
+      "section_key": "core"
+    },
+    {
+      "key": "fall",
+      "prompt": "How far did multidimensional poverty fall between NFHS-4 and NFHS-5?",
+      "answer": "From 24.85 per cent (2015-16) to 14.96 per cent (2019-21); about 13.5 crore people moved out.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "states",
+      "prompt": "Which States are at the two ends of the national MPI?",
+      "answer": "Bihar has the highest headcount ratio; Kerala the lowest.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sdg",
+      "prompt": "Which States lead and trail the SDG India Index 2023-24?",
+      "answer": "Kerala and Uttarakhand lead with 79; Bihar is lowest with 57; India's composite score is 71.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "adp",
+      "prompt": "What is the Aspirational Districts Programme?",
+      "answer": "Launched in 2018 for 112 districts: convergence, collaboration and competition on 49 indicators; extended to 500 blocks in 2023.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "sen",
+      "prompt": "Who framed development as expansion of capabilities?",
+      "answer": "Amartya Sen; Mahbub ul Haq built the HDI on it for the first Human Development Report in 1990.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Concept",
+              "text": "Human development is the enlargement of people's choices and capabilities (**Sen; Mahbub ul Haq, 1990**), not income growth alone."
+            },
+            {
+              "label": "Measures",
+              "text": "**HDI** (UNDP), inequality-adjusted HDI, Gender Inequality Index, **Multidimensional Poverty Index** (national version by NITI Aayog), SDG India Index."
+            },
+            {
+              "label": "Four pillars (NCERT)",
+              "text": "Equity, sustainability, productivity, empowerment."
+            },
+            {
+              "label": "Regional pattern",
+              "text": "Kerala, Tamil Nadu, Himachal Pradesh, Goa and the small north-eastern and hill States rank high; Bihar, Uttar Pradesh, Jharkhand, Madhya Pradesh and Odisha lag on several indicators."
+            },
+            {
+              "label": "Roots of disparity",
+              "text": "Colonial land systems, social-sector spending, female literacy, urbanisation, governance and geography."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Poverty estimation: committees, poverty lines and the MPI\" holds poverty lines, MPI indicators and index values; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Health",
+              "Life expectancy and infant survival vary widely",
+              "Kerala's infant mortality is in single digits; Madhya Pradesh and Uttar Pradesh are highest (SRS)"
+            ],
+            [
+              "Education",
+              "Female literacy and schooling years",
+              "Kerala 94 per cent literate against Bihar 61.8 per cent (Census 2011)"
+            ],
+            [
+              "Income",
+              "Per-capita State income differs several-fold",
+              "Goa, Sikkim, Delhi at the top; Bihar at the bottom"
+            ],
+            [
+              "Poverty",
+              "Multidimensional poverty concentrated in the centre and east",
+              "Bihar, Jharkhand, Uttar Pradesh, Madhya Pradesh, Meghalaya"
+            ],
+            [
+              "Rural-urban",
+              "Consumption gap narrowing",
+              "HCES 2023-24: rural ₹4,122, urban ₹6,996 a month"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "hdr2025",
+              "claim": "India in the Human Development Report 2025",
+              "value": "Rank 130 of 193; HDI 0.685 (medium category), for 2023",
+              "as_of": "2025-05-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "United Nations Development Programme"
+            },
+            {
+              "key": "hdr2026",
+              "claim": "India in the Human Development Report 2026",
+              "value": "Rank 127 of 193; HDI 0.700, entering the 'high' category",
+              "as_of": "2026-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "United Nations Development Programme"
+            },
+            {
+              "key": "mpi",
+              "claim": "National MPI headcount ratio",
+              "value": "14.96 per cent in 2019-21 against 24.85 per cent in 2015-16",
+              "as_of": "2023-07-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "NITI Aayog"
+            },
+            {
+              "key": "sdg",
+              "claim": "SDG India Index 2023-24",
+              "value": "Composite score 71 (66 in 2020-21); Kerala and Uttarakhand 79; Bihar 57",
+              "as_of": "2024-07-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "NITI Aayog"
+            },
+            {
+              "key": "hces",
+              "claim": "Average monthly per-capita consumption expenditure, 2023-24",
+              "value": "₹4,122 rural and ₹6,996 urban",
+              "as_of": "2024-12-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Ministry of Statistics and Programme Implementation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "First Human Development Report",
+              "1990",
+              "HDI by Mahbub ul Haq with Amartya Sen"
+            ],
+            [
+              "Raghuram Rajan Committee",
+              "2013",
+              "Composite index of backwardness of States"
+            ],
+            [
+              "Fourteenth and Fifteenth Finance Commissions",
+              "2015, 2020",
+              "Income distance as the largest devolution criterion"
+            ],
+            [
+              "Aspirational Districts Programme",
+              "2018",
+              "112 districts; delta ranking"
+            ],
+            [
+              "National MPI baseline and progress review",
+              "2021, 2023",
+              "District-level deprivation"
+            ],
+            [
+              "Aspirational Blocks Programme",
+              "2023",
+              "500 blocks"
+            ],
+            [
+              "SDG India Index",
+              "2023-24",
+              "State ranking on 16 goals"
+            ],
+            [
+              "NITI Aayog discussion paper",
+              "2024",
+              "24.82 crore people out of multidimensional poverty in nine years"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Persistent gap",
+              "text": "The lagging States improve fastest in MPI terms but remain far below the leaders in health and schooling outcomes."
+            },
+            {
+              "label": "Quality",
+              "text": "Enrolment and institutional births have risen; learning levels and nutrition lag."
+            },
+            {
+              "label": "Fiscal tension",
+              "text": "Richer States say devolution by income distance penalises performance; poorer States cite need and constitutional equalisation."
+            },
+            {
+              "label": "Jobs",
+              "text": "Human-capital gains do not translate into income without local employment; out-migration follows."
+            },
+            {
+              "label": "Measurement",
+              "text": "MPI and HDI use different data and years; projections between surveys are debated by economists."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Aspirational Districts and Blocks; National Health Mission; Samagra Shiksha; POSHAN Abhiyaan; Jal Jeevan Mission."
+            },
+            {
+              "label": "Done",
+              "text": "Finance Commission equalisation through income distance; special packages for the North-East and Himalayan States."
+            },
+            {
+              "label": "Rajan Committee (2013)",
+              "text": "Allocate by a multi-dimensional index of need, with a reward for improvement."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "District-level MPI and SDG dashboards to target lagging indicators."
+            },
+            {
+              "label": "National Education Policy 2020 and National Health Policy 2017",
+              "text": "Raise public spending on education to 6 per cent and on health to 2.5 per cent of GDP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Inter-State disparities in human development have proved more persistent than income poverty.\" Examine with recent evidence, and suggest a strategy. (15 marks)",
+          "steps": [
+            "Intro: human development as capabilities; HDI and national MPI as measures.",
+            "Progress: MPI fell from 24.85 to 14.96 per cent (2015-16 to 2019-21); rural-urban consumption gap narrowing.",
+            "Persistence: Kerala against Bihar on literacy, infant mortality, SDG score; same States at the bottom for decades.",
+            "Causes: history of land and social reform, public spending, female education, urbanisation, governance.",
+            "Debate: devolution by need against reward for performance.",
+            "Strategy: Aspirational Districts model, health and education spending, jobs in lagging regions.",
+            "Conclusion: convergence needs both transfers and local capacity. For 10 marks: evidence in a three-row table, two causes, two measures."
+          ],
+          "answer": "Deprivation has fallen fastest in the poorest States, yet the regional ranking in health and education has hardly changed; closing it needs sustained social spending and local jobs."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: regional disparities in human development; wants State-wise indicators and causes."
+            },
+            {
+              "angle": "Discuss: decline in multidimensional poverty; wants NITI Aayog data, indicators, caveats."
+            },
+            {
+              "angle": "Critically examine: Finance Commission criteria and regional equity; wants both groups' arguments."
+            },
+            {
+              "angle": "Evaluate: Aspirational Districts Programme; wants design, results, limits."
+            },
+            {
+              "angle": "Compare: the Kerala path with that of a lagging State; wants history and policy, not stereotype."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wg-recent-ocean-and-climate-system-dynamics",
+  "title": "Recent developments: ocean and climate-system dynamics",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Geography (World Physical Geography)",
+    "topic_id": "1036fb9f-4bd6-4dd4-90a5-f1ac61902896",
+    "microtopic_id": "b31c1e99-dbfd-4941-9290-7d3c41a86ee6",
+    "microtopic_name": "Recent developments: ocean & climate-system dynamics"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "IPCC Sixth Assessment Report, Working Group I (2021), Chapter 9 (Ocean, Cryosphere and Sea Level Change)",
+    "World Meteorological Organization, State of the Global Climate 2024; El Niño/La Niña Updates",
+    "IPCC Special Report on the Ocean and Cryosphere in a Changing Climate (2019)",
+    "Ministry of Earth Sciences, Assessment of Climate Change over the Indian Region (2020), Chapter 10 (Indian Ocean warming)"
+  ],
+  "one_line": "The ocean stores most of the excess heat of global warming; record ocean heat, a strong El Niño, mass coral bleaching and low sea ice in 2023 to 2025 show the coupled system shifting.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "heat",
+      "prompt": "How much of the excess heat does the ocean absorb?",
+      "answer": "About 90 per cent of the heat trapped by greenhouse gases; ocean heat content reached a record in 2024.",
+      "section_key": "core"
+    },
+    {
+      "key": "amoc",
+      "prompt": "What is the AMOC?",
+      "answer": "The Atlantic Meridional Overturning Circulation: warm surface water flows north, sinks near Greenland and returns south at depth.",
+      "section_key": "core"
+    },
+    {
+      "key": "amoc-ipcc",
+      "prompt": "What does IPCC AR6 say about the AMOC?",
+      "answer": "Very likely to weaken this century; medium confidence that it will not collapse abruptly before 2100.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "mhw",
+      "prompt": "What is a marine heatwave?",
+      "answer": "A period of at least five days with sea surface temperature above the 90th percentile for that place and season.",
+      "section_key": "core"
+    },
+    {
+      "key": "bleach",
+      "prompt": "What causes coral bleaching?",
+      "answer": "Heat stress makes corals expel their symbiotic algae (zooxanthellae); prolonged stress kills the coral.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "y2024",
+      "prompt": "How warm was 2024?",
+      "answer": "The warmest year on record, about 1.55°C above the 1850 to 1900 average (WMO); a single year does not breach the Paris goal.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "io",
+      "prompt": "Why does Indian Ocean warming matter for India?",
+      "answer": "It is among the fastest-warming basins; it affects monsoon rainfall, cyclone intensity, fisheries and sea level.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Coupled system",
+              "text": "Atmosphere, ocean, cryosphere, land and biosphere exchange heat, water and carbon; the ocean is the slow, high-capacity store."
+            },
+            {
+              "label": "Ocean's role",
+              "text": "Absorbs about **90 per cent** of excess heat and about a quarter of emitted carbon dioxide; redistributes heat by currents."
+            },
+            {
+              "label": "Modes of variability",
+              "text": "**ENSO** (Pacific), **Indian Ocean Dipole**, Madden-Julian Oscillation; they sit on top of the warming trend."
+            },
+            {
+              "label": "Overturning",
+              "text": "The **thermohaline circulation**, of which the **AMOC** is the Atlantic limb, depends on cold, salty water sinking at high latitudes."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Oceans: relief of the floor, temperature and salinity\" holds the standing facts on ocean temperature and salinity; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Ocean heat content",
+              "Record highs year after year",
+              "Drives sea-level rise by thermal expansion and fuels cyclones"
+            ],
+            [
+              "ENSO",
+              "Strong El Niño of 2023-24 on a warm background",
+              "2023 monsoon at 94 per cent of average; record global temperature in 2024"
+            ],
+            [
+              "Marine heatwaves",
+              "More frequent, longer, more intense",
+              "Mass coral bleaching; fish kills; Lakshadweep reefs affected in 2024"
+            ],
+            [
+              "AMOC",
+              "Freshwater from melting ice weakens sinking",
+              "Would cool north-west Europe and shift tropical rain belts"
+            ],
+            [
+              "Sea ice",
+              "Arctic decline; Antarctic record lows since 2023",
+              "Less reflection, more absorption of heat"
+            ],
+            [
+              "Indian Ocean",
+              "Rapid warming, stronger dipole events",
+              "Monsoon variability; Arabian Sea cyclones; lower productivity"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "elnino-2023",
+              "claim": "El Niño of 2023-24",
+              "value": "Onset declared in July 2023; ended by mid-2024; among the five strongest on record",
+              "as_of": "2024-06-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "World Meteorological Organization"
+            },
+            {
+              "key": "warmest-2024",
+              "claim": "Global mean temperature, 2024",
+              "value": "About 1.55°C above 1850 to 1900; warmest year in the record",
+              "as_of": "2025-01-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "World Meteorological Organization"
+            },
+            {
+              "key": "bleaching",
+              "claim": "Fourth global coral bleaching event",
+              "value": "Confirmed on 15 April 2024 by NOAA and the International Coral Reef Initiative; the most extensive on record",
+              "as_of": "2024-04-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "NOAA Coral Reef Watch; International Coral Reef Initiative"
+            },
+            {
+              "key": "antarctic-ice",
+              "claim": "Antarctic sea-ice minimum",
+              "value": "Record low of about 1.8 million sq km in February 2023",
+              "as_of": "2023-02-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "United States National Snow and Ice Data Center; World Meteorological Organization"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Broecker, 'great ocean conveyor'",
+              "1987",
+              "Global overturning circulation"
+            ],
+            [
+              "Gilbert Walker, Southern Oscillation",
+              "1920s",
+              "Origin of ENSO science"
+            ],
+            [
+              "Argo float programme",
+              "2000",
+              "Ocean heat measured to 2,000 m"
+            ],
+            [
+              "IPCC ocean and cryosphere report",
+              "2019",
+              "Marine heatwaves doubled in frequency since 1982"
+            ],
+            [
+              "UN Decade of Ocean Science",
+              "2021 to 2030",
+              "Observation and capacity"
+            ],
+            [
+              "Deep Ocean Mission",
+              "2021",
+              "Indian ocean-climate advisory services among six themes"
+            ],
+            [
+              "High Seas (BBNJ) Agreement",
+              "2023",
+              "Marine protected areas beyond national waters"
+            ],
+            [
+              "INCOIS marine heatwave advisory service",
+              "2023",
+              "Daily monitoring for Indian seas"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Committed change",
+              "text": "Ocean heat already stored will raise sea level for centuries even if emissions stop."
+            },
+            {
+              "label": "Threshold uncertainty",
+              "text": "The timing of an AMOC slowdown or ice-sheet loss cannot be fixed; studies differ widely."
+            },
+            {
+              "label": "Monsoon predictability",
+              "text": "A warming Indian Ocean alters the land-sea contrast that drives the monsoon."
+            },
+            {
+              "label": "Reef loss",
+              "text": "Repeated bleaching leaves too little time to recover; fisheries and coastal protection suffer."
+            },
+            {
+              "label": "Misreading single years",
+              "text": "One year above 1.5°C is variability plus trend, not a breach of the Paris goal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "INCOIS ocean state forecasts, coral bleaching alerts and marine heatwave advisories; moored buoy network in the Indian Ocean."
+            },
+            {
+              "label": "Done",
+              "text": "Deep Ocean Mission; India's participation in Argo and the Indian Ocean Observing System."
+            },
+            {
+              "label": "IPCC AR6",
+              "text": "Rapid emission cuts lower the risk of crossing thresholds; every tenth of a degree matters."
+            },
+            {
+              "label": "Reef management",
+              "text": "Cut local stress (pollution, overfishing) to give corals a chance to recover; protect refuge reefs."
+            },
+            {
+              "label": "Forecasting",
+              "text": "Use both Pacific and Indian Ocean states in monsoon and cyclone outlooks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Why is the ocean called the memory of the climate system? Discuss recent changes in ocean dynamics and their implications for India. (15 marks)",
+          "steps": [
+            "Intro: the ocean stores about 90 per cent of excess heat and releases it slowly.",
+            "Recent signals: record ocean heat, El Niño of 2023-24, 2024 at about 1.55°C, global coral bleaching, low Antarctic sea ice.",
+            "Circulation: thermohaline conveyor; AMOC weakening (IPCC: very likely this century, no abrupt collapse expected before 2100).",
+            "Indian Ocean: fast warming, marine heatwaves, dipole events.",
+            "Implications for India: monsoon variability, stronger cyclones, sea-level rise, reef and fishery loss.",
+            "Response: observation (Argo, buoys), INCOIS services, emission cuts, reef protection.",
+            "Conclusion: ocean change is slow to start and slow to stop. For 10 marks: three signals, three implications."
+          ],
+          "answer": "Because the ocean absorbs and slowly releases heat, recent records in ocean temperature, bleaching and sea ice signal long-lasting change, with direct effects on India's monsoon, cyclones and coasts."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: role of oceans in regulating climate; wants heat and carbon uptake, currents."
+            },
+            {
+              "angle": "Discuss: a recent El Niño or marine heatwave and its effects; wants mechanism plus dated impact."
+            },
+            {
+              "angle": "Examine: AMOC slowdown and its possible consequences; wants IPCC confidence language, not alarm."
+            },
+            {
+              "angle": "Analyse: effects of Indian Ocean warming on India; wants monsoon, cyclones, fisheries."
+            },
+            {
+              "angle": "Comment: mass coral bleaching; wants cause, extent, measures."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wg-recent-atmospheric-and-coastal-phenomena",
+  "title": "Recent developments: atmospheric and coastal phenomena",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Geography (World Physical Geography)",
+    "topic_id": "1036fb9f-4bd6-4dd4-90a5-f1ac61902896",
+    "microtopic_id": "2071ecc9-3042-45cc-b6d5-0a2c7970f1c8",
+    "microtopic_name": "Recent developments: atmospheric & coastal phenomena"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "IPCC Sixth Assessment Report, Working Group I (2021), Chapters 11 and 12",
+    "World Meteorological Organization, State of the Global Climate 2024",
+    "India Meteorological Department, Regional Specialised Meteorological Centre reports on cyclonic disturbances",
+    "National Centre for Coastal Research, National Assessment of Shoreline Changes along the Indian Coast (2018 and updates)"
+  ],
+  "one_line": "Warmer seas and air are producing cyclones that intensify faster, longer heatwaves and higher coastal water levels; recent events are best used as dated illustrations of that standing mechanism.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "ri",
+      "prompt": "What is rapid intensification of a cyclone?",
+      "answer": "A rise in maximum sustained wind of about 30 knots (55 km per hour) or more within 24 hours.",
+      "section_key": "core"
+    },
+    {
+      "key": "ar",
+      "prompt": "What is an atmospheric river?",
+      "answer": "A long, narrow band of concentrated water vapour in the lower atmosphere that produces extreme rain or snow where it meets high ground.",
+      "section_key": "core"
+    },
+    {
+      "key": "dome",
+      "prompt": "What is a heat dome?",
+      "answer": "A stalled high-pressure ridge that traps and compresses hot air beneath it for days.",
+      "section_key": "core"
+    },
+    {
+      "key": "burst",
+      "prompt": "How does IMD define a cloudburst?",
+      "answer": "Rainfall of 10 cm or more in one hour over a small area of about 20 to 30 sq km.",
+      "section_key": "core"
+    },
+    {
+      "key": "erosion",
+      "prompt": "How much of India's coastline is eroding?",
+      "answer": "About 33.6 per cent over 1990 to 2018; about 26.9 per cent is accreting and the rest is stable (NCCR).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "kalla",
+      "prompt": "What is 'kallakkadal'?",
+      "answer": "Coastal flooding by swell waves from distant southern-ocean storms, without local wind; reported on the Kerala coast and forecast by INCOIS.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "slr",
+      "prompt": "How fast is global mean sea level rising?",
+      "answer": "About 4.7 mm a year in 2015 to 2024, double the rate of 1993 to 2002 (WMO).",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Scope",
+              "text": "Short-lived, high-impact events in the atmosphere and at the land-sea margin: cyclones, storm surges, heatwaves, cloudbursts, swell surges, erosion."
+            },
+            {
+              "label": "Standing mechanism",
+              "text": "A warmer atmosphere holds about **7 per cent more moisture per degree**; warmer seas supply more energy to storms."
+            },
+            {
+              "label": "IPCC AR6",
+              "text": "Heat extremes and heavy precipitation have become more frequent and intense; the share of intense tropical cyclones is likely rising."
+            },
+            {
+              "label": "Terms to define",
+              "text": "**Rapid intensification**, **atmospheric river**, **heat dome**, **cloudburst**, **marine heatwave**, **compound event**."
+            },
+            {
+              "label": "How to use events",
+              "text": "Name, date, place and one number; then link to mechanism and to preparedness."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Weather systems: air masses, fronts, cyclones, jet streams and ENSO\" holds the standing definitions and scales; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Tropical cyclones",
+              "Faster intensification; more Arabian Sea activity",
+              "Biparjoy (2023) lasted about 13 days; Otis (2023) strengthened to category 5 in a day"
+            ],
+            [
+              "Heatwaves",
+              "Longer spells under blocking highs",
+              "North and east India, April to June 2024; Pacific North-West, 2021"
+            ],
+            [
+              "Extreme rain",
+              "Cloudbursts and atmospheric rivers",
+              "Himalayan cloudbursts in the 2023 and 2025 monsoons"
+            ],
+            [
+              "Sea-level rise",
+              "Rate has doubled in three decades",
+              "About 4.7 mm a year in 2015 to 2024"
+            ],
+            [
+              "Coastal erosion",
+              "Sediment starvation plus higher water levels",
+              "About one-third of India's coast eroding; West Bengal worst affected"
+            ],
+            [
+              "Swell and surge",
+              "Remote swells and storm surges flood low coasts",
+              "Kallakkadal on the Kerala coast; surge with Amphan (2020)"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "biparjoy",
+              "claim": "Cyclone Biparjoy",
+              "value": "Landfall near Jakhau Port, Kachchh, 15 June 2023, as a very severe cyclonic storm",
+              "as_of": "2023-06-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "India Meteorological Department"
+            },
+            {
+              "key": "remal",
+              "claim": "Cyclone Remal",
+              "value": "Landfall between Sagar Island and Khepupara (West Bengal-Bangladesh coast), 26 May 2024",
+              "as_of": "2024-05-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "India Meteorological Department"
+            },
+            {
+              "key": "dana-fengal",
+              "claim": "Cyclones Dana and Fengal",
+              "value": "Dana: Odisha coast near Bhitarkanika, 24-25 October 2024; Fengal: near Puducherry, 30 November 2024",
+              "as_of": "2024-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "India Meteorological Department"
+            },
+            {
+              "key": "melissa",
+              "claim": "Hurricane Melissa",
+              "value": "Category 5 landfall in Jamaica, 28 October 2025",
+              "as_of": "2025-10-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "United States National Hurricane Center; World Meteorological Organization"
+            },
+            {
+              "key": "gmsl",
+              "claim": "Rate of global mean sea-level rise",
+              "value": "About 4.7 mm a year in 2015 to 2024 (2.1 mm a year in 1993 to 2002)",
+              "as_of": "2025-03-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "World Meteorological Organization"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "IPCC AR6, Working Group I",
+              "2021",
+              "Attribution of extremes to warming"
+            ],
+            [
+              "Sendai Framework",
+              "2015",
+              "Multi-hazard early warning"
+            ],
+            [
+              "Coastal Regulation Zone Notification",
+              "2019",
+              "Hazard line; no-development zones"
+            ],
+            [
+              "NDMA heat-wave guidelines",
+              "2019",
+              "Heat Action Plans"
+            ],
+            [
+              "Early Warnings for All (UN)",
+              "2022",
+              "Universal coverage by 2027"
+            ],
+            [
+              "MISHTI",
+              "2023",
+              "Mangrove plantation along the coast as a bio-shield"
+            ],
+            [
+              "Mission Mausam",
+              "2024",
+              "Radars and forecasting upgrade"
+            ],
+            [
+              "Fifteenth Finance Commission",
+              "2021 to 2026",
+              "Mitigation funds; allocation for coastal and river erosion"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Shrinking lead time",
+              "text": "Rapid intensification near the coast leaves less time to evacuate."
+            },
+            {
+              "label": "Compound events",
+              "text": "Surge, high tide and river flood together; heat with humidity."
+            },
+            {
+              "label": "Exposure",
+              "text": "Ports, power plants and cities concentrate on low coasts."
+            },
+            {
+              "label": "Hard defences",
+              "text": "Seawalls and groynes move erosion down-drift and remove beaches."
+            },
+            {
+              "label": "Displacement",
+              "text": "Erosion victims have had no settled rehabilitation policy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "IMD impact-based cyclone and heat warnings; INCOIS swell-surge and high-wave alerts; Doppler radar network on both coasts."
+            },
+            {
+              "label": "Done",
+              "text": "National Cyclone Risk Mitigation Project shelters; mangrove restoration under MISHTI."
+            },
+            {
+              "label": "NDMA",
+              "text": "Heat Action Plans with local thresholds; policy for mitigation and rehabilitation of people displaced by coastal and river erosion."
+            },
+            {
+              "label": "NCCR",
+              "text": "Shoreline management plans by sediment cell; soft measures such as beach nourishment before seawalls."
+            },
+            {
+              "label": "Fifteenth Finance Commission",
+              "text": "Dedicated funds for erosion mitigation and resettlement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Recent cyclones and heatwaves reflect a changing baseline rather than isolated events.\" Discuss with examples, and assess India's preparedness. (15 marks)",
+          "steps": [
+            "Intro: warmer air and sea shift the odds of extremes (IPCC AR6); define rapid intensification and heat dome.",
+            "Cyclones: Arabian Sea trend, Biparjoy 2023; Bay of Bengal storms of 2024; short lead time.",
+            "Heat and rain: long heat spells of 2024; cloudbursts; more moisture per degree of warming.",
+            "Coast: sea-level rise at 4.7 mm a year; one-third of coastline eroding; swell surges.",
+            "Preparedness: IMD and INCOIS warnings, shelters, Heat Action Plans, CRZ 2019, MISHTI.",
+            "Gaps: livelihoods, erosion displacement, urban heat, last-mile alerts.",
+            "Conclusion: plan for the new baseline, not the old averages. For 10 marks: two phenomena with one example each, then preparedness."
+          ],
+          "answer": "Recent cyclones, heatwaves and coastal flooding fit the pattern expected from warming; India's warning systems have matured, while protection of coasts, cities and livelihoods lags."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: recent extreme events as evidence of change; wants mechanism first, events as illustration."
+            },
+            {
+              "angle": "Explain: a term in the news (heat dome, atmospheric river, cloudburst, rapid intensification); wants definition and one case."
+            },
+            {
+              "angle": "Examine: causes and consequences of coastal erosion in India; wants NCCR data and human causes."
+            },
+            {
+              "angle": "Assess: preparedness for cyclones or heatwaves; wants agencies, plans, gaps."
+            },
+            {
+              "angle": "Suggest measures: protecting coastal communities; wants soft and hard options, resettlement."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

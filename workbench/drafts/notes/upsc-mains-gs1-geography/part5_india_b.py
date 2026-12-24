@@ -74,7 +74,7 @@ def build():
       Describe: types and patterns of rural settlements; wants physical and cultural factors with regions.
       Analyse: growth of census towns and urban sprawl; wants definition and governance gap.""",
      extra={"core": [lee]},
-     pre=("pre-eco-population-and-demography", "the Prelims Economy note on population and demography", "census definitions and headline numbers",
+     pre=("pre-eco-population-and-demography", "Population: Census facts, vital rates and demographic transition", "census definitions and headline numbers",
           "Mains: streams, consequences at both ends, migrant vulnerability, settlement types"),
      contested="Local reservation in private jobs and 'sons of the soil' claims: both positions and the court ruling stated."))
 
@@ -410,7 +410,7 @@ def build():
       Evaluate: Smart Cities Mission or AMRUT; wants aims, outcomes, criticisms.
       Analyse: urban floods or heat islands as planning failures; wants land use and drainage.
       Suggest measures: strengthening urban local bodies; wants 74th Amendment gaps and committee recommendations.""",
-     pre=("pre-eco-population-and-demography", "the Prelims Economy note on population and demography", "census definitions of urban areas",
+     pre=("pre-eco-population-and-demography", "Population: Census facts, vital rates and demographic transition", "census definitions of urban areas",
           "Mains: pattern, planning and governance deficit, committee remedies")))
 
     # ---- Water resources ------------------------------------------------------------------

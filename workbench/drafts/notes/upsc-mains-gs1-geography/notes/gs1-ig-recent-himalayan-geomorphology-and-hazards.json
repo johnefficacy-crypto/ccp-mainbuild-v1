@@ -1,0 +1,354 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-ig-recent-himalayan-geomorphology-and-hazards",
+  "title": "Recent developments: Himalayan geomorphology and hazards",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Physical Geography of India, Human Geography, and Economic Geography",
+    "topic_id": "8be4831e-7647-4927-bc24-11040d38e4df",
+    "microtopic_id": "97de0712-a47f-4f64-95fd-aae8066a0cd0",
+    "microtopic_name": "Recent developments: himalayan geomorphology & hazards"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "International Centre for Integrated Mountain Development, Water, Ice, Society and Ecosystems in the Hindu Kush Himalaya (2023)",
+    "National Disaster Management Authority, Guidelines on Management of Glacial Lake Outburst Floods (2020)",
+    "National Remote Sensing Centre (ISRO), Landslide Atlas of India (2023)",
+    "NDMA and Geological Survey of India reports on Joshimath subsidence (2023)"
+  ],
+  "one_line": "The Himalaya is young, steep, seismically active and warming faster than the plains; recent subsidence, glacial lake floods and debris flows show hazards compounding where construction ignores those limits.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "glof",
+      "prompt": "What is a GLOF?",
+      "answer": "A glacial lake outburst flood: sudden release of water from a lake dammed by moraine or ice, triggered by avalanche, heavy rain or dam failure.",
+      "section_key": "core"
+    },
+    {
+      "key": "lhonak",
+      "prompt": "What happened at South Lhonak Lake?",
+      "answer": "On 3-4 October 2023 the lake in north Sikkim burst, sending a flood down the Teesta that destroyed the Chungthang dam of Teesta III.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "joshimath",
+      "prompt": "Why did Joshimath sink?",
+      "answer": "The town stands on old landslide debris; unregulated building, poor drainage and loss of toe support are cited; ISRO measured rapid subsidence in early January 2023.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "chamoli",
+      "prompt": "What caused the Chamoli flood of February 2021?",
+      "answer": "A rock and ice avalanche from Ronti peak, not a lake burst; it hit the Rishiganga and Tapovan projects.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "icimod",
+      "prompt": "What did ICIMOD report in 2023?",
+      "answer": "Glaciers of the Hindu Kush Himalaya lost ice 65 per cent faster in 2011 to 2020 than in the decade before.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ngrmp",
+      "prompt": "What is the National GLOF Risk Mitigation Programme?",
+      "answer": "A programme approved in 2024 for Arunachal Pradesh, Himachal Pradesh, Sikkim and Uttarakhand: lake surveys, early warning and lake-lowering works.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why hazard-prone",
+              "text": "Continuing plate convergence and uplift; steep slopes; sheared rock in thrust zones; intense monsoon and western-disturbance rain; retreating glaciers."
+            },
+            {
+              "label": "Process chain",
+              "text": "Glacier retreat forms moraine-dammed lakes; slopes lose ice support (**paraglacial** adjustment); extreme rain mobilises debris; rivers undercut terraces on which towns stand."
+            },
+            {
+              "label": "Hazards",
+              "text": "Landslides, debris flows, **GLOFs**, flash floods, cloudbursts, subsidence, earthquakes, avalanches."
+            },
+            {
+              "label": "Human layer",
+              "text": "Roads, tunnels, hydropower and tourism towns concentrate in valleys and on old debris."
+            },
+            {
+              "label": "Institutions",
+              "text": "NDMA, Geological Survey of India (landslides), Central Water Commission (lakes), National Centre for Seismology."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Physiography of India: mountains, plains, plateau, coasts and islands\" holds ranges and structure of the Himalaya; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Glacial lakes",
+              "More and larger lakes as glaciers retreat",
+              "South Lhonak, 2023; CWC monitors lakes by satellite"
+            ],
+            [
+              "Rock-ice avalanches",
+              "Failure of hanging ice and rock",
+              "Chamoli, 2021"
+            ],
+            [
+              "Subsidence",
+              "Towns on old debris with poor drainage",
+              "Joshimath, 2023"
+            ],
+            [
+              "Debris flows and flash floods",
+              "Cloudburst or temporary dam breach in steep streams",
+              "Himachal Pradesh, 2023; Dharali and Kishtwar, 2025"
+            ],
+            [
+              "Tunnelling and roads",
+              "Weak rock, shear zones, muck dumping",
+              "Silkyara tunnel collapse, 2023; Char Dham road debate"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "lhonak",
+              "claim": "South Lhonak Lake outburst, Sikkim",
+              "value": "Night of 3-4 October 2023; Teesta III dam at Chungthang destroyed",
+              "as_of": "2023-10-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "National Disaster Management Authority; Central Water Commission"
+            },
+            {
+              "key": "joshimath",
+              "claim": "Joshimath subsidence",
+              "value": "About 5.4 cm in twelve days, 27 December 2022 to 8 January 2023",
+              "as_of": "2023-01-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "National Remote Sensing Centre, ISRO"
+            },
+            {
+              "key": "silkyara",
+              "claim": "Silkyara tunnel collapse, Uttarkashi",
+              "value": "12 November 2023; 41 workers rescued on 28 November after 17 days",
+              "as_of": "2023-11-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "National Disaster Management Authority"
+            },
+            {
+              "key": "dharali",
+              "claim": "Dharali flash flood, Uttarkashi",
+              "value": "5 August 2025; debris flow down the Kheer Ganga stream buried part of the village",
+              "as_of": "2025-08-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "National Disaster Management Authority; India Meteorological Department"
+            },
+            {
+              "key": "ngrmp",
+              "claim": "National GLOF Risk Mitigation Programme",
+              "value": "Approved in July 2024 with an outlay of ₹150 crore for four States",
+              "as_of": "2024-07-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "National Disaster Management Authority"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Kedarnath disaster",
+              "2013",
+              "Chorabari lake breach and cloudburst; Ravi Chopra committee on hydropower"
+            ],
+            [
+              "Mishra Committee on Joshimath",
+              "1976",
+              "Warned against heavy construction on the slope"
+            ],
+            [
+              "NDMA GLOF guidelines",
+              "2020",
+              "Lake inventory, early warning, safe siting"
+            ],
+            [
+              "Supreme Court on the Char Dham road",
+              "2021",
+              "Wider road allowed on defence grounds with safeguards"
+            ],
+            [
+              "ICIMOD assessment",
+              "2023",
+              "Accelerating ice loss"
+            ],
+            [
+              "Landslide Atlas of India",
+              "2023",
+              "Rudraprayag and Tehri most exposed"
+            ],
+            [
+              "Supreme Court on carrying capacity",
+              "2023",
+              "Expert panel sought for Himalayan States"
+            ],
+            [
+              "National GLOF programme",
+              "2024",
+              "Four States; high-risk lakes surveyed"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Cumulative impact ignored",
+              "text": "Projects are cleared one by one; valley-scale effects on slopes and rivers are not assessed."
+            },
+            {
+              "label": "Carrying capacity",
+              "text": "Pilgrim and tourist numbers exceed what narrow valleys can hold."
+            },
+            {
+              "label": "Warning gaps",
+              "text": "Few lakes have sensors; cloudburst nowcasting is weak in complex terrain."
+            },
+            {
+              "label": "Hydropower risk",
+              "text": "Dams sit below unstable lakes and slopes."
+            },
+            {
+              "label": "Development and security",
+              "text": "Roads and tunnels are needed for border access and local economies; ecologists seek smaller footprints."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "National GLOF Risk Mitigation Programme (2024); expeditions to lower high-risk lakes in Sikkim; landslide forecasting centre of the Geological Survey of India."
+            },
+            {
+              "label": "NDMA (2020)",
+              "text": "Restrict building in GLOF and flash-flood paths; early warning with community drills."
+            },
+            {
+              "label": "Ravi Chopra Committee (2014)",
+              "text": "No new hydropower projects above the Main Central Thrust in the upper Ganga without strict review."
+            },
+            {
+              "label": "Supreme Court (2023)",
+              "text": "Carrying-capacity studies for hill stations."
+            },
+            {
+              "label": "National Mission for Sustaining the Himalayan Ecosystem",
+              "text": "Glacier and spring monitoring; hill-specific building by-laws and slope drainage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Recent disasters in the Himalaya are as much a product of development choices as of natural processes.\" Examine. (15 marks)",
+          "steps": [
+            "Intro: young, rising, seismically active range; warming cryosphere (ICIMOD 2023).",
+            "Natural processes: glacier retreat and lakes, sheared thrust zones, extreme rain; Chamoli 2021 and South Lhonak 2023.",
+            "Development choices: building on debris (Joshimath 2023), slope cutting and tunnels (Silkyara 2023), projects below unstable lakes (Teesta III).",
+            "The other side: roads, power and tourism bring security and livelihoods to remote districts.",
+            "Governance gaps: piecemeal clearances, no carrying-capacity limits, thin warning network.",
+            "Way forward: GLOF programme, cumulative assessment, hill by-laws, early warning.",
+            "Conclusion: development that works with the terrain. For 10 marks: two natural and two human factors with one event each."
+          ],
+          "answer": "Himalayan hazards arise from geology and a warming cryosphere, and turn into disasters where towns, roads and dams are sited without regard to slope stability and carrying capacity."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: natural and human causes of recent Himalayan disasters; wants named events tied to processes."
+            },
+            {
+              "angle": "Explain: GLOFs and why their risk is rising; wants mechanism, example, mitigation."
+            },
+            {
+              "angle": "Discuss: land subsidence in Himalayan towns; wants Joshimath causes and lessons."
+            },
+            {
+              "angle": "Critically examine: infrastructure development in the Himalaya; wants strategic and ecological arguments."
+            },
+            {
+              "angle": "Suggest measures: for a hazard-resilient Himalaya; wants NDMA guidelines and committee recommendations."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

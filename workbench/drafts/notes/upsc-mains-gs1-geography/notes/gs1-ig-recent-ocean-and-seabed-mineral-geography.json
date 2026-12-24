@@ -1,0 +1,357 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-ig-recent-ocean-and-seabed-mineral-geography",
+  "title": "Recent developments: ocean and seabed mineral geography",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Physical Geography of India, Human Geography, and Economic Geography",
+    "topic_id": "8be4831e-7647-4927-bc24-11040d38e4df",
+    "microtopic_id": "3cd771d3-9640-46ca-92ef-8c8122a5d18b",
+    "microtopic_name": "Recent developments: ocean & seabed mineral geography"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "United Nations Convention on the Law of the Sea (1982), Part XI; 1994 Implementation Agreement",
+    "International Seabed Authority, exploration contracts and draft exploitation regulations",
+    "Offshore Areas Mineral (Development and Regulation) Act, 2002, as amended in 2023",
+    "Ministry of Earth Sciences, Deep Ocean Mission (2021)"
+  ],
+  "one_line": "Seabed minerals lie in three settings: nodules on abyssal plains, sulphides on ridges and crusts on seamounts; India holds exploration contracts in the Indian Ocean while global mining rules remain unsettled.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "three",
+      "prompt": "Name the three types of deep-sea mineral deposit.",
+      "answer": "Polymetallic nodules (abyssal plains), polymetallic sulphides (hydrothermal vents on ridges) and cobalt-rich ferromanganese crusts (seamounts).",
+      "section_key": "core"
+    },
+    {
+      "key": "area",
+      "prompt": "What is 'the Area' under UNCLOS?",
+      "answer": "The seabed beyond national jurisdiction, the 'common heritage of mankind', administered by the International Seabed Authority at Kingston, Jamaica.",
+      "section_key": "core"
+    },
+    {
+      "key": "nodules",
+      "prompt": "Where does India hold a nodule exploration contract?",
+      "answer": "In the Central Indian Ocean Basin, over 75,000 sq km, as a 'pioneer investor' since 1987 and under contract since 2002.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sulphides",
+      "prompt": "Where does India explore polymetallic sulphides?",
+      "answer": "On the Central and South-West Indian Ridges (contract of 2016) and on the Carlsberg Ridge (contract of 2025).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "matsya",
+      "prompt": "What is Matsya 6000?",
+      "answer": "The crewed submersible of the Samudrayaan project, designed to carry three people to 6,000 m.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bbnj",
+      "prompt": "What is the BBNJ Agreement?",
+      "answer": "The 2023 treaty under UNCLOS on marine biodiversity beyond national jurisdiction: protected areas, impact assessment, benefit sharing.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Geography of deposits",
+              "text": "**Nodules** (manganese, nickel, cobalt, copper) on abyssal plains at 4,000 to 6,000 m; **sulphides** (copper, zinc, gold) at ridge vents; **crusts** (cobalt, rare earths) on seamount flanks."
+            },
+            {
+              "label": "Legal zones",
+              "text": "Within 200 nautical miles and the continental shelf the coastal State has rights; beyond lies **the Area**, governed by the **International Seabed Authority** under UNCLOS Part XI."
+            },
+            {
+              "label": "Status",
+              "text": "The Authority has issued exploration contracts only; exploitation regulations (the 'mining code') are still under negotiation."
+            },
+            {
+              "label": "India",
+              "text": "Exploration contractor, large exclusive economic zone, and the **Deep Ocean Mission (2021)** with six themes."
+            },
+            {
+              "label": "Shallow-water resources",
+              "text": "Lime mud, construction sand, heavy-mineral placers and gas hydrates on India's own shelf."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Oceans: relief of the floor, temperature and salinity\" holds the ocean-floor relief features; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Setting",
+            "Resource",
+            "Where",
+            "India's position"
+          ],
+          "rows": [
+            [
+              "Abyssal plains",
+              "Polymetallic nodules",
+              "Clarion-Clipperton Zone (Pacific); Central Indian Ocean Basin",
+              "India's 75,000 sq km contract"
+            ],
+            [
+              "Mid-ocean ridges",
+              "Polymetallic sulphides at vents",
+              "Carlsberg, Central and South-West Indian Ridges",
+              "India's 2016 and 2025 contracts"
+            ],
+            [
+              "Seamounts",
+              "Cobalt-rich crusts",
+              "West Pacific; Afanasy Nikitin Seamount",
+              "Indian application pending; overlapping shelf claim by Sri Lanka"
+            ],
+            [
+              "India's shelf and EEZ",
+              "Lime mud, sand, placers, nodules off Nicobar",
+              "Gujarat, Kerala, Great Nicobar",
+              "First offshore block auction, 2024"
+            ],
+            [
+              "Energy",
+              "Gas hydrates; offshore oil and gas",
+              "Krishna-Godavari, Andaman basins",
+              "National Gas Hydrate Programme"
+            ],
+            [
+              "Technology",
+              "Crewed and robotic deep-sea vehicles",
+              "Matsya 6000; integrated mining system trials",
+              "Deep Ocean Mission"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "carlsberg",
+              "claim": "Carlsberg Ridge polymetallic sulphides",
+              "value": "Exploration contract signed with the International Seabed Authority in September 2025; 10,000 sq km",
+              "as_of": "2025-09-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Ministry of Earth Sciences; International Seabed Authority"
+            },
+            {
+              "key": "auction",
+              "claim": "First offshore mineral block auction",
+              "value": "Launched on 28 November 2024: 13 blocks off Gujarat, Kerala and Great Nicobar",
+              "as_of": "2024-11-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Ministry of Mines"
+            },
+            {
+              "key": "bbnj",
+              "claim": "BBNJ Agreement",
+              "value": "Adopted June 2023; India signed in September 2024; in force from 17 January 2026",
+              "as_of": "2026-01-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "United Nations; Ministry of Earth Sciences"
+            },
+            {
+              "key": "matsya",
+              "claim": "Matsya 6000 sea trials",
+              "value": "Uncrewed open-ocean trial to about 500 m in December 2026; crewed deep dive still to come",
+              "as_of": "2026-12-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "National Institute of Ocean Technology, Ministry of Earth Sciences"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "UNCLOS",
+              "1982",
+              "Common heritage principle"
+            ],
+            [
+              "International Seabed Authority",
+              "1994",
+              "Regulator for the Area"
+            ],
+            [
+              "India as pioneer investor",
+              "1987",
+              "First country given a nodule site"
+            ],
+            [
+              "Offshore Areas Mineral Act",
+              "2002",
+              "Law for minerals in India's maritime zones; amended 2023"
+            ],
+            [
+              "Deep Ocean Mission",
+              "2021",
+              "About ₹4,077 crore over five years"
+            ],
+            [
+              "BBNJ Agreement",
+              "2023",
+              "In force from January 2026"
+            ],
+            [
+              "Critical minerals list",
+              "2023",
+              "Nickel and cobalt among the thirty"
+            ],
+            [
+              "Moratorium calls",
+              "2022 onward",
+              "Over thirty States seek a pause or precaution on deep-sea mining"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Unknown ecology",
+              "text": "Abyssal and vent communities are slow-growing and little studied; sediment plumes and noise may spread far."
+            },
+            {
+              "label": "No mining code",
+              "text": "Without agreed exploitation rules, legal certainty and royalty sharing are absent."
+            },
+            {
+              "label": "Unilateral moves",
+              "text": "Steps by some States to license mining under national law, outside the Authority, are disputed."
+            },
+            {
+              "label": "Cost and technology",
+              "text": "Lifting ore from 5,000 m is unproven at commercial scale; processing capacity is concentrated in few countries."
+            },
+            {
+              "label": "Coastal livelihoods",
+              "text": "Offshore sand mining off Kerala is opposed by fishing communities and the State government; the Union cites resource need and safeguards."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Deep Ocean Mission; Samudrayaan trials; survey of India's exclusive economic zone and shelf."
+            },
+            {
+              "label": "Done",
+              "text": "Offshore minerals law amended (2023) and first auction launched (2024); new exploration contract on the Carlsberg Ridge (2025)."
+            },
+            {
+              "label": "International Seabed Authority",
+              "text": "Finish exploitation regulations with environmental thresholds and benefit sharing before any mining."
+            },
+            {
+              "label": "BBNJ Agreement",
+              "text": "Environmental impact assessment and marine protected areas on the high seas."
+            },
+            {
+              "label": "Precaution",
+              "text": "Baseline studies, test mining with monitoring, and no-mining reference zones in each contract area."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Describe the distribution of deep-sea mineral resources and examine the opportunities and concerns for India in exploring them. (15 marks)",
+          "steps": [
+            "Intro: three deposit types tied to ocean-floor relief; sketch shelf, abyssal plain, ridge and seamount.",
+            "Distribution: nodules (Clarion-Clipperton, Central Indian Ocean Basin), sulphides (ridges), crusts (seamounts).",
+            "Legal frame: UNCLOS Part XI, the Area, International Seabed Authority; exploration only so far.",
+            "India's opportunities: contracts for nodules and sulphides; critical minerals (nickel, cobalt); Deep Ocean Mission; offshore blocks.",
+            "Concerns: fragile ecosystems, no mining code, cost, overlapping claims, fishers' livelihoods.",
+            "Way forward: precaution, regulations first, technology, recycling.",
+            "Conclusion: secure rights and knowledge now; mine only with rules and evidence. For 10 marks: a three-row distribution table, two opportunities, two concerns."
+          ],
+          "answer": "Deep-sea minerals offer India a possible source of nickel, cobalt and copper, but ecological uncertainty and unfinished international rules argue for exploration and technology building before extraction."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Describe: types and distribution of seabed minerals; wants deposit, setting, region."
+            },
+            {
+              "angle": "Examine: India's Deep Ocean Mission; wants themes, vehicles, aims."
+            },
+            {
+              "angle": "Critically examine: deep-sea mining; wants resource case, ecological case, legal position."
+            },
+            {
+              "angle": "Discuss: role of the International Seabed Authority; wants mandate and the pending mining code."
+            },
+            {
+              "angle": "Comment: offshore mineral auctions in India's own waters; wants law, blocks, objections."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

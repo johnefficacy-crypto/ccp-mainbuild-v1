@@ -55,6 +55,9 @@ C_EXTRA = [
     "Recent-developments notes: no event after mid-2026 is included; add any major 2026 cyclone, earthquake, eruption, monsoon outcome or policy change from IMD, NCS, NDMA and PIB before publishing.",
     "Ganga Water Sharing Treaty (1996, 30-year term ending December 2026): the outcome of renewal talks is not stated in the notes; check Ministry of External Affairs and Ministry of Jal Shakti releases.",
     "Census of India 2027: the notes give the notified schedule only; check the Office of the Registrar General for any change and for early results.",
+    "Earthquakes note gives four seismic zones (II to V) under IS 1893 (Part 1):2016; check with the Bureau of Indian Standards whether the 2025 revision with a new highest zone is in force, and update.",
+    "Recent-developments notes carry some dated items in tables outside figures blocks (Sela, Sonamarg and Sairang links, 2024-25; Katghora lithium block; rare-earth magnet scheme, 2025; Operation Brahma, 2025; Kunar earthquake, 2025; Urban Challenge Fund, 2025-26; SDG India Index State scores): check each against PIB releases of the Ministry named in the note's sources.",
+    "Death tolls (Turkiye-Syria 2023, Wayanad 2024) are given as lower bounds; check NDMA, State government and UN OCHA final figures.",
     "Drawn figures are schematic and not to scale; check labels against the NCERT chapter named in each note's sources.",
 ]
 

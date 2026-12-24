@@ -1,0 +1,360 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wg-recent-volcanism-and-tectonic-phenomena",
+  "title": "Recent developments: volcanism and tectonic phenomena",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Geography (World Physical Geography)",
+    "topic_id": "1036fb9f-4bd6-4dd4-90a5-f1ac61902896",
+    "microtopic_id": "dff19fcc-e7e8-4f00-91c8-d46168152f94",
+    "microtopic_name": "Recent developments: volcanism & tectonic phenomena"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "United States Geological Survey, Earthquake Hazards Program: significant earthquake summaries",
+    "National Centre for Seismology, Ministry of Earth Sciences: earthquake reports",
+    "Smithsonian Institution Global Volcanism Program, Weekly Volcanic Activity Reports",
+    "National Disaster Management Authority, Guidelines on Management of Earthquakes (2007)"
+  ],
+  "one_line": "Recent great earthquakes and eruptions sit exactly where plate theory predicts; what varies is the toll, which follows building quality, warning and preparedness more than magnitude.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "turkiye",
+      "prompt": "Which fault ruptured in the February 2023 Türkiye-Syria earthquakes?",
+      "answer": "The East Anatolian Fault, a transform boundary between the Anatolian and Arabian plates; magnitudes 7.8 and 7.5 on the same day.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sagaing",
+      "prompt": "Which fault caused the March 2025 Myanmar earthquake?",
+      "answer": "The Sagaing Fault, a strike-slip boundary between the India and Sunda (Burma) plates; magnitude 7.7 near Mandalay.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "kamchatka",
+      "prompt": "What kind of event was the July 2025 Kamchatka earthquake?",
+      "answer": "A magnitude 8.8 megathrust rupture where the Pacific plate subducts; it set off Pacific-wide tsunami alerts.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "hayli",
+      "prompt": "Why was the Hayli Gubbi eruption notable?",
+      "answer": "The Ethiopian shield volcano in the Afar rift erupted in November 2025 with no confirmed eruption in the Holocene; its ash drifted across Arabia toward India.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "iceland",
+      "prompt": "Why does Iceland erupt so often?",
+      "answer": "It sits on the Mid-Atlantic Ridge over a hotspot; fissure eruptions on the Reykjanes peninsula have recurred since 2021.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "supershear",
+      "prompt": "What is a supershear rupture?",
+      "answer": "A rupture that travels faster than the shear waves it generates, concentrating damage along the fault; inferred for Myanmar, 2025.",
+      "section_key": "core"
+    },
+    {
+      "key": "toll",
+      "prompt": "What decides the death toll of an earthquake?",
+      "answer": "Depth, time of day, building quality and preparedness; magnitude alone does not.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Standing frame",
+              "text": "Earthquakes and volcanoes cluster on **plate boundaries**: subduction zones (largest events, explosive volcanoes), transforms (shallow strike-slip), ridges and rifts (basaltic eruptions)."
+            },
+            {
+              "label": "Reading an event",
+              "text": "Plate setting, fault type, magnitude and depth, secondary hazards (tsunami, landslide, liquefaction), toll, lesson."
+            },
+            {
+              "label": "India's stake",
+              "text": "The Himalayan thrust, the Andaman-Sumatra subduction zone, the Sagaing Fault next door, and intraplate faults."
+            },
+            {
+              "label": "Terms",
+              "text": "**Megathrust**, **strike-slip**, **supershear rupture**, **aftershock sequence**, **fissure eruption**, **volcanic ash advisory**."
+            },
+            {
+              "label": "Limit",
+              "text": "No method predicts the time of an earthquake; eruptions usually give days to weeks of precursors."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Volcanism: volcano types, intrusive forms and world distribution\" holds the standing classification; the Prelims plate tectonics note holds the boundary types; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Transform boundary",
+              "Long shallow strike-slip ruptures through populated valleys",
+              "Türkiye-Syria, 2023; Myanmar, 2025"
+            ],
+            [
+              "Subduction megathrust",
+              "Greatest magnitudes; tsunami",
+              "Kamchatka, 2025 (8.8); earlier Sumatra 2004, Tohoku 2011"
+            ],
+            [
+              "Collision zone",
+              "Thrust and normal faulting in and around Tibet",
+              "Tingri, Tibet, January 2025; Nepal, November 2023"
+            ],
+            [
+              "Rift and ridge volcanism",
+              "Fissure eruptions; ash from rare explosive phases",
+              "Reykjanes, Iceland, since 2021; Hayli Gubbi, Afar, 2025"
+            ],
+            [
+              "Arc volcanism",
+              "Explosive eruptions, lahars, tsunami risk",
+              "Ruang and Lewotobi, Indonesia, 2024; Hunga Tonga, 2022"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "turkiye",
+              "claim": "Türkiye-Syria earthquakes",
+              "value": "6 February 2023; magnitudes 7.8 and 7.5 on the East Anatolian Fault; more than 50,000 deaths",
+              "as_of": "2023-02-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "United States Geological Survey; National Centre for Seismology"
+            },
+            {
+              "key": "myanmar",
+              "claim": "Myanmar (Mandalay) earthquake",
+              "value": "28 March 2025; magnitude 7.7 on the Sagaing Fault",
+              "as_of": "2025-03-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "United States Geological Survey; National Centre for Seismology"
+            },
+            {
+              "key": "kamchatka",
+              "claim": "Kamchatka earthquake",
+              "value": "29 July 2025 (UTC); magnitude 8.8; Pacific-wide tsunami alerts",
+              "as_of": "2025-07-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "United States Geological Survey; National Centre for Seismology"
+            },
+            {
+              "key": "tingri",
+              "claim": "Tingri (Dingri), Tibet earthquake",
+              "value": "7 January 2025; magnitude 7.1; felt across Nepal and north India",
+              "as_of": "2025-01-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "United States Geological Survey; National Centre for Seismology"
+            },
+            {
+              "key": "hayli",
+              "claim": "Hayli Gubbi, Ethiopia",
+              "value": "Explosive eruption on 23 November 2025; ash cloud crossed the Arabian Sea",
+              "as_of": "2025-11-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Smithsonian Institution Global Volcanism Program; Toulouse Volcanic Ash Advisory Centre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Plate tectonics",
+              "1967",
+              "Why events lie where they do"
+            ],
+            [
+              "Indian Ocean tsunami",
+              "2004",
+              "Led to the Indian warning centre (2007)"
+            ],
+            [
+              "NDMA earthquake guidelines",
+              "2007",
+              "Codes, retrofitting, awareness"
+            ],
+            [
+              "Sendai Framework",
+              "2015",
+              "Build back better"
+            ],
+            [
+              "Operation Dost",
+              "2023",
+              "Indian relief and NDRF teams to Türkiye and Syria"
+            ],
+            [
+              "Operation Brahma",
+              "2025",
+              "Indian relief to Myanmar after the Mandalay earthquake"
+            ],
+            [
+              "IS 1893 seismic design code",
+              "2016",
+              "Zone factors for design; revision under way"
+            ],
+            [
+              "Volcanic Ash Advisory Centres",
+              "1990s",
+              "Route aircraft away from ash, as after Hayli Gubbi"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Buildings",
+              "text": "Collapse of non-compliant buildings caused most deaths in Türkiye; enforcement, not the code, failed."
+            },
+            {
+              "label": "Distant damage",
+              "text": "Long-period waves and soft soil brought down a tower in Bangkok, about 1,000 km from the Myanmar rupture."
+            },
+            {
+              "label": "Access",
+              "text": "Conflict and sanctions slowed relief in Syria, Myanmar and Afghanistan."
+            },
+            {
+              "label": "Himalayan strain",
+              "text": "The central seismic gap remains unruptured beneath growing hill towns and dams."
+            },
+            {
+              "label": "Monitoring gaps",
+              "text": "Remote volcanoes such as Hayli Gubbi had no ground instruments."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "National Centre for Seismology network; microzonation of major cities; Indian Tsunami Early Warning Centre alerts after Kamchatka-type events."
+            },
+            {
+              "label": "Done",
+              "text": "NDRF deployments abroad under Operation Dost and Operation Brahma; India as first responder in the neighbourhood."
+            },
+            {
+              "label": "NDMA (2007)",
+              "text": "Enforce codes through municipal by-laws; retrofit schools and hospitals; train masons and engineers."
+            },
+            {
+              "label": "BIS",
+              "text": "Periodic revision of the zoning map and design code with new hazard data."
+            },
+            {
+              "label": "Lessons to cite",
+              "text": "Soft-soil amplification in the Ganga plain and Kolkata; building audits in Zone IV and V cities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Recent earthquakes confirm that hazard is geological but disaster is man-made.\" Discuss with examples from 2023 to 2025, and draw lessons for India. (15 marks)",
+          "steps": [
+            "Intro: plate boundaries fix where earthquakes occur; the toll varies with human factors.",
+            "Türkiye-Syria 2023: East Anatolian transform; 7.8 and 7.5; tens of thousands dead; code enforcement failure.",
+            "Myanmar 2025: Sagaing Fault; 7.7; supershear rupture; distant collapse in Bangkok.",
+            "Kamchatka 2025: 8.8 megathrust; low toll through remoteness, warning and evacuation.",
+            "Lessons for India: Himalayan gap; soft-soil cities; enforcement of IS 1893 and the National Building Code; retrofitting.",
+            "Response capacity: NCS, NDRF, tsunami centre; regional relief operations.",
+            "Conclusion: invest in compliance before the event. For 10 marks: two contrasting events and three lessons."
+          ],
+          "answer": "The 2023 to 2025 earthquakes occurred on known plate boundaries; their very different tolls show that enforcement of building codes and warning systems, not magnitude, decides the outcome."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: a recent earthquake or eruption in its tectonic setting; wants plate boundary, fault type, effects."
+            },
+            {
+              "angle": "Explain: why some great earthquakes cause few deaths; wants depth, location, preparedness."
+            },
+            {
+              "angle": "Draw lessons: for India from foreign disasters; wants code enforcement, retrofitting, soft-soil risk."
+            },
+            {
+              "angle": "Examine: transboundary effects of eruptions; wants ash, aviation, climate."
+            },
+            {
+              "angle": "Comment: India as first responder; wants operations and capacity, in a line or two."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
