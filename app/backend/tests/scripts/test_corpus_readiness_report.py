@@ -6,7 +6,9 @@ here, by CI, or by an agent.
 """
 from __future__ import annotations
 
+import csv
 import importlib.util
+import io
 import json
 import sys
 from pathlib import Path
@@ -337,13 +339,57 @@ def test_seed_output_is_marked_as_fixture_data_not_live_counts():
     assert "--live" in md
 
 
-def test_committed_seed_doc_matches_a_fresh_run_of_the_fixture(tmp_path):
-    """The committed doc is not hand-edited: regenerating reproduces it byte for
-    byte. If this fails, someone typed a number in by hand."""
+def test_fixture_output_matches_the_expected_files_byte_for_byte(tmp_path):
+    """Pins what the script renders. The expected files sit beside the fixture,
+    not in docs/status: that document holds live numbers once an operator has
+    run ``--live``, and CI has no database to reproduce those from."""
     crr.main(["--from-fixture", str(FIXTURE), "--out-dir", str(tmp_path), "--seed"])
-    for name in ("corpus-readiness.md", "corpus-readiness.csv"):
-        committed = (_ROOT / "docs/status" / name).read_bytes()
-        assert (tmp_path / name).read_bytes() == committed, name
+    for ext in ("md", "csv"):
+        expected = FIXTURE.with_name(f"corpus_readiness_demo.expected.{ext}")
+        assert (tmp_path / f"corpus-readiness.{ext}").read_bytes() == expected.read_bytes(), ext
+
+
+def _md_table(md: str, heading: str) -> list[list[str]]:
+    section = md.split(f"\n{heading}\n", 1)[1].split("\n## ", 1)[0]
+    rows = [ln for ln in section.splitlines() if ln.startswith("| ")]
+    return [[c.strip() for c in ln.strip("|").split(" | ")] for ln in rows[1:]]
+
+
+def _assert_md_and_csv_agree(md: str, csv_text: str) -> None:
+    rows = list(csv.DictReader(io.StringIO(csv_text)))
+    assert rows
+    counts = crr.CSV_COLUMNS[: len(crr.CSV_COLUMNS) - len(crr.FEATURES)]
+    assert _md_table(md, "## 1. Corpus per subject × exam") == [
+        [r[c] for c in counts] for r in rows
+    ]
+    flags = {
+        row[0]: row[1:] for row in _md_table(md, "## 2. Feature readiness per subject")
+    }
+    for r in rows:
+        assert flags[r["subject"]] == [
+            "yes" if r[f] == "true" else "no" for f in crr.FEATURES
+        ], r["subject"]
+
+
+def test_committed_doc_and_csv_come_from_the_same_run():
+    """A live document cannot be regenerated here, but both files render one
+    report, so a number typed by hand into either leaves them disagreeing."""
+    docs = _ROOT / "docs/status"
+    _assert_md_and_csv_agree(
+        (docs / "corpus-readiness.md").read_text(encoding="utf-8"),
+        (docs / "corpus-readiness.csv").read_text(encoding="utf-8"),
+    )
+
+
+def test_a_hand_edited_number_is_caught():
+    md = FIXTURE.with_name("corpus_readiness_demo.expected.md").read_text(encoding="utf-8")
+    csv_text = FIXTURE.with_name("corpus_readiness_demo.expected.csv").read_text(encoding="utf-8")
+    _assert_md_and_csv_agree(md, csv_text)
+    header, first, *rest = csv_text.splitlines()
+    cells = first.split(",")
+    cells[4] = str(int(cells[4]) + 1)
+    with pytest.raises(AssertionError):
+        _assert_md_and_csv_agree(md, "\n".join([header, ",".join(cells), *rest]) + "\n")
 
 
 # ── the script never writes to a database ──────────────────────────────────

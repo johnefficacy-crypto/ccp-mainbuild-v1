@@ -1,4 +1,153 @@
 subject,exam,microtopics,macro_topics,tagged,verified,descriptive,projected,mcq_practice,topic_mastery,answer_writing,syllabus_navigation
-General Intelligence and Reasoning,national-nabard-grade-a,1,1,1,1,0,1,true,false,false,true
-General Studies I,upsc-cse,1,1,3,3,3,0,false,false,true,true
-Quantitative Aptitude,national-nabard-grade-a,2,1,2,2,0,2,true,true,false,true
+Agriculture and Rural Development,national-nabard-grade-a,109,10,268,268,0,268,true,true,false,true
+Anthropology Paper-1 (Optional),upsc-cse,122,20,905,905,905,0,false,false,true,true
+Anthropology Paper-2 (Optional),upsc-cse,64,13,783,783,783,0,false,false,true,true
+Banking,ibps-po,30,8,0,0,0,0,false,false,false,true
+Banking,national-ibps-clerk,30,8,0,0,0,0,false,false,false,true
+Banking,national-ibps-rrb-office-assistant,30,8,0,0,0,0,false,false,false,true
+Banking,national-ibps-rrb-officer-scale-i-ii-iii,30,8,0,0,0,0,false,false,false,true
+Banking,national-rbi-assistant,30,8,0,0,0,0,false,false,false,true
+Banking,national-sbi-clerk-junior-associate,30,8,0,0,0,0,false,false,false,true
+Banking,sbi-po,30,8,0,0,0,0,false,false,false,true
+Commerce & Accountancy,ifsca-grade-a,62,9,8,8,0,8,true,true,false,true
+Commerce & Accountancy,pfrda-grade-a,62,9,23,18,0,18,true,true,false,true
+Commerce & Accountancy,sebi-grade-a,62,9,74,69,0,69,true,true,false,true
+Companies Act 2013,pfrda-grade-a,91,13,19,18,0,18,true,true,false,true
+Companies Act 2013,sebi-grade-a,91,13,65,59,0,59,true,true,false,true
+Computer Knowledge,national-ibps-rrb-office-assistant,32,6,0,0,0,0,true,true,false,true
+Computer Knowledge,national-ibps-rrb-officer-scale-i-ii-iii,32,6,0,0,0,0,true,true,false,true
+Computer Knowledge,national-nabard-grade-a,32,6,100,100,0,100,true,true,false,true
+Computer Knowledge,national-rbi-assistant,32,6,0,0,0,0,true,true,false,true
+Computer Knowledge,national-sbi-clerk-junior-associate,32,6,0,0,0,0,true,true,false,true
+Computer Knowledge,national-ssc-combined-graduate-level-cgl,32,6,0,0,0,0,true,true,false,true
+Computer Knowledge,national-ssc-combined-higher-secondary-level-chsl,32,6,0,0,0,0,true,true,false,true
+Computer Knowledge,sbi-po,32,6,0,0,0,0,true,true,false,true
+Costing,ifsca-grade-a,58,5,12,12,0,12,true,true,false,true
+Costing,pfrda-grade-a,58,5,14,12,0,12,true,true,false,true
+Costing,sebi-grade-a,58,5,72,68,0,68,true,true,false,true
+Decision Making,national-nabard-grade-a,16,5,38,38,0,38,true,true,false,true
+Economic & Social Issues,national-nabard-grade-a,136,9,286,286,0,286,true,true,true,true
+Economic & Social Issues,rbi-grade-b,136,9,122,122,27,95,true,true,true,true
+Economics,pfrda-grade-a,74,11,18,15,0,15,true,true,true,true
+Economics,rbi-grade-b,74,11,23,23,1,22,true,true,true,true
+Economics,sebi-grade-a,74,11,63,59,0,59,true,true,true,true
+English Language,ibps-po,109,17,0,0,0,0,true,true,true,true
+English Language,ifsca-grade-a,109,17,34,20,9,20,true,true,true,true
+English Language,national-ibps-clerk,109,17,0,0,0,0,true,true,true,true
+English Language,national-ibps-rrb-office-assistant,109,17,0,0,0,0,true,true,true,true
+English Language,national-ibps-rrb-officer-scale-i-ii-iii,109,17,0,0,0,0,true,true,true,true
+English Language,national-nabard-grade-a,109,17,160,160,0,160,true,true,true,true
+English Language,national-rbi-assistant,109,17,0,0,0,0,true,true,true,true
+English Language,national-sbi-clerk-junior-associate,109,17,0,0,0,0,true,true,true,true
+English Language,national-ssc-combined-graduate-level-cgl,109,17,325,325,0,325,true,true,true,true
+English Language,national-ssc-combined-higher-secondary-level-chsl,109,17,0,0,0,0,true,true,true,true
+English Language,national-ssc-cpo-delhi-police-capf-sub-inspector,109,17,0,0,0,0,true,true,true,true
+English Language,national-ssc-gd-constable,109,17,0,0,0,0,true,true,true,true
+English Language,national-ssc-multi-tasking-staff-mts-havaldar,109,17,0,0,0,0,true,true,true,true
+English Language,national-upsc-capf-assistant-commandant,109,17,0,0,0,0,true,true,true,true
+English Language,national-upsc-combined-defence-services-cds,109,17,0,0,0,0,true,true,true,true
+English Language,national-upsc-national-defence-academy-naval-academy-nda-na,109,17,0,0,0,0,true,true,true,true
+English Language,pfrda-grade-a,109,17,18,5,9,5,true,true,true,true
+English Language,rbi-grade-b,109,17,162,162,24,138,true,true,true,true
+English Language,sbi-po,109,17,0,0,0,0,true,true,true,true
+English Language,ssc-cgl-legacy-sandbox-do-not-use,109,17,0,0,0,0,true,true,true,true
+English Language,upsc-cse,109,17,78,78,0,78,true,true,true,true
+Finance,ifsca-grade-a,112,18,70,67,0,67,true,true,true,true
+Finance,pfrda-grade-a,112,18,23,17,0,17,true,true,true,true
+Finance,rbi-grade-b,112,18,105,105,9,96,true,true,true,true
+Finance,sebi-grade-a,112,18,101,97,0,97,true,true,true,true
+Financial Awareness,ibps-po,17,5,0,0,0,0,true,true,false,true
+Financial Awareness,ifsca-grade-a,17,5,93,92,0,92,true,true,false,true
+Financial Awareness,national-ibps-clerk,17,5,0,0,0,0,true,true,false,true
+Financial Awareness,national-ibps-rrb-office-assistant,17,5,0,0,0,0,true,true,false,true
+Financial Awareness,national-ibps-rrb-officer-scale-i-ii-iii,17,5,0,0,0,0,true,true,false,true
+Financial Awareness,national-rbi-assistant,17,5,0,0,0,0,true,true,false,true
+Financial Awareness,national-sbi-clerk-junior-associate,17,5,0,0,0,0,true,true,false,true
+Financial Awareness,sbi-po,17,5,0,0,0,0,true,true,false,true
+Financial Sector Acts,ifsca-grade-a,105,21,0,0,0,0,false,false,false,true
+Financial Sector Acts,pfrda-grade-a,105,21,0,0,0,0,false,false,false,true
+Financial Sector Acts,sebi-grade-a,105,21,0,0,0,0,false,false,false,true
+General Intelligence & Reasoning,ibps-po,73,14,0,0,0,0,true,true,false,true
+General Intelligence & Reasoning,ifsca-grade-a,73,14,54,46,0,46,true,true,false,true
+General Intelligence & Reasoning,national-ibps-clerk,73,14,0,0,0,0,true,true,false,true
+General Intelligence & Reasoning,national-ibps-rrb-office-assistant,73,14,0,0,0,0,true,true,false,true
+General Intelligence & Reasoning,national-ibps-rrb-officer-scale-i-ii-iii,73,14,0,0,0,0,true,true,false,true
+General Intelligence & Reasoning,national-nabard-grade-a,73,14,95,95,0,95,true,true,false,true
+General Intelligence & Reasoning,national-rbi-assistant,73,14,0,0,0,0,true,true,false,true
+General Intelligence & Reasoning,national-sbi-clerk-junior-associate,73,14,0,0,0,0,true,true,false,true
+General Intelligence & Reasoning,national-ssc-combined-graduate-level-cgl,73,14,232,232,0,232,true,true,false,true
+General Intelligence & Reasoning,national-ssc-combined-higher-secondary-level-chsl,73,14,0,0,0,0,true,true,false,true
+General Intelligence & Reasoning,national-ssc-cpo-delhi-police-capf-sub-inspector,73,14,0,0,0,0,true,true,false,true
+General Intelligence & Reasoning,national-ssc-gd-constable,73,14,0,0,0,0,true,true,false,true
+General Intelligence & Reasoning,national-ssc-multi-tasking-staff-mts-havaldar,73,14,0,0,0,0,true,true,false,true
+General Intelligence & Reasoning,pfrda-grade-a,73,14,13,9,0,9,true,true,false,true
+General Intelligence & Reasoning,rbi-grade-b,73,14,285,285,0,285,true,true,false,true
+General Intelligence & Reasoning,sbi-po,73,14,0,0,0,0,true,true,false,true
+General Intelligence & Reasoning,ssc-cgl-legacy-sandbox-do-not-use,73,14,0,0,0,0,true,true,false,true
+General Intelligence & Reasoning,upsc-cse,73,14,67,67,0,67,true,true,false,true
+General Knowledge,ibps-po,62,7,0,0,0,0,true,true,false,true
+General Knowledge,national-ibps-clerk,62,7,0,0,0,0,true,true,false,true
+General Knowledge,national-ibps-rrb-office-assistant,62,7,0,0,0,0,true,true,false,true
+General Knowledge,national-ibps-rrb-officer-scale-i-ii-iii,62,7,0,0,0,0,true,true,false,true
+General Knowledge,national-rbi-assistant,62,7,0,0,0,0,true,true,false,true
+General Knowledge,national-sbi-clerk-junior-associate,62,7,0,0,0,0,true,true,false,true
+General Knowledge,national-ssc-combined-graduate-level-cgl,62,7,0,0,0,0,true,true,false,true
+General Knowledge,national-ssc-combined-higher-secondary-level-chsl,62,7,0,0,0,0,true,true,false,true
+General Knowledge,national-ssc-cpo-delhi-police-capf-sub-inspector,62,7,0,0,0,0,true,true,false,true
+General Knowledge,national-ssc-gd-constable,62,7,0,0,0,0,true,true,false,true
+General Knowledge,national-ssc-multi-tasking-staff-mts-havaldar,62,7,0,0,0,0,true,true,false,true
+General Knowledge,national-upsc-combined-defence-services-cds,62,7,0,0,0,0,true,true,false,true
+General Knowledge,national-upsc-national-defence-academy-naval-academy-nda-na,62,7,0,0,0,0,true,true,false,true
+General Knowledge,rbi-grade-b,62,7,141,141,0,141,true,true,false,true
+General Knowledge,sbi-po,62,7,0,0,0,0,true,true,false,true
+General Studies (Prelims),national-upsc-capf-assistant-commandant,246,7,0,0,0,0,true,true,false,true
+General Studies (Prelims),national-upsc-indian-forest-service,246,7,0,0,0,0,true,true,false,true
+General Studies (Prelims),upsc-cse,246,7,897,891,0,891,true,true,false,true
+General Studies I (Mains),upsc-cse,166,10,269,228,269,0,false,false,true,true
+General Studies II (Mains),upsc-cse,84,5,263,216,263,0,false,false,true,true
+General Studies III (Mains),upsc-cse,109,7,264,224,264,0,false,false,true,true
+General Studies IV — Ethics (Mains),upsc-cse,67,8,234,190,234,0,false,false,true,true
+Geography Paper-1 (Optional),upsc-cse,83,10,428,428,428,0,false,false,true,true
+Geography Paper-2 (Optional),upsc-cse,87,10,437,437,437,0,false,false,true,true
+History Paper-1 (Optional),upsc-cse,146,24,659,659,659,0,false,false,true,true
+History Paper-2 (Optional),upsc-cse,117,15,626,626,626,0,false,false,true,true
+IFSCA & GIFT City,ifsca-grade-a,14,4,18,14,0,14,true,true,false,true
+Insurance,ifsca-grade-a,26,5,18,17,0,17,true,true,false,true
+Insurance,rbi-grade-b,26,5,1,1,0,1,true,true,false,true
+Management,ifsca-grade-a,80,10,8,8,0,8,true,true,true,true
+Management,pfrda-grade-a,80,10,24,22,0,22,true,true,true,true
+Management,rbi-grade-b,80,10,19,19,11,8,true,true,true,true
+Management,sebi-grade-a,80,10,55,50,0,50,true,true,true,true
+Mathematics (Senior Secondary),national-upsc-national-defence-academy-naval-academy-nda-na,66,8,0,0,0,0,false,false,false,true
+Pension Sector,ifsca-grade-a,31,7,17,17,0,17,true,true,false,true
+Pension Sector,pfrda-grade-a,31,7,22,21,0,21,true,true,false,true
+Pension Sector,rbi-grade-b,31,7,1,1,0,1,true,true,false,true
+PSIR Paper-1 (Optional),upsc-cse,106,21,682,682,682,0,false,false,true,true
+PSIR Paper-2 (Optional),upsc-cse,93,19,669,669,669,0,false,false,true,true
+Public Administration Paper-1 (Optional),upsc-cse,75,12,759,759,759,0,false,false,true,true
+Public Administration Paper-2 (Optional),upsc-cse,75,14,794,794,794,0,false,false,true,true
+Quantitative Aptitude,ibps-po,66,11,0,0,0,0,true,true,false,true
+Quantitative Aptitude,ifsca-grade-a,66,11,70,61,0,61,true,true,false,true
+Quantitative Aptitude,national-ibps-clerk,66,11,0,0,0,0,true,true,false,true
+Quantitative Aptitude,national-ibps-rrb-office-assistant,66,11,0,0,0,0,true,true,false,true
+Quantitative Aptitude,national-ibps-rrb-officer-scale-i-ii-iii,66,11,0,0,0,0,true,true,false,true
+Quantitative Aptitude,national-nabard-grade-a,66,11,100,100,0,100,true,true,false,true
+Quantitative Aptitude,national-rbi-assistant,66,11,0,0,0,0,true,true,false,true
+Quantitative Aptitude,national-sbi-clerk-junior-associate,66,11,0,0,0,0,true,true,false,true
+Quantitative Aptitude,national-ssc-combined-graduate-level-cgl,66,11,293,293,0,293,true,true,false,true
+Quantitative Aptitude,national-ssc-combined-higher-secondary-level-chsl,66,11,0,0,0,0,true,true,false,true
+Quantitative Aptitude,national-ssc-cpo-delhi-police-capf-sub-inspector,66,11,0,0,0,0,true,true,false,true
+Quantitative Aptitude,national-ssc-gd-constable,66,11,0,0,0,0,true,true,false,true
+Quantitative Aptitude,national-ssc-multi-tasking-staff-mts-havaldar,66,11,0,0,0,0,true,true,false,true
+Quantitative Aptitude,national-upsc-combined-defence-services-cds,66,11,0,0,0,0,true,true,false,true
+Quantitative Aptitude,pfrda-grade-a,66,11,5,5,0,5,true,true,false,true
+Quantitative Aptitude,rbi-grade-b,66,11,108,108,0,108,true,true,false,true
+Quantitative Aptitude,sbi-po,66,11,0,0,0,0,true,true,false,true
+Quantitative Aptitude,ssc-cgl-legacy-sandbox-do-not-use,66,11,0,0,0,0,true,true,false,true
+Quantitative Aptitude,upsc-cse,66,11,170,170,0,170,true,true,false,true
+Sociology Paper-1 (Optional),upsc-cse,43,10,723,723,723,0,false,false,true,true
+Sociology Paper-2 (Optional),upsc-cse,58,15,723,723,723,0,false,false,true,true
+Statistics,national-upsc-combined-defence-services-cds,0,12,0,0,0,0,false,false,false,false
+Teaching and Research Aptitude,national-ugc-net,47,10,0,0,0,0,false,false,false,true
+UPSC CSAT,national-upsc-capf-assistant-commandant,0,6,0,0,0,0,false,false,false,false
+UPSC CSAT,national-upsc-indian-forest-service,0,6,0,0,0,0,false,false,false,false
