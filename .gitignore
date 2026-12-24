@@ -71,6 +71,8 @@ workbench/corpus/reg/import/
 workbench/sources/**/*.pdf
 workbench/sources/**/*.docx
 workbench/sources/**/*.doc
+# identification-only OCR of downloaded notices (SRC-ID-1, I3) - never commit
+workbench/sources/ocr/
 workbench/competition/**/*.pdf
 # EI-VC-4 batch state (live import ids) and downloader leftovers - operator-local
 workbench/competition/**/*.state.json
