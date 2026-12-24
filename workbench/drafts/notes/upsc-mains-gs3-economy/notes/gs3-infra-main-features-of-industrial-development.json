@@ -1,0 +1,362 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-infra-main-features-of-industrial-development",
+  "title": "Main features of India's industrial development",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Industry, Infrastructure and Investment Models",
+    "topic_id": "6aa37e76-dc98-4e85-8b5f-4717d422fc2e",
+    "microtopic_id": "b66eead7-fb77-4470-b5f7-9933f6f2e349",
+    "microtopic_name": "Main features of industrial development"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "MoSPI, Annual Survey of Industries 2023-24",
+    "MoSPI, Annual Survey of Unincorporated Sector Enterprises 2023-24",
+    "Report of the Expert Committee on Micro, Small and Medium Enterprises (U.K. Sinha), Reserve Bank of India, 2019",
+    "Micro, Small and Medium Enterprises Development Act, 2006",
+    "Economic Survey 2025-26, Ministry of Finance"
+  ],
+  "one_line": "Indian industry is diversified but dualistic: a productive organised segment beside a vast informal one, concentrated in a few States, with MSMEs carrying jobs and exports and a persistent 'missing middle'.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "dual",
+      "prompt": "What is industrial dualism?",
+      "answer": "Coexistence of a small, capital-intensive organised sector with a large, low-productivity unorganised sector employing most industrial workers.",
+      "section_key": "core"
+    },
+    {
+      "key": "core8",
+      "prompt": "Which are the eight core industries and their weight?",
+      "answer": "Coal, crude oil, natural gas, refinery products, fertilisers, steel, cement and electricity: 40.27% of the Index of Industrial Production; refinery products weigh most.",
+      "section_key": "core"
+    },
+    {
+      "key": "missing",
+      "prompt": "What is the 'missing middle'?",
+      "answer": "Very many micro firms and some large ones, but few small and medium firms growing between them.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "s15",
+      "prompt": "What does the MSMED Act say on delayed payments?",
+      "answer": "Buyers must pay micro and small suppliers within 45 days (Section 15); delay attracts compound interest at three times the Bank Rate.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "phases",
+      "prompt": "Name the phases of industrial growth since 1951.",
+      "answer": "Rapid growth 1951-65; deceleration 1965-80; recovery in the 1980s; liberalised growth after 1991.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sinha",
+      "prompt": "What did the U.K. Sinha Committee (2019) recommend?",
+      "answer": "Amend the MSMED Act, a distressed-asset fund, cash-flow-based lending and stronger delayed-payment enforcement for MSMEs.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "cpse",
+      "prompt": "How did public-sector policy change in 2021?",
+      "answer": "The New Public Sector Enterprise Policy keeps a minimum presence in four strategic sectors and opens the rest to privatisation or closure.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Structure",
+              "text": "Mining, manufacturing, electricity, construction; manufacturing is the largest part of industry."
+            },
+            {
+              "label": "Dualism",
+              "text": "Organised factories (Annual Survey of Industries) versus unincorporated enterprises (ASUSE)."
+            },
+            {
+              "label": "MSMEs",
+              "text": "Defined by investment and turnover (**MSMED Act, 2006**; limits revised **2020** and **1 April 2025**); registered on Udyam."
+            },
+            {
+              "label": "Measurement",
+              "text": "**IIP** (base 2011-12) monthly; **eight core industries, 40.27%** of IIP."
+            },
+            {
+              "label": "Ownership",
+              "text": "Public sector dominant until 1991; private corporate sector now leads investment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Phases",
+              "Fast growth to 1965; slowdown to 1980; revival; post-1991 competition",
+              "Debate on the 1965-80 deceleration: demand, public investment, controls"
+            ],
+            [
+              "Composition",
+              "Shift from textiles and food to chemicals, metals, automobiles, pharmaceuticals, electronics",
+              "Mobile phone and generic drug exports"
+            ],
+            [
+              "Regional concentration",
+              "A handful of States hold most factories and output",
+              "Maharashtra, Gujarat, Tamil Nadu, Karnataka, Uttar Pradesh"
+            ],
+            [
+              "Firm size",
+              "Missing middle; threshold-based laws and credit gaps deter growth",
+              "Economic Survey 2018-19 on 'dwarfs'"
+            ],
+            [
+              "Employment",
+              "Organised manufacturing is capital-intensive; most jobs are in tiny units",
+              "ASUSE 2023-24"
+            ],
+            [
+              "Public sector",
+              "From commanding heights to strategic presence",
+              "PSE Policy 2021; Maharatna and Navratna autonomy"
+            ],
+            [
+              "Technology",
+              "Low R&D intensity; rising automation and digital adoption",
+              "National Policy on Electronics 2019"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Bombay Plan",
+              "1944",
+              "Industry's own case for planning"
+            ],
+            [
+              "Second Five Year Plan",
+              "1956",
+              "Heavy-industry base"
+            ],
+            [
+              "Sick Industrial Companies Act",
+              "1985",
+              "Industrial sickness; BIFR (repealed 2016)"
+            ],
+            [
+              "Abid Hussain Committee on small enterprises",
+              "1997",
+              "End reservation; cluster support"
+            ],
+            [
+              "MSMED Act",
+              "2006",
+              "Definitions; delayed-payment rule"
+            ],
+            [
+              "Dereservation of last small-scale items",
+              "2015",
+              "End of product reservation"
+            ],
+            [
+              "Insolvency and Bankruptcy Code",
+              "2016",
+              "Exit and resolution"
+            ],
+            [
+              "TReDS (RBI guidelines 2014; platforms 2017)",
+              "2017",
+              "Invoice discounting for MSMEs"
+            ],
+            [
+              "U.K. Sinha Committee",
+              "2019",
+              "MSME credit and law reform"
+            ],
+            [
+              "Udyam registration",
+              "2020",
+              "Self-declared online registration"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "msme-share",
+              "claim": "MSME share in the economy",
+              "value": "About 30% of GDP and about 45% of exports",
+              "as_of": "2025-07-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of MSME"
+            },
+            {
+              "key": "manu-share",
+              "claim": "Share of manufacturing in gross value added",
+              "value": "About 17% (2011-12 series)",
+              "as_of": "2026-01-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Economic Survey; NSO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Informality",
+              "text": "Most units are own-account enterprises without scale, credit or social security."
+            },
+            {
+              "label": "Regional imbalance",
+              "text": "Eastern and central States have resources but little manufacturing."
+            },
+            {
+              "label": "Credit gap",
+              "text": "Collateral-based lending leaves small firms short; delayed payments lock working capital."
+            },
+            {
+              "label": "Infrastructure cost",
+              "text": "Logistics and industrial power tariffs above competitors'."
+            },
+            {
+              "label": "Low value addition",
+              "text": "Assembly dominates in electronics; capital goods and components imported."
+            },
+            {
+              "label": "Sickness and exit",
+              "text": "Slow closure ties up land and capital."
+            },
+            {
+              "label": "Environmental compliance",
+              "text": "Clusters of small units struggle with effluent and emission norms."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Emergency credit guarantee (2020); revised MSME definition; TReDS; RAMP programme with World Bank support."
+            },
+            {
+              "label": "Done",
+              "text": "Cluster development, PM Vishwakarma (2023) for artisans, industrial corridors."
+            },
+            {
+              "label": "U.K. Sinha Committee",
+              "text": "Cash-flow lending, an MSME distress fund, stronger facilitation councils."
+            },
+            {
+              "label": "Abid Hussain Committee",
+              "text": "Support clusters and technology rather than protect by reservation."
+            },
+            {
+              "label": "Economic Survey 2018-19",
+              "text": "Sunset clauses on size-based incentives so firms have reason to grow."
+            },
+            {
+              "label": "Regional",
+              "text": "Freight corridors and plug-and-play parks in lagging States; State-level deregulation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Bring out the main structural features of India's industrial sector and explain how they constrain employment growth. (15 marks)",
+          "steps": [
+            "Intro: industry's share; manufacturing about 17% of GVA; four growth phases.",
+            "Feature 1: dualism: organised versus unincorporated sector (ASI, ASUSE).",
+            "Feature 2: firm-size distribution: missing middle; MSMEs' weight in jobs and exports.",
+            "Feature 3: regional and sectoral concentration; capital intensity of organised industry.",
+            "Link to jobs: small units cannot scale, large units substitute capital for labour; skills and infrastructure costs.",
+            "Way forward and conclusion: credit, delayed payments, clusters, deregulation; growth of firms is the jobs strategy.",
+            "For 10 marks: merge features 2 and 3."
+          ],
+          "answer": "Dualism, the missing middle and regional concentration explain why industrial output has grown without proportionate jobs."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: features and problems of the MSME sector; wants definition, contribution, credit, payments."
+            },
+            {
+              "angle": "Examine: regional imbalance in industrial development; wants causes and corridor policy."
+            },
+            {
+              "angle": "Analyse: the 'missing middle'; wants regulatory and financial causes."
+            },
+            {
+              "angle": "Comment: changing role of the public sector; wants 1956 to PSE Policy 2021."
+            },
+            {
+              "angle": "Explain: jobless growth in manufacturing; wants capital intensity, informality, skills."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

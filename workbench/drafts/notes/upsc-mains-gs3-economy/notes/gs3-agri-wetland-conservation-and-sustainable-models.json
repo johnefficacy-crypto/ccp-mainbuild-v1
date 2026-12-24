@@ -1,0 +1,362 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-agri-wetland-conservation-and-sustainable-models",
+  "title": "Wetlands and farming: conservation rules and sustainable models",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Agriculture",
+    "topic_id": "33995851-9a9c-48b7-8904-110bb83152b5",
+    "microtopic_id": "9d6353a6-f328-460c-bcac-e07278b399f8",
+    "microtopic_name": "Wetland conservation and sustainable models"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Convention on Wetlands of International Importance (Ramsar), 1971",
+    "Wetlands (Conservation and Management) Rules, 2017, under the Environment (Protection) Act, 1986",
+    "M.K. Balakrishnan v. Union of India (Supreme Court orders of 2017)",
+    "Space Applications Centre (ISRO), National Wetland Decadal Change Atlas, 2022",
+    "Ministry of Environment, Forest and Climate Change: National Plan for Conservation of Aquatic Ecosystems guidelines"
+  ],
+  "one_line": "Wetlands store floods, recharge aquifers and feed fisheries and paddy, yet farming is also their main source of conversion and pollution; 'wise use' models show production and conservation can coexist.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "ramsar",
+      "prompt": "When did India join the Ramsar Convention?",
+      "answer": "1 February 1982; the Convention was signed at Ramsar, Iran, on 2 February 1971 (World Wetlands Day).",
+      "section_key": "core"
+    },
+    {
+      "key": "wise",
+      "prompt": "What is 'wise use'?",
+      "answer": "The Ramsar principle: maintaining a wetland's ecological character while allowing sustainable use for people.",
+      "section_key": "core"
+    },
+    {
+      "key": "rules",
+      "prompt": "What do the 2017 Wetlands Rules prohibit?",
+      "answer": "Conversion to non-wetland use, new or expanded industries, dumping of solid waste and untreated effluent, and encroachment in notified wetlands.",
+      "section_key": "core"
+    },
+    {
+      "key": "exclude",
+      "prompt": "Which wetlands are outside the 2017 Rules?",
+      "answer": "River channels, paddy fields, and man-made water bodies built for drinking water, aquaculture, salt production, recreation or irrigation.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "montreux",
+      "prompt": "Which Indian sites are on the Montreux Record?",
+      "answer": "Keoladeo National Park (Rajasthan) and Loktak Lake (Manipur); Chilika was removed in 2002 after restoration.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "kuttanad",
+      "prompt": "Why is Kuttanad cited as a model?",
+      "answer": "Below-sea-level rice and fish farming in Kerala's Vembanad wetland, recognised by the FAO as a Globally Important Agricultural Heritage System in 2013.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "balakrishnan",
+      "prompt": "What did the Supreme Court direct in M.K. Balakrishnan (2017)?",
+      "answer": "Protection under the Rules extends to the 2,01,503 wetlands mapped in the national inventory.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Global anchor",
+              "text": "**Ramsar Convention, 1971**; India a party since **1982**; 'wise use'."
+            },
+            {
+              "label": "Domestic law",
+              "text": "**Wetlands (Conservation and Management) Rules, 2017** (replacing the 2010 Rules): State Wetlands Authorities notify and regulate."
+            },
+            {
+              "label": "Programme",
+              "text": "**National Plan for Conservation of Aquatic Ecosystems (2013)**, cost shared with States; **Amrit Dharohar (2023)**."
+            },
+            {
+              "label": "Extent",
+              "text": "About **15.98 million ha** of wetlands, roughly 4.9% of the country (ISRO atlas)."
+            },
+            {
+              "label": "Farm link",
+              "text": "Wetlands supply irrigation, fish, fodder and flood-borne silt; paddy fields are themselves seasonal wetlands."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Ecosystem services",
+              "Flood buffer, recharge, water purification, carbon storage, biodiversity",
+              "East Kolkata Wetlands treat the city's sewage"
+            ],
+            [
+              "Threat from farming",
+              "Drainage for cultivation, nutrient runoff causing eutrophication, embankments, aquaculture conversion",
+              "Kolleru Lake (Andhra Pradesh); Wular (Jammu and Kashmir)"
+            ],
+            [
+              "Sustainable models",
+              "Rice-fish culture, floating cultivation, makhana ponds",
+              "Apatani rice-fish (Arunachal Pradesh); Kuttanad; Pokkali (Kerala)"
+            ],
+            [
+              "Wastewater-fed systems",
+              "Sewage-fed fisheries and vegetables: low-cost treatment plus livelihood",
+              "East Kolkata Wetlands, Ramsar site since 2002"
+            ],
+            [
+              "Regulatory design",
+              "2017 Rules decentralised power to States and exclude several categories",
+              "Paddy fields and man-made tanks excluded"
+            ],
+            [
+              "Livelihood",
+              "Fishers, graziers and reed collectors depend on commons",
+              "Loktak phumdi fishers; Chilika fishers"
+            ],
+            [
+              "Climate",
+              "Mangroves and floodplains as natural adaptation",
+              "MISHTI (2023) for mangroves"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Ramsar Convention",
+              "1971",
+              "Wise-use principle"
+            ],
+            [
+              "India accedes",
+              "1982",
+              "Chilika and Keoladeo as first sites (1981 designation)"
+            ],
+            [
+              "National Wetland Conservation Programme",
+              "1987",
+              "First central scheme"
+            ],
+            [
+              "Chilika removed from Montreux Record",
+              "2002",
+              "Restoration success through a new sea mouth and a development authority"
+            ],
+            [
+              "Wetlands Rules",
+              "2010",
+              "First statutory rules"
+            ],
+            [
+              "NPCA",
+              "2013",
+              "Lakes and wetlands under one scheme"
+            ],
+            [
+              "Kuttanad recognised as GIAHS",
+              "2013",
+              "Farming heritage in a wetland"
+            ],
+            [
+              "Wetlands Rules",
+              "2017",
+              "State authorities; prohibited activities"
+            ],
+            [
+              "M.K. Balakrishnan orders",
+              "2017",
+              "Inventory wetlands protected"
+            ],
+            [
+              "Amrit Dharohar; MISHTI",
+              "2023",
+              "Community wise use; mangrove planting"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "sites",
+              "claim": "Ramsar sites in India",
+              "value": "91, after Khichan and Menar (Rajasthan) were added in June 2025",
+              "as_of": "2025-06-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Environment, Forest and Climate Change"
+            },
+            {
+              "key": "nmnf",
+              "claim": "National Mission on Natural Farming",
+              "value": "Approved November 2024 with an outlay of ₹2,481 crore",
+              "as_of": "2024-11-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Union Cabinet (PIB)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Conversion",
+              "text": "Reclamation for farms, housing and infrastructure; small wetlands vanish unrecorded."
+            },
+            {
+              "label": "Pollution",
+              "text": "Fertiliser and pesticide runoff, sewage and solid waste."
+            },
+            {
+              "label": "Hydrology",
+              "text": "Dams, embankments and over-extraction cut inflows."
+            },
+            {
+              "label": "Weak notification",
+              "text": "Many States have notified few wetlands under the 2017 Rules."
+            },
+            {
+              "label": "Fragmented control",
+              "text": "Revenue, irrigation, fisheries and forest departments share authority."
+            },
+            {
+              "label": "Invasive species",
+              "text": "Water hyacinth chokes lakes fed by nutrient runoff."
+            },
+            {
+              "label": "Livelihood conflict",
+              "text": "Restrictions imposed without users' participation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Wetland health cards and 'wetland mitras'; Amrit Dharohar; Mission Amrit Sarovar ponds; integrated management plans for Ramsar sites."
+            },
+            {
+              "label": "Done",
+              "text": "Natural farming mission and Paramparagat Krishi Vikas Yojana to cut chemical runoff."
+            },
+            {
+              "label": "Supreme Court",
+              "text": "Ground-truth and demarcate inventory wetlands; High Courts to monitor Ramsar sites."
+            },
+            {
+              "label": "Ramsar guidance",
+              "text": "Management plans built on wise use with local communities."
+            },
+            {
+              "label": "Catchment approach",
+              "text": "Regulate land use and nutrients in the whole basin, not only the water body."
+            },
+            {
+              "label": "Scale up models",
+              "text": "Rice-fish systems, constructed wetlands for village wastewater, payment for ecosystem services."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Wetlands and agriculture are often seen as competitors, yet India's own traditions show they can sustain each other.\" Discuss with examples. (15 marks)",
+          "steps": [
+            "Intro: wetlands defined (Ramsar 1971); wise use; about 4.9% of India's area.",
+            "Conflict: drainage, runoff, embankments, aquaculture conversion: Kolleru, Wular.",
+            "Coexistence: Apatani rice-fish, Kuttanad and Pokkali, East Kolkata Wetlands, makhana ponds.",
+            "Law and programmes: 2017 Rules, NPCA, Amrit Dharohar; Balakrishnan orders.",
+            "Gaps and way forward: notification, catchment-level nutrient control, community management, natural farming.",
+            "Conclusion: wise use treats farmers and fishers as custodians, not encroachers.",
+            "For 10 marks: one example each for conflict and coexistence; merge law with way forward."
+          ],
+          "answer": "Wise use reconciles farming with wetlands: traditional rice-fish and wastewater systems show how, and law must protect the hydrology they depend on."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: significance of wetlands and threats to them; wants services, causes, examples."
+            },
+            {
+              "angle": "Critically examine: Wetlands Rules, 2017; wants decentralisation, exclusions, notification record."
+            },
+            {
+              "angle": "Explain: the wise-use concept with Indian models; wants named sites and practices."
+            },
+            {
+              "angle": "Analyse: impact of agricultural practices on wetlands; wants runoff, drainage, remedies."
+            },
+            {
+              "angle": "Suggest: community-based wetland management; wants livelihoods, institutions, finance."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

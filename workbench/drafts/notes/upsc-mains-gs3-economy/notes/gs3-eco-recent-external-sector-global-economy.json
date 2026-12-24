@@ -1,0 +1,393 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-eco-recent-external-sector-global-economy",
+  "title": "Recent developments: external sector and global economy",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Indian Economy: Planning, Resource Mobilization and Inclusive Growth",
+    "topic_id": "a0e48396-f946-44a9-b63f-e897ebf72178",
+    "microtopic_id": "e33a0781-b54e-4c13-b139-a2d1be703304",
+    "microtopic_name": "Recent developments: external sector & global economy"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Reserve Bank of India, India's Balance of Payments and External Debt press releases, June 2026",
+    "Department of Commerce: texts and PIB releases on the India-UK CETA (24 July 2025) and India-EFTA TEPA",
+    "Regulation (EU) 2023/956 establishing a Carbon Border Adjustment Mechanism",
+    "WTO, Fourteenth Ministerial Conference outcome documents, March 2026",
+    "Economic Survey 2025-26, Ministry of Finance"
+  ],
+  "one_line": "India's external accounts are stable, with a small current account deficit and large reserves, while trade policy is being reset by United States tariff actions, new FTAs and a weakened WTO.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "cad",
+      "prompt": "What is India's usual external position?",
+      "answer": "A merchandise deficit partly offset by services exports and remittances, leaving a small current account deficit financed by capital inflows.",
+      "section_key": "core"
+    },
+    {
+      "key": "us",
+      "prompt": "What tariff did the United States impose on Indian goods in August 2025?",
+      "answer": "A 25% 'reciprocal' tariff from 7 August and a further 25% from 27 August 2025 linked to purchases of Russian oil: 50% on most goods.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "uk",
+      "prompt": "When was the India-UK trade agreement signed?",
+      "answer": "The Comprehensive Economic and Trade Agreement was signed on 24 July 2025.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "efta",
+      "prompt": "What is distinctive about the India-EFTA agreement?",
+      "answer": "Signed March 2024 and in force from 1 October 2025; it carries a US$100 billion investment and one million jobs commitment over 15 years.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "cbam",
+      "prompt": "When does the EU's carbon border mechanism start charging?",
+      "answer": "The definitive phase began on 1 January 2026, after a reporting-only transition from October 2023.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "regime",
+      "prompt": "How is India's exchange-rate regime described?",
+      "answer": "A market-determined managed float since March 1993; the RBI intervenes to curb volatility, not to defend a level.",
+      "section_key": "core"
+    },
+    {
+      "key": "reserves",
+      "prompt": "What are the components of foreign exchange reserves?",
+      "answer": "Foreign currency assets, gold, Special Drawing Rights and the reserve position in the IMF.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Concepts are in the Prelims notes 'Balance of payments' and 'Exchange rate: regimes, NEER and REER, rupee history'."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Structure",
+              "text": "Goods deficit; services surplus; remittances the world's largest; small current account deficit."
+            },
+            {
+              "label": "Regime",
+              "text": "Managed float since **1993**; current-account convertibility since **1994**; capital account partly open."
+            },
+            {
+              "label": "Buffers",
+              "text": "Reserves cover many months of imports; external debt about a fifth of GDP."
+            },
+            {
+              "label": "Trade institutions",
+              "text": "WTO without a working Appellate Body since **2019**; FTAs as the main route to market access."
+            },
+            {
+              "label": "Policy stance",
+              "text": "Diversify partners and energy sources; rupee trade settlement (2022)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Theme",
+            "What is happening",
+            "Anchor"
+          ],
+          "rows": [
+            [
+              "Tariff shock",
+              "Unilateral US tariffs hit labour-intensive exports; India pursued a bilateral deal while supporting exporters",
+              "50% tariff from 27 August 2025"
+            ],
+            [
+              "FTA push",
+              "Agreements with developed partners concluded in quick succession",
+              "UK (2025), EFTA (in force 2025), EU (talks concluded 2026), New Zealand (2026)"
+            ],
+            [
+              "Climate-trade link",
+              "Carbon costs on steel and aluminium exports to the EU",
+              "CBAM definitive phase from 2026"
+            ],
+            [
+              "Capital flows and rupee",
+              "Portfolio outflows and trade uncertainty weakened the rupee; the RBI smoothed the move",
+              "Rupee beyond ₹90 a dollar in December 2025"
+            ],
+            [
+              "Energy geopolitics",
+              "Discounted Russian crude lowered the import bill and drew sanctions pressure",
+              "Russia the top crude supplier since 2022-23"
+            ],
+            [
+              "Multilateral",
+              "WTO ministerial produced limited outcomes; e-commerce moratorium lapsed",
+              "MC14, Yaoundé, March 2026"
+            ],
+            [
+              "Creditworthiness",
+              "First sovereign rating upgrade by S&P in eighteen years",
+              "BBB, August 2025"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Background item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "RCEP exit",
+              "2019",
+              "Start of the bilateral turn"
+            ],
+            [
+              "Rupee trade settlement mechanism",
+              "2022",
+              "Internationalisation of the rupee"
+            ],
+            [
+              "Foreign Trade Policy",
+              "2023",
+              "US$2 trillion export goal by 2030"
+            ],
+            [
+              "India-EFTA TEPA signed",
+              "2024",
+              "Investment-linked FTA"
+            ],
+            [
+              "India-UK CETA signed",
+              "2025",
+              "Goods, services and mobility with a developed partner"
+            ],
+            [
+              "US tariff actions",
+              "2025",
+              "External demand shock"
+            ],
+            [
+              "S&P upgrade to BBB",
+              "2025",
+              "Cost of external borrowing"
+            ],
+            [
+              "Export Promotion Mission approved",
+              "2025",
+              "Support for exporters, especially MSMEs"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cad",
+              "claim": "Current account deficit, 2025-26",
+              "value": "US$25.2 billion, 0.6% of GDP",
+              "as_of": "2026-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "reserves",
+              "claim": "Foreign exchange reserves",
+              "value": "About US$698.6 billion (week ended 4 December 2026)",
+              "as_of": "2026-12-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "debt",
+              "claim": "External debt, end-March 2026",
+              "value": "US$762.8 billion; 20.8% of GDP",
+              "as_of": "2026-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India; Ministry of Finance"
+            },
+            {
+              "key": "ftas",
+              "claim": "Trade agreements, 2026",
+              "value": "EU FTA talks concluded January 2026; New Zealand FTA signed 27 April 2026; US talks continuing",
+              "as_of": "2026-09-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Commerce"
+            },
+            {
+              "key": "mc14",
+              "claim": "WTO MC14 and e-commerce",
+              "value": "Moratorium on customs duties on electronic transmissions lapsed on 30 March 2026",
+              "as_of": "2026-03-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "World Trade Organization"
+            },
+            {
+              "key": "rupee",
+              "claim": "Rupee against the US dollar",
+              "value": "Crossed ₹90 a dollar for the first time in December 2025",
+              "as_of": "2025-12-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Reserve Bank of India; FBIL"
+            },
+            {
+              "key": "us-tariff",
+              "claim": "US additional tariff on Indian goods",
+              "value": "50% on most goods from 27 August 2025 (25% reciprocal plus 25% penalty)",
+              "as_of": "2025-08-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Office of the US Trade Representative; Department of Commerce"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Export concentration risk",
+              "text": "The United States is the largest goods market; textiles, gems, leather and marine products are exposed."
+            },
+            {
+              "label": "Import dependence",
+              "text": "Crude oil, electronics and gold drive the goods deficit."
+            },
+            {
+              "label": "Net FDI",
+              "text": "Gross inflows are high, but repatriation and outward investment have reduced net inflows."
+            },
+            {
+              "label": "FTA sensitivities",
+              "text": "Agriculture, dairy, data and carbon clauses; ratification and utilisation take years."
+            },
+            {
+              "label": "Rupee management",
+              "text": "Smoothing depreciation uses reserves and tightens domestic liquidity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "FTAs with the UK, EFTA, EU and New Zealand concluded or signed; Export Promotion Mission; credit guarantees for exporters."
+            },
+            {
+              "label": "Done",
+              "text": "Wider rupee invoicing and Special Rupee Vostro Accounts; relaxed external borrowing rules."
+            },
+            {
+              "label": "Economic Survey",
+              "text": "Raise competitiveness: logistics, input tariffs, quality; diversify markets."
+            },
+            {
+              "label": "WTO position",
+              "text": "Restore dispute settlement; resist plurilateral rules without consensus; permanent solution on stockholding."
+            },
+            {
+              "label": "Climate",
+              "text": "Negotiate recognition of the domestic carbon market under CBAM."
+            },
+            {
+              "label": "Buffers",
+              "text": "Keep the current account deficit modest and reserves adequate; deepen long-term capital inflows."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "How have recent shifts in the global trading environment affected India's external sector, and how has India responded? (15 marks)",
+          "steps": [
+            "Intro: stable accounts: current account deficit 0.6% of GDP in 2025-26; large reserves.",
+            "Shifts: US tariffs of 2025; CBAM from 2026; WTO paralysis; volatile capital flows.",
+            "Effects: pressure on labour-intensive exports, rupee depreciation, uncertainty for investment.",
+            "Response: FTAs (UK, EFTA, EU, New Zealand), exporter support, market diversification, rupee settlement.",
+            "Constraints: farm and dairy red lines, import dependence, competitiveness gaps.",
+            "Conclusion: macro buffers gave room; lasting resilience needs competitive exports and predictable trade rules.",
+            "For 10 marks: merge shifts and effects."
+          ],
+          "answer": "Strong buffers absorbed the shocks of 2025-26; FTAs and competitiveness reforms are India's answer to a trading system run increasingly by bilateral power."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: impact of US tariff actions on India; wants sectors, macro effect, response."
+            },
+            {
+              "angle": "Discuss: India's new-generation FTAs; wants what differs from earlier deals."
+            },
+            {
+              "angle": "Analyse: rupee depreciation and RBI's options; wants causes, intervention, trade-offs."
+            },
+            {
+              "angle": "Comment: CBAM and Indian industry; wants mechanism and negotiation options."
+            },
+            {
+              "angle": "Evaluate: adequacy of India's external buffers; wants reserves, debt ratios, current account."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

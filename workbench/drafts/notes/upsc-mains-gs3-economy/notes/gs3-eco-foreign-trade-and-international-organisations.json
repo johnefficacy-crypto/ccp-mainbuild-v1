@@ -1,0 +1,384 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-eco-foreign-trade-and-international-organisations",
+  "title": "Foreign trade and international organisations: policy, FTAs and the WTO",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Indian Economy: Planning, Resource Mobilization and Inclusive Growth",
+    "topic_id": "a0e48396-f946-44a9-b63f-e897ebf72178",
+    "microtopic_id": "1e70ab73-4d51-4f6f-98a8-d7aa2e70070d",
+    "microtopic_name": "Foreign trade and international organisations"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Foreign Trade (Development and Regulation) Act, 1992",
+    "Foreign Trade Policy 2023, Directorate General of Foreign Trade",
+    "Marrakesh Agreement Establishing the World Trade Organization, 1994; Agreement on Agriculture",
+    "WTO Ministerial Decision on Public Stockholding for Food Security Purposes, Bali, 2013",
+    "Economic Survey 2025-26, Ministry of Finance"
+  ],
+  "one_line": "India combines a goods deficit with a services surplus; its trade policy now leans on bilateral FTAs and incentives as the WTO's negotiating and dispute functions stall.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "ftp",
+      "prompt": "What is distinctive about Foreign Trade Policy 2023?",
+      "answer": "In force from 1 April 2023 with no end date; moves from incentives to remission of duties; aims at US$2 trillion of exports by 2030.",
+      "section_key": "core"
+    },
+    {
+      "key": "peace",
+      "prompt": "What is the 'peace clause'?",
+      "answer": "The Bali (2013) decision, made open-ended in 2014: members will not challenge developing countries' food stockholding that breaches the 10% subsidy limit, pending a permanent solution.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ab",
+      "prompt": "Why is WTO dispute settlement stalled?",
+      "answer": "The Appellate Body has lacked a quorum since December 2019 because the United States has blocked appointments.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "rcep",
+      "prompt": "When did India stay out of RCEP?",
+      "answer": "November 2019, citing the trade deficit with China, weak safeguards and risks to farmers and dairy.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "rodtep",
+      "prompt": "What does RoDTEP do?",
+      "answer": "Remission of Duties and Taxes on Exported Products (2021) refunds embedded central, State and local levies; it replaced the WTO-inconsistent MEIS.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "fish",
+      "prompt": "What did MC12 agree on fisheries?",
+      "answer": "The Agreement on Fisheries Subsidies (Geneva, June 2022) curbs subsidies to illegal fishing and overfished stocks; it entered into force in September 2025.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "cbam",
+      "prompt": "What is the EU's CBAM?",
+      "answer": "A carbon border adjustment on imports of steel, aluminium, cement, fertiliser, electricity and hydrogen; payments begin in 2026. India calls it a unilateral trade barrier.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Agreement-level facts are in the Prelims notes 'International trade and the WTO' and 'International economic institutions'."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Law and body",
+              "text": "**Foreign Trade (Development and Regulation) Act, 1992**; **DGFT** issues the Foreign Trade Policy."
+            },
+            {
+              "label": "FTP 2023",
+              "text": "From **1 April 2023**, open-ended; target **US$2 trillion** exports by **2030**; districts as export hubs."
+            },
+            {
+              "label": "WTO",
+              "text": "Established **1 January 1995**; principles: most-favoured-nation and national treatment; consensus decisions."
+            },
+            {
+              "label": "Pattern",
+              "text": "Goods deficit (oil, gold, electronics); services surplus (IT, business services); remittances."
+            },
+            {
+              "label": "Bretton Woods twins",
+              "text": "IMF for balance of payments support; World Bank for development lending."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Multilateral",
+              "India defends food-security stockholding and special treatment; negotiating function stalled",
+              "Bali peace clause (2013); permanent solution pending"
+            ],
+            [
+              "Dispute settlement",
+              "No appellate review; panel rulings can be appealed 'into the void'",
+              "Appellate Body without quorum since December 2019"
+            ],
+            [
+              "Bilateral",
+              "New FTAs with developed partners after the RCEP exit",
+              "UAE (2022), Australia (2022), EFTA (signed 2024), United Kingdom (signed 2025)"
+            ],
+            [
+              "Composition",
+              "Shift to engineering goods, electronics, pharmaceuticals; services near half of total exports",
+              "PLI-led mobile phone exports"
+            ],
+            [
+              "Protection",
+              "Tariff increases since 2018 and quality control orders to support domestic industry; critics see input costs rising",
+              "Atmanirbhar Bharat (2020)"
+            ],
+            [
+              "Climate and trade",
+              "Carbon border taxes and deforestation rules act as new barriers",
+              "EU CBAM; common but differentiated responsibilities"
+            ],
+            [
+              "Finance institutions",
+              "Quota shares under-represent emerging economies",
+              "IMF quota review; India's share about 2.75%"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "GATT",
+              "1947",
+              "Predecessor; India a founding party"
+            ],
+            [
+              "WTO established",
+              "1995",
+              "Rules-based system; Agreement on Agriculture, TRIPS, GATS"
+            ],
+            [
+              "Doha Development Round",
+              "2001",
+              "Unfinished development agenda"
+            ],
+            [
+              "SEZ Act",
+              "2005",
+              "Export enclaves"
+            ],
+            [
+              "Bali Ministerial",
+              "2013",
+              "Peace clause; Trade Facilitation Agreement"
+            ],
+            [
+              "RCEP: India stays out",
+              "2019",
+              "Limits of regional integration"
+            ],
+            [
+              "RoDTEP",
+              "2021",
+              "WTO-compatible remission"
+            ],
+            [
+              "MC12, Geneva",
+              "2022",
+              "Fisheries subsidies; TRIPS waiver for Covid vaccines"
+            ],
+            [
+              "Foreign Trade Policy",
+              "2023",
+              "Open-ended policy; e-commerce exports"
+            ],
+            [
+              "India-EFTA TEPA",
+              "2024",
+              "US$100 billion investment commitment over 15 years"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cad",
+              "claim": "Current account deficit, 2025-26",
+              "value": "US$25.2 billion, 0.6% of GDP",
+              "as_of": "2026-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "ftas",
+              "claim": "Recent trade agreements",
+              "value": "EU FTA talks concluded January 2026; New Zealand FTA signed 27 April 2026; US talks continuing",
+              "as_of": "2026-09-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Commerce"
+            },
+            {
+              "key": "mc14",
+              "claim": "WTO MC14 outcome on e-commerce",
+              "value": "Moratorium on customs duties on electronic transmissions lapsed on 30 March 2026",
+              "as_of": "2026-03-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "World Trade Organization"
+            },
+            {
+              "key": "svc-exp",
+              "claim": "India's services exports",
+              "value": "About US$387.5 billion in 2024-25",
+              "as_of": "2025-06-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Low goods share",
+              "text": "India's share of world merchandise exports is under 2%."
+            },
+            {
+              "label": "Import dependence",
+              "text": "Crude oil, electronics components and active pharmaceutical ingredients; concentration on China."
+            },
+            {
+              "label": "FTA utilisation",
+              "text": "Past agreements with ASEAN, Japan and Korea widened deficits; rules of origin misuse."
+            },
+            {
+              "label": "Logistics and scale",
+              "text": "Higher logistics cost and small firm size blunt competitiveness."
+            },
+            {
+              "label": "Unilateral measures",
+              "text": "United States tariff actions of 2025 and the EU's carbon border levy."
+            },
+            {
+              "label": "WTO paralysis",
+              "text": "No appellate forum; plurilateral deals advance without consensus, which India opposes."
+            },
+            {
+              "label": "Farm sensitivities",
+              "text": "Agriculture and dairy limit what India can offer partners."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "FTP 2023; RoDTEP; districts-as-export-hubs; trade settlement in rupees (2022)."
+            },
+            {
+              "label": "Done",
+              "text": "New-generation FTAs with services, mobility and investment chapters."
+            },
+            {
+              "label": "WTO stance",
+              "text": "Restore the two-tier dispute system; permanent solution on public stockholding; preserve special and differential treatment."
+            },
+            {
+              "label": "Economic Survey",
+              "text": "Cut input tariffs and logistics costs; integrate with global value chains."
+            },
+            {
+              "label": "Baba Kalyani Committee, 2018",
+              "text": "Recast SEZs as employment and economic enclaves beyond exports."
+            },
+            {
+              "label": "Diversify",
+              "text": "New markets in Africa and Latin America; critical-mineral partnerships."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"With the WTO weakened, bilateral trade agreements have become India's main trade-policy instrument.\" Discuss the opportunities and risks. (15 marks)",
+          "steps": [
+            "Intro: WTO since 1995; Appellate Body defunct since 2019; India left RCEP talks in 2019.",
+            "Why bilateral: market access in the UAE, Australia, EFTA, UK, EU; services and mobility; supply-chain shifts.",
+            "Opportunities: labour-intensive exports (textiles, leather), investment commitments, standards alignment.",
+            "Risks: earlier FTAs widened deficits; farm and dairy sensitivity; carbon and labour clauses; revenue loss.",
+            "Multilateral stakes: food-security stockholding, special treatment, dispute settlement need the WTO.",
+            "Conclusion: use FTAs for access, and the WTO for rules; domestic competitiveness decides the gain from both.",
+            "For 10 marks: merge opportunities into 'why bilateral'."
+          ],
+          "answer": "FTAs give India access a stalled WTO cannot, but only competitiveness at home and a working multilateral rulebook make that access pay."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: India's stand on agriculture at the WTO; wants subsidy boxes, peace clause, permanent solution."
+            },
+            {
+              "angle": "Critically examine: India's FTA strategy; wants past experience, RCEP exit, new deals."
+            },
+            {
+              "angle": "Analyse: persistent merchandise trade deficit; wants composition and structural causes."
+            },
+            {
+              "angle": "Comment: reform of the IMF and World Bank; wants quota, voice, emerging-economy demands."
+            },
+            {
+              "angle": "Examine: carbon border measures and developing countries; wants CBAM mechanics and India's objections."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

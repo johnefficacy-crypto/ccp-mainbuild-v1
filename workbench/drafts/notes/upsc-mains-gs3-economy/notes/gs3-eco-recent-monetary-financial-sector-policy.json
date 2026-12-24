@@ -1,0 +1,408 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-eco-recent-monetary-financial-sector-policy",
+  "title": "Recent developments: monetary and financial-sector policy",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Indian Economy: Planning, Resource Mobilization and Inclusive Growth",
+    "topic_id": "a0e48396-f946-44a9-b63f-e897ebf72178",
+    "microtopic_id": "1573b5bf-4244-4c9b-92cb-24b1a844aeba",
+    "microtopic_name": "Recent developments: monetary & financial-sector policy"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Reserve Bank of India, Monetary Policy Statements, 2025 and 2026",
+    "Banking Laws (Amendment) Act, 2025",
+    "Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025",
+    "Securities Markets Code, 2025 (Bill as introduced in Lok Sabha)",
+    "MoSPI press note on the CPI series with base 2024, February 2026",
+    "Reserve Bank of India, Annual Report 2025-26"
+  ],
+  "one_line": "The RBI eased sharply in 2025 and reversed part of it in 2026; alongside, the inflation target was renewed, a new CPI series introduced, and banking, insurance and securities laws were being recast.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "cycle",
+      "prompt": "How did the repo rate move in 2025?",
+      "answer": "Cut from 6.50% to 5.25% between February and December 2025 (25, 25, 50 and 25 basis points).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "target",
+      "prompt": "What was decided on the inflation target in 2026?",
+      "answer": "The 4% target with a 2-6% band was retained for 1 April 2026 to 31 March 2031.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "cpi",
+      "prompt": "What changed in the CPI in 2026?",
+      "answer": "A new series with base 2024 replaced the 2012 base; the weight of food and beverages fell from 45.86% to 36.75%.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ins",
+      "prompt": "What did the 2025 insurance law amendments do?",
+      "answer": "Raised the FDI limit in insurers to 100% and eased entry and capital rules; LIC's limit is unchanged.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "bla",
+      "prompt": "Name two changes in the Banking Laws (Amendment) Act, 2025.",
+      "answer": "Up to four nominees for deposits and lockers; the 'substantial interest' threshold raised from ₹5 lakh to ₹2 crore.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ecl",
+      "prompt": "What is the expected credit loss framework?",
+      "answer": "Banks provide for expected losses in advance rather than after default; applicable from 1 April 2027 with a transition path.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "smc",
+      "prompt": "What would the Securities Markets Code replace?",
+      "answer": "The SEBI Act, 1992, the Securities Contracts (Regulation) Act, 1956 and the Depositories Act, 1996.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Standing concepts are in the Mains notes 'Monetary policy' and 'Financial system'."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Framework",
+              "text": "Flexible inflation targeting under **Section 45ZA** of the RBI Act; **MPC** of six."
+            },
+            {
+              "label": "Corridor",
+              "text": "Standing Deposit Facility as floor, repo as policy rate, Marginal Standing Facility as ceiling."
+            },
+            {
+              "label": "Regulators",
+              "text": "RBI, SEBI, IRDAI, PFRDA, IFSCA; FSDC for coordination."
+            },
+            {
+              "label": "Banking health",
+              "text": "Gross NPAs at multi-decade lows; capital above requirements."
+            },
+            {
+              "label": "Reform direction",
+              "text": "Consolidating old statutes, opening ownership, forward-looking prudential norms."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Theme",
+            "What is happening",
+            "Anchor"
+          ],
+          "rows": [
+            [
+              "Rate cycle",
+              "Front-loaded easing in 2025 on low inflation; tightening in 2026",
+              "Repo 5.25% in December 2025; 6.00% in December 2026"
+            ],
+            [
+              "Liquidity",
+              "Cash reserve ratio cut to release durable liquidity; shorter-tenor operations",
+              "CRR 3% from November 2025"
+            ],
+            [
+              "Inflation measurement",
+              "New CPI basket lowers food weight; target unchanged",
+              "CPI base 2024"
+            ],
+            [
+              "Banking regulation",
+              "Expected credit loss provisioning; revised project-finance and gold-loan norms",
+              "RBI directions, 2025"
+            ],
+            [
+              "Insurance",
+              "Full foreign ownership permitted; GST removed on individual life and health premiums",
+              "2025 Act; GST Council, September 2025"
+            ],
+            [
+              "Securities law",
+              "Single code proposed for the securities market",
+              "Securities Markets Code, 2025"
+            ],
+            [
+              "Payments",
+              "UPI volumes keep rising; digital-rupee pilots continue",
+              "NPCI; RBI"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Background item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Flexible inflation targeting",
+              "2016",
+              "Statutory framework"
+            ],
+            [
+              "External benchmark lending rates",
+              "2019",
+              "Transmission"
+            ],
+            [
+              "Scale-based regulation of NBFCs",
+              "2022",
+              "Four layers"
+            ],
+            [
+              "Standing Deposit Facility",
+              "2022",
+              "Corridor floor"
+            ],
+            [
+              "Banking Laws (Amendment) Act",
+              "2025",
+              "Nominees; governance changes"
+            ],
+            [
+              "One State, One RRB",
+              "2025",
+              "28 regional rural banks"
+            ],
+            [
+              "S&P upgrade to BBB",
+              "2025",
+              "Sovereign credit"
+            ],
+            [
+              "Insurance laws amendment",
+              "2025",
+              "100% FDI"
+            ],
+            [
+              "Securities Markets Code introduced",
+              "2025",
+              "Law consolidation"
+            ],
+            [
+              "Inflation target renewed; new CPI series",
+              "2026",
+              "Framework continuity"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rates",
+              "claim": "Policy rates after the December 2026 review",
+              "value": "Repo 6.00%; SDF 5.75%; MSF and Bank Rate 6.25%",
+              "as_of": "2026-12-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "next",
+              "claim": "Next MPC meeting",
+              "value": "3-5 February 2027",
+              "as_of": "2026-12-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "ratios",
+              "claim": "Reserve ratios",
+              "value": "CRR 3.00%; SLR 18.00%",
+              "as_of": "2025-11-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "smc",
+              "claim": "Status of the Securities Markets Code, 2025",
+              "value": "Introduced 18 December 2025; Standing Committee report 23 July 2026; not enacted",
+              "as_of": "2026-12-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Parliament of India"
+            },
+            {
+              "key": "nbfc-ul",
+              "claim": "NBFCs in the Upper Layer, 2026-27 list",
+              "value": "17 entities named on 6 August 2026 (15 earlier)",
+              "as_of": "2026-08-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "upi",
+              "claim": "UPI volume, 2025-26",
+              "value": "About 218.6 billion transactions in the year",
+              "as_of": "2026-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NPCI"
+            },
+            {
+              "key": "dicgc",
+              "claim": "Deposit insurance premium",
+              "value": "Risk-based premium for insured banks from 1 April 2026",
+              "as_of": "2026-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "DICGC; Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Policy reversal",
+              "text": "Moving from cuts to increases within a year tests communication and transmission."
+            },
+            {
+              "label": "Deposit competition",
+              "text": "Banks compete with markets for household savings; funding costs stay firm."
+            },
+            {
+              "label": "Retail leverage",
+              "text": "Unsecured and gold-backed lending need continued supervision."
+            },
+            {
+              "label": "External pressure",
+              "text": "Rupee weakness and capital outflows complicate liquidity management."
+            },
+            {
+              "label": "Legislative backlog",
+              "text": "The securities code is pending; rules under new insurance and banking laws are still being framed."
+            },
+            {
+              "label": "Digital risk",
+              "text": "Fraud and outages grow with payment volumes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Target renewal; new CPI; CRR cut; RRB consolidation; higher insurance FDI."
+            },
+            {
+              "label": "Done",
+              "text": "Risk-based deposit-insurance premium; Upper Layer list of NBFCs widened."
+            },
+            {
+              "label": "RBI",
+              "text": "Expected credit loss norms from April 2027; unified lending interface for small-ticket credit."
+            },
+            {
+              "label": "FSLRC, 2013",
+              "text": "Consolidated, principle-based financial laws: the approach behind the Securities Markets Code."
+            },
+            {
+              "label": "Standing Committee on Finance, 2026",
+              "text": "Reported on the Securities Markets Code with suggested changes."
+            },
+            {
+              "label": "Markets",
+              "text": "Deeper corporate bond market to share the burden of long-term finance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Analyse the stance of monetary policy in India during 2025 and 2026 and the financial-sector reforms that accompanied it. (15 marks)",
+          "steps": [
+            "Intro: flexible inflation targeting; 4% ± 2% renewed to 2031.",
+            "2025: low inflation allowed 125 basis points of cuts and a CRR reduction to support growth.",
+            "2026: reversal as conditions changed; repo at 6.00% by December; new CPI series.",
+            "Financial reforms: Banking Laws Amendment, insurance FDI at 100%, Securities Markets Code, ECL norms, RRB consolidation.",
+            "Assessment: credibility of the framework; transmission, deposit mobilisation and external pressures as constraints.",
+            "Conclusion: stable rules with data-dependent action; legal consolidation should now be completed.",
+            "For 10 marks: merge the two years into one paragraph."
+          ],
+          "answer": "Monetary policy stayed data-dependent within an unchanged target, while financial law moved towards consolidation, openness and forward-looking prudence."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Analyse: the 2025-26 rate cycle; wants reasons for easing and for reversal, and transmission."
+            },
+            {
+              "angle": "Discuss: implications of the new CPI series for monetary policy; wants food weight and target debate."
+            },
+            {
+              "angle": "Examine: 100% FDI in insurance; wants penetration, capital, concerns."
+            },
+            {
+              "angle": "Comment: Securities Markets Code; wants what it consolidates and why."
+            },
+            {
+              "angle": "Evaluate: expected credit loss provisioning; wants difference from the incurred-loss model."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

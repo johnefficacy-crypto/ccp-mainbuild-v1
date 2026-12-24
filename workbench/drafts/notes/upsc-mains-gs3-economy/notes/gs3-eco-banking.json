@@ -1,0 +1,375 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-eco-banking",
+  "title": "Banking: asset quality, governance of public sector banks and credit flow",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Indian Economy: Planning, Resource Mobilization and Inclusive Growth",
+    "topic_id": "a0e48396-f946-44a9-b63f-e897ebf72178",
+    "microtopic_id": "8819a266-1f8b-489b-82ad-34bfae1fd83b",
+    "microtopic_name": "Banking"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Banking Regulation Act, 1949; Banking Laws (Amendment) Act, 2025",
+    "Insolvency and Bankruptcy Code, 2016",
+    "Report of the Committee to Review Governance of Boards of Banks in India (P.J. Nayak), 2014",
+    "Reserve Bank of India, Financial Stability Report, December 2025",
+    "Reserve Bank of India, Report on Trend and Progress of Banking in India 2024-25"
+  ],
+  "one_line": "Indian banks have moved from the bad-loan crisis of 2015-18 to multi-decade-low NPAs; the open questions are governance of public sector banks, deposit mobilisation and credit for small borrowers.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "npa",
+      "prompt": "When does a loan become non-performing?",
+      "answer": "When interest or principal is overdue for more than 90 days.",
+      "section_key": "core"
+    },
+    {
+      "key": "tbs",
+      "prompt": "What was the twin balance sheet problem?",
+      "answer": "Over-leveraged companies unable to repay and banks loaded with bad loans, each blocking new investment (Economic Survey 2016-17).",
+      "section_key": "core"
+    },
+    {
+      "key": "four-r",
+      "prompt": "What were the four Rs?",
+      "answer": "Recognition, resolution, recapitalisation and reform: the strategy used from 2015 to clean up public sector banks.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nayak",
+      "prompt": "What did the P.J. Nayak Committee recommend?",
+      "answer": "Move government shareholding to a Bank Investment Company, cut the State's stake below 50% and professionalise boards.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ibc",
+      "prompt": "What changed with the IBC, 2016?",
+      "answer": "Creditors take control of a defaulting firm and resolution is time-bound (330 days including litigation), replacing debtor-in-possession regimes.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "narcl",
+      "prompt": "What is NARCL?",
+      "answer": "National Asset Reconstruction Company Ltd (2021), a 'bad bank' buying large stressed loans with a ₹30,600 crore government guarantee on its security receipts.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "psl",
+      "prompt": "What is the priority sector target?",
+      "answer": "40% of adjusted net bank credit for domestic commercial banks, including 18% to agriculture; 75% for regional rural banks.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Classification rules are in the Prelims notes 'Commercial banking: NPAs, provisioning, Basel III and priority sector' and 'Public sector banks'."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Law",
+              "text": "**Banking Regulation Act, 1949**; **RBI Act, 1934**; banking is **Entry 45, Union List**."
+            },
+            {
+              "label": "Ownership",
+              "text": "Nationalisation of **14 banks (19 July 1969)** and **6 (1980)**; mergers of 2017-20 left **12** public sector banks."
+            },
+            {
+              "label": "NPA",
+              "text": "Overdue **more than 90 days**; recovery through **SARFAESI Act, 2002** and **IBC, 2016**."
+            },
+            {
+              "label": "Capital",
+              "text": "Basel III: minimum capital ratio **9%** in India plus a 2.5% conservation buffer."
+            },
+            {
+              "label": "Twin balance sheet",
+              "text": "Stressed corporates and stressed banks together (**Economic Survey 2016-17**)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Asset quality",
+              "Clean-up through the four Rs brought gross NPAs down from the 2018 peak",
+              "Gross NPA ratio 11.2% in March 2018"
+            ],
+            [
+              "Governance",
+              "Dual control by the Finance Ministry and the RBI; short tenures at the top",
+              "P.J. Nayak Committee, 2014"
+            ],
+            [
+              "Resolution",
+              "Creditor-led insolvency improved credit discipline; delays and haircuts remain",
+              "IBC 2016; pre-packaged process for MSMEs, 2021"
+            ],
+            [
+              "Credit allocation",
+              "Directed lending ensures reach, at a cost to pricing",
+              "Priority sector 40%; agriculture 18%"
+            ],
+            [
+              "Competition",
+              "Differentiated banks and fintech entered payments and small credit",
+              "Payments banks and small finance banks from 2015-16"
+            ],
+            [
+              "Stability",
+              "Banks' exposure to NBFCs transmits stress",
+              "IL&FS default, 2018; higher risk weights, November 2023"
+            ],
+            [
+              "Technology",
+              "UPI and account aggregators cut costs; fraud and outage risks rise",
+              "Account Aggregator framework live 2021"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Narasimham Committee I",
+              "1991",
+              "Prudential norms; lower SLR and CRR"
+            ],
+            [
+              "Narasimham Committee II",
+              "1998",
+              "Stronger banks through mergers; board autonomy"
+            ],
+            [
+              "SARFAESI Act",
+              "2002",
+              "Enforcing security without court"
+            ],
+            [
+              "P.J. Nayak Committee",
+              "2014",
+              "Holding company; end dual regulation"
+            ],
+            [
+              "Asset Quality Review; Indradhanush",
+              "2015",
+              "Recognition of hidden bad loans; seven-point reform"
+            ],
+            [
+              "Insolvency and Bankruptcy Code",
+              "2016",
+              "Time-bound resolution"
+            ],
+            [
+              "Prompt Corrective Action (revised)",
+              "2017",
+              "Triggers on capital, asset quality, leverage"
+            ],
+            [
+              "NARCL",
+              "2021",
+              "Aggregating large legacy NPAs"
+            ],
+            [
+              "Financial Services Institutions Bureau",
+              "2022",
+              "Replaced the Banks Board Bureau for top appointments"
+            ],
+            [
+              "Banking Laws (Amendment) Act",
+              "2025",
+              "Up to four nominees per account; audit and tenure changes"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gnpa",
+              "claim": "Gross NPA ratio of scheduled commercial banks",
+              "value": "About 2.2% in September 2025, a multi-decade low",
+              "as_of": "2025-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "RBI, Financial Stability Report"
+            },
+            {
+              "key": "psb",
+              "claim": "Number of public sector banks",
+              "value": "12",
+              "as_of": "2026-02-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Financial Services"
+            },
+            {
+              "key": "ecl",
+              "claim": "Expected credit loss provisioning",
+              "value": "RBI directions provide for ECL-based provisioning from 1 April 2027, with a transition path",
+              "as_of": "2025-10-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Governance",
+              "text": "Board autonomy, tenure and accountability for commercial decisions in public sector banks."
+            },
+            {
+              "label": "Deposits",
+              "text": "Household savings moving to markets; credit has grown faster than deposits."
+            },
+            {
+              "label": "Unsecured and microfinance loans",
+              "text": "Rapid growth drew higher risk weights and supervisory caution."
+            },
+            {
+              "label": "Resolution delays",
+              "text": "Many insolvency cases exceed statutory time limits; recoveries are a fraction of claims."
+            },
+            {
+              "label": "MSME credit gap",
+              "text": "Thin-file borrowers still depend on collateral or informal lenders."
+            },
+            {
+              "label": "Fraud and cyber risk",
+              "text": "Digital channels widen the attack surface."
+            },
+            {
+              "label": "Ownership debate",
+              "text": "Privatisation of two banks announced in Budget 2021-22 has not been carried out; unions and some parties oppose it, others see it as needed for efficiency."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Recapitalisation, mergers, Enhanced Access and Service Excellence reforms, NARCL."
+            },
+            {
+              "label": "Done",
+              "text": "Account aggregators and cash-flow-based lending for MSMEs; revised priority sector guidelines (2025)."
+            },
+            {
+              "label": "P.J. Nayak Committee",
+              "text": "Holding-company ownership and uniform governance norms for all banks."
+            },
+            {
+              "label": "RBI",
+              "text": "Expected credit loss provisioning from April 2027; scale-based regulation of NBFCs."
+            },
+            {
+              "label": "Narasimham II",
+              "text": "Fewer, larger, professionally run banks with narrow banking for the weak."
+            },
+            {
+              "label": "IBC reform",
+              "text": "More tribunal benches; group and cross-border insolvency rules."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The fall in NPAs marks the end of a crisis, not the end of the structural weaknesses of Indian banking.\" Discuss. (15 marks)",
+          "steps": [
+            "Intro: gross NPAs from 11.2% (March 2018) to about 2%; twin balance sheet resolved.",
+            "How: four Rs: Asset Quality Review, IBC, recapitalisation, mergers.",
+            "Structural weakness 1: governance and ownership of public sector banks (Nayak).",
+            "Structural weakness 2: deposit mobilisation, unsecured credit, exposure to NBFCs.",
+            "Structural weakness 3: resolution delays; MSME and farm credit gaps.",
+            "Way forward and conclusion: governance reform, ECL provisioning, faster insolvency; resilience must outlast the credit cycle.",
+            "For 10 marks: merge weaknesses 2 and 3."
+          ],
+          "answer": "Balance sheets are repaired; lasting strength needs governance reform, forward-looking provisioning and quicker resolution."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: causes and resolution of the NPA crisis; wants the lending boom, recognition and the four Rs."
+            },
+            {
+              "angle": "Critically examine: privatisation of public sector banks; wants efficiency arguments against inclusion and stability arguments."
+            },
+            {
+              "angle": "Evaluate: IBC's record; wants behavioural change, delays, haircuts."
+            },
+            {
+              "angle": "Analyse: bank mergers; wants scale benefits against integration costs and regional reach."
+            },
+            {
+              "angle": "Comment: priority sector lending today; wants rationale, certificates, reform proposals."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

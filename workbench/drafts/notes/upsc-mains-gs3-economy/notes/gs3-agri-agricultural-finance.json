@@ -1,0 +1,372 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-agri-agricultural-finance",
+  "title": "Agricultural finance: institutional credit, its skew and reform",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Agriculture",
+    "topic_id": "33995851-9a9c-48b7-8904-110bb83152b5",
+    "microtopic_id": "d98f1314-c1bb-4774-a6d6-d31a15dbed5f",
+    "microtopic_name": "Agricultural finance"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Bank for Agriculture and Rural Development Act, 1981",
+    "Report of the Internal Working Group to Review Agricultural Credit, Reserve Bank of India, 2019",
+    "MoSPI, All India Debt and Investment Survey (NSS 77th Round), 2019",
+    "Reserve Bank of India, Master Directions on Priority Sector Lending, 2025",
+    "Report of the Task Force on Revival of Rural Cooperative Credit Institutions (A. Vaidyanathan), 2004"
+  ],
+  "one_line": "Institutional farm credit has grown many times over through banks, cooperatives, RRBs and the Kisan Credit Card, yet tenants and marginal farmers still borrow informally and loan waivers recur.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "nabard",
+      "prompt": "When and why was NABARD set up?",
+      "answer": "12 July 1982, on the B. Sivaraman Committee (CRAFICARD) report, as the apex refinance body for agriculture and rural development.",
+      "section_key": "core"
+    },
+    {
+      "key": "kcc",
+      "prompt": "What is the Kisan Credit Card?",
+      "answer": "A revolving cash-credit facility for farmers, launched 1998 on the R.V. Gupta Committee's advice; extended to animal husbandry and fisheries in 2019.",
+      "section_key": "core"
+    },
+    {
+      "key": "psl",
+      "prompt": "What are the priority sector sub-targets for farming?",
+      "answer": "18% of adjusted net bank credit to agriculture, within which 10% to small and marginal farmers.",
+      "section_key": "core"
+    },
+    {
+      "key": "miss",
+      "prompt": "What does interest subvention do?",
+      "answer": "Short-term crop loans up to ₹3 lakh are given at 7%, with a 3% incentive for prompt repayment: an effective 4%.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "aidis",
+      "prompt": "What share of rural household debt is institutional?",
+      "answer": "About 66% in the 2019 All India Debt and Investment Survey; about 34% still comes from moneylenders and other informal sources.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "iwg",
+      "prompt": "What did the RBI's 2019 working group say on loan waivers?",
+      "answer": "Governments should avoid waivers; they harm credit culture and squeeze public investment in agriculture.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "coop",
+      "prompt": "What is the short-term cooperative credit structure?",
+      "answer": "Three tiers: primary agricultural credit societies, district central cooperative banks and state cooperative banks.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Multi-agency system",
+              "text": "Commercial banks, **RRBs (1975)**, cooperatives (three-tier), with **NABARD (1982)** as apex refinancer."
+            },
+            {
+              "label": "Directed credit",
+              "text": "Priority sector: **18%** to agriculture; **10%** to small and marginal farmers."
+            },
+            {
+              "label": "Kisan Credit Card",
+              "text": "**1998**; collateral-free limit **₹2 lakh** from 1 January 2025."
+            },
+            {
+              "label": "Price of credit",
+              "text": "Modified Interest Subvention Scheme: **7%**, effective **4%** on prompt repayment."
+            },
+            {
+              "label": "Shortfall route",
+              "text": "Banks missing targets deposit in **RIDF** (1995-96) with NABARD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Reach",
+              "Institutional share has risen, but marginal farmers and tenants remain under-served",
+              "AIDIS 2019"
+            ],
+            [
+              "Composition",
+              "Short-term crop loans dominate; long-term investment credit has lagged",
+              "RBI working group, 2019"
+            ],
+            [
+              "Regional skew",
+              "Southern States take a share of credit far above their share of cropped area; eastern and north-eastern States far below",
+              "RBI working group, 2019"
+            ],
+            [
+              "Tenancy",
+              "No recorded lease, so no crop loan",
+              "Joint liability groups (NABARD); Model Land Leasing Act 2016"
+            ],
+            [
+              "Cooperatives",
+              "Close to farmers but weak in capital and governance",
+              "Vaidyanathan Task Force 2004; PACS computerisation 2022"
+            ],
+            [
+              "Credit culture",
+              "Waivers give relief in distress; they also delay repayment and fresh lending",
+              "Agricultural Debt Waiver and Debt Relief Scheme, 2008"
+            ],
+            [
+              "Allied sectors",
+              "Livestock and fisheries output share exceeds their credit share",
+              "KCC extended 2019"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "All India Rural Credit Survey (Gorwala)",
+              "1954",
+              "State partnership in cooperative credit"
+            ],
+            [
+              "Bank nationalisation; Lead Bank Scheme",
+              "1969",
+              "Social control of credit"
+            ],
+            [
+              "Regional Rural Banks (Narasimham working group)",
+              "1975",
+              "Local banks for small farmers"
+            ],
+            [
+              "NABARD",
+              "1982",
+              "Apex refinance and supervision"
+            ],
+            [
+              "SHG-Bank Linkage Programme",
+              "1992",
+              "Group lending without collateral"
+            ],
+            [
+              "RIDF",
+              "1995-96",
+              "Priority-sector shortfall funds rural infrastructure"
+            ],
+            [
+              "Kisan Credit Card",
+              "1998",
+              "Flexible crop credit"
+            ],
+            [
+              "Vaidyanathan Task Force",
+              "2004",
+              "Revival package for cooperatives"
+            ],
+            [
+              "Debt waiver and relief scheme",
+              "2008",
+              "National waiver precedent"
+            ],
+            [
+              "RBI Internal Working Group",
+              "2019",
+              "Regional skew; replace subvention with direct transfer"
+            ],
+            [
+              "Ministry of Cooperation",
+              "2021",
+              "Policy focus on PACS"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "glc",
+              "claim": "Ground-level agricultural credit, 2025-26 (provisional)",
+              "value": "About ₹30 lakh crore",
+              "as_of": "2026-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NABARD; Department of Financial Services"
+            },
+            {
+              "key": "kcc-ac",
+              "claim": "Operative KCC accounts",
+              "value": "7.72 crore accounts with over ₹10 lakh crore outstanding",
+              "as_of": "2024-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Financial Services"
+            },
+            {
+              "key": "rrb",
+              "claim": "Number of regional rural banks",
+              "value": "28, after 'One State, One RRB' consolidation effective 1 May 2025",
+              "as_of": "2025-05-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Financial Services"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Exclusion",
+              "text": "Tenants, sharecroppers, women cultivators and landless livestock keepers lack acceptable collateral or records."
+            },
+            {
+              "label": "Diversion",
+              "text": "Subsidised short-term credit in some States exceeds the value of farm output, suggesting non-farm use."
+            },
+            {
+              "label": "Low capital formation",
+              "text": "Falling share of term loans for irrigation, machinery and land development."
+            },
+            {
+              "label": "Cooperative weakness",
+              "text": "Dual control, politicisation and accumulated losses."
+            },
+            {
+              "label": "Waiver cycle",
+              "text": "Repeated State waivers since 2014 affect repayment behaviour and banks' willingness to lend."
+            },
+            {
+              "label": "Climate risk",
+              "text": "Credit without insurance turns a bad season into default."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "KCC saturation drives; higher collateral-free limit; PACS computerisation and model bye-laws; RRB consolidation."
+            },
+            {
+              "label": "Done",
+              "text": "Agriculture Infrastructure Fund (2020) for term lending; Kisan Rin Portal for subvention tracking."
+            },
+            {
+              "label": "RBI working group, 2019",
+              "text": "Digitise land records and legalise leasing so tenants can borrow."
+            },
+            {
+              "label": "RBI working group, 2019",
+              "text": "Avoid loan waivers; deliver interest subsidy as a direct transfer to small farmers."
+            },
+            {
+              "label": "Vaidyanathan Task Force",
+              "text": "Recapitalise cooperatives only with governance reform and audit."
+            },
+            {
+              "label": "NABARD",
+              "text": "Scale up joint liability groups and FPO lending; link credit with insurance and warehouse receipts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Expansion of institutional credit has not ended the Indian farmer's dependence on informal lenders.\" Examine and suggest measures. (15 marks)",
+          "steps": [
+            "Intro: multi-agency system; priority sector 18%; KCC (1998).",
+            "Progress: institutional share about two-thirds (AIDIS 2019); credit flow many times the 2004 level.",
+            "Who is left out: tenants, marginal and women farmers, allied activities; eastern and north-eastern regions.",
+            "Why: land records and collateral, short-term bias, weak cooperatives, waiver-driven caution.",
+            "Measures: leasing law and digitised records, JLGs and FPOs, term credit, direct transfer of subvention (RBI 2019).",
+            "Conclusion: the task has moved from volume of credit to its distribution and quality.",
+            "For 10 marks: merge 'who' and 'why'."
+          ],
+          "answer": "Credit has expanded in volume but not evenly; recorded rights, group lending and investment credit are needed to displace the moneylender."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: persistence of informal credit; wants AIDIS evidence and causes."
+            },
+            {
+              "angle": "Critically analyse: farm loan waivers; wants relief argument and credit-culture argument with the RBI view."
+            },
+            {
+              "angle": "Discuss: role of NABARD and cooperatives; wants structure, weaknesses, recent reforms."
+            },
+            {
+              "angle": "Evaluate: Kisan Credit Card scheme; wants features, coverage gaps, allied sectors."
+            },
+            {
+              "angle": "Suggest: credit for tenant farmers; wants leasing law, JLGs, land records."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

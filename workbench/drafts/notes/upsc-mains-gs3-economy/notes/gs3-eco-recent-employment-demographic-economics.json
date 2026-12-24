@@ -1,0 +1,402 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-eco-recent-employment-demographic-economics",
+  "title": "Recent developments: employment and demographic economics",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Indian Economy: Planning, Resource Mobilization and Inclusive Growth",
+    "topic_id": "a0e48396-f946-44a9-b63f-e897ebf72178",
+    "microtopic_id": "f2ce7115-701d-429b-83d3-346aaf9a1b82",
+    "microtopic_name": "Recent developments: employment & demographic economics"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Code on Wages, 2019; Industrial Relations Code, 2020; Code on Social Security, 2020; Occupational Safety, Health and Working Conditions Code, 2020",
+    "MoSPI, Periodic Labour Force Survey, Annual Report 2025 (calendar year)",
+    "Office of the Registrar General, Sample Registration System Statistical Report 2023",
+    "Gazette notification of 16 June 2025 on Census 2027",
+    "Economic Survey 2025-26, Ministry of Finance"
+  ],
+  "one_line": "The four labour codes took effect in November 2025, PLFS moved to monthly estimates and Census 2027 is under way; India's demographic window is open, but job quality and women's paid work lag.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "codes",
+      "prompt": "When did the four labour codes come into force?",
+      "answer": "On 21 November 2025; they replace 29 central labour laws.",
+      "section_key": "core"
+    },
+    {
+      "key": "floor",
+      "prompt": "What is the national floor wage?",
+      "answer": "Under the Code on Wages, the Centre fixes a floor below which no State may set its minimum wage.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "threshold",
+      "prompt": "What threshold changed for lay-off and closure?",
+      "answer": "Prior government permission is needed only for establishments with 300 or more workers, up from 100 (Industrial Relations Code).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "gig",
+      "prompt": "How do the codes treat gig workers?",
+      "answer": "The Code on Social Security defines gig and platform workers and provides for social-security schemes funded partly by aggregators (1-2% of turnover).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "tfr",
+      "prompt": "What is India's total fertility rate?",
+      "answer": "1.9 in the Sample Registration System 2023, below the replacement level of 2.1.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "census",
+      "prompt": "What is new in Census 2027?",
+      "answer": "It is the first digital census, with self-enumeration and caste enumeration; reference date 1 March 2027.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "dividend",
+      "prompt": "When does India's demographic dividend peak?",
+      "answer": "Around 2041, when the working-age share reaches about 59% (Economic Survey 2018-19).",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Survey concepts are in the Prelims note 'Employment: PLFS measures, types of unemployment, informality'."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Labour law",
+              "text": "Concurrent List subject; **29 laws consolidated into four codes**, in force **21 November 2025**."
+            },
+            {
+              "label": "Measurement",
+              "text": "**PLFS** (since 2017-18): usual status and current weekly status; monthly bulletins from 2025."
+            },
+            {
+              "label": "Demography",
+              "text": "Most populous country since 2023 (UN estimate); **TFR 1.9**; median age about 28."
+            },
+            {
+              "label": "Demographic dividend",
+              "text": "Working-age share peaks about **2041**."
+            },
+            {
+              "label": "Job need",
+              "text": "Economic Survey 2023-24: about **78.5 lakh** non-farm jobs a year needed until 2030."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Theme",
+            "What is happening",
+            "Anchor"
+          ],
+          "rows": [
+            [
+              "Labour reform",
+              "Simpler compliance and universal minimum wage; unions object to higher thresholds and fixed-term work",
+              "Four labour codes"
+            ],
+            [
+              "Formalisation",
+              "Payroll and social-security coverage widening",
+              "EPFO; e-Shram; Employment Linked Incentive scheme"
+            ],
+            [
+              "Women",
+              "Female participation has risen sharply since 2017-18, much of it in self-employment",
+              "PLFS"
+            ],
+            [
+              "Youth and skills",
+              "Educated-youth unemployment above the average; internship and skilling schemes",
+              "PM Internship Scheme (2024)"
+            ],
+            [
+              "Gig economy",
+              "Fast-growing platform work with thin protection",
+              "Code on Social Security; NITI Aayog report on gig economy (2022)"
+            ],
+            [
+              "Ageing and regional divergence",
+              "Southern States age earlier; northern States supply young workers",
+              "SRS; inter-State migration"
+            ],
+            [
+              "Data",
+              "Delayed Census limits survey frames and delimitation of benefits",
+              "Census 2027"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Background item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Second National Commission on Labour",
+              "2002",
+              "Recommended consolidation into codes"
+            ],
+            [
+              "PLFS launched",
+              "2017",
+              "Annual labour statistics"
+            ],
+            [
+              "Economic Survey 2018-19",
+              "2019",
+              "Demographic dividend timeline"
+            ],
+            [
+              "Labour codes enacted",
+              "2019-20",
+              "Wages; IR; social security; OSH"
+            ],
+            [
+              "e-Shram portal",
+              "2021",
+              "Registry of unorganised workers"
+            ],
+            [
+              "NITI Aayog, India's Booming Gig and Platform Economy",
+              "2022",
+              "Gig workforce projections"
+            ],
+            [
+              "UNFPA India Ageing Report",
+              "2023",
+              "Elderly share to double by 2050"
+            ],
+            [
+              "Employment Linked Incentive package (Budget 2024-25)",
+              "2024",
+              "Wage subsidy for new formal jobs"
+            ],
+            [
+              "PLFS revamped",
+              "2025",
+              "Monthly estimates; calendar-year annual report"
+            ],
+            [
+              "Labour codes in force",
+              "2025",
+              "Implementation phase"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "plfs",
+              "claim": "PLFS 2025 (calendar year), age 15 and above, usual status",
+              "value": "LFPR 59.3%; WPR 57.4%; unemployment rate 3.1%; female LFPR 40.0%",
+              "as_of": "2026-03-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "MoSPI, PLFS"
+            },
+            {
+              "key": "rules",
+              "claim": "Central rules under the labour codes",
+              "value": "Final rules notified 8 May 2026; several States' rules pending",
+              "as_of": "2026-05-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Labour and Employment"
+            },
+            {
+              "key": "epf",
+              "claim": "EPF wage ceiling for mandatory coverage",
+              "value": "₹25,000 a month from 17 September 2026 (₹15,000 since 2014)",
+              "as_of": "2026-09-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "EPFO; Ministry of Labour and Employment"
+            },
+            {
+              "key": "gramg",
+              "claim": "Rural employment guarantee",
+              "value": "VB-G RAM G Act, 2025 in force from 1 July 2026: 125 days a rural household a year",
+              "as_of": "2026-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Rural Development"
+            },
+            {
+              "key": "census",
+              "claim": "Census 2027 schedule",
+              "value": "Houselisting April-September 2026; enumeration February 2027; reference date 1 March 2027",
+              "as_of": "2026-01-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Registrar General of India"
+            },
+            {
+              "key": "srs",
+              "claim": "Sample Registration System 2023",
+              "value": "TFR 1.9; crude birth rate 18.4; infant mortality rate 25",
+              "as_of": "2025-09-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Registrar General of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Quality of work",
+              "text": "Self-employment and unpaid family work account for much of the rise in participation."
+            },
+            {
+              "label": "Real wages",
+              "text": "Slow growth in real earnings of regular and casual workers."
+            },
+            {
+              "label": "Skill mismatch",
+              "text": "Graduates lack job-ready skills; firms report shortages."
+            },
+            {
+              "label": "State rules",
+              "text": "Uneven State notification leaves the codes partly operational."
+            },
+            {
+              "label": "Contested provisions",
+              "text": "Trade unions oppose higher lay-off thresholds and strike-notice rules; employers welcome flexibility."
+            },
+            {
+              "label": "Ageing ahead",
+              "text": "Pension and health systems are not yet built for a doubling elderly share."
+            },
+            {
+              "label": "Fertility divergence",
+              "text": "Below-replacement southern States and younger northern States raise questions on fiscal transfers and representation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Codes and rules; Employment Linked Incentive scheme; PM Internship Scheme; higher EPF ceiling."
+            },
+            {
+              "label": "Done",
+              "text": "e-Shram registration and health cover for platform workers announced in Budget 2025-26."
+            },
+            {
+              "label": "Economic Survey 2023-24",
+              "text": "Jobs through deregulation, skilling, agro-processing and care economy."
+            },
+            {
+              "label": "Second National Commission on Labour",
+              "text": "Universal social security alongside consolidation."
+            },
+            {
+              "label": "NITI Aayog, 2022",
+              "text": "Social-security fund, skilling and credit for gig workers."
+            },
+            {
+              "label": "Demographic policy",
+              "text": "Childcare and safe transport to raise women's paid work; plan for elderly care."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"India's demographic dividend will be realised or lost in this decade's labour market.\" Discuss in the light of recent labour reforms and employment data. (15 marks)",
+          "steps": [
+            "Intro: TFR 1.9; working-age peak about 2041; 78.5 lakh jobs a year needed.",
+            "What the data show: PLFS 2025: participation and unemployment figures; nature of jobs.",
+            "Reforms: four labour codes in force (November 2025): wages, social security, thresholds; incentive schemes.",
+            "Debate: flexibility and formalisation versus job security and collective bargaining.",
+            "Gaps: skills, women's paid work, gig protection, State rules, ageing ahead.",
+            "Conclusion: the dividend needs productive formal jobs; law is an enabler, demand and skills the drivers.",
+            "For 10 marks: merge reforms and debate."
+          ],
+          "answer": "A young workforce is an asset only if it finds productive work; labour codes lower one barrier, and skills, women's participation and labour demand must do the rest."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: significance of the labour codes; wants what changed and both employers' and unions' views."
+            },
+            {
+              "angle": "Examine: rising female labour-force participation; wants nature of work behind the number."
+            },
+            {
+              "angle": "Analyse: demographic dividend and regional divergence; wants fertility data and policy implications."
+            },
+            {
+              "angle": "Comment: social security for gig workers; wants code provisions and gaps."
+            },
+            {
+              "angle": "Evaluate: employment data in India; wants PLFS concepts, revamp, limits."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

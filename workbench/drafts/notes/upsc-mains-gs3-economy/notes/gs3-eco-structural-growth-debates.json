@@ -1,0 +1,357 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-eco-structural-growth-debates",
+  "title": "Structural growth debates: services, manufacturing, jobs and the income trap",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Indian Economy: Planning, Resource Mobilization and Inclusive Growth",
+    "topic_id": "a0e48396-f946-44a9-b63f-e897ebf72178",
+    "microtopic_id": "89e5bc0f-be21-4bfc-a50e-9b96b4e3960e",
+    "microtopic_name": "Structural growth debates"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Economic Survey 2025-26, Ministry of Finance",
+    "World Bank, World Development Report 2024: The Middle-Income Trap",
+    "Periodic Labour Force Survey, Annual Report 2023-24, MoSPI",
+    "National Manufacturing Policy, 2011",
+    "NITI Aayog, Strategy for New India @ 75 (2018)"
+  ],
+  "one_line": "India's output has shifted to services while nearly half its workers remain on farms; the debates are whether manufacturing can still absorb them, and how to avoid a middle-income trap.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "lewis",
+      "prompt": "What does the Lewis model predict?",
+      "answer": "Surplus farm labour moves to modern industry at a constant wage until the surplus is exhausted; India's transfer has been slow and has gone to construction and services.",
+      "section_key": "core"
+    },
+    {
+      "key": "premature",
+      "prompt": "What is premature deindustrialisation?",
+      "answer": "Dani Rodrik's (2015) finding that developing countries now see manufacturing's share peak earlier and at lower incomes than past industrialisers.",
+      "section_key": "core"
+    },
+    {
+      "key": "trap",
+      "prompt": "What does the World Development Report 2024 prescribe?",
+      "answer": "A '3i' sequence: investment, then infusion of foreign technology, then innovation, to escape the middle-income trap.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "target",
+      "prompt": "What manufacturing target has India held since 2011?",
+      "answer": "25% of GDP and 100 million jobs (National Manufacturing Policy 2011); the share has stayed around 15-17%.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "bhagwati-sen",
+      "prompt": "What is the Bhagwati-Sen debate?",
+      "answer": "Jagdish Bhagwati: growth first, it funds redistribution. Amartya Sen: public investment in health and education first, it makes growth possible and shared.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "viksit",
+      "prompt": "What growth does the Viksit Bharat 2047 goal need?",
+      "answer": "Economic Survey 2024-25: about 8% real growth a year for at least a decade.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "agri-share",
+      "prompt": "What share of workers is in agriculture?",
+      "answer": "About 46% (PLFS 2023-24), against under a fifth of gross value added.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Structural change",
+              "text": "Movement of labour and output from low- to high-productivity sectors (Kuznets, Lewis)."
+            },
+            {
+              "label": "India's path",
+              "text": "Agriculture to **services**, largely skipping a labour-intensive manufacturing phase."
+            },
+            {
+              "label": "Premature deindustrialisation",
+              "text": "Manufacturing share peaks early and low (**Rodrik, 2015**)."
+            },
+            {
+              "label": "Middle-income trap",
+              "text": "Growth slows before high income is reached; India is a **lower-middle-income** economy by World Bank classes."
+            },
+            {
+              "label": "Demographic window",
+              "text": "Working-age share peaks around **2041** (Economic Survey 2018-19)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Manufacturing-led or services-led",
+              "One side: only factories absorb low-skilled millions (East Asian route). Other side: automation and trade barriers narrow that route; export modern services instead",
+              "Make in India and PLI; Raghuram Rajan and Rohit Lamba, 'Breaking the Mould' (2023)"
+            ],
+            [
+              "Growth or redistribution first",
+              "Growth generates the revenue for welfare; or human capability is the precondition",
+              "Bhagwati-Panagariya versus Sen-Dreze (2013)"
+            ],
+            [
+              "Consumption or investment",
+              "Private consumption is about three-fifths of GDP; sustained high growth needs investment near 35%",
+              "Investment rate peaked at about 36% of GDP in 2007-08"
+            ],
+            [
+              "Jobs",
+              "Employment elasticity of growth is low; rise in self-employment and unpaid family work",
+              "PLFS: self-employed over half of workers"
+            ],
+            [
+              "Formal or informal",
+              "Formalisation raises productivity and tax base; abrupt formalisation hurts small units",
+              "GST 2017; EPFO payroll data; e-Shram 2021"
+            ],
+            [
+              "Measurement",
+              "Critics questioned the 2011-12 series method; the Government defended it; a new base now applies",
+              "Arvind Subramanian's 2019 paper; reply by the Economic Advisory Council"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Lewis dual-economy model",
+              "1954",
+              "Theory of surplus labour"
+            ],
+            [
+              "National Manufacturing Policy",
+              "2011",
+              "25% share, 100 million jobs target"
+            ],
+            [
+              "Make in India",
+              "2014",
+              "Manufacturing push; ease of doing business"
+            ],
+            [
+              "Rodrik, 'Premature Deindustrialization'",
+              "2015",
+              "Why the factory route is narrower"
+            ],
+            [
+              "Economic Survey 2018-19",
+              "2019",
+              "Demographic dividend peaks about 2041"
+            ],
+            [
+              "Production Linked Incentive schemes",
+              "2020",
+              "14 sectors; outlay ₹1.97 lakh crore"
+            ],
+            [
+              "World Development Report",
+              "2024",
+              "Middle-income trap; 3i strategy"
+            ],
+            [
+              "Economic Survey 2024-25",
+              "2025",
+              "8% growth needed; deregulation agenda"
+            ],
+            [
+              "Labour codes in force",
+              "2025",
+              "Threshold and compliance reform"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "agri-emp",
+              "claim": "Share of workers in agriculture",
+              "value": "46.1% in PLFS 2023-24 (July-June)",
+              "as_of": "2024-09-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "MoSPI, PLFS"
+            },
+            {
+              "key": "services-gva",
+              "claim": "Share of services in gross value added",
+              "value": "About 55% in recent years (2011-12 series)",
+              "as_of": "2026-01-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Economic Survey; NSO"
+            },
+            {
+              "key": "plfs-2025",
+              "claim": "PLFS 2025 (calendar year), age 15 and above, usual status",
+              "value": "LFPR 59.3%; unemployment rate 3.1%; female LFPR 40.0%",
+              "as_of": "2026-03-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "MoSPI, PLFS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Farm overhang",
+              "text": "Workers have not left agriculture in step with its falling output share."
+            },
+            {
+              "label": "Missing middle",
+              "text": "Many tiny firms, a few large ones; few grow from small to mid-sized."
+            },
+            {
+              "label": "Skills",
+              "text": "Low formal vocational training; graduates' employability a recurring concern."
+            },
+            {
+              "label": "Female participation",
+              "text": "Rising but still low, and mostly unpaid or self-employed work."
+            },
+            {
+              "label": "Low R&D",
+              "text": "Gross expenditure on research about 0.64% of GDP; private share small."
+            },
+            {
+              "label": "Regional concentration",
+              "text": "Modern services cluster in a few cities; lagging States see out-migration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "PLI schemes, PM MITRA textile parks, National Logistics Policy 2022, labour codes."
+            },
+            {
+              "label": "Done",
+              "text": "Anusandhan National Research Foundation Act, 2023, to raise research funding."
+            },
+            {
+              "label": "Economic Survey 2024-25",
+              "text": "Systematic deregulation by States to cut the cost of running small firms."
+            },
+            {
+              "label": "World Bank, 2024",
+              "text": "Move from investment alone to infusion of global technology, then innovation."
+            },
+            {
+              "label": "Both sides agree",
+              "text": "Labour-intensive sectors (apparel, footwear, food processing, tourism) need priority either way."
+            },
+            {
+              "label": "Human capital",
+              "text": "NEP 2020 and skilling tied to industry clusters; childcare to raise women's paid work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"India cannot afford to choose between manufacturing and services.\" Critically examine in the context of employment generation. (15 marks)",
+          "steps": [
+            "Intro: structure: services over half of GVA, agriculture about 46% of workers.",
+            "Case for manufacturing: absorbs low-skilled labour, export scale; East Asia; NMP 2011 target of 25%.",
+            "Limits: premature deindustrialisation (Rodrik), automation, protectionism; share stuck in the mid-teens.",
+            "Case for services: global capability centres, tradable digital services; but skill-intensive and concentrated.",
+            "Synthesis: labour-intensive manufacturing plus services linked to it (logistics, design, repair); skills and deregulation.",
+            "Conclusion: sector choice matters less than productivity jobs for those leaving farms.",
+            "For 10 marks: one paragraph each for the two cases, then the synthesis."
+          ],
+          "answer": "Jobs at India's scale need both labour-intensive manufacturing and tradable services, built on skills and lower costs of doing business."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: services-led growth; wants jobs, skills and regional concentration as limits."
+            },
+            {
+              "angle": "Discuss: jobless growth; wants employment elasticity, PLFS evidence and reasons."
+            },
+            {
+              "angle": "Analyse: middle-income trap and India; wants the 3i idea applied, not the definition alone."
+            },
+            {
+              "angle": "Comment: demographic dividend or liability; wants education, health and female participation."
+            },
+            {
+              "angle": "Evaluate: Make in India and PLI; wants outcomes against the 25% target, with sector examples."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

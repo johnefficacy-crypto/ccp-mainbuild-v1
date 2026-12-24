@@ -1,0 +1,366 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-eco-fiscal-policy",
+  "title": "Fiscal policy: FRBM rules, consolidation and quality of spending",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Indian Economy: Planning, Resource Mobilization and Inclusive Growth",
+    "topic_id": "a0e48396-f946-44a9-b63f-e897ebf72178",
+    "microtopic_id": "4556998f-c48b-4404-b469-d8693d65a100",
+    "microtopic_name": "Fiscal policy"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Fiscal Responsibility and Budget Management Act, 2003, as amended by the Finance Act, 2018",
+    "FRBM Review Committee (N.K. Singh), Report, January 2017",
+    "Union Budget 2026-27: Budget Speech and Budget at a Glance; Medium-term Fiscal Policy cum Fiscal Policy Strategy Statement",
+    "Constitution of India: Articles 112, 292, 293",
+    "NCERT Class XII, Introductory Macroeconomics, chapter 5"
+  ],
+  "one_line": "Fiscal policy uses taxes, spending and borrowing to stabilise and grow the economy; India's framework is the FRBM Act, 2003, now anchored on a declining debt-to-GDP ratio rather than a deficit number alone.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "frbm",
+      "prompt": "What did the 2018 amendment to the FRBM Act make the main target?",
+      "answer": "Debt: general government debt of 60% of GDP, Central Government 40%, with fiscal deficit at 3% as the operating target.",
+      "section_key": "core"
+    },
+    {
+      "key": "escape",
+      "prompt": "What is the FRBM escape clause?",
+      "answer": "Section 4(2): the deficit may exceed target by up to 0.5 percentage point of GDP for war, calamity, farm collapse or deep structural reform.",
+      "section_key": "core"
+    },
+    {
+      "key": "nks",
+      "prompt": "What did the N.K. Singh Committee recommend?",
+      "answer": "Debt as anchor (60% by 2022-23: Centre 40, States 20), fiscal deficit 2.5%, revenue deficit 0.8%, and an independent Fiscal Council.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "anchor",
+      "prompt": "What is the fiscal anchor from 2026-27?",
+      "answer": "A debt path: Central Government debt of about 50% (plus or minus 1) of GDP by 31 March 2031.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "primary",
+      "prompt": "What does the primary deficit show?",
+      "answer": "Fiscal deficit minus interest payments: the borrowing caused by current policy rather than past debt.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "crowd",
+      "prompt": "What is crowding out?",
+      "answer": "Government borrowing raises interest rates and absorbs savings, reducing private investment; public capital spending can instead 'crowd in' private investment.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "erd",
+      "prompt": "What is the effective revenue deficit?",
+      "answer": "Revenue deficit minus grants to States for creating capital assets; introduced in 2011-12.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Deficit definitions are in the Prelims note 'Deficit measures and the FRBM Act'."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Definition",
+              "text": "Government's use of revenue, expenditure and debt to pursue growth, stability and equity."
+            },
+            {
+              "label": "Law",
+              "text": "**FRBM Act, 2003** (in force July 2004); amended **2018**: debt target, fiscal deficit **3%**, revenue-deficit target dropped."
+            },
+            {
+              "label": "Escape clause",
+              "text": "**Section 4(2)**: deviation up to **0.5%** of GDP; invoked in 2019-20 and 2020-21."
+            },
+            {
+              "label": "Statements",
+              "text": "Medium-term Fiscal Policy, Fiscal Policy Strategy and Macroeconomic Framework statements laid with the Budget."
+            },
+            {
+              "label": "States",
+              "text": "Own fiscal responsibility laws; borrowing limit normally **3% of GSDP** (Article 293)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Stabilisation",
+              "Counter-cyclical stance: expand in downturns, consolidate in upturns",
+              "Deficit 9.2% of GDP in 2020-21; glide path to below 4.5% by 2025-26"
+            ],
+            [
+              "Composition",
+              "Shift from revenue to capital spending raises the growth pay-off",
+              "Capital expenditure ₹12.2 lakh crore in 2026-27"
+            ],
+            [
+              "Debt sustainability",
+              "Debt falls if nominal growth exceeds the interest rate and the primary deficit is small",
+              "Interest payments about a quarter of Union spending"
+            ],
+            [
+              "Crowding out or in",
+              "High borrowing presses on yields; infrastructure spending raises private returns",
+              "Economic Survey 2020-21 on counter-cyclical policy"
+            ],
+            [
+              "Federal",
+              "States do about three-fifths of general government spending",
+              "Fifty-year capex loans to States; Article 293(3) disputes"
+            ],
+            [
+              "Transparency",
+              "Off-budget borrowing understated deficits; brought on-budget from 2020-21",
+              "CAG Report 20 of 2018 on FRBM compliance"
+            ],
+            [
+              "Coordination",
+              "Fiscal dominance weakens monetary policy",
+              "End of ad hoc Treasury bills, 1997; ban on RBI primary-market purchases, 2006"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "End of automatic monetisation (ad hoc T-bills)",
+              "1997",
+              "Fiscal-monetary separation"
+            ],
+            [
+              "FRBM Act",
+              "2003",
+              "First statutory fiscal rule"
+            ],
+            [
+              "Thirteenth Finance Commission",
+              "2009",
+              "Proposed an independent fiscal review council"
+            ],
+            [
+              "Effective revenue deficit introduced",
+              "2011-12",
+              "Separating asset-creating grants"
+            ],
+            [
+              "N.K. Singh Committee",
+              "2017",
+              "Debt anchor; Fiscal Council; escape and buoyancy clauses"
+            ],
+            [
+              "FRBM amendment (Finance Act)",
+              "2018",
+              "Debt 40% (Centre); deficit 3%"
+            ],
+            [
+              "Fifteenth Finance Commission",
+              "2020",
+              "Deficit path; conditional extra borrowing for States"
+            ],
+            [
+              "Budget 2021-22",
+              "2021",
+              "Glide path to below 4.5% by 2025-26; off-budget items on budget"
+            ],
+            [
+              "Budget 2025-26",
+              "2025",
+              "Debt-to-GDP as anchor from 2026-27"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fd",
+              "claim": "Union fiscal deficit",
+              "value": "4.4% of GDP in Revised Estimates 2025-26; 4.3% in Budget Estimates 2026-27",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "debt",
+              "claim": "Central Government debt",
+              "value": "55.6% of GDP in Budget Estimates 2026-27 (56.1% in Revised Estimates 2025-26)",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "gen-debt",
+              "claim": "Combined debt of Centre and States",
+              "value": "Projected 77.3% of GDP in 2026-27 on the Sixteenth Finance Commission's path",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Finance Commission"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Committed spending",
+              "text": "Interest, pensions, salaries and subsidies leave little discretionary room."
+            },
+            {
+              "label": "Revenue deficit",
+              "text": "Borrowing still funds consumption; the statutory target was removed in 2018."
+            },
+            {
+              "label": "State finances",
+              "text": "Subsidy and transfer commitments, power-sector losses and guarantees strain several States."
+            },
+            {
+              "label": "Welfare versus 'freebies'",
+              "text": "One view: transfers are legitimate welfare under the Directive Principles; the other: unfunded promises harm solvency. The Supreme Court is seized of the question."
+            },
+            {
+              "label": "No independent watchdog",
+              "text": "Forecasts and compliance are assessed by the Government itself."
+            },
+            {
+              "label": "Shock exposure",
+              "text": "Oil, food and fertiliser prices move the subsidy bill quickly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Deficit cut from 9.2% (2020-21) to the mid-4% range while raising capital spending."
+            },
+            {
+              "label": "Done",
+              "text": "On-budget accounting of food-subsidy loans; public release of the debt path."
+            },
+            {
+              "label": "N.K. Singh Committee",
+              "text": "Fiscal Council to make forecasts and advise on use of the escape clause."
+            },
+            {
+              "label": "Fifteenth Finance Commission",
+              "text": "High-powered group to review the FRBM framework and recast debt definitions."
+            },
+            {
+              "label": "CAG",
+              "text": "Disclose all extra-budgetary resources and guarantees in budget documents."
+            },
+            {
+              "label": "States",
+              "text": "Link additional borrowing to power-sector and capital-spending outcomes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Fiscal consolidation in India must be judged by the quality of expenditure and the path of debt, not by the deficit number alone.\" Examine. (15 marks)",
+          "steps": [
+            "Intro: FRBM Act 2003; 2018 shift to a debt target; anchor from 2026-27.",
+            "Why the deficit number misleads: off-budget items (CAG 2018), revenue versus capital composition.",
+            "Quality: capital expenditure share; effective revenue deficit; committed spending.",
+            "Debt path: about 56% of GDP to about 50% by 2031; growth-interest differential; States' share.",
+            "Institutional gaps: escape clause use, no Fiscal Council (N.K. Singh; 13th and 14th Finance Commissions).",
+            "Conclusion: a credible rule combines a debt anchor, transparent accounts and an independent check.",
+            "For 10 marks: merge quality and debt path; keep one institutional recommendation."
+          ],
+          "answer": "A deficit target is a means; the tests of consolidation are a falling debt ratio, transparent accounts and spending that builds capacity."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: FRBM framework and its review; wants 2003 targets, 2018 amendment, N.K. Singh."
+            },
+            {
+              "angle": "Discuss: capital versus revenue expenditure; wants multipliers and the committed-spending constraint."
+            },
+            {
+              "angle": "Critically analyse: need for a Fiscal Council; wants who recommended it and the argument against a new body."
+            },
+            {
+              "angle": "Comment: State finances and fiscal federalism; wants Article 293 and conditional borrowing."
+            },
+            {
+              "angle": "Analyse: fiscal-monetary coordination; wants 1997 agreement, inflation targeting, yield effects."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

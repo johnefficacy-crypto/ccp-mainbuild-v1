@@ -1,0 +1,367 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-infra-important-infrastructure-schemes",
+  "title": "Important infrastructure schemes: design, progress and evaluation",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Industry, Infrastructure and Investment Models",
+    "topic_id": "6aa37e76-dc98-4e85-8b5f-4717d422fc2e",
+    "microtopic_id": "cd6b31ee-6c8f-4fdc-a82a-7a7bf454b62d",
+    "microtopic_name": "Important infrastructure schemes"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Union Budget 2026-27: Budget Speech and Budget at a Glance",
+    "Comptroller and Auditor General of India, Report No. 19 of 2023: Implementation of Phase I of Bharatmala Pariyojana",
+    "Ministry of Ports, Shipping and Waterways: Sagarmala National Perspective Plan, 2016",
+    "Ministry of Housing and Urban Affairs: Smart Cities Mission guidelines, 2015",
+    "Ministry of Power: Revamped Distribution Sector Scheme guidelines, 2021"
+  ],
+  "one_line": "India's flagship infrastructure schemes share a design: mission mode, central funding with State partners and digital monitoring; audits point to cost overruns, uneven State capacity and weak upkeep.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "bharatmala",
+      "prompt": "What is Bharatmala Pariyojana?",
+      "answer": "A highway programme approved in 2017; Phase I: 34,800 km of economic corridors, border and coastal roads and expressways.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sagarmala",
+      "prompt": "What are Sagarmala's pillars?",
+      "answer": "Port modernisation, port connectivity, port-led industrialisation, coastal community development and coastal shipping; launched 2015.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "pmgsy",
+      "prompt": "What does PMGSY aim at?",
+      "answer": "All-weather road connectivity to unconnected rural habitations since 25 December 2000; Phase IV (2024-29) targets 62,500 km for 25,000 habitations.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "scm",
+      "prompt": "How was the Smart Cities Mission run?",
+      "answer": "100 cities chosen by competition from 2015, each through a special purpose vehicle, with area-based and pan-city projects.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "rdss",
+      "prompt": "What is the Revamped Distribution Sector Scheme?",
+      "answer": "A 2021 scheme of ₹3.03 lakh crore: results-linked funding for prepaid smart meters and loss reduction by distribution companies.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "cag",
+      "prompt": "What did the CAG find on Bharatmala Phase I?",
+      "answer": "Sanctioned cost per km far above the approved figure, deviations in appraisal and delays (Report 19 of 2023).",
+      "section_key": "issues"
+    },
+    {
+      "key": "surya",
+      "prompt": "What is PM Surya Ghar: Muft Bijli Yojana?",
+      "answer": "A 2024 rooftop-solar scheme for one crore households, with an outlay of ₹75,021 crore and subsidy up to 3 kW.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Common design",
+              "text": "Mission mode, time-bound targets, central funds with State or private partners, special purpose vehicles."
+            },
+            {
+              "label": "Umbrella plan",
+              "text": "**PM Gati Shakti National Master Plan (2021)** places schemes on one GIS map."
+            },
+            {
+              "label": "Funding mix",
+              "text": "Budget, cess (Central Road and Infrastructure Fund), PPP, multilateral loans, monetisation."
+            },
+            {
+              "label": "Monitoring",
+              "text": "PRAGATI reviews by the Prime Minister; dashboards; geo-tagging."
+            },
+            {
+              "label": "Constitutional setting",
+              "text": "Many assets fall in State or local lists, so delivery depends on States and local bodies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Highways",
+              "Bharatmala: corridors and expressways; successor programme under 'Vision 2047'",
+              "Phase I 34,800 km; hybrid annuity and EPC awards"
+            ],
+            [
+              "Rural roads",
+              "PMGSY: connectivity, then upgrading; maintenance contracts",
+              "Phase IV approved 2024"
+            ],
+            [
+              "Ports and waterways",
+              "Sagarmala; Jal Marg Vikas on National Waterway 1",
+              "Sagarmala 2015; Inland Waterways Authority"
+            ],
+            [
+              "Rail",
+              "Freight corridors, station redevelopment, semi-high-speed trains",
+              "Amrit Bharat stations; Vande Bharat"
+            ],
+            [
+              "Aviation",
+              "UDAN regional routes",
+              "Modified UDAN announced in Budget 2025-26 for 120 new destinations"
+            ],
+            [
+              "Urban",
+              "Smart Cities, AMRUT 2.0, PMAY-Urban, metro rail",
+              "Urban Challenge Fund announced in Budget 2025-26"
+            ],
+            [
+              "Energy and water",
+              "RDSS, PM-KUSUM, PM Surya Ghar, Green Hydrogen Mission; Jal Jeevan Mission",
+              "Jal Jeevan Mission extended to 2028"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "PMGSY",
+              "2000",
+              "Rural connectivity"
+            ],
+            [
+              "Sagarmala",
+              "2015",
+              "Port-led development"
+            ],
+            [
+              "Smart Cities Mission; AMRUT",
+              "2015",
+              "Urban renewal models"
+            ],
+            [
+              "UDAN",
+              "2016",
+              "Regional aviation"
+            ],
+            [
+              "Bharatmala Pariyojana",
+              "2017",
+              "Highway corridors"
+            ],
+            [
+              "Jal Jeevan Mission",
+              "2019",
+              "Tap water to rural households"
+            ],
+            [
+              "RDSS",
+              "2021",
+              "Distribution reform"
+            ],
+            [
+              "National Green Hydrogen Mission",
+              "2023",
+              "5 million tonnes a year by 2030; ₹19,744 crore"
+            ],
+            [
+              "CAG Report 19 on Bharatmala",
+              "2023",
+              "Cost and appraisal findings"
+            ],
+            [
+              "PM Surya Ghar",
+              "2024",
+              "Rooftop solar for households"
+            ],
+            [
+              "National Industrial Corridor Programme: 12 new cities",
+              "2024",
+              "Plug-and-play industrial nodes"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nmp2",
+              "claim": "National Monetisation Pipeline 2.0",
+              "value": "Launched 23 February 2026 for 2025-26 to 2029-30; highways the largest share",
+              "as_of": "2026-02-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NITI Aayog"
+            },
+            {
+              "key": "capex",
+              "claim": "Central capital expenditure, Budget 2026-27",
+              "value": "₹12.2 lakh crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Cost and time overruns",
+              "text": "Land, utility shifting and scope changes; flagged by the CAG."
+            },
+            {
+              "label": "State capacity",
+              "text": "Matching funds and project preparation vary widely across States and cities."
+            },
+            {
+              "label": "Parallel structures",
+              "text": "Special purpose vehicles can sideline elected local bodies."
+            },
+            {
+              "label": "Sustainability of service",
+              "text": "Taps without water, roads without upkeep, airports with few flights on some UDAN routes."
+            },
+            {
+              "label": "Outcome measurement",
+              "text": "Dashboards track outlays and outputs more than service quality."
+            },
+            {
+              "label": "Social and environmental costs",
+              "text": "Displacement, tree felling and fragile-terrain construction, as in Himalayan road projects."
+            },
+            {
+              "label": "Financing limits",
+              "text": "Agency debt (for example NHAI's) constrains future borrowing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Gati Shakti planning; PRAGATI reviews; third-party quality monitors in PMGSY; functionality surveys in Jal Jeevan Mission."
+            },
+            {
+              "label": "Done",
+              "text": "Asset monetisation and InvITs to refinance highway debt."
+            },
+            {
+              "label": "CAG",
+              "text": "Stick to approved cost norms and appraisal procedure; improve detailed project reports."
+            },
+            {
+              "label": "Standing Committee on Housing and Urban Affairs",
+              "text": "Hand Smart City assets to municipal bodies with funds for operation."
+            },
+            {
+              "label": "Fifteenth Finance Commission",
+              "text": "Maintenance funding and performance grants for local bodies."
+            },
+            {
+              "label": "Environmental",
+              "text": "Cumulative impact assessment and disaster-resilient design in hill and coastal projects."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Assess the performance of India's flagship infrastructure schemes in transport and urban development. What do audits suggest for their next phase? (15 marks)",
+          "steps": [
+            "Intro: mission-mode schemes under the Gati Shakti umbrella; budget capital spending at a record.",
+            "Transport: Bharatmala, PMGSY, Sagarmala, UDAN: outputs achieved, connectivity gains.",
+            "Urban: Smart Cities (100 cities, SPVs), AMRUT, housing: assets created, municipal capacity gap.",
+            "Audit findings: cost per km, appraisal lapses (CAG 19 of 2023), delays, service sustainability.",
+            "Next phase: project preparation, maintenance finance, local-body ownership, outcome indicators, resilience.",
+            "Conclusion: scale has been achieved; quality, cost discipline and upkeep are the tests ahead.",
+            "For 10 marks: one line per scheme; keep audit findings and next phase intact."
+          ],
+          "answer": "The schemes have delivered scale; audits show the next gains lie in project preparation, cost control and handing working assets to capable local institutions."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Assess: Bharatmala or Sagarmala; wants objectives, progress, CAG findings."
+            },
+            {
+              "angle": "Critically examine: Smart Cities Mission; wants SPV model, outcomes, lessons."
+            },
+            {
+              "angle": "Discuss: rural connectivity under PMGSY and its socio-economic effects; wants evidence on markets, schooling, health."
+            },
+            {
+              "angle": "Evaluate: UDAN; wants viability gap design and route sustainability."
+            },
+            {
+              "angle": "Suggest: improving implementation of central schemes; wants federal and local-capacity measures."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

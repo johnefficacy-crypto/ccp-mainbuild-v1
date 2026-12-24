@@ -1,0 +1,358 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-eco-phases-of-indian-economic-development",
+  "title": "Phases of Indian economic development since 1947",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Indian Economy: Planning, Resource Mobilization and Inclusive Growth",
+    "topic_id": "a0e48396-f946-44a9-b63f-e897ebf72178",
+    "microtopic_id": "e1a3e1dd-7414-4141-9b5c-87194355c63b",
+    "microtopic_name": "Phases of Indian economic development"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Indian Economic Development, chapters 1 to 3",
+    "Industrial Policy Resolution, 1956",
+    "Statement on Industrial Policy, 24 July 1991",
+    "Economic Survey 1991-92, Ministry of Finance",
+    "Economic Survey 2025-26, Ministry of Finance"
+  ],
+  "one_line": "India's growth story has four breaks: state-led industrialisation (1950-65), the slow decades to 1980, pro-business easing in the 1980s, and market reforms after the 1991 payments crisis.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "hindu-rate",
+      "prompt": "Who coined 'Hindu rate of growth' and for what?",
+      "answer": "Economist Raj Krishna, for the roughly 3.5% trend growth of 1950-80 (about 1.3% per head).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "crisis",
+      "prompt": "What triggered the 1991 reforms?",
+      "answer": "A balance of payments crisis: reserves fell to about two weeks of imports, gold was pledged, and the rupee was devalued on 1 and 3 July 1991.",
+      "section_key": "core"
+    },
+    {
+      "key": "nip",
+      "prompt": "What did the Industrial Policy of 24 July 1991 do?",
+      "answer": "Ended licensing for most industries, cut the list reserved for the public sector, removed MRTP asset limits and opened automatic approval for foreign investment.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "deval66",
+      "prompt": "When was the earlier major devaluation?",
+      "answer": "6 June 1966, by 36.5%, after wars, drought and aid suspension.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "convert",
+      "prompt": "When did the rupee become convertible on the current account?",
+      "answer": "August 1994, when India accepted IMF Article VIII obligations; the unified market rate dates from March 1993.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "eighties",
+      "prompt": "Why do scholars date the growth break to about 1980?",
+      "answer": "Growth rose to about 5.6% in the 1980s through pro-business easing, before the 1991 liberalisation (Rodrik and Subramanian, 2004).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "covid",
+      "prompt": "What happened to output in 2020-21?",
+      "answer": "Real GDP contracted by about 6%, the first full-year contraction since 1979-80.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Inheritance",
+              "text": "Colonial economy: stagnant per capita income, deindustrialised crafts, **literacy about 18%** (Census 1951)."
+            },
+            {
+              "label": "Strategy, 1950s",
+              "text": "Mixed economy; import substitution; public sector lead under the **Industrial Policy Resolution, 1956**."
+            },
+            {
+              "label": "Controls",
+              "text": "Industries (Development and Regulation) Act **1951**; MRTP Act **1969**; FERA **1973**; bank nationalisation **1969**."
+            },
+            {
+              "label": "Turning point",
+              "text": "**1991**: devaluation (1 and 3 July), Industrial Policy (**24 July**), Budget of 24 July; IMF stand-by support."
+            },
+            {
+              "label": "LPG",
+              "text": "Liberalisation, privatisation, globalisation: delicensing, trade and exchange reform, financial-sector reform."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "1950-65",
+              "Plan-led heavy industry; growth about 4%",
+              "Second Plan, Mahalanobis model; steel plants at Bhilai, Rourkela, Durgapur"
+            ],
+            [
+              "1965-80",
+              "Wars, droughts, oil shocks; tighter controls; growth about 3%",
+              "1966 devaluation; Green Revolution from 1966-67; 'Hindu rate of growth'"
+            ],
+            [
+              "1980-91",
+              "Pro-business easing, fiscal expansion, external borrowing; about 5.6%",
+              "Broad-banding and delicensing of 1985; fiscal deficit about 8% of GDP by 1990-91"
+            ],
+            [
+              "1991-2003",
+              "Stabilisation plus structural reform",
+              "Peak tariff cut from over 300% towards 50% by mid-1990s; SEBI Act 1992"
+            ],
+            [
+              "2003-11",
+              "Investment and export boom, then global crisis stimulus",
+              "Growth above 8% in 2003-08; 2008 crisis; high inflation after 2009"
+            ],
+            [
+              "2012-19",
+              "Twin balance sheet stress; rule-based reforms",
+              "Taper tantrum 2013; IBC 2016; demonetisation 8 November 2016; GST 1 July 2017"
+            ],
+            [
+              "2020 onwards",
+              "Pandemic contraction, public-capex-led recovery, digital public infrastructure",
+              "2020-21 contraction; PLI schemes from 2020"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Bombay Plan",
+              "1944",
+              "Industry itself asked for state-led investment"
+            ],
+            [
+              "Industrial Policy Resolution",
+              "1956",
+              "Schedules A, B, C; public-sector primacy"
+            ],
+            [
+              "Devaluation of the rupee",
+              "1966",
+              "First external-crisis adjustment; politically costly"
+            ],
+            [
+              "Bank nationalisation; MRTP Act",
+              "1969",
+              "High point of controls"
+            ],
+            [
+              "Statement on Industrial Policy",
+              "1991",
+              "End of the licence regime"
+            ],
+            [
+              "Narasimham Committee I",
+              "1991",
+              "Financial-sector reform blueprint"
+            ],
+            [
+              "Rangarajan Committee on balance of payments",
+              "1993",
+              "Market exchange rate; limit short-term debt"
+            ],
+            [
+              "Current account convertibility",
+              "1994",
+              "IMF Article VIII status"
+            ],
+            [
+              "FRBM Act",
+              "2003",
+              "Rule-based fiscal policy"
+            ],
+            [
+              "GST (101st Amendment 2016)",
+              "2017",
+              "Single national indirect-tax base"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "growth-fy26",
+              "claim": "Real GDP growth, 2025-26",
+              "value": "7.7% (Provisional Estimates, 2022-23 base series)",
+              "as_of": "2026-05-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NSO, MoSPI"
+            },
+            {
+              "key": "gdp-base",
+              "claim": "Base year of national accounts",
+              "value": "2022-23, from 27 February 2026 (earlier 2011-12)",
+              "as_of": "2026-02-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NSO, MoSPI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Jobless structure",
+              "text": "Output moved to services; nearly half the workforce stayed in agriculture."
+            },
+            {
+              "label": "Manufacturing plateau",
+              "text": "Share of manufacturing in output has stayed in the mid-teens since the 1990s."
+            },
+            {
+              "label": "Uneven regions",
+              "text": "Southern and western States pulled ahead after 1991; inter-State divergence widened."
+            },
+            {
+              "label": "Incomplete reforms",
+              "text": "Factor markets (land, labour, power, agriculture) reformed late and partially."
+            },
+            {
+              "label": "Human capital",
+              "text": "Health and education spending low through every phase; learning outcomes weak."
+            },
+            {
+              "label": "External exposure",
+              "text": "Each crisis (1966, 1991, 2013) began with oil prices and short-term financing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Rule-based frameworks: FRBM (2003), inflation targeting (2016), IBC (2016), GST (2017)."
+            },
+            {
+              "label": "Done",
+              "text": "Labour codes in force from 21 November 2025; production-linked incentives for manufacturing."
+            },
+            {
+              "label": "Economic Survey 2024-25",
+              "text": "Deregulation by States as the next growth lever: land, building, labour and utility rules."
+            },
+            {
+              "label": "Vijay Kelkar and others",
+              "text": "Second-generation reforms need Centre-State bargains because the remaining subjects are State subjects."
+            },
+            {
+              "label": "NEP 2020",
+              "text": "Raise public education spending to 6% of GDP; foundational literacy first."
+            },
+            {
+              "label": "External resilience",
+              "text": "Keep reserves adequate and the current account deficit modest; diversify energy sources."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The reforms of 1991 were a response to a crisis, but their roots and their unfinished agenda lie elsewhere.\" Examine. (15 marks)",
+          "steps": [
+            "Intro: July 1991: reserves at two weeks of imports, devaluation, new Industrial Policy.",
+            "Roots: controls of 1951-80 and 3.5% growth; partial easing of the 1980s raised growth to 5.6% but on borrowed money.",
+            "Crisis: Gulf War oil prices, fiscal deficit about 8%, short-term debt; IMF programme.",
+            "What changed: delicensing, tariff cuts, market exchange rate (1993), financial reform (Narasimham).",
+            "Unfinished: land, labour, agriculture, power; manufacturing share flat; jobs outside farms.",
+            "Conclusion: 1991 changed product markets; factor-market and State-level reform decide the next phase.",
+            "For 10 marks: drop the 1980s paragraph and compress 'what changed' to two lines."
+          ],
+          "answer": "The crisis set the timing of reform, earlier easing prepared the ground, and factor markets remain the unfinished half."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: causes and consequences of the 1991 crisis; wants fiscal and external numbers, not only 'LPG'."
+            },
+            {
+              "angle": "Critically analyse: Nehru-Mahalanobis strategy; wants achievements (industrial base, institutions) alongside costs (inefficiency, low growth)."
+            },
+            {
+              "angle": "Compare: growth of the 1980s and the 1990s; wants pro-business versus pro-market distinction."
+            },
+            {
+              "angle": "Discuss: why liberalisation did not create enough manufacturing jobs; wants factor-market rigidities and skills."
+            },
+            {
+              "angle": "Assess: thirty-five years of reforms; wants growth, poverty, external stability and inequality together."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

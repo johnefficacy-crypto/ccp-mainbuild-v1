@@ -1,0 +1,370 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-agri-crop-insurance-in-india",
+  "title": "Crop insurance: PMFBY design, performance and gaps",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Agriculture",
+    "topic_id": "33995851-9a9c-48b7-8904-110bb83152b5",
+    "microtopic_id": "713e2592-48db-4305-8220-e0184bff4d90",
+    "microtopic_name": "Crop insurance in India"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Department of Agriculture and Farmers Welfare: Revamped Operational Guidelines of the Pradhan Mantri Fasal Bima Yojana, 2020",
+    "Comptroller and Auditor General of India, Report No. 7 of 2017: Performance Audit of Agriculture Crop Insurance Schemes",
+    "Standing Committee on Agriculture (17th Lok Sabha), 29th Report on PMFBY, 2021",
+    "Cabinet decision of 1 January 2025 continuing PMFBY and RWBCIS to 2025-26 (PIB)"
+  ],
+  "one_line": "PMFBY (2016) insures yield loss on an area basis at a low, capped farmer premium; coverage is large, but delayed claims, State exits and basis risk limit its value as a safety net.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "premium",
+      "prompt": "What premium does a farmer pay under PMFBY?",
+      "answer": "2% of sum insured for kharif food and oilseed crops, 1.5% for rabi, 5% for commercial and horticultural crops; governments pay the rest.",
+      "section_key": "core"
+    },
+    {
+      "key": "area",
+      "prompt": "What is the area approach?",
+      "answer": "Loss is assessed for a notified insurance unit (usually village or panchayat) by crop-cutting experiments against a threshold yield, not farm by farm.",
+      "section_key": "core"
+    },
+    {
+      "key": "revamp",
+      "prompt": "What changed in the 2020 revamp?",
+      "answer": "Enrolment became voluntary for loanee farmers; central subsidy was capped at premium rates of 30% (unirrigated) and 25% (irrigated); insurers get three-year contracts.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "rwbcis",
+      "prompt": "How does weather-based insurance differ?",
+      "answer": "The Restructured Weather Based Crop Insurance Scheme pays on weather-station triggers (rainfall, temperature), not measured yield.",
+      "section_key": "core"
+    },
+    {
+      "key": "beed",
+      "prompt": "What is the 'Beed model'?",
+      "answer": "An 80-110 cup-and-cap plan: insurer's liability is capped at 110% of premium and it returns surplus above a 20% margin to the State.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "history",
+      "prompt": "Which schemes preceded PMFBY?",
+      "answer": "Comprehensive Crop Insurance Scheme (1985), National Agricultural Insurance Scheme (1999) and its modified version (2010).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "localised",
+      "prompt": "Which risks are assessed at the individual farm level?",
+      "answer": "Localised calamities such as hailstorm, landslide and inundation, and post-harvest losses for up to 14 days.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Scheme",
+              "text": "**PMFBY**, kharif **2016**; 'one nation, one scheme'; with **RWBCIS** for weather-index cover."
+            },
+            {
+              "label": "Farmer premium",
+              "text": "**2%** kharif, **1.5%** rabi, **5%** commercial and horticultural; balance shared by Centre and State (90:10 in the north-east)."
+            },
+            {
+              "label": "Cover",
+              "text": "Prevented sowing, standing crop, post-harvest, localised calamity."
+            },
+            {
+              "label": "Method",
+              "text": "**Area approach**; threshold yield × indemnity level; crop-cutting experiments."
+            },
+            {
+              "label": "Implementers",
+              "text": "Public and private general insurers chosen by State-level bidding."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Coverage",
+              "Among the largest crop schemes in the world by farmers enrolled; non-loanee share has risen",
+              "National Crop Insurance Portal data"
+            ],
+            [
+              "2020 revamp",
+              "Voluntary enrolment, subsidy caps, longer contracts",
+              "Operational guidelines, 2020"
+            ],
+            [
+              "Claims",
+              "Settlement delayed when States pay their premium share late or yield data are disputed",
+              "CAG Report 7 of 2017; 12% interest penalty on delay"
+            ],
+            [
+              "Federal",
+              "Several States left citing subsidy burden and ran own schemes; some returned",
+              "Bihar, West Bengal, Gujarat, Andhra Pradesh"
+            ],
+            [
+              "Insurer economics",
+              "High profits in good years drew criticism; losses in bad years drew exits",
+              "Cup-and-cap ('Beed') model"
+            ],
+            [
+              "Technology",
+              "Remote sensing and apps to replace manual yield estimation",
+              "YES-TECH, WINDS, DigiClaim (2023)"
+            ],
+            [
+              "Basis risk",
+              "Area or weather trigger may not match an individual's loss",
+              "Sparse weather stations"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Comprehensive Crop Insurance Scheme",
+              "1985",
+              "First national scheme; loanee farmers"
+            ],
+            [
+              "National Agricultural Insurance Scheme",
+              "1999",
+              "Area approach widened"
+            ],
+            [
+              "Weather Based Crop Insurance Scheme",
+              "2007",
+              "Index insurance pilot"
+            ],
+            [
+              "PMFBY",
+              "2016",
+              "Low uniform farmer premium; no cap on sum insured"
+            ],
+            [
+              "CAG Report No. 7",
+              "2017",
+              "Delays, poor data, no beneficiary database"
+            ],
+            [
+              "Revamped PMFBY",
+              "2020",
+              "Voluntary; subsidy caps"
+            ],
+            [
+              "Standing Committee on Agriculture, 29th Report",
+              "2021",
+              "Timely State share; grievance redress"
+            ],
+            [
+              "Beed model added as an option",
+              "2023",
+              "Risk-sharing with insurers"
+            ],
+            [
+              "YES-TECH; WINDS; DigiClaim",
+              "2023",
+              "Technology-based yield and claims"
+            ],
+            [
+              "Cabinet continuation; technology fund (FIAT)",
+              "2025",
+              "Scheme to 2025-26; ₹824.77 crore for innovation"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cum",
+              "claim": "PMFBY cumulative coverage, kharif 2016 to rabi 2025-26",
+              "value": "92.46 crore farmer applications insured; claims of over ₹2.06 lakh crore paid",
+              "as_of": "2026-08-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "states",
+              "claim": "States and UTs implementing PMFBY, kharif 2026",
+              "value": "25",
+              "as_of": "2026-08-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "outlay",
+              "claim": "Approved outlay for PMFBY and RWBCIS, 2021-22 to 2025-26",
+              "value": "₹69,515.71 crore",
+              "as_of": "2025-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Union Cabinet (PIB)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Delay",
+              "text": "Claims often arrive after the next sowing season."
+            },
+            {
+              "label": "State finances",
+              "text": "Premium subsidy can take a large share of a State's farm budget in risky districts."
+            },
+            {
+              "label": "Yield data",
+              "text": "Too few, manipulable crop-cutting experiments."
+            },
+            {
+              "label": "Awareness",
+              "text": "Many farmers do not know they are insured or how to report loss within 72 hours."
+            },
+            {
+              "label": "Tenants",
+              "text": "Sharecroppers without documents are seldom covered."
+            },
+            {
+              "label": "Coverage gaps",
+              "text": "Wild-animal damage and some perennial crops were left to States' add-ons."
+            },
+            {
+              "label": "Climate change",
+              "text": "Rising frequency of extremes pushes up actuarial premiums."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Penalty interest for late claims; DigiClaim payment through the national portal; Krishi Rakshak helpline 14447."
+            },
+            {
+              "label": "Done",
+              "text": "Three-year contracts; Beed model option; satellite-based yield estimation with minimum weight in claims."
+            },
+            {
+              "label": "CAG, 2017",
+              "text": "Maintain a farmer-level database and verify insurers' claims data."
+            },
+            {
+              "label": "Standing Committee, 2021",
+              "text": "Fix timelines for State subsidy; district grievance committees; include tenant farmers."
+            },
+            {
+              "label": "Weather network",
+              "text": "Automatic weather stations and rain gauges at panchayat level (WINDS)."
+            },
+            {
+              "label": "Complement",
+              "text": "Link insurance to credit and disaster relief norms so farmers are not compensated twice or not at all."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Evaluate the performance of the Pradhan Mantri Fasal Bima Yojana as a risk-management tool for small farmers. (15 marks)",
+          "steps": [
+            "Intro: PMFBY 2016; premium 2%, 1.5%, 5%; area approach.",
+            "Strengths: low premium, wide risk cover, large enrolment, voluntary since 2020.",
+            "Weaknesses: delayed settlement, State subsidy arrears and exits, data quality (CAG 2017).",
+            "Small-farmer view: basis risk, awareness, tenant exclusion.",
+            "Corrections: technology (YES-TECH, WINDS), cup-and-cap, penalty interest; Standing Committee recommendations.",
+            "Conclusion: sound design; value depends on speed and trust in claim settlement.",
+            "For 10 marks: merge weaknesses with the small-farmer view."
+          ],
+          "answer": "PMFBY made insurance affordable; it will work as a safety net only when claims are assessed objectively and paid before the next sowing."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Evaluate: PMFBY's achievements and shortcomings; wants design features against CAG and committee findings."
+            },
+            {
+              "angle": "Discuss: why States left the scheme; wants subsidy burden, claim ratios, alternatives."
+            },
+            {
+              "angle": "Explain: area approach versus individual assessment; wants basis risk and cost trade-off."
+            },
+            {
+              "angle": "Examine: technology in crop insurance; wants remote sensing, weather stations, limits."
+            },
+            {
+              "angle": "Suggest: making crop insurance work for tenant farmers; wants records, self-declaration, group cover."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

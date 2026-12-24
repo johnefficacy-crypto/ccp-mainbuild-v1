@@ -1,0 +1,371 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-agri-animal-husbandry-economics",
+  "title": "Economics of animal husbandry: livelihoods, productivity and policy",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Agriculture",
+    "topic_id": "33995851-9a9c-48b7-8904-110bb83152b5",
+    "microtopic_id": "f6a8fab7-fcdb-4f03-91e5-d8f765ae437d",
+    "microtopic_name": "Animal husbandry economics"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Department of Animal Husbandry and Dairying, Basic Animal Husbandry Statistics 2025",
+    "20th Livestock Census, 2019",
+    "National Dairy Development Board: Operation Flood documentation",
+    "Constitution of India: Article 48; Seventh Schedule, List II, Entry 15",
+    "Economic Survey 2025-26, Ministry of Finance"
+  ],
+  "one_line": "Livestock gives about 30% of agricultural output, grows faster than crops and is owned mostly by small and landless households; low yields, fodder deficit and disease are the binding constraints.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "share",
+      "prompt": "What is livestock's share in agricultural output?",
+      "answer": "About 30% of agriculture and allied gross value added (30.23% in 2022-23), and about 5.5% of total GVA.",
+      "section_key": "core"
+    },
+    {
+      "key": "census",
+      "prompt": "What did the 20th Livestock Census (2019) count?",
+      "answer": "About 536 million livestock, of which cattle about 193 million and buffalo about 110 million; poultry about 852 million.",
+      "section_key": "core"
+    },
+    {
+      "key": "anand",
+      "prompt": "What is the Anand pattern?",
+      "answer": "A three-tier cooperative: village dairy society, district milk union and State federation, owned by producers; the basis of Operation Flood.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nadcp",
+      "prompt": "What does the National Animal Disease Control Programme target?",
+      "answer": "Foot-and-mouth disease and brucellosis through universal vaccination; launched 2019, aiming at control by 2025 and eradication by 2030.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "rgm",
+      "prompt": "What is the Rashtriya Gokul Mission?",
+      "answer": "A 2014 mission to conserve and improve indigenous bovine breeds through artificial insemination, sex-sorted semen and breed centres.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "a48",
+      "prompt": "What does Article 48 say?",
+      "answer": "The State shall organise animal husbandry on modern scientific lines and take steps to prohibit slaughter of cows, calves and other milch and draught cattle.",
+      "section_key": "core"
+    },
+    {
+      "key": "fodder",
+      "prompt": "How large is the fodder deficit?",
+      "answer": "ICAR's fodder institute estimates shortfalls of roughly 11% in green fodder, 23% in dry fodder and 29% in concentrates.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Economic weight",
+              "text": "About **30%** of agricultural GVA; growth well above the crop sector."
+            },
+            {
+              "label": "Who owns animals",
+              "text": "Small, marginal and landless households hold most livestock; dairy is women's work in most States."
+            },
+            {
+              "label": "Anchor",
+              "text": "**Entry 15, State List**; **Article 48**."
+            },
+            {
+              "label": "Outputs",
+              "text": "India is the **largest milk producer** (since 1998); a leading producer of eggs, fish and buffalo meat."
+            },
+            {
+              "label": "Role in farm economy",
+              "text": "Daily cash flow, insurance against crop failure, manure and draught power."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Income stability",
+              "Milk gives regular income; livestock income varies less than crop income",
+              "Situation Assessment Survey 2019"
+            ],
+            [
+              "Equity",
+              "Distribution of livestock is more equal than that of land",
+              "Livestock Census; NSS land and livestock surveys"
+            ],
+            [
+              "Cooperatives",
+              "Producers get a large share of the consumer price in dairy",
+              "Anand pattern; about 70% farmer share (RBI papers, 2024)"
+            ],
+            [
+              "Productivity",
+              "Milk yield per animal well below the world average",
+              "Rashtriya Gokul Mission"
+            ],
+            [
+              "Health",
+              "Disease losses and trade barriers",
+              "FMD programme; lumpy skin disease outbreak, 2022"
+            ],
+            [
+              "Environment",
+              "Enteric methane; grazing pressure; antimicrobial resistance",
+              "National Action Plan on AMR"
+            ],
+            [
+              "Cattle economy debate",
+              "State bans on slaughter rest on Article 48; critics point to stray cattle and loss of salvage value for farmers",
+              "State of Gujarat v. Mirzapur Moti Kureshi Kassab Jamat (2005) upheld a total ban"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "National Dairy Development Board",
+              "1965",
+              "Cooperative dairy institution"
+            ],
+            [
+              "Operation Flood",
+              "1970-96",
+              "White Revolution"
+            ],
+            [
+              "Rashtriya Gokul Mission",
+              "2014",
+              "Indigenous breed improvement"
+            ],
+            [
+              "National Livestock Mission",
+              "2014",
+              "Small ruminants, poultry, fodder, insurance; recast 2021"
+            ],
+            [
+              "Kisan Credit Card for animal husbandry and fisheries",
+              "2019",
+              "Working-capital credit"
+            ],
+            [
+              "National Animal Disease Control Programme",
+              "2019",
+              "FMD and brucellosis vaccination"
+            ],
+            [
+              "Animal Husbandry Infrastructure Development Fund",
+              "2020",
+              "Processing, feed plants, breed farms"
+            ],
+            [
+              "PM Matsya Sampada Yojana",
+              "2020",
+              "Fisheries investment"
+            ],
+            [
+              "Lumpy skin disease outbreak",
+              "2022",
+              "Disease-preparedness lesson"
+            ],
+            [
+              "White Revolution 2.0",
+              "2024",
+              "Cooperative milk procurement to rise 50% in five years"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "milk",
+              "claim": "Milk production, 2024-25",
+              "value": "247.87 million tonnes; 485 g a person a day",
+              "as_of": "2025-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Animal Husbandry and Dairying"
+            },
+            {
+              "key": "eggs",
+              "claim": "Egg and meat production, 2024-25",
+              "value": "149.11 billion eggs; 10.50 million tonnes of meat",
+              "as_of": "2025-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Animal Husbandry and Dairying"
+            },
+            {
+              "key": "lc21",
+              "claim": "21st Livestock Census",
+              "value": "Enumeration began 25 October 2024",
+              "as_of": "2024-10-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Animal Husbandry and Dairying"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Low yield",
+              "text": "Large numbers of low-producing animals; limited coverage of artificial insemination."
+            },
+            {
+              "label": "Feed and fodder",
+              "text": "Deficit in all three categories; shrinking pastures."
+            },
+            {
+              "label": "Veterinary services",
+              "text": "Too few veterinarians and laboratories; low vaccination and insurance coverage."
+            },
+            {
+              "label": "Unorganised market",
+              "text": "Much milk and most meat moves through informal channels without quality control."
+            },
+            {
+              "label": "Credit and public spending",
+              "text": "Sector's share of farm credit and budget is far below its output share."
+            },
+            {
+              "label": "Unproductive cattle",
+              "text": "Cost of maintaining non-milch animals falls on farmers and local bodies."
+            },
+            {
+              "label": "Trade sensitivity",
+              "text": "Dairy protection shapes India's stance in trade agreements."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Nationwide FMD vaccination; sex-sorted semen and IVF under Gokul Mission; mobile veterinary units (helpline 1962)."
+            },
+            {
+              "label": "Done",
+              "text": "AHIDF merged with the dairy infrastructure fund; KCC for livestock keepers; Pashu Aadhaar animal tagging."
+            },
+            {
+              "label": "National Commission on Farmers",
+              "text": "Livestock feed and fodder corporation; para-veterinary network."
+            },
+            {
+              "label": "Dalwai Committee",
+              "text": "Livestock as the main engine of income growth for small farmers."
+            },
+            {
+              "label": "Cooperatives",
+              "text": "Extend the dairy cooperative model to uncovered villages and to goat, poultry and fisheries."
+            },
+            {
+              "label": "One Health",
+              "text": "Joint surveillance of animal and human disease; prudent antibiotic use."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Livestock is the poor farmer's best insurance and India's most under-invested farm sector.\" Discuss. (15 marks)",
+          "steps": [
+            "Intro: about 30% of agricultural GVA; largest milk producer; ownership by small and landless households.",
+            "Insurance role: steady income, equitable ownership, women's earnings; dairy cooperatives' price share.",
+            "Growth role: faster than crops; processing, exports, nutrition.",
+            "Under-investment: yield gap, fodder deficit, veterinary shortage, low credit and insurance.",
+            "Policy: Gokul Mission, disease control programme, AHIDF, KCC; White Revolution 2.0.",
+            "Conclusion: treat livestock as a core livelihood sector, with health, feed and markets funded in proportion to its output.",
+            "For 10 marks: merge the insurance and growth roles."
+          ],
+          "answer": "Livestock steadies and equalises rural incomes; matching investment in breeding, feed, health and cooperative marketing would make it the main driver of farm income."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: role of livestock in rural livelihoods; wants income stability, equity and women."
+            },
+            {
+              "angle": "Examine: constraints on dairy productivity; wants breed, feed, health and services."
+            },
+            {
+              "angle": "Explain: replicability of the Amul model; wants structure and conditions for success."
+            },
+            {
+              "angle": "Analyse: animal disease control and One Health; wants programme design and trade effects."
+            },
+            {
+              "angle": "Comment: cattle protection laws and the rural economy; wants Article 48, court view and economic effects, stated neutrally."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

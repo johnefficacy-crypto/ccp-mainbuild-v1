@@ -1,0 +1,371 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-agri-agricultural-revolutions-in-india",
+  "title": "Agricultural revolutions in India: gains, costs and the next phase",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Agriculture",
+    "topic_id": "33995851-9a9c-48b7-8904-110bb83152b5",
+    "microtopic_id": "9bbb715b-1c54-40b4-a8ca-5fd13efe20f1",
+    "microtopic_name": "Agricultural revolutions in India"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Economic Survey 2025-26, Ministry of Finance",
+    "National Commission on Farmers (M.S. Swaminathan), Reports 2004-06",
+    "National Dairy Development Board: Operation Flood documentation",
+    "NCERT Class XII, India: People and Economy, chapter on land resources and agriculture",
+    "Central Ground Water Board, Dynamic Ground Water Resources of India, 2024"
+  ],
+  "one_line": "The Green Revolution (from 1966-67) and Operation Flood (1970-96) ended food and milk scarcity; their regional, crop and ecological costs frame the call for an 'evergreen' revolution.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "gr-start",
+      "prompt": "When and with what did the Green Revolution begin?",
+      "answer": "Kharif 1966, with high-yielding variety seeds (Mexican dwarf wheat, IR-8 rice), fertiliser and assured irrigation under the High Yielding Varieties Programme.",
+      "section_key": "core"
+    },
+    {
+      "key": "people",
+      "prompt": "Who are associated with the Green Revolution in India?",
+      "answer": "Norman Borlaug (wheat varieties), M.S. Swaminathan (adaptation) and C. Subramaniam (Food Minister).",
+      "section_key": "core"
+    },
+    {
+      "key": "flood",
+      "prompt": "What was Operation Flood?",
+      "answer": "The dairy programme run by the National Dairy Development Board in three phases, 1970 to 1996, on the Anand cooperative pattern under Verghese Kurien.",
+      "section_key": "core"
+    },
+    {
+      "key": "yellow",
+      "prompt": "What was the Yellow Revolution?",
+      "answer": "The Technology Mission on Oilseeds (1986), which raised oilseed output; import dependence returned after 1990s liberalisation.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "evergreen",
+      "prompt": "What does 'evergreen revolution' mean?",
+      "answer": "M.S. Swaminathan's term: raising productivity in perpetuity without ecological harm.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "bgrei",
+      "prompt": "What is BGREI?",
+      "answer": "Bringing Green Revolution to Eastern India (2010-11): rice-based intensification in seven eastern States.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "water",
+      "prompt": "Which Punjab law responds to the groundwater cost?",
+      "answer": "The Punjab Preservation of Subsoil Water Act, 2009, which bars paddy transplanting before a notified date.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Green Revolution",
+              "text": "**1966-67**: HYV seeds, fertiliser, irrigation, price support; wheat first, then rice; Punjab, Haryana, western Uttar Pradesh."
+            },
+            {
+              "label": "Institutions",
+              "text": "Agricultural Prices Commission and **Food Corporation of India (1965)**; agricultural universities."
+            },
+            {
+              "label": "White Revolution",
+              "text": "**Operation Flood, 1970-96**; India the largest milk producer since **1998**."
+            },
+            {
+              "label": "Others",
+              "text": "Yellow (oilseeds, 1986), Blue (fish), Golden (horticulture), Silver (eggs), Pink (onion, prawn)."
+            },
+            {
+              "label": "Policy idea",
+              "text": "A 'revolution' = technology + inputs + assured market, delivered together."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Output",
+              "Foodgrain from about 50 million tonnes (1950-51) to over 350 million tonnes",
+              "End of PL-480 imports by the 1970s"
+            ],
+            [
+              "Regional",
+              "Gains concentrated in irrigated north-west, later spread east and south",
+              "BGREI, 2010-11"
+            ],
+            [
+              "Crop mix",
+              "Wheat and rice displaced pulses, oilseeds and millets",
+              "Pulses and edible oil imports"
+            ],
+            [
+              "Equity",
+              "Early gains went to larger farmers; later evidence shows small farmers adopted too, and labour demand rose",
+              "Debate among agrarian studies of the 1970s"
+            ],
+            [
+              "Ecology",
+              "Groundwater depletion, soil salinity, pesticide residue, stubble burning",
+              "Over-exploited blocks in Punjab, Haryana; Punjab Act of 2009"
+            ],
+            [
+              "Dairy",
+              "Cooperative model gave smallholders and women steady income",
+              "Anand pattern; milk output about 248 million tonnes"
+            ],
+            [
+              "Nutrition",
+              "Calorie sufficiency achieved; protein and micronutrient gaps remain",
+              "NFHS anaemia data"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Intensive Agricultural District Programme",
+              "1960-61",
+              "Package approach before HYVs"
+            ],
+            [
+              "National Dairy Development Board",
+              "1965",
+              "Institution behind Operation Flood"
+            ],
+            [
+              "High Yielding Varieties Programme",
+              "1966",
+              "Start of the Green Revolution"
+            ],
+            [
+              "Operation Flood",
+              "1970",
+              "White Revolution"
+            ],
+            [
+              "Technology Mission on Oilseeds",
+              "1986",
+              "Yellow Revolution"
+            ],
+            [
+              "National Horticulture Mission",
+              "2005",
+              "Golden Revolution's programme base"
+            ],
+            [
+              "National Food Security Mission",
+              "2007",
+              "Rice, wheat, pulses yield push"
+            ],
+            [
+              "BGREI",
+              "2010-11",
+              "Second Green Revolution in the east"
+            ],
+            [
+              "Pradhan Mantri Matsya Sampada Yojana",
+              "2020",
+              "Blue Revolution scaled up"
+            ],
+            [
+              "National Mission on Edible Oils-Oilseeds",
+              "2024",
+              "Self-reliance in oilseeds by 2030-31"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fg",
+              "claim": "Total foodgrain production, 2024-25",
+              "value": "357.73 million tonnes (rice 150.18, wheat 117.95)",
+              "as_of": "2025-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "milk",
+              "claim": "Milk production, 2024-25",
+              "value": "247.87 million tonnes; India ranks first in the world",
+              "as_of": "2025-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Animal Husbandry and Dairying"
+            },
+            {
+              "key": "fish",
+              "claim": "Fish production, 2024-25 (provisional)",
+              "value": "197.75 lakh tonnes, against 95.79 lakh tonnes in 2013-14",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Fisheries"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Water",
+              "text": "Paddy in semi-arid zones; free power encourages pumping."
+            },
+            {
+              "label": "Soil",
+              "text": "Skewed nitrogen use; falling organic carbon; yield plateau."
+            },
+            {
+              "label": "Monoculture",
+              "text": "Rice-wheat cycle narrows diets and raises pest risk."
+            },
+            {
+              "label": "Regional gap",
+              "text": "Eastern and rain-fed regions still lag in yields and procurement."
+            },
+            {
+              "label": "Import dependence",
+              "text": "Over half of edible oil demand is imported."
+            },
+            {
+              "label": "Small-farm economics",
+              "text": "Rising input costs with stagnant yields squeeze margins."
+            },
+            {
+              "label": "Climate",
+              "text": "Heat stress on wheat (2022) shows the model's exposure."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Crop diversification programme in original Green Revolution States; MSP increases weighted to pulses, oilseeds, millets."
+            },
+            {
+              "label": "Done",
+              "text": "International Year of Millets 2023; National Mission on Natural Farming (2024)."
+            },
+            {
+              "label": "Swaminathan",
+              "text": "Evergreen revolution: productivity with conservation; precision and organic methods."
+            },
+            {
+              "label": "Swaminathan Commission",
+              "text": "Extend technology and procurement to rain-fed and eastern India."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Shift power and fertiliser support to direct transfers so prices signal scarcity."
+            },
+            {
+              "label": "Research",
+              "text": "Climate-resilient and bio-fortified varieties; direct-seeded rice; micro-irrigation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The Green Revolution solved the problem of scarcity but created problems of sustainability.\" Examine, and outline what a second Green Revolution should look like. (15 marks)",
+          "steps": [
+            "Intro: 1966-67 HYV package; from ship-to-mouth imports to surplus.",
+            "Achievements: output, buffer stocks, rural wages; later dairy success through cooperatives.",
+            "Costs: regional and crop concentration; groundwater and soil; residue burning; nutrition gap.",
+            "Why costs persist: free power, urea pricing, assured wheat-rice procurement.",
+            "Second revolution: eastern and rain-fed focus (BGREI), pulses and oilseeds, water-saving technology, direct support.",
+            "Conclusion: evergreen revolution: the same triad of technology, inputs and markets, redesigned for ecology and nutrition.",
+            "For 10 marks: merge the two cost heads; give three features of the second revolution."
+          ],
+          "answer": "The first revolution traded ecology for food security; the next must deliver productivity with conservation and reach rain-fed India."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: socio-economic and ecological effects of the Green Revolution; wants both gains and costs with region names."
+            },
+            {
+              "angle": "Discuss: why the Green Revolution bypassed eastern India; wants irrigation, tenancy, procurement."
+            },
+            {
+              "angle": "Explain: success factors of Operation Flood; wants cooperative structure and marketing."
+            },
+            {
+              "angle": "Critically analyse: need for a second Green Revolution; wants what differs from the first."
+            },
+            {
+              "angle": "Comment: self-sufficiency in pulses and oilseeds; wants missions, prices, trade policy."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

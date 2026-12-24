@@ -1,0 +1,357 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-agri-land-reforms",
+  "title": "Land reforms: record, unfinished agenda and new priorities",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Agriculture",
+    "topic_id": "33995851-9a9c-48b7-8904-110bb83152b5",
+    "microtopic_id": "9bd20b7a-c1d9-47a4-9be8-992b9d023c5b",
+    "microtopic_name": "Land reforms"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 31A, 31B, 39(b), 39(c), 300A; Ninth Schedule; Seventh Schedule, List II, Entry 18",
+    "Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013",
+    "NITI Aayog, Report of the Expert Committee on Land Leasing (T. Haque), 2016",
+    "Department of Land Resources: Digital India Land Records Modernisation Programme guidelines",
+    "NCERT Class XI, Indian Economic Development, chapter 2"
+  ],
+  "one_line": "Post-1947 land reform abolished intermediaries but achieved little on ceilings and tenancy outside a few States; today's agenda is secure titles, legal leasing, women's rights and digitised records.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "planks",
+      "prompt": "What were the four planks of land reform?",
+      "answer": "Abolition of intermediaries, tenancy reform, ceilings on holdings and consolidation of holdings.",
+      "section_key": "core"
+    },
+    {
+      "key": "ninth",
+      "prompt": "How were reform laws protected from challenge?",
+      "answer": "The First Amendment (1951) added Articles 31A and 31B and the Ninth Schedule; I.R. Coelho (2007) allows review of laws added after 24 April 1973.",
+      "section_key": "core"
+    },
+    {
+      "key": "a300a",
+      "prompt": "What is the status of the right to property?",
+      "answer": "A legal right under Article 300A since the 44th Amendment, 1978; no longer a Fundamental Right.",
+      "section_key": "core"
+    },
+    {
+      "key": "barga",
+      "prompt": "What was Operation Barga?",
+      "answer": "West Bengal's 1978 drive to record sharecroppers (bargadars), giving them heritable tenancy and a fixed crop share.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bhoodan",
+      "prompt": "When and where did Bhoodan begin?",
+      "answer": "1951 at Pochampally (Telangana), led by Vinoba Bhave: voluntary land gifts for the landless.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "haque",
+      "prompt": "What did the T. Haque Committee propose?",
+      "answer": "A Model Agricultural Land Leasing Act (2016): legalise leasing, protect the owner's title, give tenants access to credit and insurance.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "titles",
+      "prompt": "What kind of title does India have?",
+      "answer": "Presumptive: records show possession or revenue liability, not State-guaranteed ownership; conclusive (Torrens) titling is the reform goal.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tenure systems and scheme details are in the Prelims note 'Land reforms and land records: tenures, ceilings, DILRMP, SVAMITVA'."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Anchor",
+              "text": "Land is **Entry 18, State List**; **Articles 39(b), (c)**; laws shielded by **Articles 31A, 31B** and the **Ninth Schedule**."
+            },
+            {
+              "label": "Four planks",
+              "text": "Abolition of intermediaries; tenancy reform; ceilings; consolidation."
+            },
+            {
+              "label": "Property right",
+              "text": "**Article 300A** (44th Amendment, 1978)."
+            },
+            {
+              "label": "Acquisition",
+              "text": "**LARR Act, 2013**: consent, social impact assessment, compensation up to four times market value in rural areas."
+            },
+            {
+              "label": "Records",
+              "text": "**DILRMP** (2008, recast 2016), **SVAMITVA** (2020), Bhu-Aadhaar (ULPIN)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Abolition of intermediaries",
+              "Largely done by the mid-1950s; brought about 2 crore tenants into direct contact with the State",
+              "Zamindari abolition Acts"
+            ],
+            [
+              "Tenancy reform",
+              "Rent regulation and security of tenure; led to evictions and concealed tenancy in many States",
+              "Success: Operation Barga (West Bengal), Kerala"
+            ],
+            [
+              "Ceilings",
+              "Laws in two rounds; little surplus declared because of exemptions, benami transfers and litigation",
+              "National guidelines of 1972"
+            ],
+            [
+              "Consolidation",
+              "Worked where demand was strong",
+              "Punjab, Haryana, western Uttar Pradesh"
+            ],
+            [
+              "Titles and records",
+              "Presumptive titles cause disputes and block credit",
+              "DILRMP; draft Model Land Titling Act (NITI Aayog, 2020)"
+            ],
+            [
+              "Gender",
+              "Daughters are coparceners by birth; few women hold land",
+              "Hindu Succession (Amendment) Act, 2005; Vineeta Sharma v. Rakesh Sharma (2020)"
+            ],
+            [
+              "Tribal land",
+              "Alienation despite protective laws",
+              "Forest Rights Act, 2006; PESA, 1996"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Congress Agrarian Reforms Committee (J.C. Kumarappa)",
+              "1949",
+              "Blueprint: land to the tiller"
+            ],
+            [
+              "First Amendment",
+              "1951",
+              "Articles 31A, 31B; Ninth Schedule"
+            ],
+            [
+              "Bhoodan movement",
+              "1951",
+              "Voluntary redistribution"
+            ],
+            [
+              "National guidelines on ceilings",
+              "1972",
+              "Lower ceilings; family as unit"
+            ],
+            [
+              "Operation Barga",
+              "1978",
+              "Tenancy reform through recording"
+            ],
+            [
+              "44th Amendment",
+              "1978",
+              "Property a legal right (Article 300A)"
+            ],
+            [
+              "Hindu Succession (Amendment) Act",
+              "2005",
+              "Equal coparcenary rights for daughters"
+            ],
+            [
+              "I.R. Coelho v. State of Tamil Nadu",
+              "2007",
+              "Ninth Schedule laws open to basic-structure review"
+            ],
+            [
+              "LARR Act",
+              "2013",
+              "Replaced the Land Acquisition Act, 1894"
+            ],
+            [
+              "Model Agricultural Land Leasing Act",
+              "2016",
+              "Legal, secure leasing"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "holding",
+              "claim": "Average operational holding",
+              "value": "1.08 ha; small and marginal holdings are 86.1% of all holdings (Agriculture Census 2015-16)",
+              "as_of": "2016-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-31",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Implementation gap",
+              "text": "Laws passed by States dominated by landed interests were weakly enforced."
+            },
+            {
+              "label": "Concealed tenancy",
+              "text": "Bans on leasing push tenancy underground; tenants get no credit, insurance or relief."
+            },
+            {
+              "label": "Fragmentation",
+              "text": "Inheritance keeps dividing holdings; consolidation stalled in the east and south."
+            },
+            {
+              "label": "Record quality",
+              "text": "Records are outdated, textual and spatial data do not match; litigation clogs courts."
+            },
+            {
+              "label": "Women's rights",
+              "text": "Legal equality has not translated into mutation of records."
+            },
+            {
+              "label": "Acquisition conflict",
+              "text": "Balancing farmers' consent with infrastructure needs; several States have amended LARR provisions."
+            },
+            {
+              "label": "Common lands",
+              "text": "Shrinking village commons and unsettled forest rights."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "DILRMP computerisation of records and registration; SVAMITVA property cards in village inhabited areas."
+            },
+            {
+              "label": "Done",
+              "text": "ULPIN land parcel numbers; urban land records initiative (NAKSHA, 2025)."
+            },
+            {
+              "label": "T. Haque Committee",
+              "text": "Legalise leasing with owner's title protected; recognise tenants for credit and disaster relief."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Move to conclusive, State-guaranteed titles through a Model Land Titling Act."
+            },
+            {
+              "label": "Committee on State Agrarian Relations, 2009",
+              "text": "Record tenants, distribute surplus and homestead land, protect tribal land."
+            },
+            {
+              "label": "Gender",
+              "text": "Joint titles; incentives such as lower stamp duty for registration in women's names."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Land reforms in India are an unfinished agenda, but the agenda itself has changed.\" Discuss. (15 marks)",
+          "steps": [
+            "Intro: four planks; land a State subject; constitutional shield (First Amendment).",
+            "Record: intermediaries abolished; tenancy and ceilings weak except West Bengal and Kerala; consolidation in the north-west.",
+            "Why incomplete: political economy, loopholes, poor records.",
+            "Changed context: average holding 1.08 ha, so redistribution has limits; productivity needs leasing and consolidation of operation.",
+            "New agenda: legal leasing (Haque), conclusive titles, digitised records, women's and tribal rights, fair acquisition (LARR 2013).",
+            "Conclusion: from 'land to the tiller' to 'secure rights for whoever tills and owns'.",
+            "For 10 marks: compress the record to three lines."
+          ],
+          "answer": "Redistribution has reached its limits on small holdings; secure titles, legal leasing and equal rights are the reforms that now raise productivity and equity."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: successes and failures of land reforms; wants plank-wise assessment with State examples."
+            },
+            {
+              "angle": "Examine: land leasing reform; wants concealed tenancy, Haque model, owner's fears."
+            },
+            {
+              "angle": "Analyse: land records modernisation and titling; wants presumptive versus conclusive title."
+            },
+            {
+              "angle": "Critically examine: the LARR Act, 2013; wants consent and compensation provisions against project delays."
+            },
+            {
+              "angle": "Comment: women's land rights; wants the 2005 Act, Vineeta Sharma, practice gap."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-infra-global-economic-policy-linkages",
+  "title": "Global economic-policy linkages: how world policy shifts reach Indian industry",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Industry, Infrastructure and Investment Models",
+    "topic_id": "6aa37e76-dc98-4e85-8b5f-4717d422fc2e",
+    "microtopic_id": "0068a779-3bc7-4702-86fc-a3570905c72a",
+    "microtopic_name": "Global economic-policy linkages"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Statement on Industrial Policy, 24 July 1991",
+    "Foreign Exchange Management Act, 1999",
+    "Department for Promotion of Industry and Internal Trade: Consolidated FDI Policy and Press Note 3 (2020)",
+    "G20 New Delhi Leaders' Declaration, September 2023",
+    "Economic Survey 2025-26, Ministry of Finance"
+  ],
+  "one_line": "Since 1991 India's industry has been tied to the world through trade, capital, technology and rules; tariff wars, supply-chain shifts, climate measures and monetary spill-overs now shape domestic industrial policy.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "lpg",
+      "prompt": "What did liberalisation change for industry's external links?",
+      "answer": "Import licensing and high tariffs gave way to open trade; foreign investment moved from case-by-case approval to mostly automatic entry.",
+      "section_key": "core"
+    },
+    {
+      "key": "pn3",
+      "prompt": "What is Press Note 3 of 2020?",
+      "answer": "FDI from countries sharing a land border with India needs government approval; issued April 2020 to prevent opportunistic takeovers.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "taper",
+      "prompt": "What was the taper tantrum?",
+      "answer": "In 2013 signals that the US Federal Reserve would slow bond purchases caused capital outflows and a sharp fall in the rupee; India was called one of the 'Fragile Five'.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "china1",
+      "prompt": "What is 'China plus one'?",
+      "answer": "Firms adding production sites outside China to reduce risk; India competes with Vietnam, Mexico and others for that investment.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "imec",
+      "prompt": "What is IMEC?",
+      "answer": "The India-Middle East-Europe Economic Corridor, announced at the G20 summit in New Delhi in September 2023: rail, shipping, energy and data links.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ipef",
+      "prompt": "Which IPEF pillars has India joined?",
+      "answer": "Supply chains, clean economy and fair economy; it stayed out of the trade pillar.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "gvc",
+      "prompt": "Why do global value chains matter?",
+      "answer": "Most trade is in parts and tasks; joining a chain needs low tariffs on inputs, fast logistics and stable rules.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Trade rules are in the Mains note 'Foreign trade and international organisations'; this sheet covers transmission to industry."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Before 1991",
+              "text": "Import substitution, FERA 1973, licensing: industry insulated from world competition."
+            },
+            {
+              "label": "After 1991",
+              "text": "Tariff cuts, market exchange rate (**1993**), current-account convertibility (**1994**), **FEMA 1999**, automatic-route FDI."
+            },
+            {
+              "label": "Channels",
+              "text": "Trade, capital flows, technology, commodity prices, and rules (WTO, FTAs, standards, tax)."
+            },
+            {
+              "label": "New context",
+              "text": "Tariff escalation, export controls on technology, subsidy races, carbon border measures."
+            },
+            {
+              "label": "India's response",
+              "text": "Atmanirbhar Bharat (2020), PLI, FTAs with developed partners, critical-mineral and semiconductor partnerships."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Trade policy abroad",
+              "Partner tariffs and non-tariff rules change market access overnight",
+              "United States tariff actions of 2025; EU CBAM"
+            ],
+            [
+              "Supply chains",
+              "Diversification away from single-country sourcing opens room for India",
+              "Mobile phone assembly; Supply Chain Resilience Initiative with Japan and Australia (2021)"
+            ],
+            [
+              "Capital and monetary spill-overs",
+              "Advanced-economy interest rates move portfolio flows, the rupee and borrowing costs",
+              "Taper tantrum 2013; tightening of 2022"
+            ],
+            [
+              "Commodities",
+              "Oil, gas, fertiliser and metal prices pass into input costs and inflation",
+              "2022 price shock after the Ukraine war"
+            ],
+            [
+              "Technology and standards",
+              "Access to chips, equipment and data rules decides who can manufacture",
+              "iCET with the US (2023); India Semiconductor Mission"
+            ],
+            [
+              "Tax and investment rules",
+              "Global minimum tax; investment treaties",
+              "OECD two-pillar deal (2021); Model BIT (2015)"
+            ],
+            [
+              "Institutions",
+              "Weakened WTO; plurilateral and minilateral groupings",
+              "G20, BRICS, Quad, IPEF"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "New Industrial Policy and trade reform",
+              "1991",
+              "Opening to world competition"
+            ],
+            [
+              "WTO membership",
+              "1995",
+              "Bound tariffs; TRIPS and its effect on pharmaceuticals (product patents from 2005)"
+            ],
+            [
+              "FEMA",
+              "1999",
+              "Management, not control, of foreign exchange"
+            ],
+            [
+              "Global financial crisis",
+              "2008",
+              "Demand shock; stimulus"
+            ],
+            [
+              "Taper tantrum",
+              "2013",
+              "Vulnerability to capital flows"
+            ],
+            [
+              "Model Bilateral Investment Treaty",
+              "2015",
+              "Narrower investor protection"
+            ],
+            [
+              "RCEP exit",
+              "2019",
+              "Limits of tariff liberalisation"
+            ],
+            [
+              "Press Note 3",
+              "2020",
+              "Screening of land-border FDI"
+            ],
+            [
+              "IPEF launched",
+              "2022",
+              "Supply-chain cooperation"
+            ],
+            [
+              "G20 New Delhi summit",
+              "2023",
+              "IMEC; Global Biofuels Alliance; African Union as member"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fdi",
+              "claim": "FDI inflows, 2025-26",
+              "value": "Gross inflow about US$94.5 billion; equity inflow about US$58.8 billion",
+              "as_of": "2026-05-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "DPIIT; Reserve Bank of India"
+            },
+            {
+              "key": "ftas",
+              "claim": "Trade agreements",
+              "value": "EU FTA talks concluded January 2026; New Zealand FTA signed 27 April 2026; US talks continuing",
+              "as_of": "2026-09-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Commerce"
+            },
+            {
+              "key": "rating",
+              "claim": "S&P Global rating of India",
+              "value": "BBB, stable outlook (raised from BBB- on 14 August 2025)",
+              "as_of": "2025-08-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "S&P Global Ratings"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Tariff exposure",
+              "text": "Labour-intensive exports (textiles, gems, leather, shrimp) are most sensitive to partner tariffs."
+            },
+            {
+              "label": "Input dependence",
+              "text": "Electronics, solar and pharmaceutical supply chains rely on imports from China."
+            },
+            {
+              "label": "Policy space",
+              "text": "WTO subsidy rules, FTA commitments and climate measures limit industrial-policy tools."
+            },
+            {
+              "label": "Volatile capital",
+              "text": "Portfolio flows reverse with global rates; pressure on the rupee and reserves."
+            },
+            {
+              "label": "Standards gap",
+              "text": "Carbon, deforestation and due-diligence rules raise compliance cost for MSMEs."
+            },
+            {
+              "label": "Balancing openness and security",
+              "text": "Screening investment protects strategic sectors but can slow technology and capital inflow."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "PLI; FTAs with the UAE, Australia, EFTA and the United Kingdom; rupee trade settlement (2022)."
+            },
+            {
+              "label": "Done",
+              "text": "National Critical Mineral Mission (2025); Minerals Security Partnership membership (2023)."
+            },
+            {
+              "label": "Economic Survey 2023-24",
+              "text": "Calibrated opening to foreign investment in supply chains to raise exports."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Lower input tariffs and simpler rules to enter global value chains."
+            },
+            {
+              "label": "Climate trade",
+              "text": "Domestic carbon market (Carbon Credit Trading Scheme, 2023) and negotiation on CBAM."
+            },
+            {
+              "label": "Multilateral",
+              "text": "Work for WTO reform and for coalition positions in the G20 and BRICS."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Examine how changes in the global economic and policy environment since 2018 have affected India's industrial strategy. (15 marks)",
+          "steps": [
+            "Intro: 1991 integration; channels of linkage: trade, capital, technology, rules.",
+            "Global shifts: tariff escalation, pandemic and war supply shocks, technology controls, carbon border measures.",
+            "Effects on India: export uncertainty, input vulnerabilities, China-plus-one opportunity, capital-flow swings.",
+            "Strategy response: Atmanirbhar Bharat and PLI, FDI screening (Press Note 3), new FTAs, critical-mineral and chip partnerships.",
+            "Assessment: resilience gains against risk of higher costs and narrower openness; views differ.",
+            "Conclusion: strategic integration: open where it builds capability, guarded where dependence is a risk.",
+            "For 10 marks: merge shifts and effects."
+          ],
+          "answer": "A fragmenting world economy has pushed India towards selective integration: incentives and partnerships for resilience, with openness kept where it builds competitiveness."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: effects of liberalisation on Indian industry; wants competition, FDI, trade, and losers."
+            },
+            {
+              "angle": "Discuss: opportunities for India in global supply-chain realignment; wants sectors and constraints."
+            },
+            {
+              "angle": "Analyse: impact of advanced-economy monetary policy on India; wants flows, rupee, policy response."
+            },
+            {
+              "angle": "Critically examine: self-reliance and global integration; wants compatibility and tension."
+            },
+            {
+              "angle": "Comment: carbon border measures and Indian exports; wants affected sectors and options."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
