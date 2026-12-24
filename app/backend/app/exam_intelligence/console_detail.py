@@ -132,6 +132,7 @@ def _mock_readiness(sb, exam_id: str) -> dict[str, str]:
         verified_status=_VERIFIED_STATUS,
         min_per_section=_MIN_PER_SECTION,
         min_locked_coverage=_MIN_LOCKED_COVERAGE,
+        include_fixed_tests=False,
     )
     phases = report.get("phases") or []
     summary = {"ready": 0, "thin_bank": 0, "blocked": 0}

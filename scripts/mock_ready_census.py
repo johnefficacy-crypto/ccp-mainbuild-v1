@@ -47,19 +47,24 @@ tests. Same scope, auth and no-write rule. Extra read:
 
 and it writes, instead of census.csv / census.txt:
 
-  fixed_tests.csv  one row per (exam, phase, objective section, topic): every
-                   topic / microtopic the picker lists (it has ≥ 1 question),
-                   plus every topic locked-covered on that section that has
-                   none yet (in_picker = no). usable_total / usable_<band> are
+  fixed_tests.csv  one row per (exam, phase, objective section, topic), at the
+                   picker's grain (MOCK-SIZE-2): every topic, counted over the
+                   topic and all its descendants, and every microtopic listed
+                   on its own (it alone has ≥ 10) — in_picker = yes. Then, with
+                   in_picker = no, every microtopic that has 1–9 questions and
+                   every id locked-covered on that section that is not listed.
+                   level is topic / microtopic / concept. usable_total / usable_<band> are
                    after the tier rule (TIER-1) and before cooldown;
                    topic_short_by = max(0, 10 − usable_total); mix_short is
                    the per-band gap to 3 / 4 / 3; section_short_by and
                    section_mix_short are the section's gap to 25 and 8 / 10 / 7.
                    A band count includes the other tier whenever the same tier
                    alone is below the size (the draw may then pick any of
-                   those rows), so the bands can add up to more than the total.
-  fixed_tests.txt  per exam: topics short (topic_short_by > 0) / topics listed,
-                   and the questions needed to bring every short topic to 10
+                   those rows), and usable_easy whenever the same tier's easy
+                   rows alone miss the easy target (T2), so the bands can add up to more than the total.
+  fixed_tests.txt  per exam: listed topics short (topic_short_by > 0) / rows
+                   listed, the ids not listed on their own (their questions
+                   count under their topic), and the questions needed to bring every short topic to 10
                    with a 3 / 4 / 3 mix. Topics that reach 10 (so are offered)
                    but miss the mix are counted on their own line.
 
@@ -408,7 +413,7 @@ TOPIC_MIX = {"easy": 3, "medium": 4, "hard": 3}
 SUBJECT_MIX = {"easy": 8, "medium": 10, "hard": 7}
 FIXED_FIELDS = [
     "exam_slug", "phase_name", "phase_id", "section_label", "section_id",
-    "topic", "topic_id", "in_picker",
+    "topic", "topic_id", "level", "in_picker",
     "usable_total", "usable_easy", "usable_medium", "usable_hard",
     "topic_short_by", "mix_short",
     "section_usable_total", "section_usable_easy", "section_usable_medium", "section_usable_hard",
@@ -440,7 +445,10 @@ def _fixed_index(readiness: dict, phase_id: str) -> dict:
 
 
 def fixed_test_rows(exam: dict, options: dict, readiness: dict, coverage: list[dict]) -> list[dict]:
+    """MOCK-SIZE-2 (T4): one row per listed topic / microtopic, then one
+    ``in_picker = no`` row per id the picker leaves out."""
     rows: list[dict] = []
+    known = (readiness or {}).get("fixed_test_topics") or {}
     covered: dict = {}
     for c in coverage or []:
         if c.get("section_id") and c.get("topic_id"):
@@ -465,19 +473,22 @@ def fixed_test_rows(exam: dict, options: dict, readiness: dict, coverage: list[d
             node = {str(t.get("topic_id")): t for t in f.get("topic_10") or []}
             listed = [(str(t.get("id")), t.get("name"), True) for t in ts.get("topics") or []]
             seen = {tid for tid, _, _ in listed}
-            for tid in dict.fromkeys(covered.get((pid, sid), [])):
+            with_questions = [tid for tid in node if tid in known]
+            for tid in dict.fromkeys(with_questions + covered.get((pid, sid), [])):
                 if tid not in seen:
-                    listed.append((tid, None, False))
+                    listed.append((tid, (known.get(tid) or {}).get("name"), False))
                     seen.add(tid)
             if not listed:
-                rows.append({**base, "topic": "", "topic_id": "", "in_picker": ""})
+                rows.append({**base, "topic": "", "topic_id": "", "level": "", "in_picker": ""})
                 continue
             for tid, name, in_picker in listed:
                 t = node.get(tid) or {}
                 total = int(t.get("available") or 0)
                 bands = t.get("by_band") or {}
                 rows.append({
-                    **base, "topic": name or "", "topic_id": tid, "in_picker": "yes" if in_picker else "no",
+                    **base, "topic": name or "", "topic_id": tid,
+                    "level": (known.get(tid) or {}).get("level") or "",
+                    "in_picker": "yes" if in_picker else "no",
                     "usable_total": total,
                     **{f"usable_{b}": int(bands.get(b) or 0) for b in BANDS},
                     "topic_short_by": max(0, TOPIC_SIZE - total),
@@ -489,21 +500,22 @@ def fixed_test_rows(exam: dict, options: dict, readiness: dict, coverage: list[d
 
 def fixed_summary_lines(rows: list[dict]) -> list[str]:
     lines = ["MOCK-SIZE-1-FIX1 fixed-test shortfall census", "",
-             "Per exam: topics with fewer than 10 usable questions, and the questions",
-             "needed to fill every one of them to 10 at 3/4/3 (tier rule applied, cooldown",
-             "not). Sections short of the 25-question test or its 8/10/7 mix follow.", ""]
+             "Per exam: listed topics with fewer than 10 usable questions (a topic counts",
+             "its whole subtree), and the questions needed to fill every one of them to 10",
+             "at 3/4/3 (tier rule applied, cooldown not). Sections short of the 25-question test or its 8/10/7 mix follow.", ""]
     by_exam: dict = {}
     for r in rows:
         by_exam.setdefault(r.get("exam_slug"), []).append(r)
     for slug, rs in by_exam.items():
-        topics = [r for r in rs if r.get("topic_id")]
+        topics = [r for r in rs if r.get("in_picker") == "yes"]
+        unlisted = sum(1 for r in rs if r.get("in_picker") == "no")
         short = [r for r in topics if r.get("topic_short_by")]
         need = sum(int(r.get("_fill") or 0) for r in short)
         off_mix = [r for r in topics if not r.get("topic_short_by") and r.get("mix_short")]
         lines.append(f"== {slug}")
-        lines.append(f"   topics short: {len(short)} / {len(topics)}"
-                     f" (not in the picker yet: {sum(1 for r in topics if r.get('in_picker') == 'no')})")
-        lines.append(f"   questions needed to fill every short topic to 10 at 3/4/3: {need}")
+        lines.append(f"   listed topics short: {len(short)} / {len(topics)}"
+                     f" (not listed on their own: {unlisted})")
+        lines.append(f"   questions needed to fill every short listed topic to 10 at 3/4/3: {need}")
         if off_mix:
             lines.append(f"   topics with 10+ that miss the 3/4/3 mix: {len(off_mix)}"
                          f" (questions needed: {sum(int(r.get('_fill') or 0) for r in off_mix)})")

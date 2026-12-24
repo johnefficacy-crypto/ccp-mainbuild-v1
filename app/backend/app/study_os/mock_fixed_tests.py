@@ -12,7 +12,8 @@ Rules, in the order they bind:
    count)`` — the rows the test may draw, cooled-down rows included. Below the
    count nothing is selected: the test is not offered, never served short.
 2. TIER-1, as today. Other-tier rows are used only when the same-tier rows
-   are fewer than the count, and never more than that shortfall.
+   are fewer than the count, and never more than that shortfall — except for
+   the easy-band fill (rule 4).
 3. EXPO-1, as today. Each tier is drawn fresh rows first (seeded order); rows
    still cooling down come in only when the fresh ones cannot reach the count,
    oldest answer first.
@@ -20,6 +21,12 @@ Rules, in the order they bind:
    mix still lacks. A band that is short is filled from medium, then the other
    band; medium is filled from easy, then hard. A missing tag counts as
    medium. The mix actually served is recorded.
+   EASY-BAND FILL (MOCK-SIZE-2, T2): when the step's same-tier easy rows are
+   fewer than the easy questions it wants, the gap is taken from the other
+   tier's easy rows (fresh rows in the fresh step, cooling rows only in the
+   cooling step) BEFORE any band stands in for easy. Medium and hard never
+   borrow this way. Only an officer-tier exam has other-tier rows
+   (``authored_scope.TIER_FALLBACK``), so a foundation exam is unchanged.
 5. SPREAD (M2, subject test). Rows are taken round-robin over topics — covered
    topics in coverage order, then any other topic — one row per topic per
    round, until the topics that still have questions fill the count.
@@ -66,17 +73,22 @@ def _topic_queues(rows: list[dict], topic_order) -> list[dict]:
     return [by_topic[k] for k in sorted(by_topic, key=lambda k: (rank.get(k, len(rank)), first[k]))]
 
 
-def _pick(rows: list[dict], lacking: dict, need: int, topic_order) -> list[dict]:
-    """Up to ``need`` of ``rows`` (kept in their order per topic and band):
-    the bands the mix still lacks first, then the M4 fill, round-robin over
-    topics throughout. Takes every row when there are fewer than ``need``."""
-    need = min(need, len(rows))
+def _wants(lacking: dict, need: int) -> dict:
+    """What the mix still lacks per band, trimmed to ``need`` slots."""
     wants = {b: max(0, int(lacking.get(b, 0))) for b in BANDS}
     for b in _TRIM:
         over = sum(wants.values()) - need
         if over <= 0:
             break
         wants[b] -= min(wants[b], over)
+    return wants
+
+
+def _pick(rows: list[dict], lacking: dict, need: int, topic_order) -> list[dict]:
+    """Up to ``need`` of ``rows`` (kept in their order per topic and band):
+    the bands the mix still lacks first, then the M4 fill, round-robin over
+    topics throughout. Takes every row when there are fewer than ``need``."""
+    wants = _wants(lacking, min(need, len(rows)))
     queues = _topic_queues(rows, topic_order)
     picked: list[dict] = []
 
@@ -147,24 +159,34 @@ def select(
         return fresh, cooling
 
     same_fresh, same_cooling = split(same_tier)
-    stages = [(same_fresh, False), (same_cooling, True)]
-    other_ids: set = set()
+    other_fresh, other_cooling = split(other_tier)
+    other_ids = {r["id"] for r in other_tier}
+    # (rows, the other tier's rows whose easy ones may fill the easy band, cooling)
+    stages = [(same_fresh, other_fresh, False), (same_cooling, other_cooling, True)]
     cooling_total = len(same_cooling)
     if use_other:
-        other_fresh, other_cooling = split(other_tier)
-        stages += [(other_fresh, False), (other_cooling, True)]
-        other_ids = {r["id"] for r in other_tier}
+        stages += [(other_fresh, [], False), (other_cooling, [], True)]
         cooling_total += len(other_cooling)
 
     chosen: list[dict] = []
     refill = 0
     if available >= count:
-        for rows, is_cooling in stages:
+        for stage_rows, lenders, is_cooling in stages:
             need = count - len(chosen)
             if need <= 0:
                 break
             have = mix_of(chosen)
-            got = _pick(rows, {b: mix[b] - have[b] for b in BANDS}, need, topic_order)
+            lacking = {b: mix[b] - have[b] for b in BANDS}
+            taken = {r["id"] for r in chosen}
+            rows = [r for r in stage_rows if r["id"] not in taken]
+            # T2: borrow exactly the easy gap, so every borrowed row is in-band.
+            gap = _wants(lacking, need)["easy"] - mix_of(rows)["easy"]
+            if gap > 0:
+                easy = [r for r in lenders if band(r) == "easy"]
+                if is_cooling and not use_other:
+                    cooling_total += len(easy)
+                rows = rows + _pick(easy, {"easy": gap}, gap, topic_order)
+            got = _pick(rows, lacking, need, topic_order)
             chosen.extend(got)
             if is_cooling:
                 refill += len(got)
@@ -193,7 +215,7 @@ def select(
             "relaxed": bool(chosen) and actual != dict(mix),
         },
     ]
-    if use_other:
+    if use_other or tier_fallback_ids:
         rungs.append({
             "rung": "tier_fallback",
             "status": "applied" if tier_fallback_ids else "no_rows",

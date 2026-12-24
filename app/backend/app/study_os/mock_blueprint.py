@@ -342,6 +342,7 @@ def build_blueprint_payload(
         verified_status=verified_status,
         min_per_section=min_per_section,
         min_locked_coverage=min_locked_coverage,
+        include_fixed_tests=False,
     )
     verdict = _phase_verdict(report, exam_phase_id)
 
