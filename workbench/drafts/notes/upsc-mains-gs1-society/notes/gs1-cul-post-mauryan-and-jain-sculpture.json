@@ -1,0 +1,349 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-cul-post-mauryan-and-jain-sculpture",
+  "title": "Post-Mauryan and Jain sculptural traditions",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Culture",
+    "topic_id": "32f84035-7aa4-453d-a5fd-e71b653e56fc",
+    "microtopic_id": "33376e4c-b1c0-48ec-a564-be4edf86caaa",
+    "microtopic_name": "Post-Mauryan and Jain sculptural traditions"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, An Introduction to Indian Art, Part I, chapters 4 to 6",
+    "NCERT Class XII, Themes in Indian History, Part I, Theme 4: Thinkers, Beliefs and Buildings",
+    "Archaeological Survey of India: Udayagiri and Khandagiri Caves, Bhubaneswar Circle",
+    "Archaeological Survey of India: Ellora Caves (World Heritage Site, inscribed 1983), caves 30 to 34"
+  ],
+  "one_line": "After the Mauryas sculpture turns from court to community: narrative reliefs paid for by donors, and a Jain tradition running from Mathura's ayagapatas to the Gommateshvara colossus and the marble of Dilwara.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "shift",
+      "prompt": "What changes in patronage after the Mauryas?",
+      "answer": "Collective donations by merchants, guilds, monks, nuns and householders replace the court.",
+      "section_key": "core"
+    },
+    {
+      "key": "ayagapata",
+      "prompt": "What is an ayagapata?",
+      "answer": "A carved stone votive slab with auspicious symbols or a Jina, from Kankali Tila, Mathura.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "kharavela",
+      "prompt": "Which inscription records Kharavela of Kalinga?",
+      "answer": "The Hathigumpha inscription at Udayagiri, near Bhubaneswar, about 1st century BCE.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "gommata",
+      "prompt": "Who set up the Gommateshvara statue, and when?",
+      "answer": "Chamundaraya, minister of the Western Ganga king, about 981 CE at Shravanabelagola; about 17 metres high.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "postures",
+      "prompt": "In which two postures is a Jina shown?",
+      "answer": "Kayotsarga (standing, arms hanging) and padmasana (seated in meditation).",
+      "section_key": "core"
+    },
+    {
+      "key": "emblems",
+      "prompt": "How are Tirthankaras told apart?",
+      "answer": "By the emblem on the pedestal: bull for Rishabha, serpent hoods for Parshvanatha, lion for Mahavira.",
+      "section_key": "core"
+    },
+    {
+      "key": "dilwara",
+      "prompt": "Who built the two main Dilwara temples?",
+      "answer": "Vimala Vasahi by Vimal Shah (1031); Luna Vasahi by Vastupala and Tejapala (1230).",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Post-Mauryan** here means the 2nd century BCE to the 3rd century CE (Shunga, Satavahana, Kushana, Kshatrapa). The note on Buddhist stupas covers Gandhara, Mathura and Amaravati; this note covers the wider shift and the **Jain** line."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Shift",
+              "text": "From polished court pieces to **relief narrative** on railings and cave fronts."
+            },
+            {
+              "label": "Patrons",
+              "text": "Donor names are cut on the stones at Bharhut, Sanchi and Mathura."
+            },
+            {
+              "label": "Jain image",
+              "text": "Nude or lightly clad Jina, **srivatsa** on the chest, long arms, no ushnisha."
+            },
+            {
+              "label": "Postures",
+              "text": "**Kayotsarga** and **padmasana** only."
+            },
+            {
+              "label": "Identification",
+              "text": "**Emblem** on the pedestal; attendant yaksha and yakshi."
+            },
+            {
+              "label": "Sects",
+              "text": "Digambara images are unclothed with downcast eyes; Shvetambara images wear a loincloth and may have inlaid eyes."
+            },
+            {
+              "label": "Related note",
+              "text": "the Prelims notes 'Jainism: tirthankaras, doctrine, councils and sects' and 'Post-Mauryan period and the Sangam age' hold doctrine and dynasties."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Tradition",
+            "Period and patron",
+            "Features",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Shunga relief",
+              "2nd century BCE",
+              "Flat, linear, labelled scenes",
+              "Bharhut yakshis and Jatakas"
+            ],
+            [
+              "Kalinga caves",
+              "1st century BCE; Kharavela",
+              "Jain monastic cells with friezes",
+              "Rani Gumpha, Udayagiri"
+            ],
+            [
+              "Mathura Jain",
+              "1st century BCE to 3rd century CE; lay donors, many of them women",
+              "Ayagapatas; early Jina images in red sandstone",
+              "Kankali Tila"
+            ],
+            [
+              "Kushana portraiture",
+              "1st to 2nd century CE",
+              "Royal statues in Central Asian dress",
+              "Headless Kanishka, Mat"
+            ],
+            [
+              "Deccan Jain",
+              "9th century; Rashtrakutas",
+              "Rock-cut shrines with Jinas and yakshis",
+              "Ellora 32 (Indra Sabha)"
+            ],
+            [
+              "Karnataka colossi",
+              "10th century onwards; Gangas",
+              "Free-standing monoliths of Bahubali",
+              "Shravanabelagola; Karkala"
+            ],
+            [
+              "Western marble",
+              "11th to 15th century; ministers and merchants",
+              "Lace-like ceilings and pillars",
+              "Dilwara; Ranakpur"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Lohanipur torso",
+              "c. 3rd century BCE",
+              "Polished nude torso; often cited as the earliest Jina image"
+            ],
+            [
+              "Hathigumpha inscription",
+              "1st century BCE",
+              "Kharavela's deeds; return of a Jina image"
+            ],
+            [
+              "Kankali Tila finds",
+              "Excavated 1888 to 1891",
+              "Jain stupa, dated donor inscriptions"
+            ],
+            [
+              "Gommateshvara",
+              "c. 981",
+              "Bahubali's renunciation; vines on the limbs"
+            ],
+            [
+              "Mahamastakabhisheka",
+              "Every 12 years",
+              "Living ritual around a monument"
+            ],
+            [
+              "Vimala Vasahi",
+              "1031",
+              "Solanki-period marble"
+            ],
+            [
+              "Sittanavasal",
+              "7th to 9th century",
+              "Jain cave murals in Tamil Nadu"
+            ],
+            [
+              "Gwalior rock-cut Jinas",
+              "15th century; Tomars",
+              "Colossal images on the fort cliff"
+            ],
+            [
+              "Akota bronzes",
+              "6th to 11th century",
+              "Jain metal images from Gujarat"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Buddha or Jina",
+              "text": "Early seated images are confused; check chest mark, nudity and attendants."
+            },
+            {
+              "label": "Dating Lohanipur",
+              "text": "A Mauryan date rests on polish alone."
+            },
+            {
+              "label": "Under-study",
+              "text": "Jain art is treated as an appendix to Buddhist and Hindu art."
+            },
+            {
+              "label": "Dispersal",
+              "text": "Kankali Tila sculptures are split among Lucknow, Mathura and foreign museums."
+            },
+            {
+              "label": "Theft",
+              "text": "Small Jain bronzes and marble panels are easily trafficked."
+            },
+            {
+              "label": "Living sites",
+              "text": "Ritual anointing and repairs by trusts raise conservation questions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "ASI",
+              "text": "Protection of Udayagiri-Khandagiri, Ellora and Shravanabelagola hill monuments."
+            },
+            {
+              "label": "Temple trusts",
+              "text": "Anandji Kalyanji Trust maintains Dilwara and Ranakpur; a model of community custody."
+            },
+            {
+              "label": "National Mission on Monuments and Antiquities, 2007",
+              "text": "Documentation of images in private shrines."
+            },
+            {
+              "label": "Antiquities and Art Treasures Act 1972",
+              "text": "Registration of bronzes with the ASI."
+            },
+            {
+              "label": "Scholarship",
+              "text": "Publish the Mathura donor inscriptions as evidence of women's and merchants' patronage."
+            },
+            {
+              "label": "In the answer",
+              "text": "Use Jain examples beside Buddhist ones to show a shared artistic culture."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Trace the development of Jain sculpture in India and bring out its distinctive features. (15 marks)",
+          "steps": [
+            "Intro: Jain art runs from the Lohanipur torso to Dilwara; shares workshops with Buddhist and Brahmanical art.",
+            "Early: Kharavela's caves at Udayagiri; ayagapatas and Jinas of Kankali Tila, Mathura.",
+            "Iconography: two postures, srivatsa, emblems, yaksha and yakshi; Digambara and Shvetambara conventions.",
+            "Medieval scale: Ellora Jain caves; Gommateshvara monolith (c. 981).",
+            "Medieval refinement: Dilwara and Ranakpur marble; merchant and minister patrons.",
+            "Conclusion: restraint in the image, richness in the setting; austerity as an aesthetic.",
+            "For 10 marks: one early, one colossal and one marble example with features."
+          ],
+          "answer": "Jain sculpture keeps the image austere and still while lavishing skill on its frame, and it was sustained by merchants more than kings."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Trace: Jain sculpture over time; wants sites in sequence with dates."
+            },
+            {
+              "angle": "Discuss: post-Mauryan art as people's art; wants donor inscriptions and narrative reliefs."
+            },
+            {
+              "angle": "Distinguish: Jina and Buddha images; wants marks of identification."
+            },
+            {
+              "angle": "Examine: role of merchants in Jain art; wants Dilwara and Mathura donors."
+            },
+            {
+              "angle": "Comment: Gommateshvara as art and as ideal; wants the Bahubali story and the monolith's features."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

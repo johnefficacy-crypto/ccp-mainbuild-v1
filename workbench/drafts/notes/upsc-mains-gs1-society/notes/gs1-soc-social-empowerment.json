@@ -1,0 +1,348 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-soc-social-empowerment",
+  "title": "Social empowerment: from welfare to rights for disadvantaged groups",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Society",
+    "topic_id": "0d808c96-7fb1-457b-b1e8-a940b2e8e9d3",
+    "microtopic_id": "62161478-bbc3-4d4e-8597-539d7453db81",
+    "microtopic_name": "Social empowerment"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Articles 14 to 17, 38, 41, 46, 243D, 243T, 330 to 342A",
+    "Rights of Persons with Disabilities Act, 2016; Transgender Persons (Protection of Rights) Act, 2019; Maintenance and Welfare of Parents and Senior Citizens Act, 2007",
+    "Supreme Court: National Legal Services Authority v. Union of India (2014); Navtej Singh Johar v. Union of India (2018)",
+    "Census of India 2011: Primary Census Abstract",
+    "Ministry of Social Justice and Empowerment, Annual Report 2023-24"
+  ],
+  "one_line": "Social empowerment means disadvantaged groups gaining dignity, voice and control over resources; India pursues it through constitutional safeguards, reservation, protective laws and targeted schemes, with outcomes uneven across groups.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "art46",
+      "prompt": "What does Article 46 direct?",
+      "answer": "The State shall promote the educational and economic interests of weaker sections, especially SCs and STs, and protect them from exploitation.",
+      "section_key": "core"
+    },
+    {
+      "key": "rpwd",
+      "prompt": "What did the RPwD Act, 2016 change?",
+      "answer": "Recognised 21 disabilities (earlier 7); 4% reservation in government jobs and 5% in higher education.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nalsa",
+      "prompt": "What did the NALSA judgment (2014) hold?",
+      "answer": "Transgender persons are a 'third gender' with the right to self-identify; to be treated as socially and educationally backward.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ncbc",
+      "prompt": "Which amendment gave the NCBC constitutional status?",
+      "answer": "The 102nd Amendment, 2018 (Article 338B).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "wr",
+      "prompt": "What does the 106th Amendment, 2023 provide?",
+      "answer": "One-third of seats for women in the Lok Sabha and State Assemblies, after the next census and delimitation.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "elderly",
+      "prompt": "How many Indians were aged 60 and above in 2011?",
+      "answer": "10.4 crore, 8.6% of the population.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "disabled",
+      "prompt": "How many persons with disabilities did Census 2011 count?",
+      "answer": "2.68 crore, 2.21% of the population.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Empowerment has three parts: **resources** (education, assets, income), **agency** (voice in decisions) and **dignity** (freedom from stigma and violence). Policy has moved from *welfare* to *development* to *rights*."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constitutional base",
+              "text": "Equality (**Articles 14 to 17**) plus special provision (**Articles 15(3), 15(4), 16(4), 46**)."
+            },
+            {
+              "label": "Instruments",
+              "text": "Reservation, protective laws, scholarships, earmarked funds, commissions."
+            },
+            {
+              "label": "Institutions",
+              "text": "National Commissions for SCs (338), STs (338A), Backward Classes (338B), Women, Minorities."
+            },
+            {
+              "label": "Political voice",
+              "text": "Reserved seats in legislatures and local bodies."
+            },
+            {
+              "label": "Economic voice",
+              "text": "Credit, procurement preference, self-help groups."
+            },
+            {
+              "label": "Approach",
+              "text": "Intersectional; a Dalit woman with a disability faces layered barriers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "Legal anchor",
+            "Data or scheme"
+          ],
+          "rows": [
+            [
+              "Scheduled Castes",
+              "Article 17; Atrocities Act 1989",
+              "16.6% (2011); post-matric scholarships; PM-AJAY"
+            ],
+            [
+              "Scheduled Tribes",
+              "Fifth and Sixth Schedules; PESA 1996; Forest Rights Act 2006",
+              "8.6% (2011); Eklavya schools; PM-JANMAN"
+            ],
+            [
+              "Other Backward Classes",
+              "Articles 340, 338B; 27% reservation",
+              "NCBC; creamy-layer exclusion"
+            ],
+            [
+              "Minorities",
+              "Articles 29, 30; NCM Act 1992",
+              "Prime Minister's 15-Point Programme (2006); PM Jan Vikas Karyakram"
+            ],
+            [
+              "Women",
+              "Articles 15(3), 243D; 106th Amendment 2023",
+              "Self-help groups; Mission Shakti"
+            ],
+            [
+              "Persons with disabilities",
+              "RPwD Act 2016",
+              "2.68 crore (2011); Accessible India Campaign (2015); unique disability ID"
+            ],
+            [
+              "Senior citizens",
+              "Article 41; 2007 Act",
+              "10.4 crore (2011); Atal Vayo Abhyuday Yojana"
+            ],
+            [
+              "Transgender persons",
+              "NALSA (2014); 2019 Act",
+              "4.88 lakh in 'other' sex category (2011); SMILE scheme (2022)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Kaka Kalelkar Commission",
+              "1953-55",
+              "First Backward Classes Commission"
+            ],
+            [
+              "Mandal Commission",
+              "1980",
+              "Basis of OBC reservation"
+            ],
+            [
+              "Sachar Committee",
+              "2006",
+              "Evidence on Muslim deprivation"
+            ],
+            [
+              "NALSA v. Union of India",
+              "2014",
+              "Self-identified gender"
+            ],
+            [
+              "Navtej Singh Johar",
+              "2018",
+              "Consensual same-sex relations decriminalised"
+            ],
+            [
+              "Vikash Kumar v. UPSC",
+              "2021",
+              "Reasonable accommodation as a right"
+            ],
+            [
+              "Stand-Up India",
+              "2016",
+              "Bank loans of ₹10 lakh to ₹1 crore for SC, ST and women entrepreneurs"
+            ],
+            [
+              "Sukanya Shantha v. Union of India",
+              "2024",
+              "Caste-based allocation of prison work unconstitutional"
+            ],
+            [
+              "Rajive Raturi v. Union of India",
+              "2024",
+              "Accessibility standards must be mandatory"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Recognition or redistribution",
+              "text": "One school stresses group-based reservation; another prefers universal services and economic criteria."
+            },
+            {
+              "label": "Creamy layer",
+              "text": "Benefits concentrate among the better-off within groups; extending exclusion to SCs and STs is contested."
+            },
+            {
+              "label": "Welfare or agency",
+              "text": "Schemes treat people as beneficiaries; rights-based laws need budgets and enforcement."
+            },
+            {
+              "label": "Data gaps",
+              "text": "No current counts for OBCs, disability or transgender persons until the next Census."
+            },
+            {
+              "label": "Implementation",
+              "text": "Unfilled reserved posts; inaccessible buildings; low awareness."
+            },
+            {
+              "label": "Stigma and violence",
+              "text": "Atrocities, elder abuse, harassment of transgender persons."
+            },
+            {
+              "label": "Intersectionality",
+              "text": "Schemes run in silos by ministry."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Earmarked budgets",
+              "text": "Development Action Plans for SCs and STs; monitor outcomes, not only allocation."
+            },
+            {
+              "label": "Supreme Court, Davinder Singh (2024)",
+              "text": "Sub-classification to reach the weakest within Scheduled Castes."
+            },
+            {
+              "label": "RPwD Act",
+              "text": "Enforce accessibility timelines after Rajive Raturi."
+            },
+            {
+              "label": "Transgender Act 2019",
+              "text": "National Council; welfare boards; Garima Greh shelters."
+            },
+            {
+              "label": "Sachar Committee",
+              "text": "Equal Opportunity Commission and diversity index."
+            },
+            {
+              "label": "Local bodies",
+              "text": "Use reserved seats in panchayats as a training ground for leadership."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Social empowerment requires more than welfare schemes. Discuss with reference to vulnerable sections in India. (15 marks)",
+          "steps": [
+            "Intro: empowerment as resources, agency and dignity; Article 46.",
+            "What welfare achieves: scholarships, pensions, housing; needed but passive.",
+            "Rights and voice: reservation in legislatures and panchayats; Atrocities Act; RPwD Act; NALSA.",
+            "Economic agency: self-help groups, Stand-Up India, procurement preference.",
+            "Gaps: creamy layer, data, implementation, stigma, silos.",
+            "Way forward: outcome budgeting, intersectional design, enforcement, community institutions.",
+            "Conclusion: schemes deliver goods; empowerment needs power to decide and freedom from humiliation.",
+            "For 10 marks: three instruments with one group each and two gaps."
+          ],
+          "answer": "Welfare changes what the vulnerable receive; empowerment changes what they can decide and demand."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: empowerment beyond welfare; wants resources, agency, dignity with groups."
+            },
+            {
+              "angle": "Evaluate: reservation as a tool of empowerment; wants gains and limits."
+            },
+            {
+              "angle": "Examine: rights of persons with disabilities; wants the 2016 Act and case law."
+            },
+            {
+              "angle": "Analyse: challenges of the elderly; wants demography, law and care."
+            },
+            {
+              "angle": "Comment: legal recognition of transgender persons; wants NALSA, the 2019 Act and gaps."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

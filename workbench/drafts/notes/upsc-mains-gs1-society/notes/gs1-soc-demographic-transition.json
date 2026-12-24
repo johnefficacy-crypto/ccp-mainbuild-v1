@@ -1,0 +1,366 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-soc-demographic-transition",
+  "title": "Demographic transition: India between dividend and ageing",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Society",
+    "topic_id": "0d808c96-7fb1-457b-b1e8-a940b2e8e9d3",
+    "microtopic_id": "90ed023c-e549-4e63-b13a-7f428b2fca21",
+    "microtopic_name": "Demographic transition"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII Geography, India: People and Economy, chapter 1; NCERT Class XII Sociology, Indian Society, chapter 2",
+    "Ministry of Health and Family Welfare: National Family Health Survey-5 (2019-21), India report",
+    "National Commission on Population: Report of the Technical Group on Population Projections, 2011 to 2036 (2020)",
+    "Economic Survey 2018-19, Volume I, chapter 7: India's Demography at 2040",
+    "National Population Policy, 2000"
+  ],
+  "one_line": "India has moved from high to near-replacement fertility (TFR 2.0 in NFHS-5), but unevenly: the south has completed the transition while parts of the north have not, giving a dividend and an ageing problem together.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "theory",
+      "prompt": "Who proposed demographic transition theory?",
+      "answer": "Warren Thompson (1929) and Frank Notestein (1945).",
+      "section_key": "core"
+    },
+    {
+      "key": "divide",
+      "prompt": "Which year is the 'Great Divide' in India's population history?",
+      "answer": "1921: the last census decade (1911 to 1921) with negative growth.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "tfr",
+      "prompt": "What is India's total fertility rate, and the replacement level?",
+      "answer": "2.0 in NFHS-5 (2019-21); replacement level is 2.1.",
+      "section_key": "core"
+    },
+    {
+      "key": "growth",
+      "prompt": "What was decadal growth in 2001 to 2011, and at its peak?",
+      "answer": "17.7%; the peak was 24.8% in 1961 to 1971.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "window",
+      "prompt": "When does the working-age population peak, per the Economic Survey 2018-19?",
+      "answer": "Around 2041.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "freeze",
+      "prompt": "Until when are Lok Sabha seats frozen across States?",
+      "answer": "Until the first census after 2026, under the 84th Amendment, 2001.",
+      "section_key": "issues"
+    },
+    {
+      "key": "ageing",
+      "prompt": "What share will be aged 60 and above in 2036?",
+      "answer": "About 15%, up from 8.6% in 2011 (Technical Group, 2020).",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The theory: societies move from **high births and high deaths** to **low births and low deaths**; in between, deaths fall first and population grows fast. The gap between the curves is **natural increase**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Stage 1",
+              "text": "High, fluctuating birth and death rates; slow growth."
+            },
+            {
+              "label": "Stage 2",
+              "text": "Death rate falls (public health, food); births stay high; **population explosion**."
+            },
+            {
+              "label": "Stage 3",
+              "text": "Birth rate falls (education, contraception, urban life); growth slows."
+            },
+            {
+              "label": "Stage 4",
+              "text": "Both low; stable or declining population; ageing."
+            },
+            {
+              "label": "India's marker",
+              "text": "**TFR 2.0**, below replacement."
+            },
+            {
+              "label": "Demographic dividend",
+              "text": "Growth boost when the working-age share rises, if jobs and skills exist."
+            },
+            {
+              "label": "Related note",
+              "text": "'Population theories and the demographic transition' in the economic and social issues notes sets out the theories."
+            }
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "dtm",
+          "svg": "<svg viewBox=\"0 0 520 215\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Demographic transition model\"><line x1=\"50\" y1=\"20\" x2=\"50\" y2=\"175\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"50\" y1=\"175\" x2=\"490\" y2=\"175\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"160\" y1=\"25\" x2=\"160\" y2=\"175\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><line x1=\"270\" y1=\"25\" x2=\"270\" y2=\"175\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><line x1=\"380\" y1=\"25\" x2=\"380\" y2=\"175\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><path d=\"M50,50 L160,50 C210,50 250,54 270,60 C320,80 350,138 380,148 L490,152\" fill=\"none\" stroke=\"#2f6f9f\" stroke-width=\"3\"/><path d=\"M50,60 L160,62 C200,80 240,130 270,140 C310,150 350,156 380,158 L490,160\" fill=\"none\" stroke=\"#555\" stroke-width=\"3\" stroke-dasharray=\"7 4\"/><text x=\"105\" y=\"192\" font-size=\"11\" text-anchor=\"middle\">Stage 1</text><text x=\"215\" y=\"192\" font-size=\"11\" text-anchor=\"middle\">Stage 2</text><text x=\"325\" y=\"192\" font-size=\"11\" text-anchor=\"middle\">Stage 3</text><text x=\"435\" y=\"192\" font-size=\"11\" text-anchor=\"middle\">Stage 4</text><text x=\"105\" y=\"42\" font-size=\"11\" text-anchor=\"middle\" fill=\"#2f6f9f\">birth rate</text><text x=\"105\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" fill=\"#555\">death rate (dashed)</text><text x=\"236\" y=\"100\" font-size=\"11\" text-anchor=\"middle\">gap = rapid growth</text><text x=\"435\" y=\"140\" font-size=\"11\" text-anchor=\"middle\">both low</text><text x=\"325\" y=\"208\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">India as a whole: late Stage 3</text><text x=\"20\" y=\"100\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\" transform=\"rotate(-90 20 100)\">rate per 1,000</text></svg>",
+          "alt": "Graph with two curves over four stages: the birth-rate curve stays high through stage 2 and falls in stage 3; the death-rate curve falls in stage 2; the gap between them is widest in stages 2 and 3.",
+          "caption": "Draw both curves and shade the gap: that gap is population growth."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "tfr",
+              "claim": "Total fertility rate, NFHS-5 (2019-21)",
+              "value": "2.0; urban 1.6, rural 2.1; Bihar 3.0 highest among large States",
+              "as_of": "2022-05-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Health and Family Welfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase in India",
+            "Period",
+            "What happened",
+            "Evidence"
+          ],
+          "rows": [
+            [
+              "Stagnant",
+              "1901 to 1921",
+              "High births and deaths; famine and influenza",
+              "Negative growth in 1911 to 1921"
+            ],
+            [
+              "Steady growth",
+              "1921 to 1951",
+              "Mortality begins to fall",
+              "1921 as the Great Divide"
+            ],
+            [
+              "Rapid growth",
+              "1951 to 1981",
+              "Death rate drops sharply; fertility high",
+              "Decadal growth 24.8% (1961-71), 24.7% (1971-81)"
+            ],
+            [
+              "Slowing growth",
+              "1981 onwards",
+              "Fertility decline spreads",
+              "21.5% (1991-2001) to 17.7% (2001-11)"
+            ],
+            [
+              "Regional split",
+              "Now",
+              "South and west below replacement; some northern States above",
+              "Kerala and Tamil Nadu 1.8; Bihar 3.0, Uttar Pradesh 2.4 (NFHS-5)"
+            ],
+            [
+              "Ageing",
+              "Coming",
+              "Older share rises fastest in the south",
+              "60-plus from 8.6% (2011) to about 15% (2036)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Thompson; Notestein",
+              "1929; 1945",
+              "Origin of the model"
+            ],
+            [
+              "Census of 1921",
+              "1921",
+              "Turning point"
+            ],
+            [
+              "National Population Policy",
+              "2000",
+              "Replacement fertility by 2010, stable population by 2045"
+            ],
+            [
+              "Economic Survey 2018-19",
+              "2019",
+              "Working-age peak near 2041; school consolidation; later retirement"
+            ],
+            [
+              "Technical Group projections",
+              "2020",
+              "152.2 crore by 2036"
+            ],
+            [
+              "UN World Population Prospects",
+              "2024",
+              "India most populous since 2023; peak in the early 2060s"
+            ],
+            [
+              "India Ageing Report, UNFPA",
+              "2023",
+              "60-plus share to double by 2050"
+            ],
+            [
+              "Fifteenth Finance Commission",
+              "2020",
+              "2011 population with a 12.5% weight for demographic performance"
+            ],
+            [
+              "84th Amendment",
+              "2001",
+              "Seat freeze extended"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Dividend is conditional",
+              "text": "Without jobs, skills and women's work, a youth bulge becomes a liability."
+            },
+            {
+              "label": "North-south divergence",
+              "text": "Southern States fear losing seats and tax shares for having controlled population; northern States cite equal value of each vote."
+            },
+            {
+              "label": "Ageing before affluence",
+              "text": "Pensions and health care are thin."
+            },
+            {
+              "label": "Small family, son preference",
+              "text": "Fertility decline can worsen sex ratios at birth."
+            },
+            {
+              "label": "Migration",
+              "text": "Young workers move from high-fertility to low-fertility States, raising integration questions."
+            },
+            {
+              "label": "Limits of the model",
+              "text": "Built on Europe; Kerala reached low fertility at low income through education and health."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "National Population Policy 2000",
+              "text": "Voluntary, informed choice; no targets."
+            },
+            {
+              "label": "Mission Parivar Vikas, 2016",
+              "text": "Contraceptive access in 146 high-fertility districts of seven States."
+            },
+            {
+              "label": "Economic Survey 2018-19",
+              "text": "Plan for fewer school-age children and more elderly; raise retirement age in steps."
+            },
+            {
+              "label": "Skills and jobs",
+              "text": "Skill India; apprenticeship; raise female labour force participation."
+            },
+            {
+              "label": "Ageing",
+              "text": "National Policy on Older Persons (1999); health cover for all aged 70 and above under AB-PMJAY (2024)."
+            },
+            {
+              "label": "Delimitation",
+              "text": "A negotiated formula that does not penalise demographic performance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "India's demographic transition is both an opportunity and a challenge. Discuss. (15 marks)",
+          "steps": [
+            "Intro: define the transition; TFR 2.0; decadal growth down to 17.7%.",
+            "Where India stands: late Stage 3 overall; south in Stage 4, parts of the north in Stage 2 to 3.",
+            "Opportunity: rising working-age share till about 2041; savings and growth if employed.",
+            "Challenges: jobs and skills; low female participation; regional divergence; ageing; sex ratio.",
+            "Federal dimension: delimitation after 2026; Finance Commission formula.",
+            "Way forward: human capital, women's work, inter-State migration support, elder care.",
+            "Conclusion: the window is finite; policy in this decade decides whether it is a dividend.",
+            "For 10 marks: one diagram, two opportunities, three challenges."
+          ],
+          "answer": "India's transition gives it about two more decades of a favourable age structure, split unequally between States that must cooperate to use it."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: opportunity and challenge; wants stages, data and conditions for the dividend."
+            },
+            {
+              "angle": "Examine: regional variation in fertility; wants State data and causes."
+            },
+            {
+              "angle": "Analyse: implications of ageing; wants projections and policy gaps."
+            },
+            {
+              "angle": "Critically comment: population and delimitation; wants the freeze, both positions."
+            },
+            {
+              "angle": "Explain: demographic transition theory with reference to India; wants phases and the 1921 divide."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

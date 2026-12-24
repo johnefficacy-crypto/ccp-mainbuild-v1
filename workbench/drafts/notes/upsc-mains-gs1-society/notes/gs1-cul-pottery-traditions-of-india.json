@@ -1,0 +1,365 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-cul-pottery-traditions-of-india",
+  "title": "Pottery traditions of India: archaeological wares and living crafts",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Culture",
+    "topic_id": "32f84035-7aa4-453d-a5fd-e71b653e56fc",
+    "microtopic_id": "9abedfa8-cf6b-47c9-97bb-f8910d2e85bf",
+    "microtopic_name": "Pottery traditions of India"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History, Part I, Themes 1 and 2",
+    "NCERT Class VI, Our Pasts I, chapters on early farmers and early cities",
+    "Archaeological Survey of India: Indian Archaeology, A Review (annual excavation reports, Hastinapur, Arikamedu)",
+    "Geographical Indications Registry, Government of India: register of geographical indications (handicrafts)",
+    "Ministry of Micro, Small and Medium Enterprises: PM Vishwakarma scheme guidelines, 2023"
+  ],
+  "one_line": "Pottery is the archaeologist's calendar and the potter's livelihood: named wares (OCP, PGW, NBPW, rouletted ware) date cultures, while living traditions from Khurja to Longpi sustain craft communities.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "ocp",
+      "prompt": "What is OCP and what goes with it?",
+      "answer": "Ochre Coloured Pottery of the Ganga-Yamuna doab, about 2000 to 1500 BCE, found with Copper Hoards.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "pgw",
+      "prompt": "With what is Painted Grey Ware associated?",
+      "answer": "Later Vedic settlements of the upper Ganga valley, about 1200 to 600 BCE, and early iron.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nbpw",
+      "prompt": "What is NBPW?",
+      "answer": "Northern Black Polished Ware: glossy deluxe ware, about 700 to 200 BCE, marking the second urbanisation and the Mauryan age.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "arikamedu",
+      "prompt": "What pottery at Arikamedu proves Roman trade?",
+      "answer": "Arretine ware, amphorae and rouletted ware; excavated by Mortimer Wheeler in 1945.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "blue",
+      "prompt": "What is unusual about Jaipur blue pottery?",
+      "answer": "It uses quartz powder, not clay, and is glazed and low-fired.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "longpi",
+      "prompt": "What is Longpi pottery?",
+      "answer": "Black stoneware of the Tangkhul Nagas of Manipur, shaped by hand without a wheel.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "vishwakarma",
+      "prompt": "Which scheme covers potters among 18 trades?",
+      "answer": "PM Vishwakarma, launched 17 September 2023.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Pottery survives where little else does, so each **ware** names a culture and a period. The companion note on prehistoric rock art covers Neolithic and Chalcolithic pottery in detail."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why it matters",
+              "text": "Fabric, firing and decoration reveal technology, diet, trade and status."
+            },
+            {
+              "label": "Wheel",
+              "text": "Slow wheel in the Neolithic; fast wheel and kiln control by the Harappans."
+            },
+            {
+              "label": "Deluxe and coarse",
+              "text": "Fine wares mark elites; coarse red ware is everyday."
+            },
+            {
+              "label": "Sequence in the north",
+              "text": "**Harappan red ware, OCP, PGW, NBPW**."
+            },
+            {
+              "label": "South",
+              "text": "**Black-and-red ware** with megalithic burials."
+            },
+            {
+              "label": "Living craft",
+              "text": "Hereditary kumhar communities; terracotta for ritual and daily use."
+            },
+            {
+              "label": "Related note",
+              "text": "the Prelims note 'Harappan civilisation: sites, town planning, economy and decline' covers Harappan pottery."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Ware or tradition",
+            "Period and region",
+            "Features",
+            "Significance"
+          ],
+          "rows": [
+            [
+              "Harappan",
+              "2600 to 1900 BCE; north-west",
+              "Wheel-made red ware painted black; perforated jars",
+              "Standardised urban craft"
+            ],
+            [
+              "Ochre Coloured Pottery",
+              "c. 2000 to 1500 BCE; doab",
+              "Ill-fired, ochre wash rubs off",
+              "Copper Hoard culture"
+            ],
+            [
+              "Painted Grey Ware",
+              "c. 1200 to 600 BCE; upper Ganga",
+              "Fine grey, black painted lines and dots",
+              "Later Vedic society; iron"
+            ],
+            [
+              "NBPW",
+              "c. 700 to 200 BCE; Ganga plain, then widely",
+              "Mirror-like black slip",
+              "Cities, coins, Mauryan spread"
+            ],
+            [
+              "Megalithic black-and-red",
+              "1st millennium BCE; peninsula",
+              "Inverted firing gives two colours",
+              "Burial goods; iron age south"
+            ],
+            [
+              "Rouletted and Roman wares",
+              "1st century BCE to 2nd century CE; coasts",
+              "Indented bands; imported amphorae",
+              "Indo-Roman trade"
+            ],
+            [
+              "Glazed wares",
+              "13th century onwards",
+              "Turko-Persian glazing; blue pottery",
+              "Sultanate and Mughal taste"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Painted Grey Ware",
+            "definition": "Fine grey ware with black painted designs, c. 1200 to 600 BCE, upper Ganga valley."
+          },
+          "b": {
+            "term": "Northern Black Polished Ware",
+            "definition": "Glossy black deluxe ware, c. 700 to 200 BCE, spread from the middle Ganga."
+          },
+          "difference": "PGW is rural and later Vedic; NBPW is urban and Mauryan-era.",
+          "test": "Grey with painted lines is PGW; unpainted mirror-black is NBPW.",
+          "common_error": "Placing NBPW before PGW; at Hastinapur NBPW lies above."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Hastinapur excavation",
+              "1950 to 1952; B.B. Lal",
+              "PGW below NBPW; flood level"
+            ],
+            [
+              "Arikamedu",
+              "1945",
+              "Dated south Indian sequence by Roman imports"
+            ],
+            [
+              "Ahar and Jorwe wares",
+              "2nd millennium BCE",
+              "Chalcolithic farmers of Rajasthan and the Deccan"
+            ],
+            [
+              "Khurja pottery",
+              "GI registered",
+              "Glazed ceramics cluster in Uttar Pradesh"
+            ],
+            [
+              "Nizamabad black pottery",
+              "GI registered",
+              "Silver-inlaid black ware of Azamgarh"
+            ],
+            [
+              "Jaipur blue pottery",
+              "GI registered",
+              "Revived in the 20th century"
+            ],
+            [
+              "Bankura horse, Panchmura",
+              "Living",
+              "Terracotta votive form; national craft emblem"
+            ],
+            [
+              "Molela plaques",
+              "Living",
+              "Votive terracotta panels of Rajasthan"
+            ],
+            [
+              "Kumhar Sashaktikaran Yojana",
+              "2018, KVIC",
+              "Electric wheels and training"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Pots and peoples",
+              "text": "Equating a ware with an ethnic or textual group (PGW with epic sites) goes beyond the evidence."
+            },
+            {
+              "label": "Date ranges",
+              "text": "Radiocarbon revisions keep shifting ware chronologies."
+            },
+            {
+              "label": "Livelihood",
+              "text": "Plastic, steel and cheap ceramics have cut demand for clay vessels."
+            },
+            {
+              "label": "Raw material",
+              "text": "Access to clay and fuel is restricted by land-use and pollution rules."
+            },
+            {
+              "label": "Health",
+              "text": "Lead glazes and kiln smoke."
+            },
+            {
+              "label": "Low value capture",
+              "text": "Middlemen take most of the price of craft pottery."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "PM Vishwakarma, 2023",
+              "text": "Toolkit grant, training and collateral-free credit for potters among 18 trades."
+            },
+            {
+              "label": "KVIC",
+              "text": "Electric wheels and blungers under the Kumhar Sashaktikaran Yojana."
+            },
+            {
+              "label": "GI Act 1999",
+              "text": "Registration and authorised-user status for clusters."
+            },
+            {
+              "label": "One District One Product",
+              "text": "Khurja and Nizamabad promoted as district products."
+            },
+            {
+              "label": "Institutional buyers",
+              "text": "Clay cups (kulhads) at railway stations give potters a steady market."
+            },
+            {
+              "label": "Archaeology",
+              "text": "Publish excavation pottery data promptly for independent dating."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "How does pottery help reconstruct India's early history? Also comment on the state of pottery as a living craft. (15 marks)",
+          "steps": [
+            "Intro: most durable and abundant artefact; wares act as time markers.",
+            "Chronology: OCP, PGW, NBPW sequence at Hastinapur; black-and-red ware in the south.",
+            "Economy and society: NBPW with cities and coins; fine versus coarse ware and status.",
+            "Trade: Roman amphorae and rouletted ware at Arikamedu.",
+            "Limits: wares are not peoples; dates are revised.",
+            "Living craft: Khurja, Jaipur, Longpi; pressure from substitutes; PM Vishwakarma and GI as support.",
+            "Conclusion: pottery links archaeology to a community that still needs a market.",
+            "For 10 marks: chronology, trade, one line each on limits and craft."
+          ],
+          "answer": "Named wares give early India its timeline, but the potters who inherit the craft need markets more than recognition."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: pottery as a source; wants wares tied to period and inference."
+            },
+            {
+              "angle": "Discuss: PGW and NBPW cultures; wants region, date, associated economy."
+            },
+            {
+              "angle": "Examine: evidence of Indo-Roman trade; wants Arikamedu and ware types."
+            },
+            {
+              "angle": "Comment: decline of traditional pottery; wants causes and schemes."
+            },
+            {
+              "angle": "Evaluate: GI tags for crafts; wants benefits and limits for artisans."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

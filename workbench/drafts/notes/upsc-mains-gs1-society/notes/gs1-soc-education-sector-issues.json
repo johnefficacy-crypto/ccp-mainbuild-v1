@@ -1,0 +1,375 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-soc-education-sector-issues",
+  "title": "Education-sector issues: access achieved, learning and equity pending",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Society",
+    "topic_id": "0d808c96-7fb1-457b-b1e8-a940b2e8e9d3",
+    "microtopic_id": "39fd37df-2560-4261-88f2-22dc80632b90",
+    "microtopic_name": "Education-sector issues"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Articles 21A, 45, 46, 51A(k); Right of Children to Free and Compulsory Education Act, 2009",
+    "National Education Policy 2020",
+    "Ministry of Education: All India Survey on Higher Education 2021-22; UDISE+ 2023-24",
+    "Report of the Education Commission (D.S. Kothari), 1964-66",
+    "Supreme Court: Unni Krishnan v. State of Andhra Pradesh (1993); Society for Unaided Private Schools of Rajasthan v. Union of India (2012)"
+  ],
+  "one_line": "India has near-universal primary enrolment under the RTE Act, 2009, but weak learning outcomes, uneven quality and low public spending; NEP 2020 resets structure, language and regulation, with implementation resting on States.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "art21a",
+      "prompt": "Which amendment made education a Fundamental Right?",
+      "answer": "The 86th Amendment, 2002, inserting Article 21A for ages 6 to 14.",
+      "section_key": "core"
+    },
+    {
+      "key": "rte",
+      "prompt": "What does section 12(1)(c) of the RTE Act require?",
+      "answer": "Private unaided schools to reserve 25% of entry-level seats for disadvantaged children.",
+      "section_key": "core"
+    },
+    {
+      "key": "nep-structure",
+      "prompt": "What school structure does NEP 2020 propose?",
+      "answer": "5+3+3+4, covering ages 3 to 18.",
+      "section_key": "core"
+    },
+    {
+      "key": "ger",
+      "prompt": "What is the higher-education GER, and the NEP target?",
+      "answer": "28.4% in AISHE 2021-22; target 50% by 2035.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "six",
+      "prompt": "Which commission first recommended spending 6% of national income on education?",
+      "answer": "The Kothari Commission, 1964-66; NEP 2020 repeats it.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "nipun",
+      "prompt": "What is NIPUN Bharat?",
+      "answer": "The 2021 mission for foundational literacy and numeracy by Grade 3.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "list",
+      "prompt": "In which List is education?",
+      "answer": "Concurrent List, since the 42nd Amendment, 1976.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The problem has shifted from **schooling to learning**. Education is on the **Concurrent List**; States run most schools and universities."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Right",
+              "text": "**Article 21A**; **RTE Act 2009** for ages 6 to 14."
+            },
+            {
+              "label": "Directives and duty",
+              "text": "**Article 45** (early childhood care); **Article 51A(k)** (parents' duty)."
+            },
+            {
+              "label": "Policy",
+              "text": "**NEP 2020** replaces the 1986 policy."
+            },
+            {
+              "label": "School reform",
+              "text": "**5+3+3+4**; foundational literacy; mother tongue as medium where possible till Grade 5."
+            },
+            {
+              "label": "Higher education",
+              "text": "Multidisciplinary universities; four-year degrees; Academic Bank of Credits; single regulator proposed."
+            },
+            {
+              "label": "Schemes",
+              "text": "Samagra Shiksha (2018); PM SHRI schools (2022); PM POSHAN."
+            },
+            {
+              "label": "Related note",
+              "text": "'National Education Policy 2020' and 'Right of Children to Free and Compulsory Education Act, 2009' in the economic and social issues notes give provisions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Access",
+              "Near-universal at primary; falls at secondary and beyond",
+              "Higher-education GER 28.4% (AISHE 2021-22)"
+            ],
+            [
+              "Learning",
+              "Many children cannot read or do arithmetic at grade level",
+              "National Achievement Survey 2021; ASER 2024"
+            ],
+            [
+              "Equity",
+              "Gaps by gender, caste, tribe, disability, region",
+              "Gender Parity Index in higher education 1.01 (AISHE 2021-22)"
+            ],
+            [
+              "Teachers",
+              "Vacancies, single-teacher schools, weak training",
+              "RTE norm of 30:1 at primary"
+            ],
+            [
+              "Finance",
+              "Spending below the 6% goal",
+              "Kothari Commission; NEP 2020"
+            ],
+            [
+              "Private growth",
+              "Low-fee private schools and coaching expand",
+              "Coaching centre guidelines, January 2024"
+            ],
+            [
+              "Higher education",
+              "Quantity over quality; few research universities",
+              "Anusandhan National Research Foundation Act 2023"
+            ],
+            [
+              "Examinations",
+              "Paper leaks and high-stakes entrance tests",
+              "Public Examinations (Prevention of Unfair Means) Act 2024"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "aishe",
+              "claim": "Higher education, AISHE 2021-22",
+              "value": "GER 28.4%; enrolment 4.33 crore; Gender Parity Index 1.01",
+              "as_of": "2024-01-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Education"
+            },
+            {
+              "key": "aser",
+              "claim": "ASER 2024 (rural): Std III children in government schools who can read a Std II text",
+              "value": "23.4%, up from 16.3% in 2022",
+              "as_of": "2025-01-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "ASER Centre, cited in Economic Survey 2024-25"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Kothari Commission",
+              "1964-66",
+              "Common school system; 6%; 10+2+3"
+            ],
+            [
+              "National Policy on Education",
+              "1968; 1986 (modified 1992)",
+              "Three-language formula; Operation Blackboard"
+            ],
+            [
+              "Yashpal Committee",
+              "1993",
+              "'Learning without Burden'"
+            ],
+            [
+              "Unni Krishnan",
+              "1993",
+              "Right to education up to 14 flows from Article 21"
+            ],
+            [
+              "T.M.A. Pai Foundation",
+              "2002",
+              "Autonomy of private and minority institutions"
+            ],
+            [
+              "Society for Unaided Private Schools",
+              "2012",
+              "RTE upheld; unaided minority schools exempt"
+            ],
+            [
+              "RTE (Amendment) Act",
+              "2019",
+              "States may hold back children in Classes 5 and 8"
+            ],
+            [
+              "Kasturirangan Committee",
+              "2019",
+              "Draft of NEP 2020"
+            ],
+            [
+              "PARAKH Rashtriya Sarvekshan",
+              "2024",
+              "National learning survey of Grades 3, 6 and 9"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Language",
+              "text": "The three-language formula is defended as national integration and multilingualism; Tamil Nadu and others oppose it as imposition."
+            },
+            {
+              "label": "Centralisation",
+              "text": "Common entrance tests and a single regulator are seen as standard-setting by the Centre and as erosion of State autonomy by several States."
+            },
+            {
+              "label": "Detention",
+              "text": "Supporters say exams restore accountability; critics say failure pushes out the poor."
+            },
+            {
+              "label": "Public or private",
+              "text": "Vouchers and private schools against the common school ideal."
+            },
+            {
+              "label": "Learning crisis",
+              "text": "Rote teaching; multi-grade classrooms; pandemic loss."
+            },
+            {
+              "label": "Coaching culture",
+              "text": "Stress and student suicides; schools hollowed out."
+            },
+            {
+              "label": "Employability",
+              "text": "Degrees without skills; weak links with industry."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "NEP 2020",
+              "text": "Foundational literacy and numeracy as the first priority; NIPUN Bharat."
+            },
+            {
+              "label": "NEP 2020",
+              "text": "Early childhood education for ages 3 to 6 through anganwadis and pre-primary classes."
+            },
+            {
+              "label": "Teachers",
+              "text": "Four-year integrated B.Ed.; transparent recruitment; continuous training."
+            },
+            {
+              "label": "Assessment",
+              "text": "PARAKH; competency-based board exams."
+            },
+            {
+              "label": "Higher education",
+              "text": "National Research Foundation; accreditation reform; PM-USHA funding to State universities."
+            },
+            {
+              "label": "Examination integrity",
+              "text": "2024 Act; reform of the National Testing Agency after the Radhakrishnan committee."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "India has solved the problem of access to school but not of learning. Discuss in the light of NEP 2020. (15 marks)",
+          "steps": [
+            "Intro: Article 21A and RTE delivered enrolment; learning lags.",
+            "Evidence: national and independent surveys show foundational gaps in Grades 3 and 5.",
+            "Causes: early-years neglect, teacher shortages and training, rote assessment, language of instruction, low spending.",
+            "Equity: girls, SC and ST children, children with disabilities; digital divide.",
+            "NEP 2020 response: 5+3+3+4, early childhood education, NIPUN Bharat, mother tongue, assessment reform.",
+            "Constraints: finance, State capacity, federal disagreement on language and testing.",
+            "Conclusion: the policy is sound on foundations; outcomes depend on teachers and State budgets.",
+            "For 10 marks: evidence, three causes, three NEP measures."
+          ],
+          "answer": "Enrolment was a matter of law and buildings; learning is a matter of teachers and early years, which NEP 2020 names but States must fund."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: access against learning; wants evidence, causes and NEP measures."
+            },
+            {
+              "angle": "Critically examine: NEP 2020; wants structure, strengths and federal objections."
+            },
+            {
+              "angle": "Evaluate: the RTE Act after fifteen years; wants gains, the 25% quota and quality."
+            },
+            {
+              "angle": "Analyse: higher education challenges; wants GER, quality, research, regulation."
+            },
+            {
+              "angle": "Comment: coaching culture and examination stress; wants causes and regulation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-cul-dance-in-india",
+  "title": "Dance in India: classical grammar, social history and survival",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Culture",
+    "topic_id": "32f84035-7aa4-453d-a5fd-e71b653e56fc",
+    "microtopic_id": "24789b2b-e004-466c-9a4e-00d433f58a2e",
+    "microtopic_name": "Dance in India"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Sangeet Natak Akademi: classical dance forms recognised by the Akademi",
+    "NCERT Class XI, Living Craft Traditions of India and Class XII, An Introduction to Indian Art, Part II (performing arts sections)",
+    "Madras Devadasis (Prevention of Dedication) Act, 1947",
+    "UNESCO: Representative List of the Intangible Cultural Heritage of Humanity (elements of India)",
+    "Ministry of Culture, Annual Report 2023-24"
+  ],
+  "one_line": "India's eight classical dances share the grammar of the Natyashastra but grew in temples, courts and villages of different regions; their modern form is a 20th-century revival that also displaced hereditary performers.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "texts",
+      "prompt": "Which two texts are the base of classical dance?",
+      "answer": "Bharata's Natyashastra and Nandikeshvara's Abhinaya Darpana.",
+      "section_key": "core"
+    },
+    {
+      "key": "three",
+      "prompt": "What are nritta, nritya and natya?",
+      "answer": "Pure dance; expressive dance conveying meaning; dramatic representation.",
+      "section_key": "core"
+    },
+    {
+      "key": "abhinaya",
+      "prompt": "Name the four kinds of abhinaya.",
+      "answer": "Angika (body), vachika (speech and song), aharya (costume), sattvika (inner feeling).",
+      "section_key": "core"
+    },
+    {
+      "key": "sattriya",
+      "prompt": "Which classical dance was recognised last?",
+      "answer": "Sattriya of Assam, in 2000; created by Sankaradeva in the 15th century in the sattras.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "kalakshetra",
+      "prompt": "Who led the revival of Bharatanatyam?",
+      "answer": "E. Krishna Iyer and Rukmini Devi Arundale, who founded Kalakshetra in 1936.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "kalamandalam",
+      "prompt": "Who founded Kerala Kalamandalam?",
+      "answer": "The poet Vallathol Narayana Menon, in 1930, reviving Kathakali and Mohiniyattam.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "manipuri",
+      "prompt": "Which ruler shaped Manipuri Ras Lila?",
+      "answer": "Bhagyachandra, in the 18th century, after Vaishnavism spread in Manipur.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Sangeet Natak Akademi** recognises **eight** classical dances. 'Classical' means a codified technique traceable to the **Natyashastra**; the label itself dates from the 20th century."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Elements",
+              "text": "**Nritta, nritya, natya**."
+            },
+            {
+              "label": "Modes",
+              "text": "**Tandava** (vigorous) and **lasya** (graceful)."
+            },
+            {
+              "label": "Expression",
+              "text": "Four **abhinayas**; nine rasas."
+            },
+            {
+              "label": "Settings",
+              "text": "Temple (Bharatanatyam, Odissi), court (Kathak), village troupe (Kuchipudi), monastery (Sattriya), dance-drama (Kathakali)."
+            },
+            {
+              "label": "Folk",
+              "text": "Community dances tied to harvest, season and rite: Bihu, Garba, Bhangra, Ghoomar, Lavani."
+            },
+            {
+              "label": "Evidence",
+              "text": "Sculpture at Chidambaram, Konark and Udayagiri records poses."
+            },
+            {
+              "label": "Related note",
+              "text": "the Prelims note 'Classical and folk dance: the eight classical forms and major folk dances' lists forms, States and exponents."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Form",
+            "Region and origin",
+            "Features",
+            "Revival or key figure"
+          ],
+          "rows": [
+            [
+              "Bharatanatyam",
+              "Tamil Nadu; temple sadir",
+              "Bent knees, geometric lines, solo; alarippu to tillana",
+              "Rukmini Devi; Balasaraswati"
+            ],
+            [
+              "Kathak",
+              "North India; storytellers, then Mughal courts",
+              "Spins, footwork, straight legs; gharanas of Lucknow, Jaipur, Banaras",
+              "Wajid Ali Shah; Birju Maharaj"
+            ],
+            [
+              "Kathakali",
+              "Kerala; 17th century",
+              "Dance-drama; codified make-up; epic themes",
+              "Vallathol"
+            ],
+            [
+              "Odissi",
+              "Odisha; maharis and gotipuas",
+              "Tribhanga and chowk postures",
+              "Kelucharan Mohapatra"
+            ],
+            [
+              "Kuchipudi",
+              "Andhra Pradesh; Brahmin troupes",
+              "Dance-drama; dancing on a brass plate",
+              "Vempati Chinna Satyam"
+            ],
+            [
+              "Manipuri",
+              "Manipur; Vaishnava Ras Lila",
+              "Soft, rounded movement; no stamping",
+              "Tagore took it to Santiniketan"
+            ],
+            [
+              "Mohiniyattam and Sattriya",
+              "Kerala; Assam",
+              "Lasya solo; monastic devotional drama",
+              "Swati Tirunal; Sankaradeva"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Natyashastra",
+              "c. 200 BCE to 200 CE",
+              "Common theory; 'fifth Veda' open to all varnas"
+            ],
+            [
+              "Anti-nautch movement",
+              "From 1892",
+              "Reformers' campaign against temple dancers"
+            ],
+            [
+              "Madras Devadasis Act",
+              "1947",
+              "Ended dedication; hereditary dancers lost their place"
+            ],
+            [
+              "Kalakshetra",
+              "1936",
+              "Institutional training replaces lineage"
+            ],
+            [
+              "Sangeet Natak Akademi",
+              "Set up 1952",
+              "Recognition, awards, documentation"
+            ],
+            [
+              "Chhau and Kalbelia",
+              "Inscribed 2010",
+              "UNESCO intangible heritage: martial and community dances"
+            ],
+            [
+              "Garba of Gujarat",
+              "Inscribed 2023",
+              "Recent intangible heritage listing"
+            ],
+            [
+              "SPIC MACAY",
+              "1977",
+              "Voluntary movement taking classical arts to students"
+            ],
+            [
+              "Zonal Cultural Centres",
+              "1985-86",
+              "Seven centres for folk and tribal arts"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Revival debate",
+              "text": "Revivalists say they rescued a dying art from stigma; scholars such as Davesh Soneji argue devadasi communities were dispossessed and their art sanitised."
+            },
+            {
+              "label": "Narrow access",
+              "text": "Costly training and arangetrams keep classical dance largely urban and upper-caste."
+            },
+            {
+              "label": "Guru-shishya strain",
+              "text": "Long residential training is hard to sustain; complaints of abuse have surfaced in institutions."
+            },
+            {
+              "label": "Folk neglect",
+              "text": "Folk and tribal forms get fewer grants and stages."
+            },
+            {
+              "label": "Tourism dilution",
+              "text": "Shortened hotel-stage versions."
+            },
+            {
+              "label": "Livelihood",
+              "text": "Few salaried positions; reliance on festivals."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Ministry of Culture",
+              "text": "Kala Sanskriti Vikas Yojana gives repertory grants and guru-shishya support."
+            },
+            {
+              "label": "SNA",
+              "text": "Awards, Yuva Puraskar and archives; inventory of intangible heritage."
+            },
+            {
+              "label": "CCRT scholarships",
+              "text": "Young artists aged 10 to 14 supported in traditional forms."
+            },
+            {
+              "label": "NEP 2020",
+              "text": "Arts integrated in school curriculum; artists-in-residence."
+            },
+            {
+              "label": "Institutions",
+              "text": "Internal complaints mechanisms under the POSH Act 2013 in academies."
+            },
+            {
+              "label": "Wider base",
+              "text": "Scholarships and community centres for first-generation learners and hereditary families."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "The classical dances of India are both ancient and modern. Discuss. (15 marks)",
+          "steps": [
+            "Intro: eight forms recognised by the SNA; common root in the Natyashastra.",
+            "Ancient: shared grammar of nritta, nritya, abhinaya; temple sculpture as record.",
+            "Regional growth: temple, court, monastery and village settings give distinct forms.",
+            "Colonial break: loss of patronage; anti-nautch campaign; 1947 Act.",
+            "Modern making: Kalakshetra (1936), Kalamandalam (1930), SNA recognition; stage, solo recital, new audience.",
+            "Critique: displacement of hereditary performers; narrow access today.",
+            "Conclusion: continuity of technique, change of performer, patron and purpose.",
+            "For 10 marks: one line each on root, break, revival, critique."
+          ],
+          "answer": "The technique is two thousand years old; the 'classical' stage form, its patrons and its performers are products of the 20th century."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: antiquity and modernity of classical dance; wants revival history, not a list of forms."
+            },
+            {
+              "angle": "Examine: role of the temple and court; wants patronage and its collapse."
+            },
+            {
+              "angle": "Compare: any two forms; wants origin, technique, theme, costume."
+            },
+            {
+              "angle": "Critically analyse: the devadasi question; wants reform and dispossession arguments."
+            },
+            {
+              "angle": "Suggest: safeguarding folk dances; wants schemes and community control."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

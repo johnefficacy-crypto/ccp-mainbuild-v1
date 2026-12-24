@@ -1,0 +1,350 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-cul-medieval-and-modern-indian-sculpture",
+  "title": "Medieval and modern Indian sculpture: Chola bronzes to Ramkinkar Baij",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Culture",
+    "topic_id": "32f84035-7aa4-453d-a5fd-e71b653e56fc",
+    "microtopic_id": "a078d4ec-9a8b-4478-ba5d-4587ed7b8e4a",
+    "microtopic_name": "Medieval and modern Indian sculpture"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, An Introduction to Indian Art, Part I, chapters 6 and 7 (Indian Bronze Sculpture)",
+    "NCERT Class XII, An Introduction to Indian Art, Part II, chapters on the Bengal School and the modern movement",
+    "Archaeological Survey of India: Group of Monuments at Mahabalipuram (World Heritage Site, 1984); Elephanta Caves (1987)",
+    "National Gallery of Modern Art, New Delhi: collection catalogue, Ramkinkar Baij"
+  ],
+  "one_line": "Medieval sculpture serves the temple (Pallava reliefs, Chola bronzes, Hoysala and Odisha carving); modern sculpture, from the 1930s, leaves the temple for the public square and the artist's own statement.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "lostwax",
+      "prompt": "By what process are Chola bronzes cast?",
+      "answer": "Lost-wax (madhuchchhishta vidhana), solid cast, in an alloy of five metals.",
+      "section_key": "core"
+    },
+    {
+      "key": "nataraja",
+      "prompt": "What do the Nataraja's hands and feet signify?",
+      "answer": "Drum: creation; fire: destruction; raised palm: protection; lifted foot: release; the dwarf underfoot: ignorance.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "relief",
+      "prompt": "What is the great open-air relief at Mamallapuram?",
+      "answer": "'Descent of the Ganga' or 'Arjuna's Penance', Pallava, 7th century.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "elephanta",
+      "prompt": "What is the central image at Elephanta?",
+      "answer": "The three-faced Maheshamurti (Sadashiva), about 6th century.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "pala",
+      "prompt": "Name the stone and centres of Pala sculpture.",
+      "answer": "Black basalt; bronzes from Nalanda and Kurkihar.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "baij",
+      "prompt": "Which work made Ramkinkar Baij known?",
+      "answer": "'Santhal Family' (1938) at Santiniketan, in cement and laterite gravel.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "unity",
+      "prompt": "How tall is the Statue of Unity and whom does it depict?",
+      "answer": "182 metres; Sardar Vallabhbhai Patel; unveiled 31 October 2018 at Kevadia, Gujarat.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Medieval sculpture (7th to 16th century) is **integrated with architecture** and governed by iconographic texts. The break comes with colonial art schools (from the 1850s) and then the modernists."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Stone relief",
+              "text": "Wall programmes narrate myth; the temple is the canvas."
+            },
+            {
+              "label": "Bronze",
+              "text": "**Lost-wax** processional icons, finest under the **Cholas (10th to 12th century)**."
+            },
+            {
+              "label": "Texts",
+              "text": "Shilpa Shastras and Agamas fix proportion and attributes."
+            },
+            {
+              "label": "Sultanate and Mughal north",
+              "text": "Figure sculpture recedes; ornament, jali and inlay flourish."
+            },
+            {
+              "label": "Colonial",
+              "text": "Academic realism taught at Madras (1850), Calcutta (1854), Bombay (1857)."
+            },
+            {
+              "label": "Modern",
+              "text": "Individual expression; new materials such as cement, welded metal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Tradition",
+            "Patron",
+            "Features",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Pallava",
+              "Mamalla, Rajasimha",
+              "Slender figures; open-air narrative",
+              "Descent of the Ganga"
+            ],
+            [
+              "Western Deccan caves",
+              "Kalachuris, Rashtrakutas",
+              "Monumental Shaiva panels",
+              "Elephanta Maheshamurti; Ellora Kailasa"
+            ],
+            [
+              "Chola",
+              "Rajaraja I, Sembiyan Mahadevi",
+              "Bronze icons with poised balance",
+              "Nataraja; Ardhanarishvara"
+            ],
+            [
+              "Pala-Sena",
+              "Palas of Bengal and Bihar",
+              "Polished black stone; small bronzes; Buddhist and Hindu",
+              "Nalanda, Kurkihar"
+            ],
+            [
+              "Chandela and Eastern Ganga",
+              "Dynastic temples",
+              "Sensuous bands of figures; colossal animals",
+              "Khajuraho; Konark"
+            ],
+            [
+              "Hoysala",
+              "Vishnuvardhana",
+              "Soapstone undercutting; signed bracket figures",
+              "Belur madanikas"
+            ],
+            [
+              "Modern",
+              "State, institutions, artists",
+              "Labour, tribal life, abstraction",
+              "Baij; D.P. Roy Chowdhury; Meera Mukherjee"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Sembiyan Mahadevi",
+              "10th century",
+              "Chola queen who commissioned bronzes and temples"
+            ],
+            [
+              "Nataraja at CERN",
+              "Gifted 2004",
+              "Cosmic dance as modern metaphor"
+            ],
+            [
+              "Dhiman and Bitpalo",
+              "9th century",
+              "Pala artists named by Taranatha"
+            ],
+            [
+              "Vijayanagara portraits",
+              "16th century",
+              "Krishnadevaraya with queens, Tirumala"
+            ],
+            [
+              "Triumph of Labour",
+              "1959",
+              "D.P. Roy Chowdhury; Marina Beach, Chennai"
+            ],
+            [
+              "Santhal Family",
+              "1938",
+              "Baij; first modern public sculpture"
+            ],
+            [
+              "Yaksha and Yakshi, RBI Delhi",
+              "1960s",
+              "Baij; ancient type for a modern institution"
+            ],
+            [
+              "Meera Mukherjee",
+              "1960s onwards",
+              "Learnt Bastar dhokra casting; craft into art"
+            ],
+            [
+              "Lalit Kala Akademi",
+              "1954",
+              "National academy for visual arts"
+            ],
+            [
+              "Statue of Unity",
+              "2018",
+              "Ram V. Sutar; monumental public statuary"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Anonymity",
+              "text": "Medieval sculptors are mostly unnamed, apart from Hoysala signatures."
+            },
+            {
+              "label": "Idol theft",
+              "text": "Chola bronzes stolen from village temples reach foreign museums."
+            },
+            {
+              "label": "Art or icon",
+              "text": "Museum display and continuing worship pull in different directions."
+            },
+            {
+              "label": "Statue politics",
+              "text": "Large commemorative statues are defended as national symbols and criticised on cost and priorities."
+            },
+            {
+              "label": "Craft decline",
+              "text": "Hereditary sthapatis and dhokra casters face low returns."
+            },
+            {
+              "label": "Neglect of the modern",
+              "text": "Outdoor works by Baij and others have weathered badly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Repatriation",
+              "text": "The Nataraja of Sripuranthan was returned by Australia in 2014; hundreds of antiquities have come back since."
+            },
+            {
+              "label": "Antiquities and Art Treasures Act 1972",
+              "text": "Compulsory registration; export ban."
+            },
+            {
+              "label": "Geographical indication",
+              "text": "Swamimalai bronze icons registered, protecting the craft name."
+            },
+            {
+              "label": "Government College of Architecture and Sculpture, Mamallapuram",
+              "text": "Formal training in traditional carving."
+            },
+            {
+              "label": "NGMA and Lalit Kala Akademi",
+              "text": "Conservation and exhibition of modern work."
+            },
+            {
+              "label": "In the answer",
+              "text": "Explain one icon's symbolism in full."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Chola bronze sculpture is regarded as the high point of Indian metal art. Discuss its technique, features and significance. (15 marks)",
+          "steps": [
+            "Intro: 10th to 12th century Tamil country; processional icons for temple festivals.",
+            "Technique: lost-wax, solid casting in a five-metal alloy; each piece unique because the mould is broken.",
+            "Features: balanced pose, minimal ornament, expressive hands; Nataraja's ananda tandava.",
+            "Symbolism: creation, preservation, destruction, concealment and grace in one figure.",
+            "Significance: bhakti made mobile; royal patrons such as Sembiyan Mahadevi; a living craft at Swamimalai.",
+            "Conclusion: technical mastery in the service of theology, which is why it travels as a global symbol.",
+            "For 10 marks: technique, Nataraja symbolism and one line on legacy."
+          ],
+          "answer": "The Chola bronze unites flawless casting with a complete theology in a single moving image."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: Chola bronzes; wants technique, iconography, patronage."
+            },
+            {
+              "angle": "Examine: sculpture as part of temple architecture; wants Khajuraho, Konark, Belur."
+            },
+            {
+              "angle": "Trace: change from medieval to modern sculpture; wants art schools and the modernists."
+            },
+            {
+              "angle": "Comment: Nataraja as a symbol; wants each attribute explained."
+            },
+            {
+              "angle": "Evaluate: efforts to recover stolen idols; wants law, cases and gaps."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

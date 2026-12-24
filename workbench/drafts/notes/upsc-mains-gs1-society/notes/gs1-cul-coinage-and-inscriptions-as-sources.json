@@ -1,0 +1,368 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-cul-coinage-and-inscriptions-as-sources",
+  "title": "Coins and inscriptions as sources of Indian history",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Culture",
+    "topic_id": "32f84035-7aa4-453d-a5fd-e71b653e56fc",
+    "microtopic_id": "611e82d1-f407-4a3b-8ba1-5f5d40fb7c31",
+    "microtopic_name": "Coinage of India and inscriptions/coins as sources of history"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History, Part I, Theme 2: Kings, Farmers and Towns",
+    "Archaeological Survey of India, Epigraphy Branch: Epigraphia Indica; Corpus Inscriptionum Indicarum",
+    "Reserve Bank of India Monetary Museum: Indian coinage, ancient to modern",
+    "Union Budget 2023-24, Budget Speech: Bharat Shared Repository of Inscriptions"
+  ],
+  "one_line": "Coins and inscriptions are dated, located, contemporary evidence: they fix chronology, map kingdoms and reveal economy, religion and ideology, but they speak mostly for rulers and donors.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "prinsep",
+      "prompt": "Who deciphered Brahmi and Kharoshthi, and when?",
+      "answer": "James Prinsep, in the 1830s (Ashokan Brahmi in 1837).",
+      "section_key": "core"
+    },
+    {
+      "key": "pmc",
+      "prompt": "What are India's earliest coins?",
+      "answer": "Punch-marked coins of silver and copper, from about the 6th century BCE.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "indogreek",
+      "prompt": "Who first issued coins with rulers' names and portraits?",
+      "answer": "The Indo-Greeks, 2nd century BCE.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "gold",
+      "prompt": "Who issued the first large gold coinage in India?",
+      "answer": "The Kushanas, 1st century CE; the Guptas issued the finest.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "junagadh",
+      "prompt": "What does Rudradaman's Junagadh inscription record?",
+      "answer": "Repair of Sudarshana lake, about 150 CE; an early long inscription in Sanskrit.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "prayag",
+      "prompt": "Who composed the Prayaga prashasti?",
+      "answer": "Harishena, court poet of Samudragupta.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "uttaramerur",
+      "prompt": "What do the Uttaramerur inscriptions describe?",
+      "answer": "Election of village committee members by lot in a Chola-period brahmadeya, 10th century.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "rupiya",
+      "prompt": "Who introduced the silver rupiya?",
+      "answer": "Sher Shah Suri (1540 to 1545), with the copper dam.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Epigraphy** studies inscriptions; **numismatics** studies coins. Both are **primary, contemporary** sources, unlike texts copied over centuries."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Inscriptions",
+              "text": "On rock, pillar, temple wall, copper plate; record orders, grants, donations, victories."
+            },
+            {
+              "label": "Scripts",
+              "text": "**Brahmi** (parent of most Indian scripts), **Kharoshthi** in the north-west."
+            },
+            {
+              "label": "Languages",
+              "text": "Prakrit first; Sanskrit from the 2nd century CE; regional languages later."
+            },
+            {
+              "label": "Coins",
+              "text": "Metal, weight, symbols, legends and find-spots all carry information."
+            },
+            {
+              "label": "Hoards",
+              "text": "Show circulation and trade, such as Roman coins in south India."
+            },
+            {
+              "label": "Institutions",
+              "text": "ASI Epigraphy Branch, Mysuru."
+            },
+            {
+              "label": "Related note",
+              "text": "the Prelims note 'Archaeology, epigraphy and historiography: institutions, inscriptions, dating and law' lists inscriptions and bodies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Coinage",
+            "Period",
+            "Features",
+            "What it tells"
+          ],
+          "rows": [
+            [
+              "Punch-marked",
+              "6th century BCE onwards",
+              "Symbols punched on silver; no names",
+              "Mahajanapadas, merchants, early money economy"
+            ],
+            [
+              "Indo-Greek",
+              "2nd to 1st century BCE",
+              "Portraits; Greek and Kharoshthi legends",
+              "Names of kings otherwise unknown"
+            ],
+            [
+              "Kushana",
+              "1st to 3rd century CE",
+              "Gold; many deities including the Buddha",
+              "Long-distance trade; religious plurality"
+            ],
+            [
+              "Satavahana",
+              "1st century BCE to 3rd century CE",
+              "Lead and potin; ship type",
+              "Maritime trade of the Deccan"
+            ],
+            [
+              "Gupta",
+              "4th to 6th century CE",
+              "Gold with Sanskrit verse; king as archer, lyrist",
+              "Royal ideals; later debasement"
+            ],
+            [
+              "Sultanate",
+              "13th to 14th century",
+              "Silver tanka, copper jital; token currency of 1329 to 1330",
+              "Monetary experiment and its failure"
+            ],
+            [
+              "Sur and Mughal",
+              "16th to 18th century",
+              "Rupiya and dam; fine calligraphy",
+              "Standardised currency; mint towns"
+            ]
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "scripts",
+          "svg": "<svg viewBox=\"0 0 560 96\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Timeline: Ashokan Prakrit inscriptions in the 3rd century BC\"><line x1=\"20\" y1=\"48\" x2=\"540\" y2=\"48\" stroke=\"#555\" stroke-width=\"2\"/><circle cx=\"72\" cy=\"48\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"72\" y=\"32\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">3rd c. BCE</text><text x=\"72\" y=\"70\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">Ashokan Prakrit</text><circle cx=\"176\" cy=\"48\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"176\" y=\"32\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">150 CE</text><text x=\"176\" y=\"70\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">Sanskrit: Junagadh</text><circle cx=\"280\" cy=\"48\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"280\" y=\"32\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">4th c. CE</text><text x=\"280\" y=\"70\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">Gupta prashasti</text><circle cx=\"384\" cy=\"48\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"384\" y=\"32\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">7th c. on</text><text x=\"384\" y=\"70\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">regional languages</text><circle cx=\"488\" cy=\"48\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"488\" y=\"32\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">1837</text><text x=\"488\" y=\"70\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">Brahmi deciphered</text></svg>",
+          "alt": "Timeline: Ashokan Prakrit inscriptions in the 3rd century BCE, Sanskrit at Junagadh about 150 CE, Gupta prashasti in the 4th century, regional languages from the 7th century, and decipherment of Brahmi in 1837.",
+          "caption": "Prakrit comes first, Sanskrit later, regional languages last; decipherment is only in 1837."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Ashokan edicts",
+              "3rd century BCE",
+              "Earliest deciphered inscriptions; dhamma; extent of empire"
+            ],
+            [
+              "Maski edict",
+              "Found 1915",
+              "Names 'Ashoka', confirming Devanampiya Piyadasi"
+            ],
+            [
+              "Hathigumpha",
+              "1st century BCE",
+              "Kharavela of Kalinga"
+            ],
+            [
+              "Junagadh rock",
+              "c. 150 CE",
+              "Mauryan dam repaired by a Shaka ruler"
+            ],
+            [
+              "Prayaga prashasti",
+              "4th century CE",
+              "Samudragupta's conquests"
+            ],
+            [
+              "Aihole inscription",
+              "634 CE",
+              "Ravikirti on Pulakeshin II and Harsha"
+            ],
+            [
+              "Mandasor inscription",
+              "5th century CE",
+              "Silk-weavers' guild building a Sun temple"
+            ],
+            [
+              "Uttaramerur",
+              "c. 920 CE",
+              "Local self-government"
+            ],
+            [
+              "Copper-plate grants",
+              "4th century CE onwards",
+              "Land grants; agrarian and feudalism debate"
+            ],
+            [
+              "BharatSHRI",
+              "Announced 2023",
+              "Digital epigraphy museum; one lakh inscriptions in stage one"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Prashasti bias",
+              "text": "Eulogies exaggerate; the Prayaga text lists only victories."
+            },
+            {
+              "label": "Elite voice",
+              "text": "Peasants and labourers rarely appear, except as subjects of grants."
+            },
+            {
+              "label": "Undated and damaged",
+              "text": "Letters lost; many records use regnal years or no era."
+            },
+            {
+              "label": "Unpublished backlog",
+              "text": "Thousands of copied inscriptions await publication."
+            },
+            {
+              "label": "Reading debasement",
+              "text": "Fewer or baser Gupta coins are read as economic decline by R.S. Sharma and disputed by others."
+            },
+            {
+              "label": "Treasure trove losses",
+              "text": "Hoards are melted or sold before reporting."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Indian Treasure Trove Act 1878",
+              "text": "Finders must report; needs updating with fair rewards."
+            },
+            {
+              "label": "BharatSHRI, Budget 2023-24",
+              "text": "Digitisation of ASI estampages at Hyderabad."
+            },
+            {
+              "label": "ASI Epigraphy Branch",
+              "text": "Clear the publication backlog; train epigraphists in old scripts."
+            },
+            {
+              "label": "Indian Institute of Research in Numismatic Studies, Nashik",
+              "text": "Documentation and training."
+            },
+            {
+              "label": "Museums",
+              "text": "RBI Monetary Museum and site museums for public access."
+            },
+            {
+              "label": "In the answer",
+              "text": "Pair every claim with one inscription or coin type."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Assess the importance of coins and inscriptions in reconstructing ancient Indian history. What are their limitations? (15 marks)",
+          "steps": [
+            "Intro: contemporary, dated, located evidence; define epigraphy and numismatics.",
+            "Political history: Ashokan edicts for extent; Prayaga prashasti; Indo-Greek kings known only from coins.",
+            "Economy: punch-marked coins and monetisation; Roman hoards; guilds at Mandasor; land-grant charters.",
+            "Religion and ideology: Kushana deities; Gupta king-types; donations to sanghas and temples.",
+            "Administration and society: Uttaramerur; Junagadh's irrigation.",
+            "Limitations: eulogy, elite bias, gaps, uncertain dates; need to read with texts and archaeology.",
+            "Conclusion: indispensable framework, to be corroborated.",
+            "For 10 marks: one example per head and two limits."
+          ],
+          "answer": "Coins and inscriptions give ancient India its dates and dynasties, but they record what the powerful chose to say."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Assess: value and limits of the sources; wants examples for each use."
+            },
+            {
+              "angle": "Discuss: Gupta coinage as a mirror of its age; wants types, metal, decline debate."
+            },
+            {
+              "angle": "Examine: land grants and social change; wants copper plates and the feudalism argument."
+            },
+            {
+              "angle": "Explain: how Ashoka was identified; wants Prinsep, Maski, titles."
+            },
+            {
+              "angle": "Comment: coins as evidence of trade; wants Roman hoards, Kushana gold, Satavahana ship type."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

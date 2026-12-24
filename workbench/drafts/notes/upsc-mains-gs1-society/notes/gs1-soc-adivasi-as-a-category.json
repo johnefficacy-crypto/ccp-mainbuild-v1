@@ -1,0 +1,370 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-soc-adivasi-as-a-category",
+  "title": "'Adivasi' as a category: identity, law and the autonomy-integration debate",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Society",
+    "topic_id": "0d808c96-7fb1-457b-b1e8-a940b2e8e9d3",
+    "microtopic_id": "bc25126f-b87b-48ab-815a-e38d4695b353",
+    "microtopic_name": "'Adivasi' as a category"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Articles 15(4), 46, 244, 275(1), 330, 332, 338A, 342, 366(25); Fifth and Sixth Schedules",
+    "Panchayats (Extension to the Scheduled Areas) Act, 1996; Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act, 2006",
+    "Report of the High Level Committee on Socio-Economic, Health and Educational Status of Tribal Communities (Virginius Xaxa), 2014",
+    "Supreme Court: Samatha v. State of Andhra Pradesh (1997); Orissa Mining Corporation v. Ministry of Environment and Forests (2013)",
+    "NCERT Class XII Sociology, Indian Society, chapter 3"
+  ],
+  "one_line": "'Adivasi' is a political self-description meaning original inhabitant; the Constitution instead uses 'Scheduled Tribes', a legal list under Article 342, and policy has swung between isolation, assimilation and integration with autonomy.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "term",
+      "prompt": "What does 'Adivasi' mean, and does the Constitution use it?",
+      "answer": "'Original inhabitant'; no, the Constitution uses 'Scheduled Tribes' (Articles 342 and 366(25)).",
+      "section_key": "core"
+    },
+    {
+      "key": "lokur",
+      "prompt": "What criteria did the Lokur Committee (1965) give for a Scheduled Tribe?",
+      "answer": "Primitive traits, distinctive culture, geographical isolation, shyness of contact, backwardness.",
+      "section_key": "core"
+    },
+    {
+      "key": "schedules",
+      "prompt": "Which Schedules govern tribal areas?",
+      "answer": "Fifth: Scheduled Areas in ten States. Sixth: Assam, Meghalaya, Tripura and Mizoram.",
+      "section_key": "core"
+    },
+    {
+      "key": "pvtg",
+      "prompt": "How many Particularly Vulnerable Tribal Groups are there?",
+      "answer": "75, identified from 1975 on the Dhebar Commission's lead.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "pesa",
+      "prompt": "What does PESA 1996 do?",
+      "answer": "Extends Panchayati Raj to Fifth Schedule areas with a strong Gram Sabha over land, minor forest produce and local resources.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "niyamgiri",
+      "prompt": "What did the Niyamgiri judgment (2013) decide?",
+      "answer": "Gram Sabhas of the Dongria Kondh must decide whether mining affects their religious and cultural rights.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "panchsheel",
+      "prompt": "Who framed the 'Tribal Panchsheel'?",
+      "answer": "Jawaharlal Nehru, in his 1958 foreword to Verrier Elwin's book on NEFA.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Three words, three meanings: **tribe** (colonial and anthropological), **Scheduled Tribe** (constitutional and administrative), **Adivasi** (a claim to prior belonging, common in central India; in the North-East most groups prefer their own names or 'tribal')."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Legal category",
+              "text": "President notifies under **Article 342**; Parliament alone can alter the list."
+            },
+            {
+              "label": "Criteria",
+              "text": "**Lokur Committee, 1965**; not in the Constitution."
+            },
+            {
+              "label": "Numbers",
+              "text": "**8.6%**, 10.45 crore, 705 notified groups (Census 2011)."
+            },
+            {
+              "label": "Territory",
+              "text": "**Fifth and Sixth Schedules**; Tribes Advisory Councils; Autonomous District Councils."
+            },
+            {
+              "label": "Self-rule and resources",
+              "text": "**PESA 1996**; **Forest Rights Act 2006**."
+            },
+            {
+              "label": "India's position abroad",
+              "text": "All Indians are indigenous; India voted for the UN Declaration on Indigenous Peoples (2007) on that understanding."
+            },
+            {
+              "label": "Related note",
+              "text": "'Tribal welfare and particularly vulnerable tribal groups' in the economic and social issues notes covers schemes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Identity",
+              "Self-naming against state naming",
+              "Jaipal Singh Munda used 'Adivasi' in the Constituent Assembly"
+            ],
+            [
+              "Historical",
+              "Colonial forest and land laws broke customary rights; revolts followed",
+              "Santhal Hul 1855; Birsa Munda's Ulgulan 1899-1900"
+            ],
+            [
+              "Land and forest",
+              "Displacement by dams, mines, sanctuaries",
+              "Xaxa Committee: tribals are a disproportionate share of the displaced"
+            ],
+            [
+              "Governance",
+              "Autonomy on paper, weak in practice",
+              "PESA rules pending or diluted in several States"
+            ],
+            [
+              "Culture",
+              "Language loss and religious change",
+              "Demand for a 'Sarna' code in the Census"
+            ],
+            [
+              "Development",
+              "Gaps in health, nutrition, education",
+              "NFHS-5 indicators for ST households trail the average"
+            ],
+            [
+              "Security",
+              "Left-wing extremism in forested tribal districts",
+              "Planning Commission expert group, 2008, linked it to governance deficits"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "G.S. Ghurye",
+              "1943",
+              "Tribes as 'backward Hindus'; argued for assimilation"
+            ],
+            [
+              "Verrier Elwin",
+              "1939 onwards",
+              "First 'national parks' isolation, later integration with protection"
+            ],
+            [
+              "Tribal Panchsheel",
+              "1958",
+              "Develop along the lines of their own genius; no imposition"
+            ],
+            [
+              "Dhebar Commission",
+              "1960-61",
+              "Identified most vulnerable groups; land alienation"
+            ],
+            [
+              "Lokur Committee",
+              "1965",
+              "Criteria for scheduling"
+            ],
+            [
+              "Samatha judgment",
+              "1997",
+              "No transfer of tribal land in Scheduled Areas to private miners"
+            ],
+            [
+              "Xaxa Committee",
+              "2014",
+              "Displacement, health, education, legal safeguards"
+            ],
+            [
+              "Janjatiya Gaurav Divas",
+              "Since 2021",
+              "15 November, Birsa Munda's birth anniversary"
+            ],
+            [
+              "ILO Convention 107",
+              "Ratified 1958",
+              "India has not ratified Convention 169 (1989)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Indigeneity",
+              "text": "Adivasi organisations claim first-settler status; the State and many historians hold that prior settlement cannot be established for any one group."
+            },
+            {
+              "label": "Integration or autonomy",
+              "text": "Ghurye's assimilation, Elwin's protection, and Nehru's middle path still frame policy."
+            },
+            {
+              "label": "Who is a tribe",
+              "text": "Lokur criteria are dated; demands for inclusion (and resistance from listed groups) have led to conflict."
+            },
+            {
+              "label": "Religion",
+              "text": "Whether tribal faiths are part of Hinduism, separate, or changed by conversion is contested among communities themselves."
+            },
+            {
+              "label": "Forest rights and conservation",
+              "text": "Rights holders and wildlife groups disagree on settlement in protected areas."
+            },
+            {
+              "label": "Denotified tribes",
+              "text": "Stigma of the Criminal Tribes Act 1871 persists after its repeal in 1952."
+            },
+            {
+              "label": "Implementation",
+              "text": "Gram Sabha consent is bypassed in land acquisition."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "PESA 1996",
+              "text": "Frame and enforce State rules; Gram Sabha consent as real veto over land and minor minerals."
+            },
+            {
+              "label": "Forest Rights Act 2006",
+              "text": "Complete recognition of individual and community forest resource rights."
+            },
+            {
+              "label": "Xaxa Committee",
+              "text": "Cap displacement, return unused acquired land, strengthen Tribes Advisory Councils."
+            },
+            {
+              "label": "Supreme Court, Niyamgiri",
+              "text": "Cultural and religious rights are part of the Gram Sabha's decision."
+            },
+            {
+              "label": "Idate Commission, 2017",
+              "text": "A permanent commission for denotified and nomadic tribes."
+            },
+            {
+              "label": "Education",
+              "text": "Eklavya Model Residential Schools; mother-tongue primers under NEP 2020."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "janman",
+              "claim": "PM-JANMAN outlay for 75 PVTGs (2023-24 to 2025-26)",
+              "value": "₹24,104 crore; launched 15 November 2023",
+              "as_of": "2023-11-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Tribal Affairs"
+            },
+            {
+              "key": "dajgua",
+              "claim": "Dharti Aaba Janjatiya Gram Utkarsh Abhiyan",
+              "value": "₹79,156 crore over five years for about 63,000 tribal-majority villages; launched 2 October 2024",
+              "as_of": "2024-10-02",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Tribal Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Is 'tribe' in India a category of culture or of administration? Discuss how this affects policy towards Adivasis. (15 marks)",
+          "steps": [
+            "Intro: three terms; Scheduled Tribe is a legal list under Article 342.",
+            "Administrative: Lokur criteria; State-specific lists; same group scheduled in one State and not in the next.",
+            "Cultural and political: 'Adivasi' as self-identity tied to land, forest and history of resistance.",
+            "Policy consequences: debates on inclusion; isolation, assimilation, integration; Tribal Panchsheel.",
+            "Law: Fifth and Sixth Schedules, PESA, Forest Rights Act; Samatha and Niyamgiri.",
+            "Gaps: displacement, weak Gram Sabhas, development deficits (Xaxa).",
+            "Conclusion: treat the category as a claim to rights and self-rule, not only as a welfare list.",
+            "For 10 marks: the two meanings, two laws, two gaps."
+          ],
+          "answer": "The State sees a list and the people see a homeland; policy works best where the legal category is used to secure self-rule over land and forest."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: tribe as category; wants legal, anthropological and self-identity meanings."
+            },
+            {
+              "angle": "Critically examine: integration policy; wants Ghurye, Elwin, Nehru and present practice."
+            },
+            {
+              "angle": "Evaluate: PESA and the Forest Rights Act; wants promise and implementation."
+            },
+            {
+              "angle": "Analyse: development and displacement; wants Xaxa data and court rulings."
+            },
+            {
+              "angle": "Comment: demands for Scheduled Tribe status; wants criteria and the conflicts they cause."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

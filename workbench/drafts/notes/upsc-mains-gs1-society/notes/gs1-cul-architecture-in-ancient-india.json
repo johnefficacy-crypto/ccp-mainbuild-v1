@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-cul-architecture-in-ancient-india",
+  "title": "Architecture in ancient India: from brick towns to stone temples",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Culture",
+    "topic_id": "32f84035-7aa4-453d-a5fd-e71b653e56fc",
+    "microtopic_id": "537f74e9-41ab-45b2-947b-de8daec9a50b",
+    "microtopic_name": "Architecture in ancient India"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, An Introduction to Indian Art, Part I, chapters 2 to 6",
+    "NCERT Class XII, Themes in Indian History, Part I, Theme 4: Thinkers, Beliefs and Buildings",
+    "Ancient Monuments and Archaeological Sites and Remains Act, 1958 (as amended in 2010)",
+    "Comptroller and Auditor General, Report No. 18 of 2013: Preservation and Conservation of Monuments and Antiquities"
+  ],
+  "one_line": "Ancient Indian architecture moves from Harappan brick towns through Mauryan polished stone and rock-cut caves to the Gupta structural temple; the material changes, the wooden forms persist.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "brick",
+      "prompt": "What brick ratio is standard across Harappan cities?",
+      "answer": "1 : 2 : 4 (thickness : width : length), in burnt brick.",
+      "section_key": "core"
+    },
+    {
+      "key": "lomas",
+      "prompt": "Which is the earliest dated rock-cut cave group in India?",
+      "answer": "The Barabar caves, Bihar, 3rd century BCE; Lomas Rishi copies a wooden hut front in stone.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "t17",
+      "prompt": "Which building shows the earliest form of the structural temple?",
+      "answer": "Temple 17 at Sanchi, early 5th century: flat roof, square sanctum, pillared porch.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "deogarh",
+      "prompt": "Which Gupta temple shows an early shikhara and the panchayatana plan?",
+      "answer": "The Dashavatara temple at Deogarh, Uttar Pradesh, early 6th century.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "kailasa",
+      "prompt": "What is distinctive about the Kailasa temple at Ellora?",
+      "answer": "It is a monolith cut from the top downwards, under the Rashtrakuta king Krishna I, 8th century.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "amasr",
+      "prompt": "What zones does the AMASR Act protect around a monument?",
+      "answer": "A prohibited area of 100 metres and a regulated area of a further 200 metres.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "cag",
+      "prompt": "What did the CAG find in 2013 about protected monuments?",
+      "answer": "Ninety-two centrally protected monuments could not be traced.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ancient architecture is read through **material** (brick, wood, rock, dressed stone), **patron** (state, sangha, guild, king) and **function** (civic, memorial, monastic, temple). An answer should show evolution, not a list of sites."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Harappan",
+              "text": "Civic, not religious; burnt brick in a **1 : 2 : 4** ratio; no building securely identified as a temple or palace."
+            },
+            {
+              "label": "Mauryan",
+              "text": "First large-scale stone; court art under **Ashoka (c. 268 to 232 BCE)**."
+            },
+            {
+              "label": "Post-Mauryan",
+              "text": "Stupas rebuilt in stone and caves cut in the Western Ghats with **collective donations**."
+            },
+            {
+              "label": "Gupta",
+              "text": "The **structural temple** appears, in the 5th century CE."
+            },
+            {
+              "label": "Thread",
+              "text": "Stone copies wood: the chaitya arch, ribbed vault and railing are carpentry forms."
+            },
+            {
+              "label": "Related note",
+              "text": "the Prelims notes 'Temple architecture: Nagara, Dravida and Vesara styles' and 'Buddhist and Jain rock-cut architecture' hold the site lists."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Period",
+            "Patron",
+            "Features",
+            "Example site"
+          ],
+          "rows": [
+            [
+              "Harappan, c. 2600 to 1900 BCE",
+              "Civic authority",
+              "Grid streets, citadel and lower town, covered drains, reservoirs",
+              "Mohenjo-daro Great Bath; Dholavira"
+            ],
+            [
+              "Mauryan, 3rd century BCE",
+              "Imperial court",
+              "Monolithic polished pillars, pillared hall, first rock-cut caves",
+              "Sarnath; Kumrahar; Barabar"
+            ],
+            [
+              "Post-Mauryan, 2nd century BCE to 3rd century CE",
+              "Shungas, Satavahanas, merchants, monks",
+              "Stone railings and toranas; chaitya halls and viharas",
+              "Sanchi, Bharhut, Karle, Amaravati"
+            ],
+            [
+              "Gupta, 4th to 6th century",
+              "Guptas, Vakatakas",
+              "Flat-roofed shrine to shikhara; brick temples; painted caves",
+              "Sanchi Temple 17; Deogarh; Bhitargaon; Ajanta"
+            ],
+            [
+              "Early South and Deccan, 6th to 8th century",
+              "Pallavas, Chalukyas, Rashtrakutas",
+              "Rock-cut to structural; both styles tried side by side",
+              "Mamallapuram; Pattadakal; Ellora Kailasa"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Dholavira",
+              "Inscribed 2021",
+              "Three-part town, stone use, water storage"
+            ],
+            [
+              "Lomas Rishi cave",
+              "3rd century BCE",
+              "Wooden facade copied in rock; given to Ajivikas"
+            ],
+            [
+              "Sanchi Great Stupa",
+              "3rd century BCE onwards",
+              "Ashokan brick core, later stone casing and gateways"
+            ],
+            [
+              "Karle chaitya",
+              "c. 1st century CE",
+              "Largest chaitya hall; donor inscriptions of traders and Yavanas"
+            ],
+            [
+              "Temple 17, Sanchi",
+              "Early 5th century",
+              "Earliest surviving temple form"
+            ],
+            [
+              "Dashavatara temple, Deogarh",
+              "Early 6th century",
+              "Early shikhara; panchayatana plan; Vishnu panels"
+            ],
+            [
+              "Bhitargaon",
+              "5th century",
+              "Brick temple with terracotta panels"
+            ],
+            [
+              "Shore Temple, Mamallapuram",
+              "c. 700 to 728",
+              "Structural Dravida under Narasimhavarman II"
+            ],
+            [
+              "Kailasa, Ellora",
+              "8th century",
+              "Monolithic climax of rock-cut tradition"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Perishable record",
+              "text": "Wood and mud brick have vanished, so the sequence before the Mauryas is thin."
+            },
+            {
+              "label": "The long gap",
+              "text": "Over a millennium separates Harappan cities from Mauryan stone with no monumental link."
+            },
+            {
+              "label": "Foreign influence debate",
+              "text": "Marshall and Wheeler saw Achaemenid models in Mauryan pillars; Coomaraswamy and Niharranjan Ray stressed Indian features."
+            },
+            {
+              "label": "Sectarian labels",
+              "text": "'Buddhist' or 'Hindu' architecture hides shared guilds and shared forms."
+            },
+            {
+              "label": "Survival bias",
+              "text": "Religious monuments survive; houses and palaces do not."
+            },
+            {
+              "label": "Conservation",
+              "text": "Weathering, encroachment and visitor pressure at Ajanta, Sanchi and Mamallapuram."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "AMASR Act 1958, amended 2010",
+              "text": "100 metre prohibited and 200 metre regulated zones; National Monuments Authority."
+            },
+            {
+              "label": "CAG, 2013",
+              "text": "Complete the inventory of monuments and antiquities; 92 monuments were untraceable."
+            },
+            {
+              "label": "National Mission on Monuments and Antiquities, 2007",
+              "text": "A national register of built heritage and antiquities."
+            },
+            {
+              "label": "Adopt a Heritage, 2017",
+              "text": "Companies and trusts maintain visitor amenities at protected sites."
+            },
+            {
+              "label": "World Heritage route",
+              "text": "Nomination forces a management plan and buffer zone, as at Dholavira."
+            },
+            {
+              "label": "In the answer",
+              "text": "Tie each claim to one dated site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Ancient Indian architecture changed its material but kept its forms.\" Discuss with examples. (15 marks)",
+          "steps": [
+            "Intro: brick towns to stone temples over three millennia; thesis on continuity of form.",
+            "Wood into rock: Lomas Rishi facade; chaitya arch and ribbed vault at Karle; Sanchi railing as stone carpentry.",
+            "Brick core, stone skin: Ashokan stupa at Sanchi enlarged with gateways under later patrons.",
+            "Cave into temple: Gupta flat-roofed Temple 17, then Deogarh shikhara; Mamallapuram rathas copy hut and wagon-roof shapes.",
+            "What did change: patronage (state to guild to king), scale, and the image in the sanctum.",
+            "Conclusion: innovation worked through translation of older forms, which gives Indian architecture its continuity.",
+            "For 10 marks: drop the Harappan line and merge the last two heads."
+          ],
+          "answer": "Each new material was first used to copy the older one, so form outlived technique from Barabar to Mamallapuram."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: continuity and change in ancient architecture; wants a thread across periods, not a list."
+            },
+            {
+              "angle": "Examine: the role of patronage; wants state, sangha and merchant donors with inscriptions."
+            },
+            {
+              "angle": "Trace: evolution of the temple from the cave; wants Barabar, Karle, Temple 17, Deogarh in order."
+            },
+            {
+              "angle": "Evaluate: foreign influence on Mauryan stone; wants both readings and the differences from Persepolis."
+            },
+            {
+              "angle": "Comment: architecture as a source for social history; wants donors, trade routes and religious change."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

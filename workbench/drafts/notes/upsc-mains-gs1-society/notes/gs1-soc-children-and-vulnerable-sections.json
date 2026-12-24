@@ -1,0 +1,353 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-soc-children-and-vulnerable-sections",
+  "title": "Children and vulnerable sections: protection, exploitation and the law",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Society",
+    "topic_id": "0d808c96-7fb1-457b-b1e8-a940b2e8e9d3",
+    "microtopic_id": "3ffa1fcb-5db4-41ef-afb5-b6637d76b9d4",
+    "microtopic_name": "Children and vulnerable-section issues"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Articles 15(3), 21A, 23, 24, 39(e) and (f), 45",
+    "Juvenile Justice (Care and Protection of Children) Act, 2015 (amended 2021); Protection of Children from Sexual Offences Act, 2012 (amended 2019)",
+    "Child and Adolescent Labour (Prohibition and Regulation) Act, 1986 (as amended in 2016); Prohibition of Child Marriage Act, 2006; Bonded Labour System (Abolition) Act, 1976",
+    "Law Commission of India, 283rd Report: Age of Consent under the POCSO Act (2023)",
+    "National Crime Records Bureau: Crime in India 2022",
+    "Census of India 2011: child labour and age tables"
+  ],
+  "one_line": "Children, the elderly, bonded and sanitation workers and trafficked persons are vulnerable because they depend on others for protection; India has strong laws (JJ Act, POCSO, child labour and bonded labour laws) and weak enforcement.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "art24",
+      "prompt": "What does Article 24 prohibit?",
+      "answer": "Employment of children below 14 in factories, mines or other hazardous work.",
+      "section_key": "core"
+    },
+    {
+      "key": "cl2016",
+      "prompt": "What did the 2016 child labour amendment do?",
+      "answer": "Banned all work below 14 (except family enterprise after school and child artists); barred adolescents of 14 to 18 from hazardous work.",
+      "section_key": "core"
+    },
+    {
+      "key": "census",
+      "prompt": "How many child workers did Census 2011 count?",
+      "answer": "About 1.01 crore in the 5 to 14 age group.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "jj",
+      "prompt": "What does the JJ Act, 2015 allow for ages 16 to 18?",
+      "answer": "Trial as an adult for heinous offences after a preliminary assessment by the Juvenile Justice Board.",
+      "section_key": "issues"
+    },
+    {
+      "key": "pocso",
+      "prompt": "Whom does POCSO protect, and is it gender-neutral?",
+      "answer": "Every person below 18; yes; with mandatory reporting and special courts.",
+      "section_key": "core"
+    },
+    {
+      "key": "ilo",
+      "prompt": "Which ILO conventions on child labour did India ratify in 2017?",
+      "answer": "Convention 138 (minimum age) and Convention 182 (worst forms).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "scav",
+      "prompt": "What compensation did the Supreme Court fix for sewer deaths in 2023?",
+      "answer": "₹30 lakh (Balram Singh v. Union of India), up from ₹10 lakh fixed in 2014.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'Vulnerable' means **higher risk of harm and lower capacity to resist it**. The note on social empowerment covers Scheduled Castes and Tribes, disability and transgender rights; this note covers children and those exposed to exploitation."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constitution",
+              "text": "**Articles 15(3), 21A, 23, 24, 39(e), 39(f)**."
+            },
+            {
+              "label": "Child",
+              "text": "Below **18** under the JJ Act and POCSO; below **14** under the child labour law."
+            },
+            {
+              "label": "Institutions",
+              "text": "NCPCR (2007); Child Welfare Committees; Juvenile Justice Boards; District Child Protection Units."
+            },
+            {
+              "label": "Scheme",
+              "text": "**Mission Vatsalya** for child protection; Mission Shakti for women."
+            },
+            {
+              "label": "Forced labour",
+              "text": "**Article 23**; Bonded Labour Act 1976; Immoral Traffic (Prevention) Act 1956."
+            },
+            {
+              "label": "Elderly",
+              "text": "Maintenance and Welfare of Parents and Senior Citizens Act 2007."
+            },
+            {
+              "label": "Related note",
+              "text": "'Social legislation for women, children and the elderly' in the economic and social issues notes lists the Acts and sections."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "Risk",
+            "Law or data"
+          ],
+          "rows": [
+            [
+              "Child workers",
+              "Lost schooling; hazardous work in homes, farms, kilns",
+              "1.01 crore aged 5 to 14 (Census 2011); 2016 amendment"
+            ],
+            [
+              "Girls",
+              "Early marriage and pregnancy",
+              "23.3% of women aged 20 to 24 married before 18 (NFHS-5); 2006 Act"
+            ],
+            [
+              "Abused children",
+              "Sexual abuse, mostly by known persons",
+              "POCSO 2012; crimes against children 1.62 lakh cases (NCRB 2022)"
+            ],
+            [
+              "Children in conflict with law",
+              "Poverty and neglect behind offending",
+              "JJ Act 2015; Juvenile Justice Boards"
+            ],
+            [
+              "Children online",
+              "Grooming, harmful content, addiction",
+              "Digital Personal Data Protection Act 2023: parental consent below 18"
+            ],
+            [
+              "Trafficked and bonded persons",
+              "Debt, deception, forced work",
+              "Articles 23; 1976 Act"
+            ],
+            [
+              "Sanitation workers",
+              "Deaths in sewers and septic tanks",
+              "2013 Act; ₹30 lakh compensation (2023)"
+            ],
+            [
+              "Elderly",
+              "Neglect, abuse, poverty",
+              "10.4 crore aged 60-plus (2011); 2007 Act"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "UN Convention on the Rights of the Child",
+              "1989; India 1992",
+              "Best interests of the child"
+            ],
+            [
+              "M.C. Mehta v. State of Tamil Nadu",
+              "1996",
+              "Child labour rehabilitation fund"
+            ],
+            [
+              "Bandhua Mukti Morcha v. Union of India",
+              "1984",
+              "Bonded labour and Article 21"
+            ],
+            [
+              "Bachpan Bachao Andolan v. Union of India",
+              "2011",
+              "Children in circuses; trafficking"
+            ],
+            [
+              "Justice Verma Committee",
+              "2013",
+              "Opposed lowering the juvenile age"
+            ],
+            [
+              "Independent Thought v. Union of India",
+              "2017",
+              "Sex with a wife below 18 is rape"
+            ],
+            [
+              "Law Commission, 283rd Report",
+              "2023",
+              "Keep consent age at 18; guided judicial discretion for 16 to 18"
+            ],
+            [
+              "Society for Enlightenment and Voluntary Action v. Union of India",
+              "2024",
+              "Guidelines to enforce the child marriage law"
+            ],
+            [
+              "ILO Conventions 138 and 182",
+              "Ratified 2017",
+              "International commitment"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Juveniles as adults",
+              "text": "Supporters point to grave crimes by older adolescents and public safety; opponents cite the Convention on the Rights of the Child, adolescent brain science and reform prospects."
+            },
+            {
+              "label": "Age of consent",
+              "text": "POCSO criminalises consensual relationships among older teenagers; some High Courts and child-rights groups seek an exception, others fear weakening protection."
+            },
+            {
+              "label": "Family-enterprise exception",
+              "text": "Seen as realistic for poor households by its defenders and as a loophole for child labour by critics."
+            },
+            {
+              "label": "Low conviction and delay",
+              "text": "POCSO courts are overloaded."
+            },
+            {
+              "label": "Institutional care",
+              "text": "Abuse in shelter homes; adoption delays."
+            },
+            {
+              "label": "Data",
+              "text": "Child labour figures date from 2011."
+            },
+            {
+              "label": "Implementation",
+              "text": "Vacant child protection posts; weak rescue and rehabilitation of bonded and sanitation workers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Mission Vatsalya",
+              "text": "Family-based care, sponsorship and foster care before institutions."
+            },
+            {
+              "label": "JJ (Amendment) Act 2021",
+              "text": "District Magistrates issue adoption orders and supervise child care institutions."
+            },
+            {
+              "label": "POCSO",
+              "text": "Fast-track special courts; child-friendly procedures; support persons."
+            },
+            {
+              "label": "Supreme Court, 2024",
+              "text": "Child marriage prohibition officers in every district; awareness and tracking."
+            },
+            {
+              "label": "NAMASTE scheme",
+              "text": "Mechanised cleaning; safety gear; health cover for sewer workers."
+            },
+            {
+              "label": "Schooling as prevention",
+              "text": "RTE enforcement, bridge courses and cash support keep children out of work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Examine the debate on trying juveniles as adults for heinous offences. How should the law balance protection and accountability? (15 marks)",
+          "steps": [
+            "Intro: JJ Act 2015 after the 2012 Delhi case; ages 16 to 18; preliminary assessment.",
+            "Case for: gravity of offence; deterrence; victims' rights; maturity of some older adolescents.",
+            "Case against: Convention on the Rights of the Child; brain development evidence; Verma Committee; risk of hardening in adult prisons.",
+            "How the Act works: Board assesses capacity; Children's Court may try; no death or life without release.",
+            "Concerns in practice: arbitrary assessments; lack of psychologists; poor quality of homes.",
+            "Balance: individualised assessment with expert support; reform-centred custody; address neglect and poverty upstream.",
+            "Conclusion: accountability is compatible with a child-centred system if the assessment is rigorous.",
+            "For 10 marks: two points each side and the balancing mechanism."
+          ],
+          "answer": "The law may hold older adolescents accountable for grave crimes, but only through an expert, individual assessment that keeps reform as the aim."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: juveniles as adults; wants both positions and the statutory safeguard."
+            },
+            {
+              "angle": "Discuss: persistence of child labour; wants causes, the 2016 law and gaps."
+            },
+            {
+              "angle": "Analyse: child marriage; wants data, law and the 2024 guidelines."
+            },
+            {
+              "angle": "Evaluate: POCSO Act; wants strengths, misuse concerns and the consent debate."
+            },
+            {
+              "angle": "Comment: manual scavenging; wants law, judgments and continuing deaths."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

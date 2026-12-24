@@ -1,0 +1,382 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-soc-womens-organizations-and-shgs",
+  "title": "Women's organisations and self-help groups: from reform societies to collectives",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Society",
+    "topic_id": "0d808c96-7fb1-457b-b1e8-a940b2e8e9d3",
+    "microtopic_id": "8b46bafd-4dd6-47df-a1b1-8fefe7f1ff7b",
+    "microtopic_name": "Role of women's organizations and SHGs in Indian history"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Towards Equality: Report of the Committee on the Status of Women in India, 1974",
+    "NABARD: Status of Microfinance in India (annual); SHG-Bank Linkage Programme guidelines, 1992",
+    "Ministry of Rural Development: Deendayal Antyodaya Yojana - National Rural Livelihoods Mission, framework and Annual Report 2023-24",
+    "NCERT Class XII Sociology, Social Change and Development in India, chapter 8: Social Movements",
+    "NCERT Class XII, Themes in Indian History, Part III, Theme 13: Mahatma Gandhi and the Nationalist Movement"
+  ],
+  "one_line": "Women's organisations moved from 19th-century reform by men, to women-led national bodies after 1917, to an autonomous movement after 1974; self-help groups since 1992 have turned collective savings into credit, livelihoods and local voice.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "wia",
+      "prompt": "Which was the first all-India women's organisation, and when?",
+      "answer": "The Women's Indian Association, 1917, Madras: Annie Besant, Margaret Cousins, Dorothy Jinarajadasa.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "aiwc",
+      "prompt": "When was the All India Women's Conference founded?",
+      "answer": "1927; it began with education and campaigned for the Sarda Act (1929).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sewa",
+      "prompt": "Who founded SEWA, and when?",
+      "answer": "Ela Bhatt, 1972, Ahmedabad; a trade union of self-employed women.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "equality",
+      "prompt": "What was 'Towards Equality'?",
+      "answer": "The 1974 report of the Committee on the Status of Women in India; it showed declining sex ratio and work participation.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "linkage",
+      "prompt": "When did the SHG-Bank Linkage Programme begin?",
+      "answer": "1992, as a NABARD pilot linking 500 groups to banks.",
+      "section_key": "core"
+    },
+    {
+      "key": "kudumbashree",
+      "prompt": "What is Kudumbashree?",
+      "answer": "Kerala's poverty eradication mission (1998) built on a three-tier federation of women's neighbourhood groups.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "nrlm",
+      "prompt": "What is the design principle of DAY-NRLM?",
+      "answer": "One woman from every poor rural household in a self-help group, federated at village and cluster level.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **self-help group** is 10 to 20 members, usually women of similar means, who save regularly, lend to each other and then borrow from a bank without collateral. The **Panchasutra**: regular meetings, savings, inter-loaning, repayment, book-keeping."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Reform phase (19th century)",
+              "text": "Men led campaigns on sati, widow remarriage, girls' schooling."
+            },
+            {
+              "label": "Women-led phase (1910s to 1947)",
+              "text": "National organisations; suffrage; role in mass movements."
+            },
+            {
+              "label": "Post-1974",
+              "text": "Autonomous groups on dowry, rape law, work."
+            },
+            {
+              "label": "SHG movement",
+              "text": "MYRADA pilots in the 1980s; **NABARD linkage, 1992**; SGSY 1999; **NRLM 2011**."
+            },
+            {
+              "label": "Three models",
+              "text": "Bank lends to SHG directly; through an NGO facilitator; through an NGO or federation as intermediary."
+            },
+            {
+              "label": "Federations",
+              "text": "Village organisations and cluster-level federations give scale."
+            },
+            {
+              "label": "Related note",
+              "text": "'DAY-NRLM, self-help groups and rural livelihoods' in the economic and social issues notes has scheme details."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "shg-count",
+              "claim": "DAY-NRLM coverage",
+              "value": "About 10 crore households in about 90 lakh self-help groups",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Rural Development"
+            },
+            {
+              "key": "lakhpati",
+              "claim": "Lakhpati Didi target",
+              "value": "Three crore (raised from two crore in the Interim Budget 2024)",
+              "as_of": "2024-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Rural Development"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Organisation or event",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "Reform, 1870s to 1900s",
+              "Arya Mahila Samaj (1882) and Sharda Sadan (1889) of Pandita Ramabai",
+              "Widows' education; women speaking for themselves"
+            ],
+            [
+              "Early bodies, 1900s to 1910s",
+              "Bharat Stree Mahamandal (1910), Sarala Devi Chaudhurani",
+              "First organisation run by women across provinces"
+            ],
+            [
+              "National bodies, 1917 to 1927",
+              "Women's Indian Association; National Council of Women in India (1925); AIWC (1927)",
+              "Franchise, education, marriage-age law"
+            ],
+            [
+              "Freedom struggle",
+              "Salt satyagraha (1930); Quit India (1942)",
+              "Mass participation; leaders such as Sarojini Naidu, Aruna Asaf Ali"
+            ],
+            [
+              "After Independence",
+              "Chipko (1973); anti-arrack movement, Andhra Pradesh (1992)",
+              "Ecology and liquor as women's issues"
+            ],
+            [
+              "Autonomous movement, 1970s to 1980s",
+              "Protests after the Mathura case (1979-80)",
+              "Rape law amended 1983; dowry law tightened"
+            ],
+            [
+              "Collectives, 1972 onwards",
+              "SEWA; SHGs; Kudumbashree",
+              "Credit, work and bargaining power"
+            ]
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "wo-time",
+          "svg": "<svg viewBox=\"0 0 664 96\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Timeline of six dates: 1917 Women's Indian Association, 1927\"><line x1=\"20\" y1=\"48\" x2=\"644\" y2=\"48\" stroke=\"#555\" stroke-width=\"2\"/><circle cx=\"72\" cy=\"48\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"72\" y=\"32\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">1917</text><text x=\"72\" y=\"70\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">Women's Indian Assn</text><circle cx=\"176\" cy=\"48\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"176\" y=\"32\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">1927</text><text x=\"176\" y=\"70\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">AIWC</text><circle cx=\"280\" cy=\"48\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"280\" y=\"32\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">1972</text><text x=\"280\" y=\"70\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">SEWA</text><circle cx=\"384\" cy=\"48\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"384\" y=\"32\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">1974</text><text x=\"384\" y=\"70\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">Towards Equality</text><circle cx=\"488\" cy=\"48\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"488\" y=\"32\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">1992</text><text x=\"488\" y=\"70\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">SHG-bank linkage</text><circle cx=\"592\" cy=\"48\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"592\" y=\"32\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">2011</text><text x=\"592\" y=\"70\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">NRLM</text></svg>",
+          "alt": "Timeline of six dates: 1917 Women's Indian Association, 1927 All India Women's Conference, 1972 SEWA, 1974 Towards Equality report, 1992 SHG-bank linkage, 2011 National Rural Livelihoods Mission.",
+          "caption": "Six dates to anchor the answer: from the first national body to the national SHG mission."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Sarda Act",
+              "1929",
+              "Minimum marriage age; AIWC campaign"
+            ],
+            [
+              "Karachi Resolution",
+              "1931",
+              "Congress commits to equal rights irrespective of sex"
+            ],
+            [
+              "Towards Equality",
+              "1974",
+              "Evidence base of the modern movement"
+            ],
+            [
+              "SEWA",
+              "1972",
+              "Organising informal workers; SEWA Bank 1974"
+            ],
+            [
+              "SHG-Bank Linkage",
+              "1992",
+              "Collateral-free group lending"
+            ],
+            [
+              "73rd Amendment",
+              "1992",
+              "One-third seats for women in panchayats"
+            ],
+            [
+              "Kudumbashree",
+              "1998",
+              "State-wide federation model"
+            ],
+            [
+              "DAY-NRLM",
+              "2011",
+              "National mission; community resource persons"
+            ],
+            [
+              "Lakhpati Didi",
+              "2023",
+              "Target of SHG women earning ₹1 lakh a year"
+            ],
+            [
+              "Namo Drone Didi",
+              "2023-24",
+              "Drones for 15,000 women's SHGs"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Empowerment or debt",
+              "text": "Studies find gains in savings, mobility and voice; critics warn of over-indebtedness and women bearing repayment pressure."
+            },
+            {
+              "label": "Regional skew",
+              "text": "Southern States dominate bank linkage; the North and North-East lag."
+            },
+            {
+              "label": "Consumption loans",
+              "text": "Much borrowing smooths consumption; fewer loans build enterprises."
+            },
+            {
+              "label": "Elite capture and exclusion",
+              "text": "The poorest, single women and some Dalit and Adivasi households are left out."
+            },
+            {
+              "label": "Market links",
+              "text": "Products lack design, branding and buyers."
+            },
+            {
+              "label": "State dependence",
+              "text": "Groups used as delivery agents for schemes may lose autonomy."
+            },
+            {
+              "label": "Movement fragmentation",
+              "text": "Class, caste and religion divide women's organisations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "DAY-NRLM",
+              "text": "Federate groups; interest subvention; community-managed funds."
+            },
+            {
+              "label": "Rangarajan Committee on Financial Inclusion, 2008",
+              "text": "Extend linkage to under-served regions; SHG federations as intermediaries."
+            },
+            {
+              "label": "RBI",
+              "text": "SHG lending counts as priority-sector credit; collateral-free limit raised over time."
+            },
+            {
+              "label": "Markets",
+              "text": "GeM 'Saras' storefront and e-commerce onboarding for SHG products."
+            },
+            {
+              "label": "Skills and enterprise",
+              "text": "Start-up Village Entrepreneurship Programme; Lakhpati Didi."
+            },
+            {
+              "label": "Beyond credit",
+              "text": "Use federations for nutrition, panchayat participation and action against violence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Trace the evolution of women's organisations in India and evaluate the role of self-help groups in women's empowerment. (15 marks)",
+          "steps": [
+            "Intro: three phases of organisation, then the SHG turn in 1992.",
+            "Reform to national bodies: Ramabai; WIA 1917; AIWC 1927; Sarda Act; franchise.",
+            "Nationalist and post-Independence movements: salt satyagraha; Chipko; anti-arrack.",
+            "Autonomous movement: Towards Equality 1974; Mathura protests; legal reform.",
+            "SHGs: linkage model, NRLM federations; gains in savings, credit, mobility, panchayat presence.",
+            "Limits: debt, regional skew, market access, exclusion of the poorest.",
+            "Conclusion: SHGs give economic footing; lasting empowerment needs assets, markets and political voice.",
+            "For 10 marks: one line per phase; SHG gains and limits in two heads."
+          ],
+          "answer": "Women's organising moved from petitions for reform to collectives with their own capital; SHGs succeed where credit is joined to markets and voice."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Trace and evaluate: organisations and SHGs; wants phases with dates and a balanced assessment."
+            },
+            {
+              "angle": "Discuss: women in the freedom struggle; wants organisations, movements, leaders."
+            },
+            {
+              "angle": "Examine: SHGs and poverty reduction; wants models, evidence, limits."
+            },
+            {
+              "angle": "Compare: Kudumbashree and the NRLM model; wants structure and outcomes."
+            },
+            {
+              "angle": "Comment: the contemporary women's movement; wants issues, diversity, digital campaigns."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

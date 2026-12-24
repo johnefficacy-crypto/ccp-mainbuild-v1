@@ -1,0 +1,407 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-soc-recent-marginalised-vulnerable-welfare",
+  "title": "Recent developments: welfare of marginalised and vulnerable groups",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Society",
+    "topic_id": "0d808c96-7fb1-457b-b1e8-a940b2e8e9d3",
+    "microtopic_id": "7eb21f06-3f74-401b-9246-571fb2e63d07",
+    "microtopic_name": "Recent developments: marginalised & vulnerable-group welfare"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Tribal Affairs: PM-JANMAN guidelines, 2023; Dharti Aaba Janjatiya Gram Utkarsh Abhiyan guidelines, 2024",
+    "Supreme Court: State of Punjab v. Davinder Singh (2024); Sukanya Shantha v. Union of India (2024); Balram Singh v. Union of India (2023)",
+    "Ministry of Social Justice and Empowerment, Annual Report 2023-24",
+    "Press Information Bureau: Ayushman Vay Vandana (AB-PMJAY for citizens aged 70 and above), October 2024",
+    "Constitution of India, Articles 15(4), 16(4), 17, 41, 46, 338 to 342A"
+  ],
+  "one_line": "Recent welfare for marginalised groups relies on saturation missions for tribal communities, wider health cover for the old, court-led changes on caste, and a coming caste count; the test is delivery to the last household.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "pvtg",
+      "prompt": "What does PM-JANMAN target?",
+      "answer": "75 Particularly Vulnerable Tribal Groups, with 11 basic interventions through nine ministries.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "davinder",
+      "prompt": "What did the Supreme Court permit in Davinder Singh (2024)?",
+      "answer": "Sub-classification of Scheduled Castes by States for reservation, based on data.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "prison",
+      "prompt": "What did Sukanya Shantha (2024) strike down?",
+      "answer": "Prison manual rules assigning work and barracks by caste.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "vay",
+      "prompt": "What does Ayushman Vay Vandana provide?",
+      "answer": "PM-JAY cover of ₹5 lakh a year for every citizen aged 70 and above, regardless of income.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "namaste",
+      "prompt": "What is NAMASTE?",
+      "answer": "National Action for Mechanised Sanitation Ecosystem: profiling, safety gear, training and mechanisation for sewer and septic tank workers.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "smile",
+      "prompt": "What does the SMILE scheme cover?",
+      "answer": "Rehabilitation of transgender persons and of persons engaged in begging.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "saturation",
+      "prompt": "What is the 'saturation approach'?",
+      "answer": "Taking every eligible scheme to every eligible household in a defined area, instead of waiting for applications.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Standing background**: Articles **15(4), 16(4), 17, 41 and 46** and the National Commissions frame policy for Scheduled Castes, Scheduled Tribes, backward classes, minorities, persons with disabilities, the elderly and transgender persons. The note on social empowerment has the static law."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Trend 1",
+              "text": "**Saturation missions** in tribal habitations and districts."
+            },
+            {
+              "label": "Trend 2",
+              "text": "**Court-driven change** on caste: sub-classification, prisons, sewer deaths."
+            },
+            {
+              "label": "Trend 3",
+              "text": "**Universal entitlements by age**, not income, for the elderly."
+            },
+            {
+              "label": "Trend 4",
+              "text": "**Data**: caste to be enumerated in the next Census."
+            },
+            {
+              "label": "Delivery",
+              "text": "Direct benefit transfer; convergence across ministries; outreach camps."
+            },
+            {
+              "label": "Federal",
+              "text": "Most delivery is by States and local bodies."
+            },
+            {
+              "label": "Related note",
+              "text": "'Tribal welfare and particularly vulnerable tribal groups', 'Welfare schemes for senior citizens' and 'Sanitation worker welfare and mechanised sanitation: NAMASTE' in the economic and social issues notes give scheme detail."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "Recent measure",
+            "What it does",
+            "Open question"
+          ],
+          "rows": [
+            [
+              "Particularly vulnerable tribes",
+              "PM-JANMAN, 2023",
+              "Housing, roads, water, health, education, livelihoods in PVTG habitations",
+              "Reaching scattered hamlets; land and forest rights"
+            ],
+            [
+              "Scheduled Tribes",
+              "Dharti Aaba Abhiyan, 2024",
+              "Saturation of 25 interventions in tribal-majority villages",
+              "Convergence across 17 ministries"
+            ],
+            [
+              "Scheduled Castes",
+              "Davinder Singh, 2024",
+              "States may sub-classify for reservation",
+              "Data, criteria and political selection"
+            ],
+            [
+              "Prisoners from marginalised castes",
+              "Sukanya Shantha, 2024",
+              "Caste-based prison work unconstitutional; manuals to be revised",
+              "Compliance by States"
+            ],
+            [
+              "Sanitation workers",
+              "NAMASTE; Balram Singh, 2023",
+              "Mechanisation; ₹30 lakh for sewer deaths",
+              "Deaths continue; contractors evade liability"
+            ],
+            [
+              "Senior citizens",
+              "Ayushman Vay Vandana, 2024",
+              "₹5 lakh health cover at 70-plus",
+              "Hospital access; outpatient costs uncovered"
+            ],
+            [
+              "Transgender persons and people in begging",
+              "SMILE, 2022",
+              "Shelter, skilling, health",
+              "Scale and awareness"
+            ],
+            [
+              "Persons with disabilities",
+              "Rajive Raturi, 2024",
+              "Accessibility rules to be mandatory",
+              "Timelines and budgets"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Dhebar Commission",
+              "1960-61",
+              "Origin of the PVTG category"
+            ],
+            [
+              "Xaxa Committee",
+              "2014",
+              "Tribal health, education, displacement"
+            ],
+            [
+              "Justice Rohini Commission",
+              "Report 2023",
+              "OBC sub-categorisation"
+            ],
+            [
+              "E.V. Chinnaiah v. State of Andhra Pradesh",
+              "2004",
+              "Earlier bar on sub-classification, now overruled"
+            ],
+            [
+              "Eklavya Model Residential Schools",
+              "Expanded since 2018-19",
+              "Tribal education"
+            ],
+            [
+              "PM-AJAY",
+              "2021-22",
+              "Merged schemes for Scheduled Caste habitations"
+            ],
+            [
+              "PM Vishwakarma",
+              "2023",
+              "Artisans from 18 trades, many from backward classes"
+            ],
+            [
+              "Janjatiya Gaurav Divas",
+              "Since 2021",
+              "Recognition of tribal heritage"
+            ],
+            [
+              "India Ageing Report, UNFPA",
+              "2023",
+              "Scale of the ageing challenge"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "janman",
+              "claim": "PM-JANMAN outlay (2023-24 to 2025-26)",
+              "value": "₹24,104 crore; launched 15 November 2023",
+              "as_of": "2023-11-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Tribal Affairs"
+            },
+            {
+              "key": "dajgua",
+              "claim": "Dharti Aaba Janjatiya Gram Utkarsh Abhiyan",
+              "value": "₹79,156 crore; about 63,000 villages; launched 2 October 2024",
+              "as_of": "2024-10-02",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Tribal Affairs"
+            },
+            {
+              "key": "vay-vandana",
+              "claim": "AB-PMJAY for all aged 70 and above",
+              "value": "Launched 29 October 2024; about 6 crore senior citizens eligible",
+              "as_of": "2024-10-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "National Health Authority"
+            },
+            {
+              "key": "subclass",
+              "claim": "State of Punjab v. Davinder Singh",
+              "value": "Decided 1 August 2024; seven judges, 6:1",
+              "as_of": "2024-08-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Supreme Court of India"
+            },
+            {
+              "key": "caste-count",
+              "claim": "Caste enumeration",
+              "value": "Approved 30 April 2025 for the next Census; reference date 1 March 2027",
+              "as_of": "2025-06-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Registrar General and Census Commissioner of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Sub-classification",
+              "text": "Supported as reaching the most deprived sub-castes; opposed by some Scheduled Caste groups as dividing a common category. Four judges also suggested a creamy-layer test; the Union has said it will not apply one."
+            },
+            {
+              "label": "Caste count",
+              "text": "Seen as evidence for policy by supporters and as a trigger for new quota contests by critics."
+            },
+            {
+              "label": "Saturation or rights",
+              "text": "Missions deliver assets; activists stress land, forest and consent rights under PESA and the Forest Rights Act."
+            },
+            {
+              "label": "Universal or targeted",
+              "text": "Age-based health cover is simple but costly; targeting misses the near-poor."
+            },
+            {
+              "label": "Last-mile gaps",
+              "text": "Documents, connectivity and staff in remote areas."
+            },
+            {
+              "label": "Fragmentation",
+              "text": "Many small schemes by ministry; weak outcome tracking."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Supreme Court, Davinder Singh",
+              "text": "Sub-classification only on quantifiable data, subject to judicial review."
+            },
+            {
+              "label": "Tribal missions",
+              "text": "Pair asset saturation with recognition of forest rights and Gram Sabha planning."
+            },
+            {
+              "label": "Sanitation",
+              "text": "Enforce the 2013 Act; fix liability on the principal employer."
+            },
+            {
+              "label": "Elderly",
+              "text": "Add primary and outpatient care; geriatric wards under the National Programme for Health Care of the Elderly."
+            },
+            {
+              "label": "Monitoring",
+              "text": "Social audits and beneficiary-level dashboards."
+            },
+            {
+              "label": "Data",
+              "text": "Use Census 2027 caste data with safeguards against misuse."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Evaluate the recent shift towards 'saturation' in welfare for marginalised groups. (15 marks)",
+          "steps": [
+            "Intro: from application-based schemes to taking all entitlements to every eligible household.",
+            "Examples: PM-JANMAN for 75 PVTGs; Dharti Aaba Abhiyan; Aspirational Blocks.",
+            "Strengths: closes exclusion errors; convergence; visible assets; measurable targets.",
+            "Limits: remote habitations; maintenance after construction; rights over land and forest not addressed by assets.",
+            "Complementary changes: court rulings on sub-classification and prisons; age-based health cover; caste enumeration.",
+            "Way forward: community planning, social audit, outcome indicators.",
+            "Conclusion: saturation delivers the floor; empowerment needs rights and voice above it.",
+            "For 10 marks: definition, two examples, two strengths, two limits."
+          ],
+          "answer": "Saturation fixes the old problem of exclusion from schemes; it does not by itself answer claims to land, representation and dignity."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Evaluate: saturation approach; wants examples, strengths, limits."
+            },
+            {
+              "angle": "Discuss: sub-classification of Scheduled Castes; wants the ruling, conditions, objections."
+            },
+            {
+              "angle": "Examine: welfare of PVTGs; wants vulnerability, missions, rights."
+            },
+            {
+              "angle": "Comment: health security of the elderly; wants the 2024 extension and gaps."
+            },
+            {
+              "angle": "Analyse: persistence of manual scavenging; wants law, judgments, enforcement."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

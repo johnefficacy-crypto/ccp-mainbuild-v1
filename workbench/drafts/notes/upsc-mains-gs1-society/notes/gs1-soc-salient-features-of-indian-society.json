@@ -1,0 +1,350 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-soc-salient-features-of-indian-society",
+  "title": "Salient features of Indian society: diversity, hierarchy and continuity with change",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Society",
+    "topic_id": "0d808c96-7fb1-457b-b1e8-a940b2e8e9d3",
+    "microtopic_id": "06fa28e7-3e83-4e92-a61a-9e4f5a5eb874",
+    "microtopic_name": "Salient features of Indian society"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII Sociology, Indian Society, chapters 1, 3 and 6",
+    "Census of India 2011: Primary Census Abstract; Language (Paper 1 of 2018); Religion (Table C-1)",
+    "Constitution of India: Preamble; Articles 15, 17, 25 to 30, 51A(e) and (f)",
+    "Anthropological Survey of India: People of India project (1985 to 1992)",
+    "Ministry of Health and Family Welfare: National Family Health Survey-5 (2019-21), India report"
+  ],
+  "one_line": "Indian society is plural and hierarchical at once: many languages, faiths, castes and tribes held together by shared institutions and a Constitution, with family and community still stronger than the individual.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "langs",
+      "prompt": "How many languages did Census 2011 record?",
+      "answer": "121 with 10,000 or more speakers; 22 are in the Eighth Schedule.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "rural",
+      "prompt": "What share of Indians lived in villages in 2011?",
+      "answer": "68.8%; urban 31.2%.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "poi",
+      "prompt": "What did the People of India project count?",
+      "answer": "4,635 communities across the country (Anthropological Survey of India, K.S. Singh).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "srinivas",
+      "prompt": "Which three concepts did M.N. Srinivas give?",
+      "answer": "Sanskritisation, Westernisation and the dominant caste.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "duty",
+      "prompt": "Which Fundamental Duties relate to diversity?",
+      "answer": "Article 51A(e): promote harmony beyond religious, linguistic and regional diversities; 51A(f): value composite culture.",
+      "section_key": "core"
+    },
+    {
+      "key": "matri",
+      "prompt": "Name two matrilineal communities.",
+      "answer": "The Khasi and Garo of Meghalaya; historically the Nairs of Kerala.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "st",
+      "prompt": "What is the Scheduled Tribe share of population?",
+      "answer": "8.6% (10.45 crore), Census 2011; 705 notified groups.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No single trait defines Indian society; the examiner looks for **pairs in tension**: unity and diversity, hierarchy and equality, tradition and modernity, community and individual."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Diversity",
+              "text": "Language, religion, caste, tribe, region, ecology."
+            },
+            {
+              "label": "Hierarchy",
+              "text": "Caste, class and gender rank people; the Constitution rejects all three as grounds of discrimination (**Article 15**)."
+            },
+            {
+              "label": "Family and kinship",
+              "text": "Mostly patrilineal and patrilocal; marriage largely within caste."
+            },
+            {
+              "label": "Village base",
+              "text": "**68.8% rural** in 2011."
+            },
+            {
+              "label": "Unity",
+              "text": "Shared civilisation, pilgrimage, markets, the freedom struggle, and constitutional citizenship."
+            },
+            {
+              "label": "Constitutional ethos",
+              "text": "**Fraternity** in the Preamble; **Article 51A(e) and (f)**."
+            },
+            {
+              "label": "Change",
+              "text": "Urbanisation, education, mobility, media."
+            },
+            {
+              "label": "Related note",
+              "text": "'Multiculturalism and diversity in India' in the economic and social issues notes gives the policy angle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Linguistic",
+              "States organised on language; multilingualism is normal",
+              "121 languages, Census 2011; States Reorganisation Act 1956"
+            ],
+            [
+              "Religious",
+              "All major world religions present; shared shrines and festivals",
+              "Hindu 79.8%, Muslim 14.2%, Christian 2.3%, Sikh 1.7% (2011)"
+            ],
+            [
+              "Caste",
+              "Thousands of endogamous jatis; ritual rank, now also political identity",
+              "SC 16.6% (2011); 4,635 communities (People of India)"
+            ],
+            [
+              "Tribe",
+              "Distinct cultures, concentrated in central India and the North-East",
+              "ST 8.6%; Fifth and Sixth Schedules"
+            ],
+            [
+              "Family and gender",
+              "Patriarchy with regional variation",
+              "Matrilineal Khasi and Garo; sex ratio 943 (2011)"
+            ],
+            [
+              "Rural-urban",
+              "Agrarian base with fast-growing towns",
+              "Urban share 27.8% (2001) to 31.2% (2011)"
+            ],
+            [
+              "Regional",
+              "Uneven development and strong regional identity",
+              "Special provisions in Articles 371 to 371J"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Jawaharlal Nehru, The Discovery of India",
+              "1946",
+              "'Unity in diversity'; India as a palimpsest"
+            ],
+            [
+              "G.S. Ghurye",
+              "1932",
+              "Six features of caste"
+            ],
+            [
+              "M.N. Srinivas",
+              "1952; 1959",
+              "Sanskritisation; dominant caste"
+            ],
+            [
+              "Louis Dumont, Homo Hierarchicus",
+              "1966",
+              "Purity and pollution as organising idea; criticised as text-bound"
+            ],
+            [
+              "Yogendra Singh",
+              "1973",
+              "Modernisation of Indian tradition: change without rupture"
+            ],
+            [
+              "People of India project",
+              "1985 to 1992",
+              "Empirical map of communities"
+            ],
+            [
+              "States Reorganisation Act",
+              "1956",
+              "Diversity accommodated politically"
+            ],
+            [
+              "Ek Bharat Shreshtha Bharat",
+              "2015",
+              "Pairing of States for cultural exchange"
+            ],
+            [
+              "NFHS-5",
+              "2019-21",
+              "Household size, marriage, gender attitudes"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Unity or uniformity",
+              "text": "One view holds that a common national culture needs strengthening; another that unity lies in protecting differences."
+            },
+            {
+              "label": "Identity politics",
+              "text": "Seen as democratic assertion by excluded groups, and as fragmentation by its critics."
+            },
+            {
+              "label": "Regionalism",
+              "text": "Sons-of-the-soil demands and inter-State disputes."
+            },
+            {
+              "label": "Inequality within diversity",
+              "text": "Caste, tribe and gender gaps in health, education and assets."
+            },
+            {
+              "label": "Tradition and modernity",
+              "text": "Individual choice in marriage and work collides with family and community control."
+            },
+            {
+              "label": "Communal and caste conflict",
+              "text": "Diversity mobilised for violence."
+            },
+            {
+              "label": "Homogenising pressures",
+              "text": "Market and media reduce local languages and crafts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constitution",
+              "text": "Equality and non-discrimination (Articles 14 to 17) with group rights (Articles 29, 30) and special provisions."
+            },
+            {
+              "label": "Federal accommodation",
+              "text": "Linguistic States, autonomous councils, Article 371 family."
+            },
+            {
+              "label": "Inter-State Council (Article 263)",
+              "text": "Forum recommended by the Sarkaria Commission; set up 1990."
+            },
+            {
+              "label": "NEP 2020",
+              "text": "Multilingual education; local arts and knowledge in curriculum."
+            },
+            {
+              "label": "Ek Bharat Shreshtha Bharat",
+              "text": "Student and cultural exchange between paired States."
+            },
+            {
+              "label": "Civil society",
+              "text": "Inter-faith and inter-caste platforms at the local level."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "'Unity in diversity' describes Indian society better than either word alone. Discuss. (15 marks)",
+          "steps": [
+            "Intro: plural society of 121 languages, six major religions, 705 tribes; one constitutional citizenship.",
+            "Diversity: language, religion, caste, tribe, region; one figure each from Census 2011.",
+            "Sources of unity: geography and pilgrimage, shared history, the national movement, the Constitution, economy and media.",
+            "How unity is managed: linguistic States, group rights, federalism.",
+            "Strains: communalism, casteism, regionalism, inequality.",
+            "Conclusion: unity is negotiated through accommodation and must be renewed by fraternity.",
+            "For 10 marks: diversity and unity in three points each; strains in one line."
+          ],
+          "answer": "India holds together because it never required sameness; its institutions turn difference into a shared civic life."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: unity in diversity; wants sources of both and the mechanism linking them."
+            },
+            {
+              "angle": "Examine: is Indian society becoming more individualistic; wants family, marriage and work evidence."
+            },
+            {
+              "angle": "Analyse: tradition and modernity in India; wants coexistence, not replacement."
+            },
+            {
+              "angle": "Explain: regional variation in kinship and gender; wants north-south and matrilineal examples."
+            },
+            {
+              "angle": "Comment: threats to pluralism; wants causes and constitutional safeguards."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-soc-migration-patterns",
+  "title": "Migration patterns: streams, causes and the portability of rights",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Society",
+    "topic_id": "0d808c96-7fb1-457b-b1e8-a940b2e8e9d3",
+    "microtopic_id": "2329c850-ad2c-48d4-aa04-40ad955a30d7",
+    "microtopic_name": "Migration patterns"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Census of India 2011: Migration Tables (D-series)",
+    "Ministry of Statistics and Programme Implementation: Migration in India, 2020-21 (PLFS)",
+    "Report of the Working Group on Migration, Ministry of Housing and Urban Poverty Alleviation, 2017",
+    "Economic Survey 2016-17, chapter 12: India on the Move and Churning",
+    "Occupational Safety, Health and Working Conditions Code, 2020 (subsuming the Inter-State Migrant Workmen Act, 1979)"
+  ],
+  "one_line": "Most Indian migration is short-distance and within the State, women moving for marriage and men for work; the policy gap is that entitlements stay tied to the place of origin.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "c2011",
+      "prompt": "How many migrants did Census 2011 count?",
+      "answer": "About 45.6 crore, some 37% of the population (by place of last residence).",
+      "section_key": "core"
+    },
+    {
+      "key": "reasons",
+      "prompt": "What are the main reasons for migration by sex?",
+      "answer": "Marriage for women (about 87% of female migrants, PLFS 2020-21); work for men.",
+      "section_key": "core"
+    },
+    {
+      "key": "rate",
+      "prompt": "What was the migration rate in PLFS 2020-21?",
+      "answer": "28.9% overall: women 47.9%, men 10.7%.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "laws",
+      "prompt": "Name two classic migration theories.",
+      "answer": "Ravenstein's laws of migration (1885) and Everett Lee's push-pull model (1966).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "onorc",
+      "prompt": "What does One Nation One Ration Card do?",
+      "answer": "Lets a ration-card holder draw foodgrain at any fair price shop in the country.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "eshram",
+      "prompt": "What is e-Shram?",
+      "answer": "A national database of unorganised workers, launched 26 August 2021, with a universal account number.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "ismw",
+      "prompt": "Which 1979 law protected inter-State migrant workers?",
+      "answer": "The Inter-State Migrant Workmen Act; now part of the OSH Code, 2020.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Census defines a migrant by **place of birth** or **place of last residence**. Streams: rural to rural, rural to urban, urban to urban, urban to rural; and by distance: intra-district, inter-district, inter-State, international."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Scale",
+              "text": "**45.6 crore** internal migrants (2011)."
+            },
+            {
+              "label": "Largest stream",
+              "text": "Rural to rural, dominated by women moving at marriage."
+            },
+            {
+              "label": "Work stream",
+              "text": "Rural to urban, male, often **circular and seasonal**."
+            },
+            {
+              "label": "Distance",
+              "text": "Mostly within the State."
+            },
+            {
+              "label": "Right to move",
+              "text": "**Article 19(1)(d) and (e)**."
+            },
+            {
+              "label": "Theories",
+              "text": "Push (distress, debt, drought) and pull (wages, services)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Economic",
+              "Labour moves from low-wage to high-wage regions; remittances support origin households",
+              "Economic Survey 2016-17: about 90 lakh inter-State movers a year"
+            ],
+            [
+              "Demographic",
+              "Young adults leave; skewed sex ratios in cities; ageing villages",
+              "Out-migration from Uttar Pradesh and Bihar"
+            ],
+            [
+              "Gender",
+              "'Feminisation of agriculture' as men leave; women migrants under-counted as workers",
+              "Economic Survey 2017-18"
+            ],
+            [
+              "Social",
+              "Cultural mixing; also nativist reaction",
+              "Domicile job quotas in several States"
+            ],
+            [
+              "Urban",
+              "Informal housing and services under strain",
+              "Slums; rental housing gap"
+            ],
+            [
+              "Political",
+              "Migrants cannot vote where they work",
+              "Election Commission's remote voting proposal, 2023"
+            ],
+            [
+              "International",
+              "Gulf labour and skilled diaspora",
+              "India is the largest recipient of remittances"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "mig-rate",
+              "claim": "Migration rate, PLFS 2020-21",
+              "value": "28.9% overall; rural 26.5%, urban 34.9%; female 47.9%, male 10.7%",
+              "as_of": "2022-06-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Statistics and Programme Implementation"
+            },
+            {
+              "key": "remit",
+              "claim": "Inward remittances to India",
+              "value": "About US$129 billion in 2024, the highest for any country",
+              "as_of": "2024-12-18",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "World Bank"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Ravenstein",
+              "1885",
+              "Short distance; step migration; counter-streams"
+            ],
+            [
+              "Everett Lee",
+              "1966",
+              "Push, pull, intervening obstacles"
+            ],
+            [
+              "Todaro model",
+              "1969",
+              "Migration on expected, not actual, urban wage"
+            ],
+            [
+              "Jan Breman",
+              "1990s",
+              "'Footloose labour' of western India"
+            ],
+            [
+              "Economic Survey 2016-17",
+              "2017",
+              "Railway data to estimate labour flows"
+            ],
+            [
+              "Working Group on Migration",
+              "2017",
+              "Portability of benefits; rental housing"
+            ],
+            [
+              "Reverse migration",
+              "2020",
+              "Lockdown exposed absence of registration and safety nets"
+            ],
+            [
+              "Affordable Rental Housing Complexes",
+              "2020",
+              "Scheme for migrant workers' housing"
+            ],
+            [
+              "Punjab and Haryana High Court",
+              "2023",
+              "Struck down Haryana's 75% local quota in private jobs"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Invisible workers",
+              "text": "Seasonal migrants are missed by the Census and by welfare lists."
+            },
+            {
+              "label": "Non-portable rights",
+              "text": "Ration, health cover, schooling and votes are tied to home address."
+            },
+            {
+              "label": "Sons-of-the-soil politics",
+              "text": "States defend local job quotas as protecting residents; critics cite Articles 16 and 19 and the common market."
+            },
+            {
+              "label": "Working conditions",
+              "text": "Contractors, wage theft, unsafe sites; weak enforcement of the 1979 Act."
+            },
+            {
+              "label": "Children",
+              "text": "Interrupted schooling on brick kilns and construction sites."
+            },
+            {
+              "label": "Distress or choice",
+              "text": "Some see migration as failure of rural development; others as the main route out of poverty."
+            },
+            {
+              "label": "Climate",
+              "text": "Drought, floods and erosion add to push factors."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "One Nation One Ration Card",
+              "text": "Nationwide since 2022; extend portability to health, anganwadi and school entitlements."
+            },
+            {
+              "label": "e-Shram",
+              "text": "Use the database to deliver social security under the Code on Social Security, 2020."
+            },
+            {
+              "label": "Working Group, 2017",
+              "text": "Caste and domicile certificates portable; rental housing; skill recognition."
+            },
+            {
+              "label": "NITI Aayog draft policy, 2021",
+              "text": "Rights-based national migrant labour policy; inter-State coordination."
+            },
+            {
+              "label": "Source States",
+              "text": "MGNREGA-type work, skilling, migration support centres."
+            },
+            {
+              "label": "Destination States",
+              "text": "Helplines, hostels, language support; Kerala's welfare schemes for 'guest workers' as a model."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Discuss the changing patterns of internal migration in India and their social consequences. (15 marks)",
+          "steps": [
+            "Intro: 45.6 crore migrants (2011); migration rate 28.9% (PLFS 2020-21).",
+            "Patterns: marriage migration of women; male labour migration; intra-State dominance; circular flows; newer corridors to the south.",
+            "Changes: more inter-State labour mobility (Economic Survey 2016-17); urban-to-urban moves; women migrating for work and study.",
+            "Consequences at origin: remittances, feminised farming, ageing villages.",
+            "Consequences at destination: labour supply, slums, cultural mix, nativism.",
+            "Policy gap: portability; 2020 reverse migration.",
+            "Way forward: ONORC, e-Shram, rental housing, voting access.",
+            "For 10 marks: patterns in one head, consequences in two, three measures."
+          ],
+          "answer": "Indian workers are mobile but their rights are not; closing that gap turns migration from distress into opportunity."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: patterns and consequences; wants streams, data and effects at both ends."
+            },
+            {
+              "angle": "Examine: push and pull factors; wants theory applied to Indian corridors."
+            },
+            {
+              "angle": "Analyse: vulnerability of migrant workers; wants 2020 lessons and legal gaps."
+            },
+            {
+              "angle": "Critically comment: local job reservation; wants constitutional and economic arguments."
+            },
+            {
+              "angle": "Suggest: a national policy on migrant labour; wants portability and coordination."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

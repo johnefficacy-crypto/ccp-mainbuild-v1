@@ -1,0 +1,351 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-cul-indian-theatre",
+  "title": "Indian theatre: Sanskrit drama, folk forms and the modern stage",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Culture",
+    "topic_id": "32f84035-7aa4-453d-a5fd-e71b653e56fc",
+    "microtopic_id": "d367dc54-a37a-47d4-9a71-1a36d336499a",
+    "microtopic_name": "Indian theatre"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Sangeet Natak Akademi: traditional theatre forms of India (documentation)",
+    "NCERT Class XI and XII Sanskrit and Hindi literature textbooks (drama selections) and NCERT theatre curriculum handbook",
+    "Dramatic Performances Act, 1876 (repealed by the Repealing and Amending (Second) Act, 2017)",
+    "UNESCO: Representative List of the Intangible Cultural Heritage of Humanity (Kutiyattam, Ramlila, Ramman, Mudiyettu)"
+  ],
+  "one_line": "Indian theatre runs in three streams: classical Sanskrit drama built on rasa theory, regional folk forms that mix song, dance and satire, and a modern theatre born of colonial cities and used for protest.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "rasa",
+      "prompt": "What is the aim of drama in the Natyashastra?",
+      "answer": "To evoke rasa (aesthetic relish) in the spectator through bhava; Bharata lists eight rasas.",
+      "section_key": "core"
+    },
+    {
+      "key": "bhasa",
+      "prompt": "Whose plays were found in 1912 at Thiruvananthapuram?",
+      "answer": "Thirteen plays attributed to Bhasa, including Svapnavasavadatta.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "kutiyattam",
+      "prompt": "What is Kutiyattam?",
+      "answer": "Kerala's Sanskrit theatre performed by Chakyars in temple theatres; the oldest living theatre tradition; UNESCO-listed.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "act1876",
+      "prompt": "Which play led to the Dramatic Performances Act, 1876?",
+      "answer": "Dinabandhu Mitra's Nil Darpan (1860) and later nationalist plays alarmed the government.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ipta",
+      "prompt": "When was IPTA formed and what was its first major play?",
+      "answer": "1943; Bijon Bhattacharya's Nabanna (1944), on the Bengal famine.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "nsd",
+      "prompt": "When was the National School of Drama set up?",
+      "answer": "1959, under the Sangeet Natak Akademi; autonomous from 1975.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "third",
+      "prompt": "Who developed the 'Third Theatre'?",
+      "answer": "Badal Sircar: free, open-space performance without a proscenium.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Natyashastra** defines drama as imitation of the world's actions and feelings, for instruction and delight. Sanskrit plays end happily, mix prose and verse, and give Prakrit to women and lower characters."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Classical",
+              "text": "**Rasa** theory; sutradhara; ten play types; no tragedy."
+            },
+            {
+              "label": "Dramatists",
+              "text": "Bhasa, Shudraka, **Kalidasa**, Vishakhadatta, Bhavabhuti, Harsha."
+            },
+            {
+              "label": "Folk",
+              "text": "Regional language, open air, music, stock comic narrator, all-night shows."
+            },
+            {
+              "label": "Themes of folk forms",
+              "text": "Epics, saints, local heroes, satire on power."
+            },
+            {
+              "label": "Modern",
+              "text": "Proscenium, ticketed shows, realism; from Calcutta and Bombay in the 19th century."
+            },
+            {
+              "label": "Street theatre",
+              "text": "Short, mobile, political."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Stream",
+            "Period and region",
+            "Features",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Sanskrit drama",
+              "Early centuries CE to 8th century",
+              "Court and temple audience; rasa; happy ending",
+              "Abhijnanashakuntalam; Mricchakatika"
+            ],
+            [
+              "Kutiyattam",
+              "Kerala; over a thousand years",
+              "Slow elaboration of single acts; mizhavu drum",
+              "Performed in koothambalams"
+            ],
+            [
+              "Devotional folk",
+              "North and east",
+              "Episodes of Rama and Krishna; processional",
+              "Ramlila; Raslila; Ankia Nat; Jatra"
+            ],
+            [
+              "Secular folk",
+              "Across regions",
+              "Satire, romance, song and dance",
+              "Nautanki; Tamasha; Bhavai; Swang; Bhand Pather"
+            ],
+            [
+              "Southern dance-drama",
+              "Karnataka, Tamil Nadu, Andhra",
+              "Costume, percussion, epic stories",
+              "Yakshagana; Therukoothu"
+            ],
+            [
+              "Modern and Parsi",
+              "1850s onwards; cities",
+              "Proscenium, spectacle, then realism",
+              "Parsi companies; Bengali public stage"
+            ],
+            [
+              "Post-Independence",
+              "1950s onwards",
+              "Roots movement; political and experimental work",
+              "Karnad, Tendulkar, Tanvir, Sircar, Thiyam"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Mricchakatika",
+              "Shudraka",
+              "A merchant and a courtesan; city life and politics"
+            ],
+            [
+              "Mudrarakshasa",
+              "Vishakhadatta",
+              "Political play without romance"
+            ],
+            [
+              "Nil Darpan",
+              "1860",
+              "Indigo planters exposed; theatre as protest"
+            ],
+            [
+              "Dramatic Performances Act",
+              "1876; repealed 2017",
+              "Colonial censorship of the stage"
+            ],
+            [
+              "IPTA",
+              "1943",
+              "People's theatre; anti-fascist and anti-famine"
+            ],
+            [
+              "National School of Drama",
+              "1959",
+              "Training; Ebrahim Alkazi's direction"
+            ],
+            [
+              "Andha Yug",
+              "1954",
+              "Dharamvir Bharati; Mahabharata as post-Partition parable"
+            ],
+            [
+              "Ghashiram Kotwal; Tughlaq",
+              "1972; 1964",
+              "History as comment on present power"
+            ],
+            [
+              "Charandas Chor",
+              "1975",
+              "Habib Tanvir with Chhattisgarhi folk actors"
+            ],
+            [
+              "Safdar Hashmi",
+              "Died January 1989",
+              "Attacked while performing a street play; National Street Theatre Day on 12 April"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Audience loss",
+              "text": "Cinema, television and streaming have taken the folk audience."
+            },
+            {
+              "label": "Livelihood",
+              "text": "Troupes survive on seasonal bookings; few repertories pay salaries."
+            },
+            {
+              "label": "Censorship by law and by crowd",
+              "text": "State police Acts still require licences for performance; shows are also stopped by protests."
+            },
+            {
+              "label": "Language divide",
+              "text": "English and Hindi urban theatre draws funding; regional groups struggle."
+            },
+            {
+              "label": "Caste and gender",
+              "text": "Many folk forms were performed by marginalised castes and by men in women's roles; respectability reforms altered them."
+            },
+            {
+              "label": "Infrastructure",
+              "text": "Few affordable halls outside metros."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Repeal of the 1876 Act",
+              "text": "Parliament removed it in 2017; several State variants remain to be reviewed."
+            },
+            {
+              "label": "SNA and NSD",
+              "text": "Repertory, festivals (Bharat Rang Mahotsav), regional centres."
+            },
+            {
+              "label": "Ministry of Culture",
+              "text": "Repertory grants under Kala Sanskriti Vikas Yojana."
+            },
+            {
+              "label": "UNESCO listing",
+              "text": "Kutiyattam (2008), Ramlila (2008), Ramman (2009), Mudiyettu (2010) have safeguarding plans."
+            },
+            {
+              "label": "Schools",
+              "text": "Theatre-in-education; NEP 2020's arts integration."
+            },
+            {
+              "label": "Local bodies",
+              "text": "Community halls and open-air spaces at low rent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Theatre in India has been an instrument of social and political awakening. Discuss with examples from the colonial and post-colonial periods. (15 marks)",
+          "steps": [
+            "Intro: theatre reaches the unlettered; three streams; Natyashastra's aim of instruction with delight.",
+            "Colonial: Nil Darpan (1860); swadeshi-era plays; the 1876 Act as proof of impact.",
+            "1940s: IPTA and Nabanna on famine; songs and plays in the national movement.",
+            "After 1947: Andha Yug, Tughlaq, Ghashiram Kotwal question power; Tanvir brings folk actors to the centre.",
+            "Street theatre: Jana Natya Manch; campaigns on labour, dowry, literacy.",
+            "Limits: shrinking audiences, funding, informal censorship.",
+            "Conclusion: its strength is liveness and local language; it needs spaces and support.",
+            "For 10 marks: one example per period and one limit."
+          ],
+          "answer": "From Nil Darpan to street plays, Indian theatre has spoken to power in the people's language, which is why power has repeatedly tried to license it."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: theatre and awakening; wants plays tied to movements."
+            },
+            {
+              "angle": "Describe: features of Sanskrit drama; wants conventions and dramatists."
+            },
+            {
+              "angle": "Examine: decline of folk theatre; wants causes and remedies."
+            },
+            {
+              "angle": "Comment: the 'theatre of roots'; wants Tanvir, Panikkar, Thiyam and folk idiom."
+            },
+            {
+              "angle": "Analyse: censorship of performance; wants the 1876 Act and present law."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

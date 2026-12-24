@@ -1,0 +1,354 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-cul-buddhist-stupas-and-schools-of-sculpture",
+  "title": "Buddhist stupas and the Gandhara, Mathura and Amaravati schools",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Culture",
+    "topic_id": "32f84035-7aa4-453d-a5fd-e71b653e56fc",
+    "microtopic_id": "afede5c4-a72c-4066-ab1d-a355d5e57db2",
+    "microtopic_name": "Buddhist stupas and the schools of sculpture"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, An Introduction to Indian Art, Part I, chapter 4: Post-Mauryan Trends in Indian Art and Architecture",
+    "NCERT Class XII, Themes in Indian History, Part I, Theme 4: Thinkers, Beliefs and Buildings",
+    "Archaeological Survey of India: Buddhist Monuments at Sanchi (World Heritage Site, inscribed 1989)",
+    "National Museum, New Delhi: Kushana and Gupta sculpture galleries"
+  ],
+  "one_line": "The stupa grows from a relic mound into a narrative monument, and the Buddha moves from symbol to image in three schools: Gandhara, Mathura and Amaravati.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "parts",
+      "prompt": "Name the parts of a stupa from base to top.",
+      "answer": "Medhi (drum), anda (dome), harmika, yashti with chhatras; vedika and toranas around it.",
+      "section_key": "core"
+    },
+    {
+      "key": "aniconic",
+      "prompt": "How is the Buddha shown in early art at Sanchi and Bharhut?",
+      "answer": "By symbols: empty seat, footprints, wheel, Bodhi tree, stupa.",
+      "section_key": "core"
+    },
+    {
+      "key": "gandhara",
+      "prompt": "Stone and style of the Gandhara school?",
+      "answer": "Grey schist, later stucco; Graeco-Roman features: wavy hair, heavy drapery folds, muscular body.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "mathura",
+      "prompt": "Stone and style of the Mathura school?",
+      "answer": "Spotted red sandstone; indigenous; fleshy body, shaven head or snail curls, right shoulder bare.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "amaravati",
+      "prompt": "Stone and style of the Amaravati school?",
+      "answer": "White limestone; crowded narrative medallions with slender, moving figures; Satavahana and Ikshvaku patronage.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sarnath",
+      "prompt": "What marks the Gupta-period Sarnath Buddha?",
+      "answer": "Chunar sandstone, transparent drapery without folds, ornate halo, calm downcast eyes.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sanchi",
+      "prompt": "Who built the gateways of the Sanchi stupa?",
+      "answer": "Added in the 1st century BCE under the Satavahanas; one records ivory carvers of Vidisha.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **stupa** is a mound over relics of the Buddha or monks; worship is by walking round it. The image of the Buddha appears around the **1st century CE** under the Kushanas, in Gandhara and Mathura at about the same time."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Parts",
+              "text": "Medhi, **anda**, **harmika**, yashti and chhatra; vedika, torana, pradakshina patha."
+            },
+            {
+              "label": "Aniconic phase",
+              "text": "Bharhut and Sanchi show the Buddha only through **symbols**."
+            },
+            {
+              "label": "Narrative",
+              "text": "Jatakas and life events carved on railings and gateways."
+            },
+            {
+              "label": "Patrons",
+              "text": "Inscriptions record monks, nuns, merchants, guilds and householders."
+            },
+            {
+              "label": "Mahayana",
+              "text": "Encourages the image and the Bodhisattva."
+            },
+            {
+              "label": "Related note",
+              "text": "the Prelims notes 'Buddhism: life of the Buddha, doctrine, councils and schools' and 'Buddhist and Jain rock-cut architecture' hold doctrine and site lists."
+            }
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "stupa",
+          "svg": "<svg viewBox=\"0 0 430 215\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Parts of a stupa\"><line x1=\"20\" y1=\"190\" x2=\"410\" y2=\"190\" stroke=\"#555\" stroke-width=\"2\"/><rect x=\"110\" y=\"160\" width=\"200\" height=\"30\" fill=\"#f4f4f4\" stroke=\"#555\"/><path d=\"M120,160 A90,90 0 0 1 300,160 Z\" fill=\"#dbe7f1\" stroke=\"#555\"/><rect x=\"195\" y=\"56\" width=\"30\" height=\"14\" fill=\"#fff\" stroke=\"#555\"/><line x1=\"210\" y1=\"56\" x2=\"210\" y2=\"24\" stroke=\"#555\" stroke-width=\"2\"/><ellipse cx=\"210\" cy=\"46\" rx=\"15\" ry=\"3\" fill=\"#2f6f9f\"/><ellipse cx=\"210\" cy=\"37\" rx=\"11\" ry=\"3\" fill=\"#2f6f9f\"/><ellipse cx=\"210\" cy=\"28\" rx=\"7\" ry=\"3\" fill=\"#2f6f9f\"/><rect x=\"62\" y=\"174\" width=\"296\" height=\"16\" fill=\"none\" stroke=\"#555\" stroke-dasharray=\"3 3\"/><line x1=\"366\" y1=\"190\" x2=\"366\" y2=\"138\" stroke=\"#555\" stroke-width=\"3\"/><line x1=\"388\" y1=\"190\" x2=\"388\" y2=\"138\" stroke=\"#555\" stroke-width=\"3\"/><line x1=\"358\" y1=\"140\" x2=\"396\" y2=\"140\" stroke=\"#555\" stroke-width=\"3\"/><line x1=\"358\" y1=\"150\" x2=\"396\" y2=\"150\" stroke=\"#555\" stroke-width=\"3\"/><line x1=\"358\" y1=\"160\" x2=\"396\" y2=\"160\" stroke=\"#555\" stroke-width=\"3\"/><text x=\"210\" y=\"125\" font-size=\"12\" text-anchor=\"middle\">anda (dome)</text><text x=\"250\" y=\"66\" font-size=\"11\">harmika (railed box)</text><text x=\"232\" y=\"34\" font-size=\"11\">yashti + chhatra</text><text x=\"210\" y=\"180\" font-size=\"11\" text-anchor=\"middle\">medhi (drum)</text><text x=\"56\" y=\"168\" font-size=\"11\" text-anchor=\"middle\">vedika (railing)</text><text x=\"377\" y=\"130\" font-size=\"11\" text-anchor=\"middle\">torana</text><text x=\"210\" y=\"207\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">pradakshina patha runs between railing and drum</text></svg>",
+          "alt": "Side view of a stupa: a dome on a drum, a small railed box and triple umbrella on top, a railing around the base and a gateway at one side.",
+          "caption": "Draw and label five parts: drum, dome, harmika, umbrella, railing with gateway."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "School",
+            "Period and patron",
+            "Features",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Bharhut and Sanchi",
+              "2nd to 1st century BCE; Shunga, Satavahana",
+              "Low relief at Bharhut, deeper at Sanchi; aniconic",
+              "Bharhut railing; Sanchi toranas"
+            ],
+            [
+              "Gandhara",
+              "1st to 5th century CE; Kushana",
+              "Schist and stucco; Hellenistic realism; moustached Bodhisattvas",
+              "Taxila; fasting Buddha"
+            ],
+            [
+              "Mathura",
+              "1st to 3rd century CE; Kushana",
+              "Red sandstone; yaksha lineage; Jain and Brahmanical images too",
+              "Katra seated Buddha; headless Kanishka"
+            ],
+            [
+              "Amaravati",
+              "2nd century BCE to 3rd century CE; Satavahana, Ikshvaku",
+              "Limestone; narrative, tribhanga, emotion",
+              "Amaravati drum slabs; Nagarjunakonda"
+            ],
+            [
+              "Sarnath",
+              "5th century CE; Gupta",
+              "Spiritual calm; plain clinging robe",
+              "Buddha in dharmachakra mudra"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Gandhara school",
+            "definition": "Grey schist and stucco; Graeco-Roman drapery, wavy hair, realism."
+          },
+          "b": {
+            "term": "Mathura school",
+            "definition": "Spotted red sandstone; indigenous yaksha tradition; fleshy, smiling figures."
+          },
+          "difference": "Gandhara borrows a foreign idiom; Mathura grows from local sculpture.",
+          "test": "Look at stone and robe: grey with heavy folds is Gandhara; red with a bare shoulder is Mathura.",
+          "common_error": "Calling Mathura purely Buddhist; it also made Jain and Brahmanical images."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Sanchi Stupa 1",
+              "World Heritage 1989",
+              "Complete stupa with four toranas"
+            ],
+            [
+              "Bharhut railing",
+              "2nd century BCE",
+              "Labelled Jataka panels; now in Indian Museum, Kolkata"
+            ],
+            [
+              "Amaravati marbles",
+              "Removed 19th century",
+              "Dispersal between Chennai and London; restitution debate"
+            ],
+            [
+              "Dhamek Stupa, Sarnath",
+              "Gupta period",
+              "Cylindrical form with carved stone band"
+            ],
+            [
+              "Kanishka",
+              "c. 1st to 2nd century CE",
+              "Patron of both northern schools"
+            ],
+            [
+              "A. Foucher",
+              "Early 20th century",
+              "Greek origin of the Buddha image"
+            ],
+            [
+              "A.K. Coomaraswamy",
+              "1927",
+              "Indian origin of the image at Mathura"
+            ],
+            [
+              "Nagarjunakonda",
+              "3rd century CE",
+              "Ikshvaku site; relocated before the dam"
+            ],
+            [
+              "Bamiyan",
+              "6th century CE; destroyed 2001",
+              "Reach of Gandharan style"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Origin of the image",
+              "text": "Foucher credits Gandhara; Coomaraswamy credits Mathura; most now accept parallel beginnings."
+            },
+            {
+              "label": "Label 'Graeco-Buddhist'",
+              "text": "Understates Roman, Parthian and Indian elements."
+            },
+            {
+              "label": "Dispersal",
+              "text": "Bharhut and Amaravati survive mainly in museums, away from their sites."
+            },
+            {
+              "label": "Submergence",
+              "text": "Nagarjunakonda lies under the Nagarjuna Sagar reservoir."
+            },
+            {
+              "label": "Illicit trade",
+              "text": "Gandharan pieces are among the most trafficked antiquities."
+            },
+            {
+              "label": "Weathering",
+              "text": "Sandstone toranas at Sanchi face erosion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "ASI",
+              "text": "Marshall's restoration of Sanchi (1912 to 1919) remains the model of on-site conservation."
+            },
+            {
+              "label": "Antiquities and Art Treasures Act 1972",
+              "text": "Registration and ban on export of antiquities."
+            },
+            {
+              "label": "UNESCO 1970 Convention",
+              "text": "Basis for return of stolen pieces; India is a party."
+            },
+            {
+              "label": "Buddhist Circuit, Swadesh Darshan",
+              "text": "Links Sarnath, Bodh Gaya, Kushinagar and Sanchi for visitors."
+            },
+            {
+              "label": "Museums",
+              "text": "Digital catalogues at National Museum and Indian Museum for dispersed material."
+            },
+            {
+              "label": "In the answer",
+              "text": "Draw the stupa and label five parts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Compare the Gandhara and Mathura schools of sculpture and assess their contribution to Indian art. (15 marks)",
+          "steps": [
+            "Intro: image of the Buddha appears in the 1st century CE under the Kushanas.",
+            "Gandhara: schist, Hellenistic drapery and anatomy, sorrowful realism; north-west trade routes.",
+            "Mathura: red sandstone, yaksha-derived mass, smiling face; serves Buddhist, Jain and Brahmanical cults.",
+            "Common ground: Kushana patronage, Mahayana demand, exchange of motifs such as the halo.",
+            "Contribution: Mathura feeds the Gupta Sarnath ideal; Gandhara carries the image to Central Asia and China.",
+            "Conclusion: two idioms, one iconography; together they fix the Buddha image.",
+            "For 10 marks: use a three-row comparison table and one line on legacy."
+          ],
+          "answer": "Gandhara gave the Buddha image its reach and Mathura its Indian body; the Gupta style at Sarnath fused the two."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Compare: Gandhara and Mathura; wants material, influence, features and themes in parallel."
+            },
+            {
+              "angle": "Discuss: the stupa as a narrative monument; wants parts, symbols and donors."
+            },
+            {
+              "angle": "Examine: shift from aniconic to iconic; wants Mahayana, bhakti and Kushana context."
+            },
+            {
+              "angle": "Assess: Amaravati's distinct place; wants narrative energy and southern patronage."
+            },
+            {
+              "angle": "Comment: Buddhist art as a source for social history; wants donors, dress, trade and guilds."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

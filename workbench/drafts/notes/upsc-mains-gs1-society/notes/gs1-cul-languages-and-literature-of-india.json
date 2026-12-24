@@ -1,0 +1,374 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-cul-languages-and-literature-of-india",
+  "title": "Languages and literature of India: diversity, policy and the literary record",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Culture",
+    "topic_id": "32f84035-7aa4-453d-a5fd-e71b653e56fc",
+    "microtopic_id": "6f2406e7-b4a9-4094-8dc9-c124ebfea6d2",
+    "microtopic_name": "Languages and literature of India"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Part XVII (Articles 343 to 351), Articles 29 and 30, Eighth Schedule",
+    "Census of India 2011: Language, Paper 1 of 2018",
+    "Official Languages Act, 1963 (as amended in 1967)",
+    "National Education Policy 2020, paragraphs 4.11 to 4.22",
+    "Press Information Bureau, 3 October 2024: Cabinet approves classical language status for five languages"
+  ],
+  "one_line": "India's languages fall into four families and its Constitution balances Hindi, English and 22 scheduled languages; literature moved from Sanskrit, Pali, Prakrit and Tamil classics to regional bhakti writing and modern print.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "families",
+      "prompt": "Name India's four main language families and their shares.",
+      "answer": "Indo-Aryan (about 78%), Dravidian (about 20%), Austro-Asiatic and Tibeto-Burman (about 1% each); Census 2011.",
+      "section_key": "core"
+    },
+    {
+      "key": "art343",
+      "prompt": "What does Article 343 provide?",
+      "answer": "Hindi in Devanagari script is the official language of the Union; English continues by law.",
+      "section_key": "core"
+    },
+    {
+      "key": "eighth",
+      "prompt": "How many languages are in the Eighth Schedule?",
+      "answer": "Twenty-two; fourteen originally, the last four added by the 92nd Amendment, 2003.",
+      "section_key": "core"
+    },
+    {
+      "key": "art350a",
+      "prompt": "What does Article 350A require?",
+      "answer": "Facilities for instruction in the mother tongue at the primary stage for linguistic minority children.",
+      "section_key": "core"
+    },
+    {
+      "key": "sangam",
+      "prompt": "What are the main Sangam collections?",
+      "answer": "Ettuttokai (eight anthologies) and Pattuppattu (ten idylls); Tolkappiyam is the grammar.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sra",
+      "prompt": "Which Act reorganised States on linguistic lines?",
+      "answer": "The States Reorganisation Act, 1956, after the Fazl Ali Commission.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "census",
+      "prompt": "How many languages did Census 2011 report?",
+      "answer": "121 languages with 10,000 or more speakers, grouped from 270 identifiable mother tongues.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Language is both **heritage and politics** in India: States are organised on it, education policy turns on it, and literature in each language carries a regional memory."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Families",
+              "text": "**Indo-Aryan, Dravidian, Austro-Asiatic, Tibeto-Burman**."
+            },
+            {
+              "label": "Union",
+              "text": "**Article 343**; Official Languages Act 1963 keeps English alongside Hindi."
+            },
+            {
+              "label": "States",
+              "text": "**Article 345** lets each State adopt its own official language."
+            },
+            {
+              "label": "Courts and laws",
+              "text": "**Article 348**, English unless Parliament provides otherwise."
+            },
+            {
+              "label": "Minorities",
+              "text": "**Articles 29, 30, 350A, 350B**."
+            },
+            {
+              "label": "Eighth Schedule",
+              "text": "**22** languages."
+            },
+            {
+              "label": "Classical status",
+              "text": "Created in 2004 for languages with an ancient, independent literary tradition."
+            },
+            {
+              "label": "Related note",
+              "text": "the Prelims note 'Ancient Indian literature and authors: texts, languages and patrons' lists works and authors."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "classical-langs",
+              "claim": "Languages with classical status",
+              "value": "11; the latest five (Marathi, Pali, Prakrit, Assamese, Bengali) were approved on 3 October 2024",
+              "as_of": "2024-10-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Union Cabinet; Ministry of Culture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Literature",
+            "Period",
+            "Features",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Vedic and epic Sanskrit",
+              "c. 1500 BCE onwards",
+              "Oral hymn, ritual prose, epic",
+              "Rigveda; Mahabharata; Ramayana"
+            ],
+            [
+              "Pali and Prakrit",
+              "5th century BCE onwards",
+              "Buddhist and Jain canons; people's speech",
+              "Tripitaka; Agamas; Gathasaptashati"
+            ],
+            [
+              "Sangam Tamil",
+              "Early centuries CE",
+              "Akam (love) and puram (war) poetry",
+              "Ettuttokai; Tirukkural; Silappadikaram"
+            ],
+            [
+              "Classical Sanskrit kavya",
+              "4th to 12th century",
+              "Court poetry, drama, history",
+              "Kalidasa; Bana; Kalhana's Rajatarangini"
+            ],
+            [
+              "Regional bhakti",
+              "7th to 17th century",
+              "Vernaculars become literary",
+              "Kamban; Pampa; Nannaya; Tulsidas; Kabir"
+            ],
+            [
+              "Persian and Urdu",
+              "13th to 19th century",
+              "Court chronicle, ghazal",
+              "Amir Khusrau; Abul Fazl; Ghalib"
+            ],
+            [
+              "Modern",
+              "19th century onwards",
+              "Print, novel, nationalism, protest",
+              "Bankim; Tagore; Premchand; Bharati; Dalit writing"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Linguistic Survey of India",
+              "1894 to 1928",
+              "Grierson: 179 languages, 544 dialects"
+            ],
+            [
+              "Andhra State",
+              "1953",
+              "First linguistic State after Potti Sriramulu's fast"
+            ],
+            [
+              "Official Languages Act",
+              "1963, amended 1967",
+              "English continues indefinitely"
+            ],
+            [
+              "Three-language formula",
+              "1968 policy; NEP 2020",
+              "Flexible; no language imposed; two of three native to India"
+            ],
+            [
+              "Tagore's Nobel Prize",
+              "1913",
+              "Gitanjali; world recognition"
+            ],
+            [
+              "Progressive Writers' Association",
+              "1936",
+              "Literature for social change"
+            ],
+            [
+              "Sahitya Akademi; Jnanpith",
+              "1954; 1961",
+              "National recognition across languages"
+            ],
+            [
+              "Dalit Panthers",
+              "1972",
+              "Marathi Dalit literature as movement"
+            ],
+            [
+              "SPPEL, CIIL Mysuru",
+              "2013",
+              "Documentation of languages with under 10,000 speakers"
+            ],
+            [
+              "Bhashini",
+              "2022",
+              "AI translation across Indian languages"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Hindi and the Union",
+              "text": "Supporters see a link language; Tamil Nadu and others see imposition and keep a two-language policy."
+            },
+            {
+              "label": "English",
+              "text": "Valued for mobility and resented as a class barrier."
+            },
+            {
+              "label": "Medium of instruction",
+              "text": "NEP 2020 prefers the mother tongue till Grade 5; parents often prefer English."
+            },
+            {
+              "label": "Endangered languages",
+              "text": "Census counts only languages with 10,000 or more speakers; small tribal languages go unrecorded."
+            },
+            {
+              "label": "Scheduling demands",
+              "text": "Many languages, such as Bhojpuri, Rajasthani and Tulu, seek Eighth Schedule entry; no fixed criteria exist."
+            },
+            {
+              "label": "Script and technology",
+              "text": "Many languages lack digital tools and content."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constitution",
+              "text": "Article 351 directs enrichment of Hindi from all Indian languages, without imposing it on States."
+            },
+            {
+              "label": "NEP 2020",
+              "text": "Multilingualism; mother-tongue instruction where possible; bilingual textbooks."
+            },
+            {
+              "label": "Sitakant Mohapatra Committee, 2003",
+              "text": "Asked to evolve criteria for the Eighth Schedule; still unsettled."
+            },
+            {
+              "label": "SPPEL and CIIL",
+              "text": "Dictionaries and grammars for endangered languages."
+            },
+            {
+              "label": "Bhashini and Anuvadini",
+              "text": "Translation tools for courts, education and services."
+            },
+            {
+              "label": "Classical language centres",
+              "text": "Research funds and chairs for each recognised language."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Linguistic diversity has strengthened rather than weakened Indian unity. Critically examine. (15 marks)",
+          "steps": [
+            "Intro: 121 languages (Census 2011); four families; 22 scheduled.",
+            "Fear at Independence: 'Balkanisation'; JVP Committee (1949) advised against linguistic States.",
+            "Accommodation: Andhra 1953; States Reorganisation Act 1956; Official Languages Act; three-language formula.",
+            "Result: regional identity found a constitutional home; secessionist language movements subsided.",
+            "Stresses: Hindi debate, border disputes (Belagavi), migrants and 'sons of the soil', neglected minority languages.",
+            "Way forward: cooperative multilingualism under NEP 2020; technology; protect small languages.",
+            "Conclusion: unity held because diversity was recognised, though the bargain needs renewal.",
+            "For 10 marks: accommodation and stresses, two examples each."
+          ],
+          "answer": "India stayed united by giving languages their own States and status; friction returns whenever one language appears to be favoured."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: language and national unity; wants reorganisation history and present strains."
+            },
+            {
+              "angle": "Discuss: the three-language formula; wants origin, NEP 2020 and State objections."
+            },
+            {
+              "angle": "Examine: classical language status; wants criteria, benefits, criticism."
+            },
+            {
+              "angle": "Trace: growth of regional literatures; wants bhakti and print as drivers."
+            },
+            {
+              "angle": "Suggest: saving endangered languages; wants institutions and technology."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

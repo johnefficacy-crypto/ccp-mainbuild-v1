@@ -1,0 +1,361 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-soc-caste-system",
+  "title": "Caste system: features, change and the reservation debates",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Society",
+    "topic_id": "0d808c96-7fb1-457b-b1e8-a940b2e8e9d3",
+    "microtopic_id": "f23ed3c3-13b4-40cd-9bff-1e8904524068",
+    "microtopic_name": "Caste system"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Articles 14 to 17, 46, 330, 332, 335, 338 to 342A",
+    "Scheduled Castes and the Scheduled Tribes (Prevention of Atrocities) Act, 1989 (as amended in 2015 and 2018)",
+    "Supreme Court: Indra Sawhney v. Union of India (1992); Janhit Abhiyan v. Union of India (2022); State of Punjab v. Davinder Singh (2024)",
+    "Report of the Backward Classes Commission (B.P. Mandal), 1980",
+    "NCERT Class XII Sociology, Indian Society, chapters 3 and 5"
+  ],
+  "one_line": "Caste has lost much of its ritual and occupational hold but persists in marriage, networks, politics and violence; the Constitution abolishes untouchability and permits reservation, whose scope courts keep redrawing.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "varna",
+      "prompt": "How do varna and jati differ?",
+      "answer": "Varna is the fourfold textual scheme; jati is the local, endogamous, hereditary group, numbering in thousands.",
+      "section_key": "core"
+    },
+    {
+      "key": "ghurye",
+      "prompt": "List Ghurye's six features of caste.",
+      "answer": "Segmental division, hierarchy, limits on food and social contact, civil and religious disabilities, hereditary occupation, endogamy.",
+      "section_key": "core"
+    },
+    {
+      "key": "art17",
+      "prompt": "What does Article 17 do?",
+      "answer": "Abolishes untouchability and makes its practice an offence.",
+      "section_key": "core"
+    },
+    {
+      "key": "sawhney",
+      "prompt": "What did Indra Sawhney (1992) decide?",
+      "answer": "Upheld 27% OBC reservation, set a 50% ceiling, excluded the creamy layer, and barred reservation in promotions.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ews",
+      "prompt": "What did the 103rd Amendment do, and was it upheld?",
+      "answer": "Allowed 10% reservation for economically weaker sections; upheld 3:2 in Janhit Abhiyan (2022).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "davinder",
+      "prompt": "What did Davinder Singh (2024) hold?",
+      "answer": "States may sub-classify Scheduled Castes for reservation; a seven-judge bench, 6:1.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "poa",
+      "prompt": "Which law punishes atrocities against SCs and STs?",
+      "answer": "The SC and ST (Prevention of Atrocities) Act, 1989; section 18A (2018) restored immediate arrest.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Caste is a system of **graded inequality** (Dr Ambedkar's phrase): birth fixes status, marriage is within the group, and rank is expressed through purity and pollution."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Varna and jati",
+              "text": "Text against practice; **jati** is the operative unit."
+            },
+            {
+              "label": "Ghurye's features",
+              "text": "Six, with **endogamy** the most durable."
+            },
+            {
+              "label": "Abolition",
+              "text": "**Article 17**; Protection of Civil Rights Act 1955."
+            },
+            {
+              "label": "Equality with special provision",
+              "text": "**Articles 15(4), 16(4), 46**."
+            },
+            {
+              "label": "Lists",
+              "text": "Scheduled Castes under **Article 341**; socially and educationally backward classes under **Articles 340 and 342A**."
+            },
+            {
+              "label": "Population",
+              "text": "Scheduled Castes 16.6% (Census 2011)."
+            },
+            {
+              "label": "Related note",
+              "text": "'Socio-economic and caste surveys' and 'Constitutional amendments on reservation' in the economic and social issues notes hold survey and amendment detail."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "caste-census",
+              "claim": "Caste enumeration in the next Census",
+              "value": "Census 2027 to record caste for all; reference date 1 March 2027 (notified 16 June 2025)",
+              "as_of": "2025-06-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Registrar General and Census Commissioner of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Ritual",
+              "Purity and pollution weakened in public life; persists in private and in villages",
+              "Dumont (1966); temple-entry disputes"
+            ],
+            [
+              "Occupational",
+              "Hereditary work has loosened; sanitation work remains caste-bound",
+              "Prohibition of Employment as Manual Scavengers Act 2013"
+            ],
+            [
+              "Marriage",
+              "Endogamy largely intact",
+              "Matrimonial practice; honour crimes: Shakti Vahini (2018)"
+            ],
+            [
+              "Political",
+              "Caste as a basis of mobilisation and representation",
+              "Rajni Kothari (1970): 'politicisation of caste'"
+            ],
+            [
+              "Economic",
+              "Land and capital concentrated in upper and dominant castes",
+              "SECC 2011: landlessness highest among SC households"
+            ],
+            [
+              "Legal",
+              "Reservation in education, jobs and legislatures",
+              "Articles 15(4), 16(4), 330, 332"
+            ],
+            [
+              "Urban and digital",
+              "Anonymity reduces overt practice; networks and housing still sorted",
+              "Rental and hiring discrimination studies cited in Economic Surveys"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Jyotirao Phule, Satyashodhak Samaj",
+              "1873",
+              "Early anti-caste movement"
+            ],
+            [
+              "Poona Pact",
+              "1932",
+              "Reserved seats in place of separate electorates"
+            ],
+            [
+              "Dr B.R. Ambedkar, Annihilation of Caste",
+              "1936",
+              "Caste as division of labourers, not only of labour"
+            ],
+            [
+              "M.N. Srinivas",
+              "1952; 1959",
+              "Sanskritisation as mobility; dominant caste"
+            ],
+            [
+              "Mandal Commission",
+              "1980",
+              "27% for OBCs; implemented 1990"
+            ],
+            [
+              "Indra Sawhney",
+              "1992",
+              "50% ceiling; creamy layer"
+            ],
+            [
+              "Janhit Abhiyan",
+              "2022",
+              "Economic criterion alone can ground reservation"
+            ],
+            [
+              "Davinder Singh",
+              "2024",
+              "Sub-classification within Scheduled Castes"
+            ],
+            [
+              "Bihar caste survey",
+              "2023",
+              "First recent State-wide count of all castes"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Is caste dying",
+              "text": "Srinivas wrote an 'obituary' for caste as a system in 2003; others point to endogamy, atrocities and networks as proof of persistence."
+            },
+            {
+              "label": "Caste enumeration",
+              "text": "Supporters want data for targeted policy, absent since 1931; critics fear hardened identities and new quota demands."
+            },
+            {
+              "label": "Reservation",
+              "text": "Defended as remedy for historic exclusion and under-representation; criticised on grounds of merit, the creamy layer and economic need."
+            },
+            {
+              "label": "Sub-classification",
+              "text": "Backed as fairness to the weakest sub-castes; opposed as dividing Scheduled Castes and inviting political selection."
+            },
+            {
+              "label": "Atrocities",
+              "text": "Cases under the 1989 Act have low conviction and long pendency."
+            },
+            {
+              "label": "Manual scavenging",
+              "text": "Sewer deaths continue despite the 2013 ban."
+            },
+            {
+              "label": "Private sector",
+              "text": "No reservation; diversity is voluntary."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Parliament, 2018",
+              "text": "Section 18A added to the Atrocities Act after the Subhash Kashinath Mahajan ruling; upheld in 2020."
+            },
+            {
+              "label": "Supreme Court, Davinder Singh",
+              "text": "Sub-classification must rest on quantifiable data, open to judicial review."
+            },
+            {
+              "label": "Justice Rohini Commission",
+              "text": "Examined sub-categorisation of OBCs; report submitted 2023."
+            },
+            {
+              "label": "NAMASTE scheme, 2023",
+              "text": "Mechanised sewer cleaning and worker safety."
+            },
+            {
+              "label": "Dr Ambedkar's prescription",
+              "text": "Inter-caste marriage and education; the Centre runs an incentive scheme for inter-caste marriages."
+            },
+            {
+              "label": "Economic route",
+              "text": "Stand-Up India (2016) loans; public procurement from SC and ST enterprises."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Has caste lost its relevance in contemporary India? Critically examine. (15 marks)",
+          "steps": [
+            "Intro: define caste; Constitution abolishes untouchability but recognises caste for redress.",
+            "Decline: ritual rules and hereditary occupation weaken with cities, markets, law and education.",
+            "Persistence: endogamy; atrocities; caste-sorted networks, land and sanitation work.",
+            "Transformation: from hierarchy to identity; caste as a resource in politics and associations.",
+            "State response: reservation jurisprudence from Indra Sawhney to Davinder Singh; caste enumeration in the next Census.",
+            "Assessment: the system is weaker, the identities are stronger.",
+            "Conclusion: Ambedkar's goal of fraternity needs social, not only legal, change.",
+            "For 10 marks: decline, persistence, transformation; one fact each."
+          ],
+          "answer": "Caste as a ritual system is fading, but caste as identity, network and disadvantage is very much alive."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: relevance of caste today; wants decline, persistence and transformation."
+            },
+            {
+              "angle": "Discuss: caste and politics; wants Kothari, dominant caste, Mandal."
+            },
+            {
+              "angle": "Analyse: the case for and against a caste census; wants both sides with holders."
+            },
+            {
+              "angle": "Evaluate: reservation policy; wants constitutional basis, judgments and critiques."
+            },
+            {
+              "angle": "Comment: sub-classification of Scheduled Castes; wants Davinder Singh and its conditions."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

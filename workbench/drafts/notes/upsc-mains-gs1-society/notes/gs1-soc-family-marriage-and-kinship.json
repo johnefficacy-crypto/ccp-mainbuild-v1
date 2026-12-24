@@ -1,0 +1,369 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-soc-family-marriage-and-kinship",
+  "title": "Family, marriage and kinship: structure, change and the law",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Society",
+    "topic_id": "0d808c96-7fb1-457b-b1e8-a940b2e8e9d3",
+    "microtopic_id": "9cc67a5d-b228-4658-83cc-9ebf547fcf53",
+    "microtopic_name": "Family, marriage and kinship"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII Sociology, Indian Society, chapter 3: Social Institutions, Continuity and Change",
+    "Ministry of Health and Family Welfare: National Family Health Survey-5 (2019-21), India report",
+    "Special Marriage Act, 1954; Hindu Marriage Act, 1955; Hindu Succession (Amendment) Act, 2005; Prohibition of Child Marriage Act, 2006",
+    "Supreme Court: Shakti Vahini v. Union of India (2018); Vineeta Sharma v. Rakesh Sharma (2020); Supriyo v. Union of India (2023)"
+  ],
+  "one_line": "The Indian family is changing in form more than in function: households are smaller and marriages later, but kin obligations, patriarchy and endogamy persist while courts widen individual choice.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "types",
+      "prompt": "Distinguish nuclear and joint family, and household from family.",
+      "answer": "Nuclear: parents and unmarried children. Joint: two or more couples across generations sharing property or hearth. A household is a co-residing unit.",
+      "section_key": "core"
+    },
+    {
+      "key": "karve",
+      "prompt": "Who mapped India's kinship zones?",
+      "answer": "Irawati Karve (1953): northern, central, southern and eastern.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "south",
+      "prompt": "How does southern kinship differ from northern?",
+      "answer": "The south permits cross-cousin and uncle-niece marriage and marriage within the village; the north requires village and clan exogamy.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "hsa",
+      "prompt": "What did the 2005 amendment to the Hindu Succession Act do?",
+      "answer": "Made daughters coparceners by birth; Vineeta Sharma (2020) held this applies whether or not the father was alive in 2005.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "shakti",
+      "prompt": "What did Shakti Vahini (2018) hold?",
+      "answer": "Two consenting adults may marry by choice; khap interference is illegal; preventive and punitive guidelines issued.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "supriyo",
+      "prompt": "What did Supriyo (2023) decide?",
+      "answer": "No fundamental right to marry for same-sex couples; recognition is for Parliament; five judges, unanimous on that point.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "pcma",
+      "prompt": "What is the legal age of marriage?",
+      "answer": "18 for women and 21 for men under the Prohibition of Child Marriage Act, 2006.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Family** is the unit of reproduction, care and inheritance; **marriage** creates it; **kinship** extends it into lineage, clan and caste. Sociologists (I.P. Desai, A.M. Shah) stress that nuclear *households* in India often remain joint in *obligation*."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Descent",
+              "text": "Mostly **patrilineal**; matrilineal among Khasi, Garo and, earlier, Nairs."
+            },
+            {
+              "label": "Residence",
+              "text": "Largely patrilocal."
+            },
+            {
+              "label": "Marriage rules",
+              "text": "Caste **endogamy**; clan (gotra) exogamy; regional rules on cousins and villages."
+            },
+            {
+              "label": "Law",
+              "text": "Personal laws by religion; **Special Marriage Act 1954** for civil and inter-faith marriage."
+            },
+            {
+              "label": "Age",
+              "text": "**18 and 21** under the 2006 Act."
+            },
+            {
+              "label": "Functions",
+              "text": "Care of children, the old and the sick falls on the family in the absence of wide social security."
+            },
+            {
+              "label": "Related note",
+              "text": "'Social legislation for women, children and the elderly' in the economic and social issues notes lists the Acts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Household form",
+              "More nuclear and smaller; joint ties continue through remittances and rituals",
+              "Mean household size 4.4 (NFHS-5)"
+            ],
+            [
+              "Marriage age and choice",
+              "Later marriage; arranged marriage with consent is the norm; self-choice is rising slowly",
+              "Women aged 20 to 24 married before 18: 23.3% (NFHS-5)"
+            ],
+            [
+              "Kinship regions",
+              "North: exogamy, distance, lower status of bride's kin. South: closer kin marriage",
+              "Karve (1953)"
+            ],
+            [
+              "Property",
+              "Daughters' equal rights in law; weak in practice",
+              "Hindu Succession (Amendment) Act 2005"
+            ],
+            [
+              "Authority",
+              "Patriarchal; women's say in decisions is increasing",
+              "NFHS-5 household decision indicators"
+            ],
+            [
+              "Elder care",
+              "Migration leaves elders alone; care work falls on women",
+              "Maintenance and Welfare of Parents and Senior Citizens Act 2007"
+            ],
+            [
+              "New forms",
+              "Live-in relationships, single parents, same-sex couples seek recognition",
+              "Indra Sarma (2013); Supriyo (2023)"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ucc-uk",
+              "claim": "Uttarakhand Uniform Civil Code",
+              "value": "In force from 27 January 2025; common family law and registration of live-in relationships",
+              "as_of": "2025-01-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Government of Uttarakhand"
+            },
+            {
+              "key": "nfhs-family",
+              "claim": "Family indicators, NFHS-5 (2019-21)",
+              "value": "Mean household size 4.4; women aged 20 to 24 married before 18: 23.3%",
+              "as_of": "2022-05-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Health and Family Welfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "I.P. Desai",
+              "1964",
+              "'Jointness' is about obligations, not only co-residence"
+            ],
+            [
+              "A.M. Shah",
+              "1973",
+              "Household and family must be distinguished; no simple joint-to-nuclear shift"
+            ],
+            [
+              "Irawati Karve",
+              "1953",
+              "Kinship Organisation in India"
+            ],
+            [
+              "Lata Singh v. State of U.P.",
+              "2006",
+              "Protection for inter-caste couples"
+            ],
+            [
+              "Indra Sarma v. V.K.V. Sarma",
+              "2013",
+              "Live-in relationships and the Domestic Violence Act"
+            ],
+            [
+              "Joseph Shine v. Union of India",
+              "2018",
+              "Adultery decriminalised; wife is not property"
+            ],
+            [
+              "Shakti Vahini",
+              "2018",
+              "Honour crimes; khap panchayats"
+            ],
+            [
+              "Surrogacy (Regulation) Act",
+              "2021",
+              "Only altruistic surrogacy"
+            ],
+            [
+              "Law Commission, 242nd Report",
+              "2012",
+              "Draft law against interference with marriages of choice"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Disintegration or adaptation",
+              "text": "One view sees the joint family breaking under urban life; another sees it adapting into linked households."
+            },
+            {
+              "label": "Honour crimes",
+              "text": "Couples who cross caste or gotra lines face violence; no separate national law exists."
+            },
+            {
+              "label": "Child marriage",
+              "text": "Declining but persistent; a Bill to raise women's age to 21 lapsed in 2024, with supporters citing health and equality and critics citing criminalisation of the poor."
+            },
+            {
+              "label": "Dowry",
+              "text": "Illegal since 1961, still widespread."
+            },
+            {
+              "label": "Care burden",
+              "text": "Unpaid care limits women's paid work."
+            },
+            {
+              "label": "Uniform civil code",
+              "text": "Backed as equality across religions; opposed as a threat to minority and tribal custom."
+            },
+            {
+              "label": "Recognition gaps",
+              "text": "Same-sex and live-in couples lack adoption, succession and insurance rights."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Supreme Court, Shakti Vahini",
+              "text": "District nodal officers, safe houses, fast-track trials for honour crimes."
+            },
+            {
+              "label": "Law Commission, 242nd Report (2012)",
+              "text": "A law against unlawful assemblies that interfere with marriages."
+            },
+            {
+              "label": "Law Commission, Consultation Paper on Family Law (2018)",
+              "text": "Reform discriminatory provisions within each personal law."
+            },
+            {
+              "label": "Supriyo, 2023",
+              "text": "Union to form a committee on entitlements of queer couples."
+            },
+            {
+              "label": "Senior citizens",
+              "text": "Tribunals under the 2007 Act; day-care and pension support."
+            },
+            {
+              "label": "Care economy",
+              "text": "Creches and paid leave to share care beyond the family."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Is the joint family in India disintegrating or transforming? Examine the changes in family and marriage. (15 marks)",
+          "steps": [
+            "Intro: distinguish household from family; Desai and Shah.",
+            "Structural change: smaller, nuclear households; migration; later marriage (NFHS-5).",
+            "Functional continuity: shared property, rituals, remittances, care of elders; arranged endogamous marriage persists.",
+            "New trends: self-choice and inter-caste marriages, live-in relationships, divorce, single-person households.",
+            "Role of law: 2005 succession reform; Shakti Vahini; Supriyo.",
+            "Strains: honour crimes, elder neglect, care burden on women.",
+            "Conclusion: transformation with continuity; policy must support care outside the family.",
+            "For 10 marks: change, continuity, law; two facts each."
+          ],
+          "answer": "Indian households have shrunk, but the family as a network of obligation and control has adapted rather than dissolved."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: joint family today; wants household data and functional jointness."
+            },
+            {
+              "angle": "Discuss: changing marriage patterns; wants age, choice, endogamy, law."
+            },
+            {
+              "angle": "Compare: north and south Indian kinship; wants Karve's rules and effects on women."
+            },
+            {
+              "angle": "Analyse: honour killings; wants causes, cases and legal gaps."
+            },
+            {
+              "angle": "Critically comment: uniform civil code and family law; wants Article 44 and both positions."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

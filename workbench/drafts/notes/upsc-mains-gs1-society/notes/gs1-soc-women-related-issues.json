@@ -1,0 +1,379 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-soc-women-related-issues",
+  "title": "Women-related issues: work, safety, voice and the law",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Society",
+    "topic_id": "0d808c96-7fb1-457b-b1e8-a940b2e8e9d3",
+    "microtopic_id": "12feeb23-16c7-4c59-b28b-f61ce53a3053",
+    "microtopic_name": "Women-related issues"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Articles 14, 15(3), 16, 39(a) and (d), 42, 51A(e), 243D; Constitution (One Hundred and Sixth Amendment) Act, 2023",
+    "Ministry of Health and Family Welfare: National Family Health Survey-5 (2019-21), India report",
+    "Ministry of Statistics and Programme Implementation: Periodic Labour Force Survey, Annual Report 2023-24; Time Use Survey 2019",
+    "Protection of Women from Domestic Violence Act, 2005; Sexual Harassment of Women at Workplace Act, 2013; Maternity Benefit (Amendment) Act, 2017",
+    "Report of the Committee on Amendments to Criminal Law (Justice J.S. Verma), 2013"
+  ],
+  "one_line": "Indian women have gained in education, health and political presence, yet low paid work, unpaid care, violence and son preference persist; law has moved faster than social practice.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "flfpr",
+      "prompt": "What was the female labour force participation rate in PLFS 2023-24?",
+      "answer": "41.7% (usual status, age 15 and above), up from 23.3% in 2017-18.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "tus",
+      "prompt": "What did the Time Use Survey 2019 find on unpaid domestic work?",
+      "answer": "Women spend about 299 minutes a day on it, men about 97.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "vishaka",
+      "prompt": "Which case led to the POSH Act, 2013?",
+      "answer": "Vishaka v. State of Rajasthan (1997).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "verma",
+      "prompt": "What followed the Justice Verma Committee?",
+      "answer": "The Criminal Law (Amendment) Act, 2013: wider definition of rape, new offences of stalking, voyeurism and acid attack.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "maternity",
+      "prompt": "How much paid maternity leave does the 2017 amendment give?",
+      "answer": "26 weeks for the first two children.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "amend106",
+      "prompt": "What does the 106th Amendment provide?",
+      "answer": "One-third reservation for women in the Lok Sabha and Assemblies, effective after the next census and delimitation.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "srb",
+      "prompt": "What was the sex ratio at birth in NFHS-5?",
+      "answer": "929 girls per 1,000 boys (births in the last five years).",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use a **life-cycle frame**: survival (sex selection), girlhood (nutrition, schooling, early marriage), adulthood (work, violence, property), and old age (widowhood). Add **intersectionality**: caste, class, religion and region change the experience."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Equality",
+              "text": "**Articles 14, 15, 16**; special provision under **Article 15(3)**."
+            },
+            {
+              "label": "Directives",
+              "text": "**Article 39(a), 39(d), 42**."
+            },
+            {
+              "label": "Political",
+              "text": "One-third seats in panchayats (**Article 243D**); many States give half."
+            },
+            {
+              "label": "Protective laws",
+              "text": "Dowry Prohibition 1961; PCPNDT 1994; Domestic Violence 2005; POSH 2013."
+            },
+            {
+              "label": "Institutions",
+              "text": "National Commission for Women (1992)."
+            },
+            {
+              "label": "Concept",
+              "text": "'Missing women' (Amartya Sen, 1990)."
+            },
+            {
+              "label": "Related note",
+              "text": "'Gender statistics and indicators' in the economic and social issues notes carries the full data set."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Demographic",
+              "Son preference; improving but skewed ratios",
+              "Child sex ratio 918 (Census 2011); sex ratio at birth 929 (NFHS-5)"
+            ],
+            [
+              "Health and nutrition",
+              "High anaemia; early pregnancy",
+              "57% of women aged 15 to 49 anaemic (NFHS-5)"
+            ],
+            [
+              "Education",
+              "Near parity in enrolment; drop-out after secondary",
+              "Female literacy 65.5% (Census 2011)"
+            ],
+            [
+              "Work",
+              "Rising participation, mostly self-employment and unpaid family work",
+              "Female LFPR 41.7% (PLFS 2023-24)"
+            ],
+            [
+              "Care",
+              "Unpaid work limits paid work",
+              "299 minutes against 97 (Time Use Survey 2019)"
+            ],
+            [
+              "Violence",
+              "Domestic violence most common; under-reporting",
+              "29.3% of ever-married women report spousal violence (NFHS-5)"
+            ],
+            [
+              "Voice",
+              "Strong in local bodies, weak in legislatures",
+              "About 14 lakh elected women in panchayats; 74 women in the 18th Lok Sabha"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "flfpr",
+              "claim": "Female labour force participation, PLFS 2023-24 (usual status, 15 and above)",
+              "value": "41.7%; rural 47.6%, urban 28.0%; 23.3% in 2017-18",
+              "as_of": "2024-09-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Statistics and Programme Implementation"
+            },
+            {
+              "key": "women-ls",
+              "claim": "Women elected to the 18th Lok Sabha",
+              "value": "74 of 543 (13.6%)",
+              "as_of": "2024-06-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Election Commission of India"
+            },
+            {
+              "key": "nfhs-women",
+              "claim": "Women's indicators, NFHS-5 (2019-21)",
+              "value": "Anaemia 57.0%; spousal violence 29.3%; sex ratio at birth 929; own bank account 78.6%",
+              "as_of": "2022-05-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Health and Family Welfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Towards Equality report",
+              "1974",
+              "Committee on the Status of Women in India"
+            ],
+            [
+              "Vishaka v. State of Rajasthan",
+              "1997",
+              "Workplace harassment guidelines"
+            ],
+            [
+              "Hindu Succession (Amendment) Act",
+              "2005",
+              "Daughters as coparceners"
+            ],
+            [
+              "Justice Verma Committee",
+              "2013",
+              "Criminal law reform after the Delhi gang rape"
+            ],
+            [
+              "Shayara Bano",
+              "2017",
+              "Instant triple talaq struck down"
+            ],
+            [
+              "Joseph Shine",
+              "2018",
+              "Adultery law struck down"
+            ],
+            [
+              "Babita Puniya",
+              "2020",
+              "Permanent commission for women Army officers"
+            ],
+            [
+              "X v. Principal Secretary, Health (NCT of Delhi)",
+              "2022",
+              "Abortion rights irrespective of marital status"
+            ],
+            [
+              "Global Gender Gap Report",
+              "Annual",
+              "Comparative rank; methodology questioned by the government"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Reading the LFPR rise",
+              "text": "Official commentary credits schemes and rural enterprise; some economists note the rise is mainly unpaid helpers in family farms and shops."
+            },
+            {
+              "label": "Marital rape",
+              "text": "Petitioners invoke bodily autonomy under Article 21; the Union has argued that criminalisation is for Parliament and could harm the institution of marriage; pending in the Supreme Court."
+            },
+            {
+              "label": "Protective or paternalistic",
+              "text": "Night-work limits and long maternity leave may deter hiring."
+            },
+            {
+              "label": "Reservation design",
+              "text": "Linked to delimitation, so delayed; demands for an OBC sub-quota."
+            },
+            {
+              "label": "Safety and mobility",
+              "text": "Fear of public spaces narrows education and job choices."
+            },
+            {
+              "label": "Digital gap",
+              "text": "Fewer women own phones or use the internet."
+            },
+            {
+              "label": "Law-practice gap",
+              "text": "Dowry, sex selection and child marriage continue despite bans."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "106th Amendment, 2023",
+              "text": "Implement after census and delimitation; build a pipeline from panchayats."
+            },
+            {
+              "label": "Justice Verma Committee",
+              "text": "Police reform, gender-sensitive trials, accountability of public servants."
+            },
+            {
+              "label": "POSH Act 2013",
+              "text": "Local committees in every district for informal-sector workers."
+            },
+            {
+              "label": "Care economy",
+              "text": "Creches (Palna), working women's hostels, shared parental leave."
+            },
+            {
+              "label": "Labour Codes",
+              "text": "Women allowed in all establishments and night shifts with consent and safeguards."
+            },
+            {
+              "label": "Economic assets",
+              "text": "Joint titles in housing schemes; self-help group credit; gender budgeting since 2005-06."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Despite progressive laws, gender inequality persists in India. Examine the reasons and suggest measures. (15 marks)",
+          "steps": [
+            "Intro: constitutional equality; life-cycle frame.",
+            "Gains: schooling parity, falling fertility, panchayat representation, rising LFPR.",
+            "Persisting gaps with data: sex ratio at birth 929; anaemia 57%; unpaid work 299 against 97 minutes; spousal violence 29.3%.",
+            "Reasons: patriarchy and son preference; unpaid care; unsafe public space; weak enforcement; asset poverty.",
+            "Law-practice gap: dowry, PCPNDT, POSH compliance.",
+            "Measures: care infrastructure, asset ownership, policing and court reform, political reservation, changing norms through education.",
+            "Conclusion: laws set the floor; shifting care and assets changes power within the household.",
+            "For 10 marks: three gaps with data, three reasons, three measures."
+          ],
+          "answer": "Law has given Indian women formal equality; substantive equality waits on the redistribution of care, assets and safety."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: persistence of inequality; wants data, causes, measures."
+            },
+            {
+              "angle": "Discuss: low female labour force participation; wants supply and demand causes and the recent rise."
+            },
+            {
+              "angle": "Critically analyse: women's reservation in legislatures; wants design, delay, panchayat evidence."
+            },
+            {
+              "angle": "Comment: unpaid care work; wants Time Use Survey and policy options."
+            },
+            {
+              "angle": "Evaluate: laws on violence against women; wants Acts, committees, enforcement gaps."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

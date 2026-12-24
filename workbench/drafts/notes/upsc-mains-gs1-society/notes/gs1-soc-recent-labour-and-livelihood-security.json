@@ -1,0 +1,402 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-soc-recent-labour-and-livelihood-security",
+  "title": "Recent developments: labour and livelihood security",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Society",
+    "topic_id": "0d808c96-7fb1-457b-b1e8-a940b2e8e9d3",
+    "microtopic_id": "57ede7d8-7731-408d-8cbf-9d6bb0162930",
+    "microtopic_name": "Recent developments: labour & livelihood security"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Code on Wages, 2019; Industrial Relations Code, 2020; Code on Social Security, 2020; Occupational Safety, Health and Working Conditions Code, 2020",
+    "Ministry of Statistics and Programme Implementation: Periodic Labour Force Survey, Annual Report 2023-24",
+    "Constitution of India, Articles 39, 41, 42, 43, 43A",
+    "Report of the Second National Commission on Labour, 2002; Report of the National Commission for Enterprises in the Unorganised Sector, 2007",
+    "Union Budget 2025-26, Budget Speech (gig workers); Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025"
+  ],
+  "one_line": "Nine in ten Indian workers are informal; recent policy seeks security through four Labour Codes in force from November 2025, a database of unorganised workers, cover for gig workers and a recast rural employment guarantee.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "codes",
+      "prompt": "How many laws do the four Labour Codes replace?",
+      "answer": "29 Central labour laws.",
+      "section_key": "core"
+    },
+    {
+      "key": "floor",
+      "prompt": "What does the Code on Wages introduce?",
+      "answer": "A statutory national floor wage and minimum wages for all employees, not only scheduled employments.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "three00",
+      "prompt": "What threshold does the Industrial Relations Code set for prior permission to lay off or retrench?",
+      "answer": "300 workers, up from 100.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "gig",
+      "prompt": "Which Code recognises gig and platform workers?",
+      "answer": "The Code on Social Security, 2020.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ncl",
+      "prompt": "Which body recommended consolidating labour laws into codes?",
+      "answer": "The Second National Commission on Labour, 2002.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "nceus",
+      "prompt": "What did the NCEUS (Arjun Sengupta) report find?",
+      "answer": "That the great majority of workers were informal and poor or vulnerable; it proposed a national social security floor.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "list",
+      "prompt": "In which List is labour?",
+      "answer": "The Concurrent List; both Parliament and States legislate.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Standing background**: 'livelihood security' means a floor of income, work and protection against sickness, old age and job loss. Directive Principles (**Articles 39, 41, 42, 43**) set the goal; most workers fall outside contributory schemes because they are **self-employed or casual**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Structure",
+              "text": "Self-employment dominates; regular salaried jobs are about a fifth of employment (PLFS)."
+            },
+            {
+              "label": "Law",
+              "text": "Four **Labour Codes** consolidate **29** laws; labour is **Concurrent**."
+            },
+            {
+              "label": "Social security",
+              "text": "EPF and ESI for the organised; pensions, insurance and health cover by scheme for the rest."
+            },
+            {
+              "label": "Registration",
+              "text": "**e-Shram** database of unorganised workers (2021)."
+            },
+            {
+              "label": "Rural floor",
+              "text": "Employment guarantee since 2005."
+            },
+            {
+              "label": "New work",
+              "text": "Gig and platform workers outside the employer-employee relation."
+            },
+            {
+              "label": "Related note",
+              "text": "'Labour codes, wages and maternity benefit' and 'MGNREGA: design, entitlements, performance and its 2025 successor' in the economic and social issues notes give provisions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Area",
+            "What changed",
+            "Concern raised"
+          ],
+          "rows": [
+            [
+              "Wages",
+              "National floor wage; universal minimum wage; timely payment for all",
+              "Floor may be set low; enforcement capacity"
+            ],
+            [
+              "Industrial relations",
+              "Fixed-term employment with pro rata benefits; 300-worker threshold; 14-day strike notice",
+              "Unions see easier hire-and-fire and curbs on strikes"
+            ],
+            [
+              "Social security",
+              "Framework for unorganised, gig and platform workers; aggregator contribution",
+              "Schemes to be notified; funding unclear"
+            ],
+            [
+              "Safety and conditions",
+              "One licence and registration; women may work at night with consent and safeguards",
+              "Thresholds exclude small units"
+            ],
+            [
+              "Rural employment",
+              "2025 Act: 125 days; Centre-State cost sharing",
+              "Critics fear dilution of a demand-driven right"
+            ],
+            [
+              "Gig work",
+              "Identity cards, e-Shram registration and health cover announced in Budget 2025-26",
+              "Not treated as employees; no minimum earnings"
+            ],
+            [
+              "Artisans and vendors",
+              "PM Vishwakarma (2023); PM SVANidhi (2020)",
+              "Credit without assured markets"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Second National Commission on Labour",
+              "2002",
+              "Origin of codification"
+            ],
+            [
+              "NCEUS",
+              "2007",
+              "Scale of informality; social security floor"
+            ],
+            [
+              "Unorganised Workers' Social Security Act",
+              "2008",
+              "First law for informal workers; now in the Code"
+            ],
+            [
+              "MGNREGA",
+              "2005",
+              "Legal right to work; replaced by the 2025 Act"
+            ],
+            [
+              "e-Shram",
+              "August 2021",
+              "After the Supreme Court's directions on migrant workers"
+            ],
+            [
+              "Rajasthan Platform Based Gig Workers Act",
+              "2023",
+              "State welfare board and cess"
+            ],
+            [
+              "PLFS",
+              "Annual; monthly bulletins from 2025",
+              "Employment measurement"
+            ],
+            [
+              "ILO Social Protection Floors Recommendation, No. 202",
+              "2012",
+              "International benchmark"
+            ],
+            [
+              "Economic Survey 2023-24",
+              "2024",
+              "About 78.5 lakh non-farm jobs needed each year till 2030"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "codes-force",
+              "claim": "Four Labour Codes",
+              "value": "Brought into force on 21 November 2025",
+              "as_of": "2025-11-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Labour and Employment"
+            },
+            {
+              "key": "vbgramg",
+              "claim": "Law replacing MGNREGA",
+              "value": "VB-G RAM G Act, 2025: 125 days a year; 60:40 Centre-State cost sharing",
+              "as_of": "2025-12-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Rural Development"
+            },
+            {
+              "key": "plfs24",
+              "claim": "PLFS 2023-24 (usual status, age 15 and above)",
+              "value": "LFPR 60.1%; unemployment rate 3.2%; self-employed 58.4% of workers",
+              "as_of": "2024-09-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Statistics and Programme Implementation"
+            },
+            {
+              "key": "eshram",
+              "claim": "e-Shram registrations",
+              "value": "Over 30 crore unorganised workers",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Labour and Employment"
+            },
+            {
+              "key": "gig-budget",
+              "claim": "Gig workers in Budget 2025-26",
+              "value": "Identity cards, e-Shram registration and PM-JAY health cover for about one crore gig workers",
+              "as_of": "2025-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "eli",
+              "claim": "PM Viksit Bharat Rozgar Yojana (employment-linked incentive)",
+              "value": "Effective 1 August 2025; outlay ₹99,446 crore; aims at 3.5 crore jobs in two years",
+              "as_of": "2025-08-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Labour and Employment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Labour Codes",
+              "text": "The government and industry stress simplification, formalisation and wider wage coverage; central trade unions oppose the higher retrenchment threshold, fixed-term work and strike restrictions."
+            },
+            {
+              "label": "Rural guarantee",
+              "text": "Supporters of the 2025 law cite more days and durable assets; critics cite State cost burden and capped allocations."
+            },
+            {
+              "label": "Quality of jobs",
+              "text": "Falling unemployment rate alongside growth in unpaid and own-account work."
+            },
+            {
+              "label": "Gig classification",
+              "text": "Workers seek employee rights; platforms defend flexibility."
+            },
+            {
+              "label": "Implementation",
+              "text": "State rules, inspector-cum-facilitators, digital compliance."
+            },
+            {
+              "label": "Coverage",
+              "text": "Domestic, home-based and agricultural workers remain hardest to reach."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Labour Codes",
+              "text": "Notify the floor wage and social security schemes; publish State rules."
+            },
+            {
+              "label": "e-Shram as 'one-stop'",
+              "text": "Link registrations to insurance, pension and skilling."
+            },
+            {
+              "label": "NCEUS",
+              "text": "A universal minimum package of life, health and old-age cover."
+            },
+            {
+              "label": "Employment-linked incentives",
+              "text": "Support first-time formal hiring through EPFO."
+            },
+            {
+              "label": "States",
+              "text": "Welfare boards for gig, construction and domestic workers."
+            },
+            {
+              "label": "Social dialogue",
+              "text": "Revive the Indian Labour Conference for tripartite consultation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Do the Labour Codes balance flexibility for employers with security for workers? Critically examine. (15 marks)",
+          "steps": [
+            "Intro: 29 laws into four Codes; in force November 2025; informal workforce.",
+            "Gains for workers: universal minimum wage and floor wage; appointment letters; social security framework for gig and unorganised workers; fixed-term parity.",
+            "Flexibility for firms: 300-worker threshold; fixed-term contracts; single registration.",
+            "Workers' concerns: strike notice; weaker inspection; thresholds; unfunded schemes.",
+            "Federal and capacity issues: State rules; digital systems.",
+            "Way forward: notify schemes, tripartite review, strengthen enforcement and grievance redress.",
+            "Conclusion: the Codes extend the law's reach; security depends on rules, funds and enforcement.",
+            "For 10 marks: two gains, two concerns, one way forward."
+          ],
+          "answer": "The Codes widen legal coverage and loosen hiring rules together; whether workers are more secure depends on schemes still to be funded and enforced."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: Labour Codes; wants provisions, both positions, implementation."
+            },
+            {
+              "angle": "Discuss: social security for gig workers; wants the Code, State laws, gaps."
+            },
+            {
+              "angle": "Evaluate: rural employment guarantee after two decades; wants record and the 2025 change."
+            },
+            {
+              "angle": "Analyse: informality in India; wants data, causes, NCEUS."
+            },
+            {
+              "angle": "Comment: employment data and job quality; wants PLFS trends and caveats."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
