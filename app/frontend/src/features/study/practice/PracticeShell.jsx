@@ -33,7 +33,10 @@
  * StimulusPanel. A missing, unknown or unusable record gives `primitive: null`
  * and the plain MCQ. Primitives read the tenant's answer through `answerFor`
  * and save through `onAnswer(qid, { selected_option_id } | { text_answer },
- * seconds)`; without both the shell builds none. The reviewed half
+ * seconds)`; without both the shell builds none. A question carrying a
+ * usable `sequence` (parajumble, PLAYER-1) gets SequenceAnswer: it
+ * reads `arrangement` / `refusedOrder` from `answerFor` and saves
+ * `onAnswer(qid, { arrangement }, seconds)`; the server resolves the order. The reviewed half
  * (`interaction_reveal`) comes only from a check result, so nothing keyed is
  * in any prop before a check. Rule-outs and pins are telemetry
  * (`mock_attempt_events`, IPL-g): never saved as answers, never scored.
@@ -52,6 +55,7 @@ import { canCheck, groupQuestions, unitLabel } from "./practiceSets";
 import EliminationPanel from "./primitives/EliminationPanel";
 import TextEntry from "./primitives/TextEntry";
 import TokenSelect from "./primitives/TokenSelect";
+import SequenceAnswer, { usableSequence } from "./primitives/SequenceAnswer";
 import { KINDS, MAX_PINS, postPracticeEvent, resolveInteraction, revealFor } from "./primitives/interaction";
 import "./practiceShell.css";
 
@@ -282,6 +286,25 @@ export default function PracticeShell({
   const removePin = (qid, i) => setPins((m) => ({ ...m, [qid]: (m[qid] || []).filter((_, k) => k !== i) }));
 
   const primitiveFor = (q, locked, result) => {
+    // PLAYER-1: a parajumble with a usable sequence record is answered
+    // by arranging it; the tenant saves the arrangement and the server
+    // resolves it (EWP-SW-2-FIX1). No usable record: the plain MCQ.
+    if (answerFor && onAnswer && usableSequence(q)) {
+      const qid = q.question_id;
+      const ans = answerFor(q) || {};
+      return (
+        <SequenceAnswer
+          qid={qid}
+          sequence={q.sequence}
+          options={q.options || []}
+          selectedOptionId={ans.selectedOptionId || null}
+          arrangement={ans.arrangement || null}
+          refusedOrder={ans.refusedOrder || null}
+          onArrange={(order) => !locked && onAnswer(qid, { arrangement: order }, secondsSpent(qid))}
+          locked={locked}
+        />
+      );
+    }
     const r = resolved[q.question_id];
     if (!r || !answerFor || !onAnswer || r.kind === KINDS.PIN) return null;
     const qid = q.question_id;

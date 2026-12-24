@@ -170,3 +170,10 @@
 .ps-hint-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
 .ps-hint-item { padding: 10px 12px; border: 1px solid var(--color-divider); border-radius: var(--radius-md); }
 .ps-hint-text { margin-top: 4px; font-size: 14px; }
+
+/* PLAYER-1: parajumble arrangement (SequenceAnswer). */
+.ps-seq { display: flex; flex-direction: column; gap: 14px; }
+.ps-pj-badge { display: inline-grid; place-items: center; min-width: 28px; height: 28px; border-radius: 8px; border: 1px solid var(--color-divider); font-weight: 600; font-size: 14px; flex-shrink: 0; }
+.ps-pj-text { flex: 1; min-width: 0; font-size: 17px; line-height: 1.5; text-wrap: pretty; }
+.ps-pj-code { font-family: var(--font-heading); font-size: 22px; font-weight: 600; letter-spacing: 0.14em; }
+.ps-seq .ps-row { align-items: center; flex-wrap: wrap; }
