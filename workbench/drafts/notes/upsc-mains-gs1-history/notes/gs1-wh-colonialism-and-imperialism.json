@@ -1,0 +1,325 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wh-colonialism-and-imperialism",
+  "title": "Colonialism and imperialism: phases, theories and decolonisation",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "World History",
+    "topic_id": "b47fed60-c53b-41ee-a992-f0a5e98945c6",
+    "microtopic_id": "48ed83ad-4c86-4465-88ee-481f5d011d11",
+    "microtopic_name": "Colonialism and Imperialism"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class X, India and the Contemporary World II, chapter 3: The Making of a Global World",
+    "NCERT Class XI, Themes in World History, Themes on displacing indigenous peoples and paths to modernisation",
+    "General Act of the Berlin Conference (1885); UN General Assembly Resolution 1514 (XV), 1960",
+    "Arjun Dev and Indira Arjun Dev, History of the World (Orient BlackSwan), chapter on imperialism",
+    "Norman Lowe, Mastering Modern World History (Macmillan)"
+  ],
+  "one_line": "European expansion moved from mercantile colonies (after 1492) to the 'new imperialism' of 1870–1914 that partitioned Africa and dominated Asia for markets, materials and prestige; it integrated the world economy unequally and provoked decolonisation.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "berlin",
+      "prompt": "What did the Berlin Conference (1884–85) do?",
+      "answer": "Set rules for claiming African territory ('effective occupation'); accelerated the scramble for Africa.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "free",
+      "prompt": "Which African states stayed independent by 1914?",
+      "answer": "Ethiopia (victory at Adowa, 1896) and Liberia.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "opium",
+      "prompt": "What did the Treaty of Nanking (1842) impose?",
+      "answer": "Hong Kong ceded to Britain, five treaty ports opened, indemnity: start of China's 'unequal treaties'.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "hobson",
+      "prompt": "What is Hobson's explanation of imperialism?",
+      "answer": "Imperialism (1902): under-consumption at home drove surplus capital abroad.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "lenin",
+      "prompt": "Lenin's thesis?",
+      "answer": "Imperialism, the Highest Stage of Capitalism (1916): monopoly finance capital divides the world, leading to war.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "y1960",
+      "prompt": "Why is 1960 called the 'Year of Africa'?",
+      "answer": "Seventeen African countries became independent; the UN adopted Resolution 1514 on granting independence.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "neo",
+      "prompt": "Who popularised 'neo-colonialism'?",
+      "answer": "Kwame Nkrumah, Neo-Colonialism: The Last Stage of Imperialism (1965).",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Imperialism** is the policy of extending a state's power over other peoples; **colonialism** is its practice through settlement or direct rule and economic subordination."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Phase 1, 1492–1760s",
+              "text": "Mercantile empires: bullion, plantations, slave trade."
+            },
+            {
+              "label": "Phase 2, 1760s–1870",
+              "text": "Industrial capital seeks markets; 'imperialism of free trade'."
+            },
+            {
+              "label": "Phase 3, 1870–1914",
+              "text": "**New imperialism**: partition of Africa, spheres in China, Pacific annexations."
+            },
+            {
+              "label": "Forms",
+              "text": "Colony, protectorate, sphere of influence, mandate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Economic motives",
+              "Markets, raw materials, investment outlets",
+              "Cotton, rubber, palm oil, minerals; railways built to ports"
+            ],
+            [
+              "Political and strategic",
+              "Prestige, bases, rivalry among powers",
+              "Suez Canal 1869; British occupation of Egypt 1882"
+            ],
+            [
+              "Ideological",
+              "Civilising mission, racism, missionary zeal",
+              "Kipling's 'The White Man's Burden' (1899); Social Darwinism"
+            ],
+            [
+              "Africa",
+              "Partition in a generation",
+              "Berlin Conference; Congo Free State under Leopold II; Boer War 1899–1902"
+            ],
+            [
+              "Asia",
+              "Direct rule and informal empire",
+              "India; Indo-China; Opium Wars 1839–42, 1856–60; Japan's Meiji response 1868"
+            ],
+            [
+              "Impact on colonies",
+              "Drain, deindustrialisation, cash crops, famines; also railways, law, new elites",
+              "Arbitrary borders in Africa"
+            ],
+            [
+              "Decolonisation, 1945–75",
+              "Nationalism, weakened Europe, superpower and UN pressure",
+              "India 1947; Indonesia 1949; Ghana 1957; Algeria 1962"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "J.A. Hobson",
+              "1902",
+              "Economic taproot: surplus capital"
+            ],
+            [
+              "V.I. Lenin",
+              "1916",
+              "Monopoly capitalism and inter-imperialist war"
+            ],
+            [
+              "Joseph Schumpeter",
+              "1919",
+              "Imperialism as atavism of warrior classes, not capitalism"
+            ],
+            [
+              "John Gallagher and Ronald Robinson",
+              "1953",
+              "'Imperialism of free trade': informal empire wherever possible"
+            ],
+            [
+              "Dadabhai Naoroji; R.C. Dutt",
+              "1901",
+              "Indian critique: drain of wealth"
+            ],
+            [
+              "Frantz Fanon, The Wretched of the Earth",
+              "1961",
+              "Psychological violence of colonialism; liberation"
+            ],
+            [
+              "Edward Said, Orientalism",
+              "1978",
+              "Knowledge and representation as instruments of power"
+            ],
+            [
+              "Bandung Conference",
+              "1955",
+              "Afro-Asian solidarity against colonialism"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Single-cause theories",
+              "text": "Economic explanations miss strategy and prestige; Africa's partition yielded little profit at first."
+            },
+            {
+              "label": "Balance sheet",
+              "text": "Defenders cite infrastructure, law and medicine; critics cite extraction, famine and racism, and note that infrastructure served export."
+            },
+            {
+              "label": "Violence",
+              "text": "Congo atrocities; Herero genocide (1904–08); Jallianwala Bagh."
+            },
+            {
+              "label": "Borders",
+              "text": "Lines drawn in Europe cut across ethnic groups; source of later conflict."
+            },
+            {
+              "label": "Neo-colonialism",
+              "text": "Political independence with continued economic dependence through trade, debt and corporations."
+            },
+            {
+              "label": "Unequal world economy",
+              "text": "Colonies as primary producers; dependency theory (A.G. Frank)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done (UN)",
+              "text": "Charter Chapter XI; Trusteeship Council; Resolution 1514 (1960); Special Committee on Decolonization."
+            },
+            {
+              "label": "South–South response",
+              "text": "Non-Aligned Movement (1961); G-77 (1964); demand for a New International Economic Order (1974)."
+            },
+            {
+              "label": "Reparations and restitution",
+              "text": "Debates on apology, return of artefacts and reparations continue."
+            },
+            {
+              "label": "India's role",
+              "text": "Supported freedom movements in Asia and Africa; opposed apartheid at the UN from 1946."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Give motives, methods, impact, then end with decolonisation and neo-colonialism."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Imperialism made one world economy and divided it into core and periphery."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Analyse the factors behind the 'new imperialism' of the late nineteenth century and its impact on Asia and Africa. (15 marks)",
+          "steps": [
+            "Intro: definition; 1870–1914; scale.",
+            "Economic: second industrial revolution, tariffs, markets, capital (Hobson, Lenin).",
+            "Political and ideological: rivalry after German and Italian unification; nationalism; civilising mission.",
+            "Enablers: steamship, telegraph, quinine, Maxim gun.",
+            "Impact: Africa partitioned; Asia subordinated; economies restructured; resistance and nationalism.",
+            "Conclusion: seeds of world war and of decolonisation.",
+            "For 10 marks: merge enablers into economic causes."
+          ],
+          "answer": "Industrial capitalism's needs, sharpened by great-power rivalry and racial ideology, drove the partition of Africa and Asia and created an unequal global economy."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Analyse: causes and impact of new imperialism; wants theories and examples."
+            },
+            {
+              "angle": "Compare: colonialism in Asia and Africa; wants timing, methods, effects."
+            },
+            {
+              "angle": "Critically examine: Lenin's or Hobson's theory; wants evidence and critics."
+            },
+            {
+              "angle": "Discuss: factors behind decolonisation after 1945; wants internal and external."
+            },
+            {
+              "angle": "Comment: neo-colonialism; wants mechanisms and examples."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

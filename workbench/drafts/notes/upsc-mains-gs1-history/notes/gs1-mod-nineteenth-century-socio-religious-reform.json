@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-mod-nineteenth-century-socio-religious-reform",
+  "title": "Nineteenth-century socio-religious reform movements",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Modern Indian History",
+    "topic_id": "c0021aaf-dff9-494c-a9d6-dfddedc55ded",
+    "microtopic_id": "d72e6038-8dad-4335-be6d-8e06c657add8",
+    "microtopic_name": "Nineteenth-century socio-religious reform"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VIII, Our Pasts III, chapter 8: Women, Caste and Reform",
+    "Bipan Chandra, History of Modern India (Orient BlackSwan), chapters on religious and social reform",
+    "Kenneth W. Jones, Socio-Religious Reform Movements in British India (Cambridge, 1989)",
+    "Bengal Sati Regulation XVII of 1829; Hindu Widows' Remarriage Act, 1856; Age of Consent Act, 1891"
+  ],
+  "one_line": "Reformers from Rammohan Roy to Phule and Sir Syed used reason and reinterpreted scripture to attack sati, caste disabilities and the seclusion of women; the movements were modernising but largely urban, upper-caste and community-bound.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "brahmo",
+      "prompt": "Who founded the Brahmo Samaj, and when?",
+      "answer": "Raja Rammohan Roy, 1828 (as Brahmo Sabha).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sati",
+      "prompt": "Which regulation abolished sati?",
+      "answer": "Regulation XVII of 1829, under Bentinck.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "widow",
+      "prompt": "Who campaigned for the Widow Remarriage Act of 1856?",
+      "answer": "Ishwar Chandra Vidyasagar.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "arya",
+      "prompt": "When and where was the Arya Samaj founded, and its slogan?",
+      "answer": "1875, Bombay, by Dayananda Saraswati; 'Back to the Vedas'.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "phule",
+      "prompt": "Which organisation did Jyotiba Phule found?",
+      "answer": "Satyashodhak Samaj, 1873; he wrote Gulamgiri the same year.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "aligarh",
+      "prompt": "Which college did Sir Syed Ahmad Khan found?",
+      "answer": "Muhammadan Anglo-Oriental College, Aligarh, 1875.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "rkm",
+      "prompt": "When was the Ramakrishna Mission founded?",
+      "answer": "1897, by Swami Vivekananda.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The reform movements responded to colonial criticism, missionary challenge and the reformers' own rational humanism. They are grouped as **reformist** (Brahmo, Prarthana, Aligarh) and **revivalist** (Arya Samaj, Deoband), though both sought change."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Common ideas",
+              "text": "Monotheism, reason, human dignity, education, uplift of women."
+            },
+            {
+              "label": "Methods",
+              "text": "Tracts, journals, petitions, schools, legislation through the state."
+            },
+            {
+              "label": "Targets",
+              "text": "Sati, infanticide, child marriage, ban on widow remarriage, purdah, untouchability, priestly dominance."
+            },
+            {
+              "label": "Social base",
+              "text": "New middle class of the presidency towns."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Colonial education and social reform: despatches, commissions, reformers and laws\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Bengal",
+              "Rational theism; women's rights",
+              "Brahmo Samaj 1828; Young Bengal (Derozio); Vidyasagar"
+            ],
+            [
+              "Western India",
+              "Reform within tradition; anti-caste radicalism",
+              "Prarthana Samaj 1867 (Ranade); Phule's Satyashodhak Samaj 1873; Pandita Ramabai"
+            ],
+            [
+              "North India",
+              "Vedic revival with social reform",
+              "Arya Samaj 1875; DAV College, Lahore, 1886; shuddhi"
+            ],
+            [
+              "All-India spiritual",
+              "Service and universalism",
+              "Ramakrishna Mission 1897; Theosophical Society at Adyar 1882"
+            ],
+            [
+              "Muslim movements",
+              "Modern education; or scriptural revival",
+              "Aligarh 1875; Deoband 1866; Faraizi; Ahmadiyya 1889"
+            ],
+            [
+              "Sikh and Parsi",
+              "Community education and purification",
+              "Singh Sabha 1873; Rahnumai Mazdayasnan Sabha 1851"
+            ],
+            [
+              "South India",
+              "Anti-caste and temple reform",
+              "Sri Narayana Guru's SNDP Yogam 1903; Veda Samaj, Madras, 1864"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Regulation XVII",
+              "1829",
+              "Sati declared illegal and punishable"
+            ],
+            [
+              "Hindu Widows' Remarriage Act",
+              "1856",
+              "Vidyasagar's campaign; few marriages followed"
+            ],
+            [
+              "Native Marriage Act",
+              "1872",
+              "Civil marriage; minimum ages; Keshab Chandra Sen's effort"
+            ],
+            [
+              "Age of Consent Act",
+              "1891",
+              "Raised age to twelve; B.M. Malabari for, Tilak against state interference"
+            ],
+            [
+              "Savitribai and Jyotiba Phule's girls' school",
+              "1848",
+              "Pune; education for girls and lower castes"
+            ],
+            [
+              "Vivekananda at Chicago",
+              "1893",
+              "Parliament of Religions; self-confidence and service"
+            ],
+            [
+              "Kenneth Jones",
+              "1989",
+              "'Transitional' and 'acculturative' movements"
+            ],
+            [
+              "Sumit Sarkar",
+              "1985",
+              "Limits: caste and class base; 'Bengal Renaissance' overstated"
+            ],
+            [
+              "Partha Chatterjee",
+              "1989",
+              "Nationalists placed the 'women's question' in the inner, spiritual domain"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Narrow base",
+              "text": "Urban, English-educated, upper-caste; little reach among peasants."
+            },
+            {
+              "label": "Dependence on the colonial state",
+              "text": "Reform by legislation; reformers seen as allies of rulers."
+            },
+            {
+              "label": "Scriptural method",
+              "text": "Appeals to a pure past strengthened religious identity and, later, communal consciousness."
+            },
+            {
+              "label": "Women as objects",
+              "text": "Reform was for women, by men; Pandita Ramabai and Tarabai Shinde were exceptions."
+            },
+            {
+              "label": "Caste",
+              "text": "Upper-caste reformers focused on women's issues; Phule and Narayana Guru attacked caste itself."
+            },
+            {
+              "label": "Reform versus revival",
+              "text": "Shuddhi and cow protection created friction between communities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Achievement",
+              "text": "Humanised religion; legal abolition of sati; opened education to women; created associational life."
+            },
+            {
+              "label": "Link to nationalism",
+              "text": "Self-respect and critique of backwardness fed the national movement; Indian Social Conference (1887) met with the Congress."
+            },
+            {
+              "label": "Constitution",
+              "text": "Articles 14–17, 25(2)(b) and 51A(e) and (h) carry the reform agenda."
+            },
+            {
+              "label": "Later laws",
+              "text": "Child Marriage Restraint (Sharda) Act, 1929; Hindu Code Acts, 1955–56."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Pair each success with its limit."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "An unfinished social revolution that defined the agenda of modern India."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Assess the contribution and the limitations of the socio-religious reform movements of the nineteenth century. (15 marks)",
+          "steps": [
+            "Intro: context of colonial challenge; reformist and revivalist streams.",
+            "Contribution to religion and thought: rationalism, monotheism, critique of priestcraft.",
+            "Contribution to society: sati, widow remarriage, girls' education, caste critique (Phule, Narayana Guru).",
+            "Contribution to nationalism: self-confidence, press, associations.",
+            "Limits: narrow base, community-bound, reliance on state, patriarchal framing.",
+            "Conclusion: real but partial modernisation; agenda completed by the Constitution.",
+            "For 10 marks: merge thought and society."
+          ],
+          "answer": "The movements began India's social modernisation and prepared nationalism, but their class, caste and community limits left the task incomplete."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Assess: contribution and limits; wants balance with examples."
+            },
+            {
+              "angle": "Compare: reformist and revivalist approaches; wants Brahmo and Arya Samaj."
+            },
+            {
+              "angle": "Examine: reform and the women's question; wants laws, actors, critique."
+            },
+            {
+              "angle": "Discuss: anti-caste movements of the 19th century; wants Phule, Narayana Guru and their difference from upper-caste reform."
+            },
+            {
+              "angle": "Analyse: link between reform and nationalism, and with communalism; wants both effects."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

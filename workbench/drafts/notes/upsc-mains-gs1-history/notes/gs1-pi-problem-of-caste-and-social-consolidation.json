@@ -1,0 +1,348 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-pi-problem-of-caste-and-social-consolidation",
+  "title": "Problem of caste and social consolidation since Independence",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Post-Independence Consolidation",
+    "topic_id": "3bfce028-bfe2-49e2-bb57-5d11a8330332",
+    "microtopic_id": "8637daf2-e313-4ab2-9f53-bd4a8c352461",
+    "microtopic_name": "Problem of caste and social consolidation"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Politics in India since Independence, chapters on social movements and recent developments",
+    "Constitution of India, Articles 15, 16, 17, 46, 330-342A",
+    "Report of the Backward Classes (Mandal) Commission (1980)",
+    "Indra Sawhney v. Union of India (1992); Janhit Abhiyan v. Union of India (2022)",
+    "Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act, 1989"
+  ],
+  "one_line": "The Constitution abolished untouchability and chose reservation and legal protection to undo caste hierarchy; democracy then politicised caste, widening representation and mobility while discrimination, atrocities and disputes over the reach of reservation persist.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "a17",
+      "prompt": "What does Article 17 do?",
+      "answer": "Abolishes untouchability and makes its practice an offence; enforced by the Protection of Civil Rights Act, 1955.",
+      "section_key": "core"
+    },
+    {
+      "key": "first",
+      "prompt": "Why was Article 15(4) added?",
+      "answer": "First Amendment, 1951, after State of Madras v. Champakam Dorairajan struck down communal quotas in colleges.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "mandal",
+      "prompt": "What did the Mandal Commission recommend?",
+      "answer": "27% reservation for OBCs in central services; report 1980; implemented August 1990.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "indra",
+      "prompt": "Key rulings of Indra Sawhney (1992)?",
+      "answer": "OBC quota valid; 50% ceiling except in extraordinary situations; creamy layer excluded; no reservation in promotions.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ews",
+      "prompt": "Which amendment introduced the EWS quota?",
+      "answer": "103rd Amendment, 2019: up to 10%; upheld 3:2 in Janhit Abhiyan (2022).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sub",
+      "prompt": "What did State of Punjab v. Davinder Singh (2024) decide?",
+      "answer": "States may sub-classify Scheduled Castes for reservation; E.V. Chinnaiah (2004) overruled.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "srin",
+      "prompt": "Who coined 'Sanskritisation' and 'dominant caste'?",
+      "answer": "M.N. Srinivas.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Independent India inherited a graded hierarchy sanctioned by custom. The Constitution's answer had three parts: **equality and abolition of untouchability**, **compensatory discrimination**, and **penal protection**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Equality",
+              "text": "Articles 14, 15, 16, 17; Article 46 (Directive Principle)."
+            },
+            {
+              "label": "Reservation",
+              "text": "Legislatures (Articles 330, 332), services (16(4)), education (15(4), 15(5))."
+            },
+            {
+              "label": "Watchdogs",
+              "text": "NCSC (338), NCST (338A), NCBC (338B, 102nd Amendment 2018)."
+            },
+            {
+              "label": "Ambedkar's warning, 25 November 1949",
+              "text": "Political equality with social and economic inequality is a 'life of contradictions'."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "sc-share",
+              "claim": "Scheduled Castes as share of India's population",
+              "value": "16.6% (about 20.1 crore)",
+              "as_of": "2011-03-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Census of India 2011"
+            },
+            {
+              "key": "caste-enum",
+              "claim": "Caste enumeration in the next Census",
+              "value": "Union Cabinet decided on 30 April 2025 to include caste enumeration in the forthcoming Census",
+              "as_of": "2025-04-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Press Information Bureau; Office of the Registrar General of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "1950–1955",
+              "Constitutional and legal base",
+              "Article 17; First Amendment 1951; Untouchability (Offences) Act 1955"
+            ],
+            [
+              "1953–1980",
+              "Backward classes question",
+              "Kalelkar Commission 1953–55 (not acted on); Mandal Commission 1979–80"
+            ],
+            [
+              "1970s–1980s",
+              "Dalit assertion; atrocities law",
+              "Dalit Panthers 1972; BSP 1984; Atrocities Act 1989"
+            ],
+            [
+              "1990–1992",
+              "Mandal implemented and tested",
+              "Office Memorandum of August 1990; Indra Sawhney"
+            ],
+            [
+              "1995–2006",
+              "Promotions and education",
+              "77th Amendment (Article 16(4A)); 93rd Amendment (Article 15(5)); M. Nagaraj 2006"
+            ],
+            [
+              "2018–2024",
+              "New questions",
+              "102nd and 103rd Amendments; Jarnail Singh 2018; Davinder Singh 2024"
+            ],
+            [
+              "Politics",
+              "Caste as a unit of mobilisation",
+              "Rise of OBC and Dalit-led parties in the 1990s"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "M.N. Srinivas",
+              "1952; 1959",
+              "Sanskritisation; dominant caste; 'vote bank'"
+            ],
+            [
+              "Rajni Kothari, Caste in Indian Politics",
+              "1970",
+              "'Politicisation of caste': politics uses caste and changes it"
+            ],
+            [
+              "Lloyd and Susanne Rudolph, The Modernity of Tradition",
+              "1967",
+              "Caste associations as vehicles of democracy"
+            ],
+            [
+              "Christophe Jaffrelot, India's Silent Revolution",
+              "2003",
+              "Transfer of power to lower castes in north India"
+            ],
+            [
+              "Marc Galanter, Competing Equalities",
+              "1984",
+              "Standard study of compensatory discrimination"
+            ],
+            [
+              "Prohibition of Employment as Manual Scavengers and their Rehabilitation Act",
+              "2013",
+              "Law against a caste-linked occupation"
+            ],
+            [
+              "Bihar caste survey",
+              "2023",
+              "State-level enumeration; fed the caste census debate"
+            ],
+            [
+              "National Crime Records Bureau, Crime in India",
+              "annual",
+              "Source for cases under the Atrocities Act"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Reservation debate",
+              "text": "Supporters cite continuing discrimination and under-representation; critics cite merit, creamy-layer capture and caste entrenchment. Courts balance through the 50% rule and creamy layer."
+            },
+            {
+              "label": "Economic versus social criterion",
+              "text": "EWS quota (2019) is seen as widening justice by some and as a departure from the backwardness test by others (the dissent in Janhit Abhiyan)."
+            },
+            {
+              "label": "Caste census",
+              "text": "Asked for to base policy on data; opposed for fear of hardening identities."
+            },
+            {
+              "label": "Atrocities and untouchability",
+              "text": "Persisting violence, social boycott, manual scavenging deaths."
+            },
+            {
+              "label": "Sub-classification",
+              "text": "Reaches the most deprived (2024 judgment) versus fragmenting Dalit solidarity."
+            },
+            {
+              "label": "Private sector and land",
+              "text": "Reservation covers a shrinking public sector; land reform's failure left Dalits largely landless."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Atrocities Act 1989 (amended 2015, 2018); Stand-Up India; scholarships; SC and ST sub-plans."
+            },
+            {
+              "label": "Courts",
+              "text": "Indra Sawhney's ceiling and creamy layer; quantifiable data for promotion quotas (Nagaraj, Jarnail Singh)."
+            },
+            {
+              "label": "Rohini Commission (2017–23)",
+              "text": "Examined sub-categorisation of OBCs; report submitted to the President."
+            },
+            {
+              "label": "Ambedkar",
+              "text": "'Educate, agitate, organise'; social democracy as the base of political democracy."
+            },
+            {
+              "label": "Beyond quotas",
+              "text": "Quality schooling, land and asset ownership, enterprise support, strict enforcement against atrocities."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Caste has weakened as ritual hierarchy and strengthened as political identity; the constitutional goal is fraternity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Caste in independent India has not disappeared; it has changed its form.\" Discuss with reference to constitutional measures and democratic politics. (15 marks)",
+          "steps": [
+            "Intro: constitutional promise; Ambedkar's 1949 warning.",
+            "Measures: Article 17, reservations, Atrocities Act; Kalelkar to Mandal; key judgments.",
+            "Change through politics: Srinivas, Kothari; rise of OBC and Dalit parties; representation.",
+            "Persistence: atrocities, endogamy, occupational segregation, landlessness.",
+            "Live debates: 50% ceiling, EWS, sub-classification, caste census (both sides).",
+            "Conclusion: from hierarchy to identity; move towards substantive equality and fraternity.",
+            "For 10 marks: merge the debates into persistence."
+          ],
+          "answer": "Law and democracy have eroded ritual hierarchy and widened representation, but caste endures as political identity and as unequal access to assets and dignity."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: changing form of caste; wants sociology with constitutional measures."
+            },
+            {
+              "angle": "Critically examine: reservation policy; wants rationale, judgments, both sides."
+            },
+            {
+              "angle": "Evaluate: impact of Mandal on Indian politics; wants representation and backlash."
+            },
+            {
+              "angle": "Examine: effectiveness of the Atrocities Act; wants provisions, record, gaps."
+            },
+            {
+              "angle": "Analyse: caste census debate; wants arguments for and against, no verdict."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wh-world-war-i",
+  "title": "World War I: causes, settlement and consequences",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "World History",
+    "topic_id": "b47fed60-c53b-41ee-a992-f0a5e98945c6",
+    "microtopic_id": "1b42a963-7767-4dfa-8d3d-481a767bbc9a",
+    "microtopic_name": "World War I"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class X, India and the Contemporary World II, chapters 2-3 (war and the inter-war economy)",
+    "Treaty of Versailles (28 June 1919), including the Covenant of the League of Nations",
+    "President Wilson's Fourteen Points (8 January 1918)",
+    "Norman Lowe, Mastering Modern World History (Macmillan), chapters 1-2",
+    "Arjun Dev and Indira Arjun Dev, History of the World (Orient BlackSwan)"
+  ],
+  "one_line": "The First World War (1914–18) grew from alliance blocs, militarism, imperial rivalry and Balkan nationalism; it destroyed four empires, and the Versailles settlement and League of Nations failed to build a stable peace.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "sarajevo",
+      "prompt": "What triggered the war?",
+      "answer": "Assassination of Archduke Franz Ferdinand at Sarajevo, 28 June 1914, by Gavrilo Princip.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "blocs",
+      "prompt": "Name the two alliance blocs.",
+      "answer": "Triple Alliance (Germany, Austria-Hungary, Italy, 1882) and Triple Entente (France, Russia, Britain, 1907).",
+      "section_key": "core"
+    },
+    {
+      "key": "dates",
+      "prompt": "When did the fighting end?",
+      "answer": "Armistice of 11 November 1918.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "a231",
+      "prompt": "What was Article 231 of the Treaty of Versailles?",
+      "answer": "The 'war guilt' clause making Germany and her allies responsible; basis for reparations.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "terms",
+      "prompt": "Three military and territorial terms imposed on Germany?",
+      "answer": "Army limited to 100,000; Rhineland demilitarised; Alsace-Lorraine returned to France; colonies became mandates.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "empires",
+      "prompt": "Which four empires fell?",
+      "answer": "German, Austro-Hungarian, Russian and Ottoman.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "india",
+      "prompt": "How many Indians served?",
+      "answer": "Over a million overseas; about 74,000 died.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The war of **1914–18** was the first industrial, total war, fought by the **Allies** against the **Central Powers**. Use the frame **MAIN**: militarism, alliances, imperialism, nationalism."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Long-term causes",
+              "text": "Anglo-German naval race; French revanchism over Alsace-Lorraine; Austro-Russian rivalry in the Balkans."
+            },
+            {
+              "label": "Crises",
+              "text": "Morocco 1905 and 1911; Bosnia 1908; Balkan Wars 1912–13."
+            },
+            {
+              "label": "Trigger",
+              "text": "Sarajevo; Austria's ultimatum to Serbia; mobilisations; Schlieffen Plan through Belgium."
+            },
+            {
+              "label": "New features",
+              "text": "Trenches, machine guns, gas, tanks, submarines, home-front mobilisation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "1914",
+              "War of movement fails; trench stalemate",
+              "Marne; Schlieffen Plan checked"
+            ],
+            [
+              "1915–1916",
+              "Attrition",
+              "Verdun and the Somme, 1916"
+            ],
+            [
+              "1917",
+              "Turning point",
+              "US enters (April); Russian revolutions; Balfour Declaration"
+            ],
+            [
+              "1918",
+              "Russia exits; German collapse",
+              "Brest-Litovsk (March); armistice (November)"
+            ],
+            [
+              "1919–1923",
+              "Peace treaties",
+              "Versailles; St Germain; Trianon; Neuilly; Sèvres, replaced by Lausanne 1923"
+            ],
+            [
+              "Political results",
+              "Empires to nation-states; mandates; League of Nations",
+              "Poland, Czechoslovakia, Yugoslavia created"
+            ],
+            [
+              "Economic and social results",
+              "Debt, inflation, US as creditor; women's suffrage advances",
+              "Britain 1918; Germany 1919; USA 1920"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Fritz Fischer, Germany's Aims in the First World War",
+              "1961",
+              "German bid for world power caused the war"
+            ],
+            [
+              "A.J.P. Taylor",
+              "1969",
+              "'War by timetable': mobilisation plans removed choice"
+            ],
+            [
+              "Christopher Clark, The Sleepwalkers",
+              "2012",
+              "Shared responsibility; a crisis of all the powers"
+            ],
+            [
+              "J.M. Keynes, The Economic Consequences of the Peace",
+              "1919",
+              "'Carthaginian peace': reparations would ruin Europe"
+            ],
+            [
+              "Wilson's Fourteen Points",
+              "1918",
+              "Open diplomacy, self-determination, League; applied selectively"
+            ],
+            [
+              "Sykes–Picot Agreement",
+              "1916",
+              "Secret Anglo-French division of Ottoman Arab lands"
+            ],
+            [
+              "India's contribution",
+              "1914–18",
+              "Troops in France, Mesopotamia, East Africa; war loans; price rise"
+            ],
+            [
+              "Montagu Declaration; Rowlatt Act",
+              "1917; 1919",
+              "Indian political fallout: promise, then repression"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "War guilt",
+              "text": "Fischer's German responsibility against Clark's shared blame."
+            },
+            {
+              "label": "Was Versailles too harsh or too soft",
+              "text": "Humiliating and economically punitive (Keynes) versus lenient compared with Brest-Litovsk and leaving Germany intact."
+            },
+            {
+              "label": "Self-determination",
+              "text": "Applied in Europe, denied in colonies; minorities left in new states."
+            },
+            {
+              "label": "League's weakness",
+              "text": "No US membership, no army, unanimity rule."
+            },
+            {
+              "label": "Middle East",
+              "text": "Conflicting wartime promises to Arabs, Zionists and France."
+            },
+            {
+              "label": "Human cost",
+              "text": "About nine to ten million soldiers dead; influenza pandemic followed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Settlement's instruments",
+              "text": "League of Nations (1920); mandates; ILO (1919); Permanent Court of International Justice."
+            },
+            {
+              "label": "Lessons applied in 1945",
+              "text": "Unconditional surrender, occupation, Marshall aid, a UN with enforcement powers."
+            },
+            {
+              "label": "For India",
+              "text": "Home Rule agitation, Montagu–Chelmsford reforms, Khilafat and the first Gandhian mass movement grew from the war."
+            },
+            {
+              "label": "For the world",
+              "text": "Rise of the USA and Japan; Bolshevik Russia; anti-colonial nationalism in Asia (China's May Fourth Movement, 1919)."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Separate causes of the war from causes of its outbreak in 1914."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "A war to end war produced a peace that lasted twenty years."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The Treaty of Versailles contained the seeds of the Second World War.\" Critically examine. (15 marks)",
+          "steps": [
+            "Intro: Paris Peace Conference; Big Four; treaty of 28 June 1919.",
+            "Terms: territory, military limits, reparations, war guilt, colonies.",
+            "Seeds: German resentment ('diktat'), economic strain (1923), nationalist propaganda; unsatisfied Italy and Japan.",
+            "Counter-view: Germany's potential intact; treaty unenforced; Depression and appeasement mattered more.",
+            "League's failure and US isolation.",
+            "Conclusion: Versailles created grievances; the 1930s turned them into war.",
+            "For 10 marks: merge the League into the counter-view."
+          ],
+          "answer": "Versailles left Germany embittered yet strong, but only the Depression, Hitler and appeasement converted its flaws into another war."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: Versailles and the next war; wants terms, grievances, counter-argument."
+            },
+            {
+              "angle": "Analyse: causes of the First World War; wants long-term versus immediate."
+            },
+            {
+              "angle": "Discuss: impact of the war on India; wants economy, politics, nationalism."
+            },
+            {
+              "angle": "Evaluate: League of Nations; wants design flaws and record."
+            },
+            {
+              "angle": "Assess: how the war changed the world order; wants empires, USA, USSR, colonies."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

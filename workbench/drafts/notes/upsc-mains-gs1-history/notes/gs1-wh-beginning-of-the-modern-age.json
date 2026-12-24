@@ -1,0 +1,324 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wh-beginning-of-the-modern-age",
+  "title": "Beginning of the modern age: Renaissance to the Industrial Revolution",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "World History",
+    "topic_id": "b47fed60-c53b-41ee-a992-f0a5e98945c6",
+    "microtopic_id": "48f777dc-05ca-423d-8267-33de79eb8587",
+    "microtopic_name": "Beginning of the modern age"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Themes in World History, Themes: Changing Cultural Traditions; The Industrial Revolution",
+    "NCERT Class X, India and the Contemporary World II, chapters 3-4: The Making of a Global World; The Age of Industrialisation",
+    "Arjun Dev and Indira Arjun Dev, History of the World (Orient BlackSwan), chapters 1-3",
+    "Peace of Westphalia (1648); English Bill of Rights (1689)"
+  ],
+  "one_line": "Between about 1450 and 1850 the Renaissance, Reformation, voyages of discovery, Scientific Revolution, Enlightenment and Industrial Revolution replaced a feudal, Church-centred Europe with secular states, capitalism and global empires.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "press",
+      "prompt": "Who introduced movable-type printing in Europe, and when?",
+      "answer": "Johannes Gutenberg, about 1455.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "luther",
+      "prompt": "What began the Reformation?",
+      "answer": "Martin Luther's Ninety-five Theses, 1517, against the sale of indulgences.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "west",
+      "prompt": "Why is the Peace of Westphalia (1648) cited?",
+      "answer": "It ended the Thirty Years' War and established sovereign territorial states as the basis of international order.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "copernicus",
+      "prompt": "Which works frame the Scientific Revolution?",
+      "answer": "Copernicus's De Revolutionibus (1543) and Newton's Principia (1687).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "watt",
+      "prompt": "When did James Watt patent his improved steam engine?",
+      "answer": "1769.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "rail",
+      "prompt": "First public steam railway?",
+      "answer": "Stockton–Darlington, 1825; Liverpool–Manchester followed in 1830.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "weber",
+      "prompt": "What is Max Weber's thesis?",
+      "answer": "The Protestant Ethic and the Spirit of Capitalism (1905): Calvinist ethics favoured disciplined accumulation.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **modern age** is marked by **humanism**, **secular authority**, **science**, **capitalism** and the **nation-state**. Its triggers include the fall of Constantinople (**1453**), printing, and Atlantic trade."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Renaissance",
+              "text": "Revival of classical learning, human-centred art and inquiry; began in Italian city-states."
+            },
+            {
+              "label": "Reformation",
+              "text": "Break-up of Western Christendom; national churches."
+            },
+            {
+              "label": "Commercial Revolution",
+              "text": "Mercantilism, joint-stock companies, colonies, the slave trade."
+            },
+            {
+              "label": "Industrial Revolution",
+              "text": "Britain, about **1760–1840**; factory system."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Renaissance, 14th–16th century",
+              "Humanism; vernacular literature; realism in art",
+              "Petrarch, Leonardo, Michelangelo; Machiavelli's The Prince (1513)"
+            ],
+            [
+              "Discoveries, 1492–1522",
+              "Sea routes; Columbian exchange; colonial empires",
+              "Columbus 1492; Vasco da Gama 1498; Magellan's expedition 1519–22"
+            ],
+            [
+              "Reformation, 1517–1648",
+              "Protestant churches; Counter-Reformation; religious wars",
+              "Luther; Calvin; Council of Trent 1545–63"
+            ],
+            [
+              "Scientific Revolution, 1543–1687",
+              "Observation and mathematics replace authority",
+              "Copernicus, Galileo, Kepler, Newton"
+            ],
+            [
+              "State and constitution, 1648–1689",
+              "Sovereign states; limited monarchy in England",
+              "Westphalia; Glorious Revolution 1688"
+            ],
+            [
+              "Enlightenment, 18th century",
+              "Reason, rights, separation of powers, free market",
+              "Locke; Montesquieu 1748; Rousseau 1762; Adam Smith 1776"
+            ],
+            [
+              "Industrial Revolution, 1760–1840",
+              "Textiles, steam, iron, railways; working class",
+              "Spinning jenny 1764; power loom 1785; Factory Act 1833"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Jacob Burckhardt, The Civilization of the Renaissance in Italy",
+              "1860",
+              "Renaissance as birth of the modern individual"
+            ],
+            [
+              "Max Weber",
+              "1905",
+              "Religion and the rise of capitalism"
+            ],
+            [
+              "Eric Williams, Capitalism and Slavery",
+              "1944",
+              "Profits of slavery financed British industry"
+            ],
+            [
+              "Kenneth Pomeranz, The Great Divergence",
+              "2000",
+              "Europe pulled ahead of Asia only after 1800: coal and colonies"
+            ],
+            [
+              "E.P. Thompson, The Making of the English Working Class",
+              "1963",
+              "Human cost and class formation"
+            ],
+            [
+              "Columbian exchange (Alfred Crosby)",
+              "1972",
+              "Transfer of crops, animals and diseases between hemispheres"
+            ],
+            [
+              "Enclosure movement",
+              "18th century",
+              "Labour released for factories"
+            ],
+            [
+              "Why Britain first",
+              "—",
+              "Coal and iron, capital from trade, colonies as markets, stable government, agricultural revolution"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Eurocentrism",
+              "text": "The narrative underplays Arab, Indian and Chinese science, printing and trade that Europe drew on."
+            },
+            {
+              "label": "Renaissance for whom",
+              "text": "An elite, urban, male movement; peasants and women largely untouched."
+            },
+            {
+              "label": "Reformation and violence",
+              "text": "A century of religious war before toleration."
+            },
+            {
+              "label": "Discovery as conquest",
+              "text": "Destruction of American societies; Atlantic slave trade."
+            },
+            {
+              "label": "Industrial misery",
+              "text": "Child labour, slums, long hours; protest from Luddites to Chartists."
+            },
+            {
+              "label": "Divergence",
+              "text": "Industrial Europe turned Asia and Africa into suppliers of raw material and markets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Political legacy",
+              "text": "Sovereignty, constitutionalism, rights; Indian Constitution draws on Locke's and Montesquieu's ideas."
+            },
+            {
+              "label": "Economic legacy",
+              "text": "Factory production, urbanisation, global division of labour."
+            },
+            {
+              "label": "Social response",
+              "text": "Factory legislation, trade unions, socialism."
+            },
+            {
+              "label": "For India",
+              "text": "Deindustrialisation and colonial rule were the other face of Europe's industrialisation."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Link the movements causally: printing and humanism to Reformation and science to Enlightenment to revolution and industry."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Modernity brought liberty and productivity to Europe and subordination to much of the world."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The Renaissance, the Reformation and the Scientific Revolution together laid the foundations of the modern world.\" Discuss. (15 marks)",
+          "steps": [
+            "Intro: features of modernity; period.",
+            "Renaissance: humanism, individual, secular inquiry.",
+            "Reformation: end of Church monopoly; national states; literacy.",
+            "Scientific Revolution: method; challenge to authority; technology.",
+            "Combined effect: Enlightenment, revolutions, capitalism and industry; overseas expansion.",
+            "Conclusion: foundations of modernity, with its colonial underside.",
+            "For 10 marks: one line each and the combined effect."
+          ],
+          "answer": "By freeing thought from authority, the three movements made possible the secular state, modern science and capitalism, and with them Europe's global dominance."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: foundations of the modern world; wants linkage, not three essays."
+            },
+            {
+              "angle": "Why: did the Industrial Revolution occur first in Britain; wants weighted factors."
+            },
+            {
+              "angle": "Examine: social consequences of industrialisation; wants classes, cities, protest, reform."
+            },
+            {
+              "angle": "Assess: impact of geographical discoveries; wants trade, empire, exchange, costs."
+            },
+            {
+              "angle": "Evaluate: the Enlightenment's influence on modern politics; wants thinkers and documents."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

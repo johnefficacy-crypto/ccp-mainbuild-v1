@@ -1,0 +1,348 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wh-development-in-the-middle-east",
+  "title": "Developments in the Middle East since the First World War",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "World History",
+    "topic_id": "b47fed60-c53b-41ee-a992-f0a5e98945c6",
+    "microtopic_id": "2f3a842a-2be9-450c-8652-28ee5b5f9115",
+    "microtopic_name": "Development in the Middle East"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Contemporary World Politics, chapters on contemporary world politics and security",
+    "Balfour Declaration (2 November 1917); UN General Assembly Resolution 181 (1947); UN Security Council Resolutions 242 (1967) and 338 (1973)",
+    "Camp David Accords (1978); Oslo Declaration of Principles (1993)",
+    "Norman Lowe, Mastering Modern World History (Macmillan), chapter 11: Conflict in the Middle East",
+    "Ministry of External Affairs, Annual Report 2023-24"
+  ],
+  "one_line": "Modern West Asia was shaped by the Ottoman collapse and mandates, Israel's creation and the Arab–Israeli wars, oil, the Iranian Revolution and outside intervention; India balances ties with all sides.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "sykes",
+      "prompt": "What was the Sykes–Picot Agreement?",
+      "answer": "1916 secret Anglo-French plan to divide Ottoman Arab provinces into spheres.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "balfour",
+      "prompt": "What did the Balfour Declaration promise?",
+      "answer": "British support for 'a national home for the Jewish people' in Palestine, without prejudice to non-Jewish communities.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "r181",
+      "prompt": "What did UN Resolution 181 propose?",
+      "answer": "29 November 1947: partition of Palestine into Jewish and Arab states with Jerusalem under international regime.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "y1967",
+      "prompt": "What did Israel occupy in the Six-Day War?",
+      "answer": "West Bank and East Jerusalem, Gaza, Sinai and the Golan Heights.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "r242",
+      "prompt": "What does Resolution 242 call for?",
+      "answer": "Withdrawal of Israeli forces from territories occupied in 1967 and the right of every state to live in peace within secure boundaries.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "iran",
+      "prompt": "When was the Iranian Revolution?",
+      "answer": "1979; the Shah fell and an Islamic Republic under Ayatollah Khomeini was founded.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "india",
+      "prompt": "When did India recognise Israel and Palestine?",
+      "answer": "Israel in 1950 (full diplomatic relations 1992); the State of Palestine in 1988.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The region's modern borders came from the **post-1918 settlement**: Britain took mandates for Palestine, Transjordan and Iraq; France for Syria and Lebanon (San Remo, **1920**). Three wartime promises (to the Arabs, to France, to the Zionists) conflicted."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Oil",
+              "text": "Found in Persia 1908; OPEC founded 1960; embargo of **1973**."
+            },
+            {
+              "label": "Israel",
+              "text": "Proclaimed **14 May 1948**; wars in 1948, 1956, 1967, 1973."
+            },
+            {
+              "label": "Arab nationalism",
+              "text": "Nasser; Suez nationalised **1956**."
+            },
+            {
+              "label": "Political Islam",
+              "text": "Iran 1979; later non-state armed groups."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "1916–1923",
+              "Ottoman break-up; mandates; Turkish Republic",
+              "Sykes–Picot; Balfour; San Remo; Lausanne 1923"
+            ],
+            [
+              "1947–1949",
+              "Partition plan; Israel; first war; Palestinian displacement",
+              "Resolution 181; the Nakba, as Palestinians term it"
+            ],
+            [
+              "1956",
+              "Suez crisis",
+              "Nasser nationalises the canal; Anglo-French-Israeli attack; US and Soviet pressure force withdrawal"
+            ],
+            [
+              "1967–1973",
+              "Occupation; oil weapon",
+              "Six-Day War; Resolution 242; Yom Kippur War; OPEC embargo"
+            ],
+            [
+              "1978–1993",
+              "Peace efforts",
+              "Camp David 1978; Egypt–Israel treaty 1979; first Intifada 1987; Oslo 1993"
+            ],
+            [
+              "1979–1991",
+              "Gulf upheavals",
+              "Iranian Revolution; Iran–Iraq War 1980–88; Gulf War 1991"
+            ],
+            [
+              "2003–2020",
+              "Intervention, uprisings, realignment",
+              "Iraq 2003; Arab uprisings 2011; Syria; ISIS 2014; Iran nuclear deal 2015; Abraham Accords 2020"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Hussein–McMahon correspondence",
+              "1915–16",
+              "British promise of Arab independence"
+            ],
+            [
+              "Resolution 181",
+              "1947",
+              "Legal reference for two states"
+            ],
+            [
+              "Resolution 242",
+              "1967",
+              "'Land for peace' formula"
+            ],
+            [
+              "Camp David Accords",
+              "1978",
+              "First Arab recognition of Israel; Sinai returned"
+            ],
+            [
+              "Oslo Accords",
+              "1993",
+              "Mutual recognition of Israel and the PLO; Palestinian Authority"
+            ],
+            [
+              "Arab Peace Initiative",
+              "2002",
+              "Normalisation in return for withdrawal to 1967 lines"
+            ],
+            [
+              "India–Middle East–Europe Economic Corridor",
+              "2023",
+              "Announced at the G20 New Delhi summit"
+            ],
+            [
+              "I2U2 (India, Israel, UAE, USA)",
+              "2021–22",
+              "New minilateral in West Asia"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Israel–Palestine",
+              "text": "Israel stresses security and recognition; Palestinians stress occupation, settlements, refugees and statehood; Jerusalem and borders unresolved."
+            },
+            {
+              "label": "External intervention",
+              "text": "1953 coup in Iran, Suez 1956, Iraq 2003 left lasting distrust."
+            },
+            {
+              "label": "Sectarian and regional rivalry",
+              "text": "Saudi Arabia and Iran; proxy conflicts in Yemen, Syria, Lebanon."
+            },
+            {
+              "label": "Rentier states",
+              "text": "Oil wealth sustained authoritarian rule; youth unemployment behind the 2011 uprisings."
+            },
+            {
+              "label": "Colonial borders",
+              "text": "Kurds without a state; minorities and artificial frontiers."
+            },
+            {
+              "label": "Terrorism and state collapse",
+              "text": "Iraq, Syria, Libya, Yemen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "India's stated position",
+              "text": "A negotiated two-state solution, with a sovereign, viable Palestine living in peace beside Israel; condemnation of terrorism; humanitarian aid."
+            },
+            {
+              "label": "India's interests",
+              "text": "Energy imports, remittances from a large Gulf diaspora, trade, counter-terrorism, connectivity (Chabahar, IMEC)."
+            },
+            {
+              "label": "De-hyphenation",
+              "text": "Separate, parallel relations with Israel and Palestine; 'Link West' outreach to the Gulf."
+            },
+            {
+              "label": "UN framework",
+              "text": "Resolutions 242, 338 and later resolutions as the agreed basis."
+            },
+            {
+              "label": "Neutral practice",
+              "text": "Use UN terms; state each party's claim; give India's official position without adjectives."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Borders drawn by empires, oil and unresolved Palestine keep the region central to world politics and to India's interests."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gulf-diaspora",
+              "claim": "Indians living in the Gulf Cooperation Council countries",
+              "value": "About 9 million",
+              "as_of": "2024-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of External Affairs"
+            },
+            {
+              "key": "gaza-status",
+              "claim": "Gaza war that began on 7 October 2023",
+              "value": "A ceasefire under a US-brokered plan took effect on 10 October 2025",
+              "as_of": "2025-10-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "United Nations (OCHA; Security Council)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Trace the roots of the Arab–Israeli conflict and examine India's evolving policy towards West Asia. (15 marks)",
+          "steps": [
+            "Intro: post-Ottoman settlement; conflicting promises.",
+            "Roots: Balfour, mandate, immigration, 1947 plan, 1948 war and displacement.",
+            "Wars and peace: 1956, 1967 (occupation; Resolution 242), 1973; Camp David; Oslo.",
+            "Why unresolved: borders, Jerusalem, refugees, settlements, security; regional rivalries.",
+            "India: support for Palestine since 1947; relations with Israel 1992; de-hyphenation; energy and diaspora.",
+            "Conclusion: two-state solution as India's stated goal; balance of interests.",
+            "For 10 marks: merge wars into roots."
+          ],
+          "answer": "The conflict stems from overlapping national claims created under the mandate and hardened by war; India backs two states while deepening ties with every side."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Trace / examine: roots of the conflict and India's policy; wants history then policy."
+            },
+            {
+              "angle": "Discuss: role of oil in West Asian politics; wants OPEC, 1973, rentier state."
+            },
+            {
+              "angle": "Analyse: impact of the Iranian Revolution on the region; wants ideology, wars, rivalry."
+            },
+            {
+              "angle": "Evaluate: the Arab uprisings of 2011; wants causes and divergent outcomes."
+            },
+            {
+              "angle": "Assess: importance of West Asia for India; wants energy, diaspora, security, connectivity."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

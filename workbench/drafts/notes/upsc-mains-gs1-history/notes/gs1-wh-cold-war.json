@@ -1,0 +1,332 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wh-cold-war",
+  "title": "Cold War: origins, phases, non-alignment and end",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "World History",
+    "topic_id": "b47fed60-c53b-41ee-a992-f0a5e98945c6",
+    "microtopic_id": "fae3f389-6662-42b0-a741-2baf350149fa",
+    "microtopic_name": "Cold War"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Contemporary World Politics, chapters 1-2: The Cold War Era; The End of Bipolarity",
+    "North Atlantic Treaty (1949); Partial Test Ban Treaty (1963); NPT (1968); INF Treaty (1987)",
+    "Belgrade Declaration of Non-Aligned Countries (1961)",
+    "Norman Lowe, Mastering Modern World History (Macmillan), chapters 7-8",
+    "Arjun Dev and Indira Arjun Dev, History of the World (Orient BlackSwan)"
+  ],
+  "one_line": "The Cold War (1945–91) was a global ideological and strategic contest between US-led and Soviet-led blocs, waged through alliances, arms races and proxy wars but restrained by nuclear deterrence; it ended with Soviet collapse.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "truman",
+      "prompt": "What did the Truman Doctrine (March 1947) announce?",
+      "answer": "US support to 'free peoples' resisting subjugation; aid to Greece and Turkey: start of containment.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nato",
+      "prompt": "When were NATO and the Warsaw Pact formed?",
+      "answer": "1949 and 1955.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "cuba",
+      "prompt": "When was the Cuban Missile Crisis?",
+      "answer": "October 1962; the closest approach to nuclear war.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nam",
+      "prompt": "Where and when was the first NAM summit?",
+      "answer": "Belgrade, 1961; Nehru, Nasser, Tito, Sukarno and Nkrumah were its founders.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "detente",
+      "prompt": "Name two detente agreements.",
+      "answer": "SALT I (1972) and the Helsinki Final Act (1975).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "wall",
+      "prompt": "When did the Berlin Wall stand?",
+      "answer": "1961 to 9 November 1989.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ussr",
+      "prompt": "When was the USSR dissolved?",
+      "answer": "December 1991; Gorbachev resigned on 25 December.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Cold War** means sustained hostility short of direct war between the superpowers. Its logic was **deterrence**: each side could destroy the other (mutual assured destruction), so rivalry moved to alliances, arms and the Third World."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Blocs",
+              "text": "Western (NATO, SEATO, CENTO) and Eastern (Warsaw Pact)."
+            },
+            {
+              "label": "Ideology",
+              "text": "Liberal capitalism versus state socialism."
+            },
+            {
+              "label": "Arenas",
+              "text": "Berlin, Korea, Cuba, Vietnam, Afghanistan, Africa, space."
+            },
+            {
+              "label": "Third option",
+              "text": "**Non-alignment**: independence of judgement, not neutrality or isolation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "1945–1949",
+              "Origins and division of Europe",
+              "Iron Curtain speech 1946; Truman Doctrine; Marshall Plan; Berlin Blockade 1948–49"
+            ],
+            [
+              "1949–1962",
+              "Globalisation and peak tension",
+              "NATO; Chinese Revolution 1949; Korean War 1950–53; Hungary 1956; Cuba 1962"
+            ],
+            [
+              "1963–1979",
+              "Detente amid proxy wars",
+              "PTBT 1963; NPT 1968; SALT I 1972; Vietnam to 1975; Helsinki 1975"
+            ],
+            [
+              "1979–1985",
+              "Second Cold War",
+              "Soviet intervention in Afghanistan 1979; Strategic Defense Initiative 1983"
+            ],
+            [
+              "1985–1991",
+              "End",
+              "Gorbachev's glasnost and perestroika; INF Treaty 1987; 1989 revolutions; USSR dissolved"
+            ],
+            [
+              "Non-aligned world",
+              "Space for new states; economic demands",
+              "Bandung 1955; Belgrade 1961; NIEO 1974"
+            ],
+            [
+              "India",
+              "Non-alignment with a Soviet tilt after 1971",
+              "Indo-Soviet Treaty, August 1971"
+            ]
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "cw-timeline",
+          "svg": "<svg viewBox=\"0 0 520 284\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vertical timeline of ten Cold War events from 1947 to 1991.\"><line x1=\"104\" y1=\"14\" x2=\"104\" y2=\"270\" stroke=\"#555\" stroke-width=\"2\"/><circle cx=\"104\" cy=\"24\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"28\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1947</tspan><tspan x=\"118\" text-anchor=\"start\">Truman Doctrine; Marshall Plan</tspan></text><circle cx=\"104\" cy=\"50\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"54\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1949</tspan><tspan x=\"118\" text-anchor=\"start\">NATO; Soviet atomic test</tspan></text><circle cx=\"104\" cy=\"76\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"80\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1950-53</tspan><tspan x=\"118\" text-anchor=\"start\">Korean War</tspan></text><circle cx=\"104\" cy=\"102\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"106\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1955</tspan><tspan x=\"118\" text-anchor=\"start\">Warsaw Pact; Bandung</tspan></text><circle cx=\"104\" cy=\"128\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"132\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1961</tspan><tspan x=\"118\" text-anchor=\"start\">Berlin Wall; NAM at Belgrade</tspan></text><circle cx=\"104\" cy=\"154\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"158\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1962</tspan><tspan x=\"118\" text-anchor=\"start\">Cuban Missile Crisis</tspan></text><circle cx=\"104\" cy=\"180\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"184\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1972</tspan><tspan x=\"118\" text-anchor=\"start\">SALT I: detente</tspan></text><circle cx=\"104\" cy=\"206\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"210\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1979</tspan><tspan x=\"118\" text-anchor=\"start\">Afghanistan: second Cold War</tspan></text><circle cx=\"104\" cy=\"232\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"236\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1989</tspan><tspan x=\"118\" text-anchor=\"start\">Berlin Wall falls</tspan></text><circle cx=\"104\" cy=\"258\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"262\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1991</tspan><tspan x=\"118\" text-anchor=\"start\">USSR dissolved</tspan></text></svg>",
+          "alt": "Vertical timeline of ten Cold War events from 1947 to 1991.",
+          "caption": "Confrontation, detente, renewed confrontation, collapse: four phases."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "George Kennan, 'Long Telegram' and 'X' article",
+              "1946; 1947",
+              "Intellectual basis of containment"
+            ],
+            [
+              "Orthodox view",
+              "1950s",
+              "Soviet expansionism caused the Cold War"
+            ],
+            [
+              "William Appleman Williams, The Tragedy of American Diplomacy",
+              "1959",
+              "Revisionist: US economic expansion ('open door') caused it"
+            ],
+            [
+              "John Lewis Gaddis",
+              "1987; 1997",
+              "Post-revisionist: mutual misperception; later stressed Stalin; 'the long peace'"
+            ],
+            [
+              "Odd Arne Westad, The Global Cold War",
+              "2005",
+              "Third World interventions were central, not peripheral"
+            ],
+            [
+              "Nehru on non-alignment",
+              "1946–61",
+              "Judge each issue on merits; keep away from power blocs"
+            ],
+            [
+              "Cuban Missile Crisis",
+              "1962",
+              "Led to the hotline and the PTBT"
+            ],
+            [
+              "Brandt Commission, North–South",
+              "1980",
+              "Development divide beneath the East–West divide"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Who was responsible",
+              "text": "Orthodox, revisionist and post-revisionist schools."
+            },
+            {
+              "label": "Why it stayed 'cold'",
+              "text": "Nuclear deterrence; but millions died in proxy wars in Korea, Vietnam, Angola, Afghanistan."
+            },
+            {
+              "label": "Was non-alignment genuine",
+              "text": "Critics point to India's 1971 treaty and silence on Hungary and Afghanistan; defenders point to autonomy and aid from both sides."
+            },
+            {
+              "label": "Why the USSR collapsed",
+              "text": "Economic stagnation, arms burden, nationalities, Gorbachev's reforms, Afghan war; weight of US pressure is debated."
+            },
+            {
+              "label": "Arms race",
+              "text": "Vast diversion of resources; proliferation risk."
+            },
+            {
+              "label": "Costs to the Third World",
+              "text": "Coups, dictators backed by each bloc, militarisation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Arms control achieved",
+              "text": "PTBT, NPT, SALT, ABM Treaty (1972), INF (1987), START I (1991)."
+            },
+            {
+              "label": "Institutions that outlived it",
+              "text": "NATO, UN peacekeeping, NAM (now a forum for the Global South)."
+            },
+            {
+              "label": "India's gains from non-alignment",
+              "text": "Strategic autonomy, steel plants and technology from both blocs, leadership in decolonisation and disarmament debates."
+            },
+            {
+              "label": "Relevance today",
+              "text": "Strategic autonomy and multi-alignment as non-alignment's successors."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Phases with one crisis each; then assessment."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Deterrence prevented a third world war but exported conflict to the developing world."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Non-alignment was a pragmatic response to the Cold War, not an ideological evasion.\" Discuss with reference to India. (15 marks)",
+          "steps": [
+            "Intro: bipolar world; newly independent India's needs.",
+            "Meaning: independent judgement; not neutrality; opposition to blocs and colonialism.",
+            "Pragmatic gains: aid and technology from both; mediation (Korea, Indo-China commissions); voice for new states.",
+            "Criticism: 1962 exposed limits; 1971 treaty; selective silence.",
+            "Evolution: NAM, NIEO; after 1991 strategic autonomy.",
+            "Conclusion: an instrument of autonomy suited to India's size and weakness.",
+            "For 10 marks: merge evolution into the conclusion."
+          ],
+          "answer": "Non-alignment let a weak, newly independent India keep autonomy and draw support from both blocs; its compromises reflected interests, not abdication."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: non-alignment's rationale and record; wants gains and criticisms."
+            },
+            {
+              "angle": "Analyse: origins of the Cold War; wants three schools."
+            },
+            {
+              "angle": "Examine: Cuban Missile Crisis as turning point; wants causes and results."
+            },
+            {
+              "angle": "Account for: end of the Cold War; wants internal and external factors."
+            },
+            {
+              "angle": "Assess: impact of the Cold War on the Third World; wants proxy wars, aid, NAM."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

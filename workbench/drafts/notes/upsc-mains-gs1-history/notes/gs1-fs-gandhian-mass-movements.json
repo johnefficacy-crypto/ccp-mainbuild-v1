@@ -1,0 +1,331 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-fs-gandhian-mass-movements",
+  "title": "Gandhian mass movements: Non-Cooperation, Civil Disobedience, Quit India",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Revolt of 1857 and Freedom Struggle",
+    "topic_id": "bf7df2a9-ca55-4f93-a53a-4b0212e4381f",
+    "microtopic_id": "01bc558f-a3a3-4612-8141-f6b2019d7c9f",
+    "microtopic_name": "Gandhian mass movements"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class X, India and the Contemporary World II, chapter 2: Nationalism in India",
+    "NCERT Class XII, Themes in Indian History Part III, Theme 13: Mahatma Gandhi and the Nationalist Movement",
+    "Bipan Chandra et al., India's Struggle for Independence (Penguin), chapters 15-16, 22-23, 35",
+    "M.K. Gandhi, Hind Swaraj (1909)",
+    "Congress resolutions: Nagpur (1920), Lahore (1929), Karachi (1931), Bombay (8 August 1942)"
+  ],
+  "one_line": "Gandhi turned nationalism into a mass movement through satyagraha, three all-India campaigns (1920–22, 1930–34, 1942) and constructive work in between, each widening participation and wearing down the Raj's legitimacy.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "first",
+      "prompt": "Gandhi's three early satyagrahas in India?",
+      "answer": "Champaran 1917 (indigo), Ahmedabad mill strike 1918, Kheda 1918 (revenue remission).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ncm",
+      "prompt": "Why was Non-Cooperation withdrawn?",
+      "answer": "After the Chauri Chaura violence of February 1922; the Bardoli resolution suspended it.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "dandi",
+      "prompt": "Dates of the Dandi March?",
+      "answer": "12 March to 6 April 1930, from Sabarmati, with 78 followers.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "pact",
+      "prompt": "Date and core terms of the Gandhi–Irwin Pact?",
+      "answer": "5 March 1931: prisoners released, salt-making allowed on the coast, Congress to attend the Round Table Conference.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "poona",
+      "prompt": "What did the Poona Pact (1932) do?",
+      "answer": "Replaced separate electorates for the Depressed Classes with reserved seats in joint electorates.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "quit",
+      "prompt": "Where and when was 'Do or Die' given?",
+      "answer": "Gowalia Tank, Bombay, 8 August 1942.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "parallel",
+      "prompt": "Name three parallel governments of 1942.",
+      "answer": "Ballia (Chittu Pandey), Tamluk (Jatiya Sarkar), Satara (Prati Sarkar).",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Satyagraha** is resistance to injustice through truth and non-violence, accepting suffering without retaliation. Gandhi tested it in South Africa (1893–1914) and applied it in India from 1917."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Triggers of 1919–20",
+              "text": "Rowlatt Act, Jallianwala Bagh (13 April 1919), Khilafat."
+            },
+            {
+              "label": "Organisation",
+              "text": "Nagpur, 1920: Congress with a working committee, linguistic provincial committees, four-anna membership."
+            },
+            {
+              "label": "Rhythm",
+              "text": "**Struggle–truce–struggle**, with constructive work (khadi, Hindu–Muslim unity, removal of untouchability) in the truce."
+            },
+            {
+              "label": "Goal shift",
+              "text": "Swaraj (1920) to **Purna Swaraj** (Lahore, 1929)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Gandhian mass movements: Champaran to Quit India\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Non-Cooperation, 1920–22",
+              "Boycott of councils, courts, schools, cloth; alliance with Khilafat",
+              "Hindu–Muslim unity; peasants in Awadh, Malabar, Andhra; withdrawn after Chauri Chaura"
+            ],
+            [
+              "1922–29",
+              "Constructive work; Swarajists in councils; Simon boycott",
+              "Bardoli 1928; Lahore resolution; 26 January 1930"
+            ],
+            [
+              "Civil Disobedience, 1930–31",
+              "Breaking the salt law; no-tax, forest satyagraha, boycott",
+              "Dandi; Dharasana; Khudai Khidmatgars; large participation of women"
+            ],
+            [
+              "1931–34",
+              "Pact, Round Table Conference, second phase",
+              "Karachi resolution on Fundamental Rights; Communal Award and Poona Pact 1932"
+            ],
+            [
+              "Quit India, 1942",
+              "Leaderless mass uprising after arrests of 9 August",
+              "Underground radio (Usha Mehta); parallel governments; severe repression"
+            ],
+            [
+              "Who joined",
+              "Peasants, traders, women, students; uneven among workers and Muslims after 1922",
+              "Business support in 1930; League stayed out in 1942"
+            ]
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "gandhi-timeline",
+          "svg": "<svg viewBox=\"0 0 520 258\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vertical timeline of nine events from Champaran 1917 to Quit India 1942.\"><line x1=\"104\" y1=\"14\" x2=\"104\" y2=\"244\" stroke=\"#555\" stroke-width=\"2\"/><circle cx=\"104\" cy=\"24\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"28\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1917</tspan><tspan x=\"118\" text-anchor=\"start\">Champaran</tspan></text><circle cx=\"104\" cy=\"50\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"54\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1919</tspan><tspan x=\"118\" text-anchor=\"start\">Rowlatt Satyagraha; Jallianwala Bagh</tspan></text><circle cx=\"104\" cy=\"76\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"80\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1920</tspan><tspan x=\"118\" text-anchor=\"start\">Non-Cooperation with Khilafat</tspan></text><circle cx=\"104\" cy=\"102\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"106\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1922</tspan><tspan x=\"118\" text-anchor=\"start\">Chauri Chaura; withdrawal</tspan></text><circle cx=\"104\" cy=\"128\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"132\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1929</tspan><tspan x=\"118\" text-anchor=\"start\">Lahore: Purna Swaraj</tspan></text><circle cx=\"104\" cy=\"154\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"158\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1930</tspan><tspan x=\"118\" text-anchor=\"start\">Dandi March; Civil Disobedience</tspan></text><circle cx=\"104\" cy=\"180\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"184\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1931</tspan><tspan x=\"118\" text-anchor=\"start\">Gandhi-Irwin Pact; Karachi</tspan></text><circle cx=\"104\" cy=\"206\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"210\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1932</tspan><tspan x=\"118\" text-anchor=\"start\">Poona Pact</tspan></text><circle cx=\"104\" cy=\"232\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"236\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1942</tspan><tspan x=\"118\" text-anchor=\"start\">Quit India</tspan></text></svg>",
+          "alt": "Vertical timeline of nine events from Champaran 1917 to Quit India 1942.",
+          "caption": "Struggle, truce, struggle: the three peaks are 1920, 1930 and 1942."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Hind Swaraj",
+              "1909",
+              "Critique of modern civilisation; swaraj as self-rule of the individual and the nation"
+            ],
+            [
+              "Karachi resolution",
+              "1931",
+              "Fundamental Rights and economic programme: blueprint for the Constitution's Parts III and IV"
+            ],
+            [
+              "Bipan Chandra",
+              "1988",
+              "Struggle–truce–struggle: a 'war of position' to win hegemony"
+            ],
+            [
+              "Shahid Amin, 'Gandhi as Mahatma'",
+              "1984",
+              "Peasants gave Gandhi's message their own meanings in Gorakhpur"
+            ],
+            [
+              "Judith Brown, Gandhi's Rise to Power",
+              "1972",
+              "Role of regional sub-contractors and new areas"
+            ],
+            [
+              "R. Palme Dutt, India Today",
+              "1940",
+              "Withdrawals protected propertied interests"
+            ],
+            [
+              "B.R. Ambedkar",
+              "1932; 1945",
+              "Critique of Gandhi and the Congress on caste and the Poona Pact"
+            ],
+            [
+              "Linlithgow to Churchill",
+              "August 1942",
+              "'By far the most serious rebellion since 1857'"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Withdrawal of 1922",
+              "text": "Principle of non-violence and an exhausted movement (Gandhi) versus betrayal of peasant militancy (Left critics)."
+            },
+            {
+              "label": "Khilafat alliance",
+              "text": "Brought Muslims in, but on a religious issue; unity did not survive 1922–24."
+            },
+            {
+              "label": "Class limits",
+              "text": "No-rent campaigns against Indian landlords were discouraged; mill-workers kept at a distance."
+            },
+            {
+              "label": "Depressed Classes",
+              "text": "Gandhi's Harijan campaign versus Ambedkar's demand for political safeguards."
+            },
+            {
+              "label": "Non-violence in 1942",
+              "text": "Sabotage and attacks on state property took place; leadership was in jail."
+            },
+            {
+              "label": "Communal divide",
+              "text": "Muslim participation fell sharply after Non-Cooperation, except in the North-West Frontier."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Achievement",
+              "text": "Fear of the Raj broken; Congress became a mass party; women entered public life in numbers."
+            },
+            {
+              "label": "Institutional outcome",
+              "text": "1919 and 1935 Acts and the 1942–46 offers followed each wave of struggle."
+            },
+            {
+              "label": "Constitutional legacy",
+              "text": "Karachi resolution to Fundamental Rights and Directive Principles; Article 17; Article 40 (panchayats); Article 47."
+            },
+            {
+              "label": "Global influence",
+              "text": "Non-violent resistance adopted by Martin Luther King Jr. and Nelson Mandela's early campaigns; UN International Day of Non-Violence on 2 October (since 2007)."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Compare the three movements on goal, method, spread, participation and result."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Each movement ended without formal victory, yet each left British authority weaker."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Compare the Non-Cooperation, Civil Disobedience and Quit India movements in respect of objectives, methods and social base. (15 marks)",
+          "steps": [
+            "Intro: satyagraha; three waves between 1920 and 1942.",
+            "Objectives: redress and swaraj (1920); Purna Swaraj (1930); immediate British withdrawal (1942).",
+            "Methods: non-cooperation with institutions; violation of law; 'do or die' with spontaneous militancy.",
+            "Social base: Hindu–Muslim unity and peasants (1920); women, traders, rich peasants (1930); students, peasants, underground (1942).",
+            "State response and results: Chauri Chaura withdrawal; Gandhi–Irwin Pact; repression then post-war offers.",
+            "Conclusion: rising goal and militancy; shrinking Muslim participation.",
+            "For 10 marks: a three-column comparison with two lines of analysis."
+          ],
+          "answer": "The goal rose from redress to immediate independence and methods from boycott to open defiance, while the social base widened among peasants and women but narrowed among Muslims."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Compare: the three movements; wants a criteria-wise comparison."
+            },
+            {
+              "angle": "Critically examine: withdrawal of Non-Cooperation; wants Gandhi's reasons and critics."
+            },
+            {
+              "angle": "Assess: role of women in Gandhian movements; wants forms and significance."
+            },
+            {
+              "angle": "Discuss: significance of the Salt Satyagraha; wants choice of salt, spread, world attention."
+            },
+            {
+              "angle": "Evaluate: Quit India as a spontaneous revolution; wants nature, extent, outcome."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-med-aurangzeb",
+  "title": "Aurangzeb (1658–1707): expansion, policies and the debate on decline",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Medieval India",
+    "topic_id": "466003f2-97e7-4131-a364-0e1648d6a2d0",
+    "microtopic_id": "05efedef-7ad8-4945-abfa-5b2861fb2306",
+    "microtopic_name": "Aurangzeb"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VII, Our Pasts II, chapters 4 and 10",
+    "NCERT Class XII, Themes in Indian History Part II, Theme 9: Kings and Chronicles",
+    "Saqi Mustaid Khan, Maasir-i-Alamgiri; Fatawa-i-Alamgiri",
+    "M. Athar Ali, The Mughal Nobility under Aurangzeb (1966)",
+    "Satish Chandra, History of Medieval India (Orient BlackSwan), chapters on Aurangzeb"
+  ],
+  "one_line": "Aurangzeb took the empire to its greatest extent, but long Deccan wars, the jagirdari crisis and regional revolts strained it; historians differ on how far his religious measures, as against structural causes, explain the decline.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "halves",
+      "prompt": "How is the reign divided?",
+      "answer": "1658–81 in the north; 1681–1707 in the Deccan.",
+      "section_key": "core"
+    },
+    {
+      "key": "jizya",
+      "prompt": "When was jizya reimposed?",
+      "answer": "1679.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "annex",
+      "prompt": "When were Bijapur and Golconda annexed?",
+      "answer": "1686 and 1687.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "tegh",
+      "prompt": "When was Guru Tegh Bahadur executed?",
+      "answer": "1675, at Delhi.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sara",
+      "prompt": "Who defeated the Mughals at Saraighat?",
+      "answer": "The Ahoms under Lachit Borphukan, 1671.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "athar",
+      "prompt": "What did Athar Ali find about Hindu mansabdars?",
+      "answer": "Their share among higher mansabdars rose from about 22% under Shah Jahan to about 31% in 1679–1707, chiefly Marathas.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "fatawa",
+      "prompt": "What is the Fatawa-i-Alamgiri?",
+      "answer": "A digest of Hanafi law compiled by jurists on Aurangzeb's order.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Aurangzeb Alamgir** won the war of succession in **1658** and ruled for 49 years. By the 1690s the empire reached from Kabul to the Kaveri, its largest extent, while its finances and nobility came under severe strain."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "North, 1658–81",
+              "text": "Frontier wars (Assam, Afghans), Jat, Satnami and Sikh conflicts, Rajput war from 1679."
+            },
+            {
+              "label": "Deccan, 1681–1707",
+              "text": "Annexation of Bijapur and Golconda; Maratha war without decision."
+            },
+            {
+              "label": "Personal",
+              "text": "Orthodox Sunni piety; simple living; court music and jharokha darshan discontinued."
+            },
+            {
+              "label": "Death",
+              "text": "**1707**, Ahmadnagar; buried at Khuldabad."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Mughal empire: rulers, battles and succession, 1526-1857\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "1658–1667",
+              "Consolidation; east and north-west",
+              "Mir Jumla in Assam; Chittagong taken 1666; Yusufzai revolt 1667"
+            ],
+            [
+              "1669–1675",
+              "Agrarian and sectarian revolts",
+              "Jats under Gokula 1669; Satnamis 1672; Guru Tegh Bahadur 1675"
+            ],
+            [
+              "1669; 1679",
+              "Religious measures",
+              "Order on temples 1669 (Varanasi, Mathura); jizya 1679"
+            ],
+            [
+              "1678–1681",
+              "Marwar succession and Rathor war; Prince Akbar's revolt",
+              "Durgadas Rathor; breach with Mewar and Marwar"
+            ],
+            [
+              "1686–1689",
+              "Deccan conquest",
+              "Bijapur 1686; Golconda 1687; Sambhaji executed 1689"
+            ],
+            [
+              "1689–1707",
+              "Maratha war of attrition",
+              "Rajaram at Gingee; Tarabai; forts taken and lost"
+            ],
+            [
+              "Administration",
+              "Scarcity of jagirs (be-jagiri); revenue farming spreads",
+              "Deccani nobles absorbed in large numbers"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Jadunath Sarkar, History of Aurangzib",
+              "1912–24",
+              "Religious policy and Deccan wars alienated subjects and ruined the empire"
+            ],
+            [
+              "Satish Chandra, Parties and Politics at the Mughal Court",
+              "1959",
+              "Jagirdari crisis: too many claimants for limited revenue"
+            ],
+            [
+              "Irfan Habib",
+              "1963",
+              "Agrarian crisis: over-extraction drove peasants and zamindars to revolt"
+            ],
+            [
+              "M. Athar Ali",
+              "1966",
+              "Nobility grew more diverse; share of Hindu mansabdars rose after 1679"
+            ],
+            [
+              "Temple grants",
+              "17th century",
+              "Farmans granting land to several temples and maths survive alongside orders of demolition"
+            ],
+            [
+              "Richard Eaton, 'Temple Desecration and Indo-Muslim States'",
+              "2000",
+              "Demolitions tied to rebellion and political authority; number much smaller than claimed"
+            ],
+            [
+              "Maasir-i-Alamgiri",
+              "1710",
+              "Official chronicle; stresses the emperor's piety and records the 1669 order"
+            ],
+            [
+              "Bhimsen, Nuskha-i-Dilkusha",
+              "about 1700",
+              "Eyewitness of Deccan devastation and officers' distress"
+            ],
+            [
+              "Fatawa-i-Alamgiri",
+              "1670s",
+              "Codification of law for qazis"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Religious policy",
+              "text": "One view (Sarkar): a deliberate orthodox turn that broke Akbar's consensus. Another (Athar Ali, Chandra): measures were political responses to crisis and coexisted with Hindu nobles and temple grants."
+            },
+            {
+              "label": "Jizya",
+              "text": "Read as ideology, as a bid for ulema support, or as revenue; it was resented and remitted in places."
+            },
+            {
+              "label": "Rajput breach",
+              "text": "Marwar and Mewar war cost the empire a reliable military partner on the eve of the Deccan campaign."
+            },
+            {
+              "label": "Deccan annexations",
+              "text": "Removed Bijapur and Golconda as buffers and swelled the jagir queue."
+            },
+            {
+              "label": "Maratha policy",
+              "text": "Failure to conciliate after 1689; forts were taken at ruinous cost."
+            },
+            {
+              "label": "Personal rule",
+              "text": "Centralised decisions in a distant camp for 26 years; north neglected."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "How to frame",
+              "text": "Separate the ruler's personal piety, specific state measures, and long-term structural causes."
+            },
+            {
+              "label": "Structural view",
+              "text": "Jagirdari and agrarian crises predate 1679 and outlast 1707."
+            },
+            {
+              "label": "Comparative point",
+              "text": "Regional revolts (Jat, Sikh, Maratha) had agrarian and political roots as well as religious idiom."
+            },
+            {
+              "label": "Consequence",
+              "text": "Successors inherited an empty treasury, an unsettled Deccan and factional nobles."
+            },
+            {
+              "label": "Neutral practice",
+              "text": "State each historian's claim with its evidence; avoid a single-cause verdict."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "The reign shows the limits of expansion beyond what the revenue system could carry."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "How far was Aurangzeb responsible for the decline of the Mughal empire? (15 marks)",
+          "steps": [
+            "Intro: greatest extent and onset of crisis in one reign.",
+            "The case for responsibility: 1679 jizya, Rajput war, Deccan annexations, endless Maratha war (Sarkar).",
+            "Qualifications: Hindu mansabdars increased; grants continued; political context of measures (Athar Ali, Eaton).",
+            "Structural causes: jagirdari crisis (Chandra), agrarian crisis (Habib), succession without rule.",
+            "After 1707: weak successors, factions, Nadir Shah 1739.",
+            "Conclusion: his policies aggravated, but did not alone create, a systemic crisis.",
+            "For 10 marks: merge qualifications into the first head."
+          ],
+          "answer": "Aurangzeb's Deccan wars and breach with the Rajputs deepened a jagirdari and agrarian crisis that was built into the system he inherited."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "How far / evaluate: Aurangzeb and decline; wants policies against structures."
+            },
+            {
+              "angle": "Critically examine: his religious policy; wants both historiographical positions with evidence."
+            },
+            {
+              "angle": "Analyse: Deccan policy and its consequences; wants annexations, Marathas, finance."
+            },
+            {
+              "angle": "Discuss: jagirdari crisis; wants be-jagiri, causes, effects."
+            },
+            {
+              "angle": "Examine: nature of the Jat, Satnami and Sikh revolts; wants agrarian and political roots."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

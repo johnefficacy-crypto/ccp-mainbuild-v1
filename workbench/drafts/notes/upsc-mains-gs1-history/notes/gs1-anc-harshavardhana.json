@@ -1,0 +1,334 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-anc-harshavardhana",
+  "title": "Harshavardhana: the last large north Indian empire before the Sultanate",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Ancient India (Pre-history to Post-Mauryan)",
+    "topic_id": "28cc47d7-b842-4f80-92f8-b4d15f65aad0",
+    "microtopic_id": "99f77ca2-3198-43bf-99ec-42e1a9487208",
+    "microtopic_name": "Harshavardhana"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VII, Our Pasts II, chapter 2",
+    "Banabhatta, Harshacharita",
+    "Xuanzang (Hiuen Tsang), Si-yu-ki: Buddhist Records of the Western World",
+    "Aihole inscription of Pulakeshin II (634 CE); Banskhera and Madhuban copper plates",
+    "R.S. Sharma, India's Ancient Past (Oxford University Press)"
+  ],
+  "one_line": "Harsha (606–647 CE) united much of north India from Kanauj through alliances and feudatories, patronised Buddhism and learning, and was checked by Pulakeshin II; his state shows the feudal polity of early medieval India.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "reign",
+      "prompt": "Harsha's dynasty, dates and capital?",
+      "answer": "Pushyabhuti (Vardhana) of Thanesar; 606–647 CE; capital moved to Kanauj.",
+      "section_key": "core"
+    },
+    {
+      "key": "aihole",
+      "prompt": "Which inscription records Harsha's defeat?",
+      "answer": "Aihole inscription of Pulakeshin II, composed by Ravikirti, 634 CE.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "xuan",
+      "prompt": "When was Xuanzang in India?",
+      "answer": "About 630–644 CE; his account is the Si-yu-ki.",
+      "section_key": "core"
+    },
+    {
+      "key": "plays",
+      "prompt": "Name Harsha's three plays.",
+      "answer": "Ratnavali, Priyadarshika, Nagananda.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "prayag",
+      "prompt": "What was the Mahamoksha Parishad?",
+      "answer": "A five-yearly assembly at Prayag where Harsha gave away accumulated wealth.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bansk",
+      "prompt": "What is special about the Banskhera plate?",
+      "answer": "It bears Harsha's signature.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "allies",
+      "prompt": "Name one ally and one enemy of Harsha in the east.",
+      "answer": "Ally: Bhaskaravarman of Kamarupa. Enemy: Shashanka of Gauda.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Harshavardhana** succeeded his brother Rajyavardhana at Thanesar in **606 CE**, took Kanauj and built a loose empire over the Ganga plain. Sources are unusually rich: a court biography, a pilgrim's travelogue and his own inscriptions."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Title",
+              "text": "'Sakalottarapathanatha', lord of the whole north, in the Chalukya record."
+            },
+            {
+              "label": "Limit",
+              "text": "The **Narmada**, after defeat by **Pulakeshin II**."
+            },
+            {
+              "label": "Religion",
+              "text": "Shaiva by family, later a patron of Mahayana Buddhism; tolerant of all."
+            },
+            {
+              "label": "Aftermath",
+              "text": "No heir; the empire broke up at his death in **647 CE**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Early medieval dynasties: Harsha, the tripartite struggle, Pallavas, Chalukyas and Cholas\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Rise",
+              "Thanesar and Kanauj united after the deaths of Rajyavardhana and Grahavarman",
+              "606 CE: start of the Harsha era"
+            ],
+            [
+              "Wars",
+              "Valabhi and Gauda campaigns; alliance with Kamarupa",
+              "Dhruvasena II of Valabhi became a son-in-law"
+            ],
+            [
+              "Check in the Deccan",
+              "Defeat on the Narmada",
+              "Aihole inscription, 634 CE"
+            ],
+            [
+              "Administration",
+              "Gupta model, more feudal: officers paid by land; samantas supply troops",
+              "Revenue one-sixth; king's constant tours"
+            ],
+            [
+              "Religion and assemblies",
+              "Kanauj assembly honours Xuanzang; Prayag assembly of gifts",
+              "Mahamoksha Parishad every five years"
+            ],
+            [
+              "Learning",
+              "Patron of Nalanda; himself an author",
+              "Banabhatta's Kadambari and Harshacharita"
+            ],
+            [
+              "Foreign contact",
+              "Exchanges of embassies with Tang China",
+              "Embassy to Emperor Taizong, 641 CE"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Harshacharita (Banabhatta)",
+              "7th century",
+              "First historical biography in Sanskrit; partisan"
+            ],
+            [
+              "Si-yu-ki (Xuanzang)",
+              "7th century",
+              "Social, religious and economic description; Buddhist bias"
+            ],
+            [
+              "Aihole inscription (Ravikirti)",
+              "634",
+              "Chalukya view; fixes Harsha's southern limit"
+            ],
+            [
+              "Banskhera and Madhuban plates",
+              "628; 631",
+              "Genealogy, grants, officials' titles"
+            ],
+            [
+              "Xuanzang on Nalanda",
+              "7th century",
+              "Revenues of about a hundred villages; rigorous admission"
+            ],
+            [
+              "Xuanzang on law and order",
+              "7th century",
+              "He was robbed more than once: weaker policing than Faxian reported"
+            ],
+            [
+              "R.S. Sharma",
+              "1965",
+              "Harsha's grants to officers as a marker of feudalism"
+            ],
+            [
+              "R.C. Majumdar",
+              "—",
+              "Rejected 'last great Hindu emperor' as inaccurate"
+            ],
+            [
+              "D. Devahuti, Harsha: A Political Study",
+              "1970",
+              "Standard modern assessment"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Extent exaggerated",
+              "text": "Control outside the middle Ganga plain was through allies and feudatories; Kashmir, Sindh, the Deccan lay outside."
+            },
+            {
+              "label": "'Last great Hindu emperor'",
+              "text": "Ignores later Pratiharas, Palas and Rashtrakutas, and Harsha's own Buddhist leaning."
+            },
+            {
+              "label": "Source bias",
+              "text": "Bana wrote as a courtier, Xuanzang as a Buddhist guest; both flatter."
+            },
+            {
+              "label": "Feudal structure",
+              "text": "Payment by land and reliance on samantas left no durable central machinery."
+            },
+            {
+              "label": "Economy",
+              "text": "Fewer coins and declining towns suggest a contracting commercial economy."
+            },
+            {
+              "label": "Religious tension",
+              "text": "Xuanzang says the Kanauj assembly angered other sects; he is the only source for the plots he describes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Assessment formula",
+              "text": "An able ruler of a personal empire; achievements died with him."
+            },
+            {
+              "label": "Significance",
+              "text": "Kanauj replaced Pataliputra as the prize of north India, leading to the tripartite struggle."
+            },
+            {
+              "label": "India–China link",
+              "text": "Xuanzang's journey is a standard reference in cultural diplomacy; a memorial hall stands at Nalanda."
+            },
+            {
+              "label": "Done (ASI)",
+              "text": "Excavated mounds at Thanesar (Harsh ka Tila) are protected."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Pair Harsha with Pulakeshin II to show a balance of regional powers."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Harsha marks the passage from the classical empire to the regional, feudal kingdoms."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Assess Harshavardhana as a ruler. Was his empire comparable to that of the Guptas? (15 marks)",
+          "steps": [
+            "Intro: 606–647 CE; Kanauj; rich sources.",
+            "Achievements: unification of the Ganga plain, diplomacy, patronage of learning and Buddhism.",
+            "Limits: Narmada defeat; feudatories; personal rule.",
+            "Comparison with Guptas: smaller core, more feudal payments, weaker law and order, fewer coins.",
+            "Sources' caution: Bana and Xuanzang.",
+            "Conclusion: a capable ruler of a transitional, feudal state.",
+            "For 10 marks: drop the source caution; compress achievements."
+          ],
+          "answer": "Harsha was an energetic and cultured ruler, but his empire was a personal federation of feudatories, looser and less durable than the Gupta state."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Assess: Harsha as ruler; wants achievements against limits."
+            },
+            {
+              "angle": "Evaluate: Xuanzang's account as a source; wants content and bias."
+            },
+            {
+              "angle": "Examine: administration under Harsha; wants feudal features."
+            },
+            {
+              "angle": "Comment: 'last great Hindu emperor'; wants the label taken apart."
+            },
+            {
+              "angle": "Discuss: India–China contacts in the 7th century; wants pilgrims and embassies."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

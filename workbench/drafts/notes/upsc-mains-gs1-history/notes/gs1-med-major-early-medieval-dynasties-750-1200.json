@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-med-major-early-medieval-dynasties-750-1200",
+  "title": "Early medieval dynasties (750–1200): regional states and the feudalism debate",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Medieval India",
+    "topic_id": "466003f2-97e7-4131-a364-0e1648d6a2d0",
+    "microtopic_id": "a600bad8-e61a-4fdd-b07e-aa67441e04db",
+    "microtopic_name": "Major early medieval dynasties (750-1200)"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VII, Our Pasts II, chapter 2: Kings and Kingdoms",
+    "NCERT Class XII, Themes in Indian History Part II, Theme 6 (for the bhakti background)",
+    "Satish Chandra, History of Medieval India (Orient BlackSwan), chapters 1-4",
+    "Kalhana, Rajatarangini (1148-49); Sulaiman and Al-Masudi, Arab travel accounts"
+  ],
+  "one_line": "Between 750 and 1200 the Palas, Pratiharas and Rashtrakutas, then the Rajput clans, built regional kingdoms on land grants and samantas; the age created regional languages, temple styles and identities, but no lasting political unity.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "tri",
+      "prompt": "Who fought the tripartite struggle, and for what?",
+      "answer": "Palas, Gurjara-Pratiharas and Rashtrakutas, for Kanauj, from the late 8th to the 10th century.",
+      "section_key": "core"
+    },
+    {
+      "key": "gopala",
+      "prompt": "How did Gopala become king of Bengal?",
+      "answer": "Chosen by leading men about 750 CE to end anarchy (matsyanyaya), per the Khalimpur plate.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "kailasa",
+      "prompt": "Who built the Kailasa temple at Ellora?",
+      "answer": "Rashtrakuta Krishna I, 8th century; monolithic, cave 16.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bhoja",
+      "prompt": "Which Pratihara king did Arab writers praise for his cavalry?",
+      "answer": "Mihira Bhoja, 9th century.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "amogh",
+      "prompt": "Which Rashtrakuta king wrote the Kavirajamarga?",
+      "answer": "Amoghavarsha I; earliest extant Kannada work on poetics.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "samanta",
+      "prompt": "What was a samanta?",
+      "answer": "A subordinate chief who held land in return for military service and attendance at court.",
+      "section_key": "core"
+    },
+    {
+      "key": "kalhana",
+      "prompt": "Which text is regarded as India's first formal history?",
+      "answer": "Kalhana's Rajatarangini, on Kashmir, 1148–49.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The period opens with the **tripartite struggle** for **Kanauj** and closes with the Rajput kingdoms facing the Ghurids. Its political form was the kingdom of a paramount ruler over **samantas**, financed by land assignments rather than cash salaries."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Three powers",
+              "text": "**Palas** (Bengal–Bihar), **Gurjara-Pratiharas** (western and northern India), **Rashtrakutas** (Deccan, capital Manyakheta)."
+            },
+            {
+              "label": "Rajput clans after 950",
+              "text": "Chauhans, Paramaras, Chandellas, Gahadavalas, Chaulukyas (Solankis)."
+            },
+            {
+              "label": "Economy",
+              "text": "Agrarian expansion into forest and tribal land through brahmadeya and temple grants."
+            },
+            {
+              "label": "Culture",
+              "text": "Regional languages, Nagara temple schools, Shankara's Advaita, Tantric Buddhism under the Palas."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Early medieval dynasties: Harsha, the tripartite struggle, Pallavas, Chalukyas and Cholas\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "750–800",
+              "Three powers emerge",
+              "Gopala elected; Dantidurga overthrows the Chalukyas of Badami; Nagabhata I repels the Arabs of Sindh"
+            ],
+            [
+              "800–900",
+              "Contest for Kanauj; Rashtrakuta raids north",
+              "Dharmapala and Devapala; Mihira Bhoja; Dhruva and Govinda III"
+            ],
+            [
+              "9th–10th century",
+              "Cultural peaks under each",
+              "Vikramashila; Kailasa at Ellora; Kavirajamarga"
+            ],
+            [
+              "950–1100",
+              "Break-up into Rajput and other states",
+              "Bhoja Paramara of Dhar; Chandellas at Khajuraho; Solankis at Modhera"
+            ],
+            [
+              "1000–1030",
+              "Ghaznavid raids expose the north-west",
+              "Hindu Shahis defeated; Kanauj and Somnath raided"
+            ],
+            [
+              "1100–1200",
+              "Chauhan–Gahadavala rivalry; Ghurid conquest",
+              "Tarain 1192; Chandawar 1194"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Khalimpur copper plate of Dharmapala",
+              "8th–9th century",
+              "Election of Gopala; idea of consent in kingship"
+            ],
+            [
+              "Sulaiman, Arab merchant",
+              "851",
+              "Ranked the Rashtrakuta king among the world's great rulers; noted Pala and Pratihara armies"
+            ],
+            [
+              "Al-Masudi",
+              "about 915",
+              "Pratihara power and four armies"
+            ],
+            [
+              "Rajatarangini",
+              "1148–49",
+              "Critical use of sources; Kashmir under Lalitaditya"
+            ],
+            [
+              "R.S. Sharma, Indian Feudalism",
+              "1965",
+              "Land grants, decline of trade and coins, peasant subjection"
+            ],
+            [
+              "Harbans Mukhia, 'Was There Feudalism in Indian History?'",
+              "1981",
+              "No serfdom or manor; free peasant production"
+            ],
+            [
+              "B.D. Chattopadhyaya, The Making of Early Medieval India",
+              "1994",
+              "State formation from below; Rajputs as a process, not a race"
+            ],
+            [
+              "Hermann Kulke",
+              "1982",
+              "'Integrative' model: temples and grants integrate tribal areas"
+            ],
+            [
+              "Khajuraho; Ellora",
+              "UNESCO 1986; 1983",
+              "Temple building as royal legitimation"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Feudalism or integration",
+              "text": "Decline (Sharma) versus expansion of state society into new regions (Chattopadhyaya, Kulke)."
+            },
+            {
+              "label": "Rajput origins",
+              "text": "Agnikula legend, foreign descent (James Tod), or upward mobility of local chiefs and tribes."
+            },
+            {
+              "label": "Political disunity",
+              "text": "Constant warfare for prestige; no common front against the Ghaznavids and Ghurids."
+            },
+            {
+              "label": "Military lag",
+              "text": "Reliance on elephants and feudal levies against mounted archers."
+            },
+            {
+              "label": "Social rigidity",
+              "text": "Al-Biruni noted insularity and caste exclusiveness; proliferation of jatis."
+            },
+            {
+              "label": "'Dark age' label",
+              "text": "Ignores growth of agriculture, regional literatures and temple architecture."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Balanced formula",
+              "text": "Political fragmentation with regional cultural consolidation."
+            },
+            {
+              "label": "Legacy (languages)",
+              "text": "Early forms of Bengali, Marathi, Kannada, Gujarati literature date from here."
+            },
+            {
+              "label": "Legacy (institutions)",
+              "text": "The temple as landholder, employer and bank; local assemblies in the south."
+            },
+            {
+              "label": "Done (UNESCO)",
+              "text": "Khajuraho (1986), Ellora (1983), Rani-ki-Vav, Patan (2014) inscribed."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Treat 'feudalism' as a debate; cite one proponent and one critic."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "The regions of modern India took recognisable cultural shape in these centuries."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The early medieval period was one of political fragmentation but regional consolidation.\" Discuss. (15 marks)",
+          "steps": [
+            "Intro: 750–1200; tripartite struggle to Rajput states.",
+            "Fragmentation: three powers, samanta system, absence of an all-India state.",
+            "Economy and society: land grants, agrarian expansion, jatis; feudalism debate (Sharma versus Mukhia).",
+            "Regional consolidation: languages, temple styles (Khajuraho, Ellora), Pala Buddhism, local state formation (Chattopadhyaya).",
+            "Consequence: vulnerability to Turkish invasion.",
+            "Conclusion: weak centre, strong regions.",
+            "For 10 marks: drop the consequence; one example each of polity, economy, culture."
+          ],
+          "answer": "No empire emerged, yet the period built India's regional kingdoms, languages and temple traditions through land grants and local state formation."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: fragmentation and consolidation; wants both sides with examples."
+            },
+            {
+              "angle": "Critically examine: Indian feudalism; wants Sharma and his critics."
+            },
+            {
+              "angle": "Examine: origin and rise of the Rajputs; wants theories and the processual view."
+            },
+            {
+              "angle": "Assess: significance of the tripartite struggle; wants causes and effects."
+            },
+            {
+              "angle": "Evaluate: temple as an institution; wants economic and political roles."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

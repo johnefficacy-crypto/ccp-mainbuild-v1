@@ -1,0 +1,334 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-mod-peasant-tribal-and-civil-resistance",
+  "title": "Peasant, tribal and civil resistance to colonial rule",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Modern Indian History",
+    "topic_id": "c0021aaf-dff9-494c-a9d6-dfddedc55ded",
+    "microtopic_id": "9ed64994-3a5d-4040-a73f-357e7b644a22",
+    "microtopic_name": "Peasant, tribal and civil resistance to colonial rule"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part III, Theme 10: Colonialism and the Countryside",
+    "NCERT Class VIII, Our Pasts III, chapters 3 and 4",
+    "Ranajit Guha, Elementary Aspects of Peasant Insurgency in Colonial India (1983)",
+    "Indian Forest Acts of 1865 and 1878; Chotanagpur Tenancy Act, 1908",
+    "Bipan Chandra, History of Modern India (Orient BlackSwan) and Bipan Chandra et al., India's Struggle for Independence, chapters 2-3"
+  ],
+  "one_line": "Colonial revenue, forest and plantation policies provoked continuous resistance from 1763: local, often millenarian tribal and peasant risings in the 19th century, which after 1917 merged, uneasily, with the national movement.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "santhal",
+      "prompt": "When was the Santhal Hul, and who led it?",
+      "answer": "1855–56; Sidhu and Kanhu; against moneylenders (dikus), zamindars and the Company.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "birsa",
+      "prompt": "What was the Ulgulan?",
+      "answer": "The Munda rising of 1899–1900 under Birsa Munda; led to the Chotanagpur Tenancy Act, 1908.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "indigo",
+      "prompt": "When was the Indigo Revolt, and which play depicted it?",
+      "answer": "1859–60, Bengal; Dinabandhu Mitra's Nil Darpan.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "pabna",
+      "prompt": "What did the Pabna agitation achieve?",
+      "answer": "1873–76 agrarian leagues against rent enhancement; led to the Bengal Tenancy Act, 1885.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "deccan",
+      "prompt": "What caused the Deccan Riots of 1875?",
+      "answer": "Indebtedness to moneylenders after the cotton boom collapsed and revenue was raised; bonds were burnt.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "paika",
+      "prompt": "Who led the Paika rebellion of 1817?",
+      "answer": "Bakshi Jagabandhu, in Odisha.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "aiks",
+      "prompt": "When was the All India Kisan Sabha formed?",
+      "answer": "1936, at Lucknow; Swami Sahajanand Saraswati as president.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Resistance to colonial rule did not begin in 1857 or 1885. Displaced rulers, peasants and tribal communities rose repeatedly; Kathleen Gough counted **77 peasant uprisings**. They were local in aim, but they attacked the colonial order's agents."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Causes",
+              "text": "Revenue demand, eviction, moneylenders, forest laws (1865, 1878), plantations, missionary and police intrusion."
+            },
+            {
+              "label": "Forms",
+              "text": "Armed risings, social banditry, religious movements, no-rent campaigns, legal petitions."
+            },
+            {
+              "label": "Targets",
+              "text": "Zamindar, sahukar, planter, official: 'sarkar, sahukar, zamindar'."
+            },
+            {
+              "label": "Shift",
+              "text": "From restorative and millenarian to organised and programmatic after 1917."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Peasant, tribal and labour movements under colonial rule\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "1763–1856",
+              "Civil and early peasant risings",
+              "Sanyasi–Fakir; Poligars; Paika 1817; Kol 1831–32"
+            ],
+            [
+              "1855–1900",
+              "Major tribal risings",
+              "Santhal Hul 1855–56; Rampa 1879; Munda Ulgulan 1899–1900"
+            ],
+            [
+              "1859–1885",
+              "Peasant movements with legal aims",
+              "Indigo 1859–60; Pabna 1873–76; Deccan 1875"
+            ],
+            [
+              "Religious-agrarian movements",
+              "Reform and resistance fused",
+              "Faraizi; Kuka (1872); Moplah outbreaks"
+            ],
+            [
+              "1917–1928",
+              "Gandhian peasant satyagrahas",
+              "Champaran 1917; Kheda 1918; Bardoli 1928"
+            ],
+            [
+              "1920–1924",
+              "Movements beyond Congress control",
+              "Awadh Kisan Sabha (Baba Ramchandra); Eka; Malabar 1921; Rampa under Alluri Sitarama Raju 1922–24"
+            ],
+            [
+              "1936–1951",
+              "Left-led class organisation",
+              "AIKS 1936; Tebhaga 1946; Telangana 1946–51"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Ranajit Guha",
+              "1983",
+              "Peasant insurgency had its own consciousness: negation, solidarity, territoriality"
+            ],
+            [
+              "Kathleen Gough",
+              "1974",
+              "Typology: restorative, religious, social banditry, terrorist vengeance, mass insurrection"
+            ],
+            [
+              "Eric Stokes, The Peasant and the Raj",
+              "1978",
+              "Agrarian roots of revolt, including 1857"
+            ],
+            [
+              "K.S. Singh, Birsa Munda and His Movement",
+              "1966",
+              "Millenarian tribal protest"
+            ],
+            [
+              "Indigo Commission",
+              "1860",
+              "Found the ryots' grievances real; planting declined in Bengal"
+            ],
+            [
+              "Santhal Parganas created",
+              "1855–56",
+              "Separate district after the Hul; later tenancy protection"
+            ],
+            [
+              "Deccan Agriculturists' Relief Act",
+              "1879",
+              "Limited relief from moneylenders"
+            ],
+            [
+              "Bengal Tenancy Act",
+              "1885",
+              "Occupancy rights"
+            ],
+            [
+              "Chotanagpur Tenancy Act",
+              "1908",
+              "Restricted transfer of tribal land; khuntkatti rights recognised"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Localism",
+              "text": "Movements were confined to a region and a community; no all-India link before Gandhi."
+            },
+            {
+              "label": "Backward-looking ideology",
+              "text": "Aim of restoring a lost order or a golden age; leadership by chiefs or prophets."
+            },
+            {
+              "label": "Unequal arms",
+              "text": "Bows and axes against rifles; brutal suppression."
+            },
+            {
+              "label": "Tribal and peasant difference",
+              "text": "Tribal revolts defended territory, forest and identity against all outsiders (dikus); peasant movements bargained over rent and debt."
+            },
+            {
+              "label": "Nationalist ambivalence",
+              "text": "Congress backed peasants against the state and planters, but restrained no-rent campaigns against Indian landlords."
+            },
+            {
+              "label": "Elite or subaltern history",
+              "text": "Whether these were 'pre-political' (Hobsbawm) or autonomous politics (Guha)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Colonial concessions",
+              "text": "Tenancy Acts of 1885 and 1908; Scheduled Districts Act, 1874; 'excluded areas' under the 1935 Act."
+            },
+            {
+              "label": "Constitution",
+              "text": "Fifth and Sixth Schedules; Article 244; Article 46."
+            },
+            {
+              "label": "Laws",
+              "text": "PESA, 1996; Forest Rights Act, 2006 acknowledges 'historical injustice' in its preamble."
+            },
+            {
+              "label": "Commemoration",
+              "text": "Janjatiya Gaurav Divas on 15 November, Birsa Munda's birth anniversary, since 2021."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Group by phase and type; one rising, one cause, one result each."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "These struggles gave the freedom movement its mass base and independent India its agrarian and tribal agenda."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Examine the nature of tribal and peasant resistance to colonial rule in the nineteenth century. How did it differ from that of the twentieth? (15 marks)",
+          "steps": [
+            "Intro: continuous resistance from 1763; Gough's count.",
+            "Causes: revenue, forest laws, moneylenders, planters.",
+            "19th-century nature: local, community-based, millenarian or restorative; Santhal, Munda; also legalistic (Indigo, Pabna).",
+            "20th century: linked to nationalism (Champaran, Bardoli); kisan sabhas; class demands (Tebhaga, Telangana).",
+            "Historiography: Guha versus 'pre-political'; Stokes.",
+            "Conclusion: from defence of a moral economy to organised politics; legacy in Schedules and land laws.",
+            "For 10 marks: drop historiography."
+          ],
+          "answer": "Nineteenth-century risings defended local worlds against the colonial trio of state, landlord and moneylender; twentieth-century movements joined wider organisation and ideology."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: nature of 19th-century resistance; wants typology with cases."
+            },
+            {
+              "angle": "Compare: tribal and peasant movements; wants aims, methods, enemies."
+            },
+            {
+              "angle": "Discuss: impact of forest policy on tribal society; wants Acts and revolts."
+            },
+            {
+              "angle": "Assess: relation of peasant movements to the Congress; wants support and restraint."
+            },
+            {
+              "angle": "Evaluate: significance of the Indigo and Deccan movements; wants outcomes and character."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

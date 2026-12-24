@@ -1,0 +1,348 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-pi-tribal-issue-and-policy-consolidation",
+  "title": "Tribal issue and policy consolidation since Independence",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Post-Independence Consolidation",
+    "topic_id": "3bfce028-bfe2-49e2-bb57-5d11a8330332",
+    "microtopic_id": "97ac2449-1664-4f62-aec1-7e1385f6e1d3",
+    "microtopic_name": "Tribal issue and policy consolidation"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Politics in India since Independence, chapters 1 and 7",
+    "Constitution of India, Articles 244, 275(1), 330, 332, 338A, 342; Fifth and Sixth Schedules",
+    "Report of the Scheduled Areas and Scheduled Tribes (Dhebar) Commission (1961)",
+    "PESA Act, 1996; Forest Rights Act, 2006",
+    "Report of the High Level Committee on Tribal Communities (Xaxa Committee, 2014)"
+  ],
+  "one_line": "India chose integration, neither isolation nor assimilation, for its tribal peoples: constitutional protection (Fifth and Sixth Schedules), reservation and development with autonomy; displacement, land loss and weak implementation remain the test.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "panch",
+      "prompt": "Where is Nehru's 'Tribal Panchsheel' set out?",
+      "answer": "In his foreword to Verrier Elwin's A Philosophy for NEFA (second edition, 1959).",
+      "section_key": "core"
+    },
+    {
+      "key": "sixth",
+      "prompt": "Which States does the Sixth Schedule cover?",
+      "answer": "Tribal areas of Assam, Meghalaya, Tripura and Mizoram.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "tac",
+      "prompt": "What body must a State with Scheduled Areas have under the Fifth Schedule?",
+      "answer": "A Tribes Advisory Council, three-fourths of whose members are ST legislators.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ncst",
+      "prompt": "Which amendment created a separate National Commission for Scheduled Tribes?",
+      "answer": "Eighty-ninth Amendment, 2003: Article 338A.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "pesa",
+      "prompt": "What does PESA, 1996 do?",
+      "answer": "Extends Part IX to Fifth Schedule areas with the Gram Sabha's powers over land, minor forest produce and minor minerals; followed the Bhuria Committee.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "samatha",
+      "prompt": "What did Samatha v. State of Andhra Pradesh (1997) hold?",
+      "answer": "Government land in Scheduled Areas cannot be leased to non-tribals or private companies for mining.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "naga",
+      "prompt": "When was Nagaland made a State?",
+      "answer": "1963, after the sixteen-point agreement of 1960.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Scheduled Tribes** are notified under **Article 342**. Three approaches were debated at Independence: **isolation** (colonial 'excluded areas'; Elwin's early view), **assimilation** (G.S. Ghurye: 'backward Hindus') and **integration** (Nehru)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Panchsheel",
+              "text": "Development along their own genius; respect land and forest rights; train their own people; avoid over-administration; judge by quality of life, not money spent."
+            },
+            {
+              "label": "Protection",
+              "text": "Fifth and Sixth Schedules; laws against land alienation."
+            },
+            {
+              "label": "Representation",
+              "text": "Reserved seats (Articles 330, 332) and posts."
+            },
+            {
+              "label": "Development",
+              "text": "Tribal Sub-Plan from the Fifth Plan (1974)."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "st-share",
+              "claim": "Scheduled Tribes as share of India's population",
+              "value": "8.6% (about 10.4 crore)",
+              "as_of": "2011-03-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Census of India 2011"
+            },
+            {
+              "key": "pvtg",
+              "claim": "Particularly Vulnerable Tribal Groups notified",
+              "value": "75",
+              "as_of": "2023-11-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Tribal Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "1947–1960",
+              "Framework set",
+              "Constitution's Schedules; Elwin as adviser for NEFA; Dhebar Commission 1960–61"
+            ],
+            [
+              "North-East",
+              "Insurgency and accommodation through statehood and accords",
+              "Naga movement under Phizo; AFSPA 1958; Nagaland 1963; Mizo Accord and Mizoram 1986–87"
+            ],
+            [
+              "Central India",
+              "Land alienation, forests, mining, displacement",
+              "Jharkhand movement; State formed 2000"
+            ],
+            [
+              "1974–1996",
+              "Planning and self-rule",
+              "Tribal Sub-Plan; Bhuria Committee 1994; PESA 1996"
+            ],
+            [
+              "2003–2006",
+              "Rights-based turn",
+              "Article 338A; Forest Rights Act 2006"
+            ],
+            [
+              "2013–2014",
+              "Courts and committees",
+              "Niyamgiri judgment 2013; Xaxa Committee 2014"
+            ],
+            [
+              "Recent schemes",
+              "Targeted delivery",
+              "Eklavya Model Residential Schools; PM-JANMAN for PVTGs, 2023"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Verrier Elwin, A Philosophy for NEFA",
+              "1957",
+              "Middle path between isolation and assimilation"
+            ],
+            [
+              "G.S. Ghurye, The Scheduled Tribes",
+              "1943; 1959",
+              "Assimilationist view"
+            ],
+            [
+              "Dhebar Commission",
+              "1961",
+              "Land alienation and indebtedness as core problems; shifting cultivators not to be coerced"
+            ],
+            [
+              "Samatha judgment",
+              "1997",
+              "Protects Scheduled Area land from transfer to private miners"
+            ],
+            [
+              "Orissa Mining Corporation v. Ministry of Environment and Forests (Niyamgiri)",
+              "2013",
+              "Gram Sabhas to decide on religious and cultural rights before mining"
+            ],
+            [
+              "Forest Rights Act, preamble",
+              "2006",
+              "Acknowledges 'historical injustice' to forest dwellers"
+            ],
+            [
+              "Xaxa Committee",
+              "2014",
+              "Tribals disproportionately displaced by projects; gaps in PESA and FRA implementation"
+            ],
+            [
+              "Constitution (Ninety-fourth Amendment)",
+              "2006",
+              "Minister for tribal welfare required in Chhattisgarh, Jharkhand, Madhya Pradesh, Odisha (Article 164)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Displacement",
+              "text": "Dams, mines and industries sited in tribal areas; rehabilitation inadequate (Xaxa)."
+            },
+            {
+              "label": "Land alienation",
+              "text": "Protective laws evaded through benami transfers and debt."
+            },
+            {
+              "label": "PESA and FRA gaps",
+              "text": "State rules dilute Gram Sabha consent; high rejection of forest-rights claims."
+            },
+            {
+              "label": "Left-wing extremism",
+              "text": "Thrives where governance and rights are weak; security and development approaches contend."
+            },
+            {
+              "label": "Identity debates",
+              "text": "Demands for Sixth Schedule status (for example in Ladakh), a separate religion code, and disputes over ST listing of new groups."
+            },
+            {
+              "label": "Human development gap",
+              "text": "Health, nutrition and education indicators trail the national average (NFHS)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Ministry of Tribal Affairs (1999); NCST (2004); Tribal Sub-Plan funds; scholarships; Eklavya schools."
+            },
+            {
+              "label": "Done",
+              "text": "Land Acquisition Act, 2013 requires Gram Sabha consent in Scheduled Areas."
+            },
+            {
+              "label": "Xaxa Committee",
+              "text": "Enforce PESA and FRA; prevent alienation; restrict acquisition; return unused acquired land."
+            },
+            {
+              "label": "Bhuria Committee",
+              "text": "Self-rule through Gram Sabha as the basic unit."
+            },
+            {
+              "label": "Second ARC (Seventh Report, 2008)",
+              "text": "Address tribal grievances as part of conflict resolution."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "The Panchsheel's balance of autonomy and development remains the standard to judge policy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Examine the evolution of India's tribal policy since Independence. How far has it achieved integration without loss of identity? (15 marks)",
+          "steps": [
+            "Intro: three approaches; Nehru's Panchsheel.",
+            "Constitutional design: Schedules, reservations, Articles 244, 275, 338A.",
+            "Phases: welfare (1950s), Sub-Plan (1974), self-rule (PESA 1996), rights (FRA 2006).",
+            "North-East: statehood and accords as accommodation.",
+            "Gaps: displacement, land loss, weak Gram Sabhas, development indicators; Xaxa.",
+            "Conclusion: framework sound; implementation and consent are the deficit.",
+            "For 10 marks: merge the North-East into phases."
+          ],
+          "answer": "The integrationist framework has protected tribal identity in law and politics, but development-induced displacement and weak enforcement have undercut its promise."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: evolution of tribal policy; wants phases and assessment."
+            },
+            {
+              "angle": "Compare: Fifth and Sixth Schedules; wants powers and coverage."
+            },
+            {
+              "angle": "Critically evaluate: PESA and FRA; wants intent, record, fixes."
+            },
+            {
+              "angle": "Discuss: tribal Panchsheel's relevance; wants principles against practice."
+            },
+            {
+              "angle": "Analyse: development and displacement in tribal areas; wants data, judgments, recommendations."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

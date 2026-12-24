@@ -1,0 +1,324 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-med-early-muslim-invasions",
+  "title": "Early Muslim invasions: Arabs in Sindh, Ghaznavids and Ghurids",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Medieval India",
+    "topic_id": "466003f2-97e7-4131-a364-0e1648d6a2d0",
+    "microtopic_id": "8eaf3808-2ed4-4e12-a398-8fc6b3042230",
+    "microtopic_name": "Early Muslim invasions"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VII, Our Pasts II, chapters 2-3",
+    "Satish Chandra, History of Medieval India (Orient BlackSwan), chapters 4-5",
+    "Chachnama; Al-Biruni, Kitab-ul-Hind; Minhaj-i-Siraj, Tabaqat-i-Nasiri",
+    "Romila Thapar, Somanatha: The Many Voices of a History (2004)"
+  ],
+  "one_line": "Three distinct episodes, the Arab conquest of Sindh (712), Mahmud of Ghazni's raids (1000–1027) and Muhammad Ghori's conquest (1175–1206), differed in aim and result; only the last founded a lasting north Indian state.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "sindh",
+      "prompt": "Who conquered Sindh, and when?",
+      "answer": "Muhammad bin Qasim, for the Umayyad governor Hajjaj, 712 CE; Raja Dahir was defeated.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "raids",
+      "prompt": "How many raids did Mahmud of Ghazni lead, and when was Somnath attacked?",
+      "answer": "Seventeen by tradition, 1000–1027; Somnath in 1025–26.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "biruni",
+      "prompt": "Who wrote Kitab-ul-Hind?",
+      "answer": "Al-Biruni, who came with Mahmud; a study of Indian science, religion and society.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "tarain",
+      "prompt": "Dates and result of the battles of Tarain?",
+      "answer": "1191: Prithviraj Chauhan defeats Ghori. 1192: Ghori wins.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "chand",
+      "prompt": "What happened at Chandawar in 1194?",
+      "answer": "Ghori defeated Jaichand Gahadavala of Kanauj.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "aibak",
+      "prompt": "Whom did Ghori leave in charge of Indian conquests?",
+      "answer": "Qutbuddin Aibak, who founded the Sultanate in 1206.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "zimmi",
+      "prompt": "What status did the Arabs give Hindus and Buddhists in Sindh?",
+      "answer": "Zimmi (protected people) on payment of jizya; temples left intact by the Brahmanabad settlement.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Contact with the Islamic world began peacefully through **Arab traders** on the Malabar coast. Military expansion came later and in stages, from different peoples: **Arabs**, then **Turks** of Ghazni and Ghur."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Arabs, 712",
+              "text": "Sindh and Multan; expansion checked by the Pratiharas and the Chalukyas of Gujarat."
+            },
+            {
+              "label": "Mahmud, 1000–1027",
+              "text": "Raids for treasure to fund a Central Asian empire; annexed only the Punjab."
+            },
+            {
+              "label": "Muizzuddin Muhammad of Ghur, 1175–1206",
+              "text": "Territorial conquest of the Ganga plain."
+            },
+            {
+              "label": "Result",
+              "text": "The **Delhi Sultanate (1206)** and India's link to West and Central Asian networks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "712",
+              "Arab conquest of Sindh",
+              "Muhammad bin Qasim; Chachnama as source"
+            ],
+            [
+              "8th century",
+              "Arab advance halted",
+              "Navsari plate of the Gujarat Chalukya Pulakeshin; Nagabhata I"
+            ],
+            [
+              "1000–1027",
+              "Ghaznavid raids",
+              "Hindu Shahis (Jayapala, Anandapala) defeated; Mathura, Kanauj, Somnath"
+            ],
+            [
+              "1175–1186",
+              "Ghori takes Multan, Uch, Lahore; defeat in Gujarat",
+              "Battle near Mount Abu, 1178, against the Chaulukyas"
+            ],
+            [
+              "1191–1194",
+              "Decisive battles",
+              "Tarain I and II; Chandawar"
+            ],
+            [
+              "1193–1206",
+              "Conquest spreads east",
+              "Aibak in Delhi; Bakhtiyar Khalji in Bihar and Bengal"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Chachnama",
+              "13th-century Persian version",
+              "Local account of the Arab conquest and settlement"
+            ],
+            [
+              "Al-Biruni, Kitab-ul-Hind",
+              "about 1030",
+              "Outsider's scholarly account; notes Indian science and social insularity"
+            ],
+            [
+              "Firdausi, Shahnama",
+              "about 1010",
+              "Persian culture at Mahmud's court"
+            ],
+            [
+              "Mohammad Habib, Sultan Mahmud of Ghaznin",
+              "1927",
+              "Motive was wealth, not faith; raids condemned on Islamic grounds too"
+            ],
+            [
+              "Mohammad Habib, 'urban revolution'",
+              "1952",
+              "Turkish rule freed urban artisans from caste restrictions"
+            ],
+            [
+              "Romila Thapar, Somanatha",
+              "2004",
+              "Persian, Sanskrit, Jaina and colonial sources give different memories of 1026"
+            ],
+            [
+              "Veraval inscription",
+              "1264",
+              "A Persian merchant builds a mosque at Somnath with local Hindu consent"
+            ],
+            [
+              "Satish Chandra",
+              "—",
+              "Central Asian horses, mounted archery and iqta-based mobilisation explain Turkish success"
+            ],
+            [
+              "A.B.M. Habibullah, Foundation of Muslim Rule in India",
+              "1945",
+              "Standard political narrative"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Motives",
+              "text": "Religious zeal in court chronicles versus plunder and empire-building in modern analysis; both elements appear in the sources."
+            },
+            {
+              "label": "Chronicle rhetoric",
+              "text": "Persian chroniclers exaggerated destruction to glorify patrons; figures need caution."
+            },
+            {
+              "label": "Why Indian states lost",
+              "text": "Disunity, feudal levies, elephants versus cavalry, poor intelligence of Central Asian change."
+            },
+            {
+              "label": "Social explanation",
+              "text": "Al-Biruni's remark on insularity; Habib's view that lower castes had little stake in the old order; both contested."
+            },
+            {
+              "label": "Colonial framing",
+              "text": "The 'Hindu' and 'Muslim' periods of James Mill read later communal identities back into these events."
+            },
+            {
+              "label": "Impact of Sindh",
+              "text": "Called a 'triumph without results' by Stanley Lane-Poole; others stress transfer of Indian numerals, medicine and astronomy to Baghdad."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Method",
+              "text": "Compare Persian chronicles with inscriptions and Sanskrit and Jaina texts before concluding (NCERT approach to sources)."
+            },
+            {
+              "label": "Neutral framing",
+              "text": "Name rulers and dynasties, not religions, as actors: 'Ghurid conquest', not 'Muslim conquest'."
+            },
+            {
+              "label": "Two-way exchange",
+              "text": "Indian science to the Arabs; Persian language, paper and new crafts into India."
+            },
+            {
+              "label": "Done (ASI)",
+              "text": "Qutb complex, begun by Aibak in 1193, protected; World Heritage Site, 1993."
+            },
+            {
+              "label": "Long-term result",
+              "text": "Integration with Asian trade, new urban growth, Indo-Islamic culture."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Military episodes opened a much longer process of political and cultural interaction."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Analyse the causes of the success of the Turks against the Rajput states at the end of the twelfth century. (15 marks)",
+          "steps": [
+            "Intro: Ghurid campaigns 1175–1206; Tarain 1192 as the turning point.",
+            "Military: mounted archers, Central Asian horses, mobile tactics against elephants and infantry.",
+            "Organisation: unified command and iqta rewards against feudal levies of samantas.",
+            "Political: Chauhan–Gahadavala–Chaulukya rivalries; no frontier defence after the Hindu Shahis.",
+            "Social and economic explanations: Al-Biruni, Habib; their limits.",
+            "Conclusion: superior organisation and mobility met a divided polity; not a simple clash of faiths.",
+            "For 10 marks: merge military and organisation; drop historiography."
+          ],
+          "answer": "The Turks won through cavalry mobility and centralised organisation against politically divided, feudally organised kingdoms."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Analyse: causes of Turkish success; wants military, political, social causes weighed."
+            },
+            {
+              "angle": "Compare: Mahmud of Ghazni and Muhammad Ghori; wants aims, methods, results."
+            },
+            {
+              "angle": "Assess: impact of the Arab conquest of Sindh; wants political limits and cultural exchange."
+            },
+            {
+              "angle": "Evaluate: Al-Biruni as a source; wants content and standpoint."
+            },
+            {
+              "angle": "Comment: reading the Somnath raid from multiple sources; wants the method, no verdict."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

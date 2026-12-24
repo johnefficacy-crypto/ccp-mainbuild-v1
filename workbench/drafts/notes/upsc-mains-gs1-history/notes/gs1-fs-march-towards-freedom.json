@@ -1,0 +1,336 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-fs-march-towards-freedom",
+  "title": "March towards freedom: Cabinet Mission to Partition (1945–1947)",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Revolt of 1857 and Freedom Struggle",
+    "topic_id": "bf7df2a9-ca55-4f93-a53a-4b0212e4381f",
+    "microtopic_id": "996b632c-c4fd-430c-845c-1c43e1d9f280",
+    "microtopic_name": "March towards freedom"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part III, Theme 14: Understanding Partition",
+    "Cabinet Mission Statement (16 May 1946); Attlee's statement (20 February 1947)",
+    "Indian Independence Act, 1947",
+    "Bipan Chandra et al., India's Struggle for Independence (Penguin), chapters 37-39",
+    "V.P. Menon, The Transfer of Power in India (1957)"
+  ],
+  "one_line": "Between 1945 and 1947 post-war unrest, the 1946 elections, the Cabinet Mission Plan's failure and communal violence led Britain to transfer power quickly to two dominions under the 3 June 1947 Plan.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "elect",
+      "prompt": "What did the 1945–46 elections show?",
+      "answer": "Congress won most general seats; the League won all 30 Muslim seats at the centre and the great majority in the provinces.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "cmp",
+      "prompt": "What did the Cabinet Mission Plan propose?",
+      "answer": "A three-tier union with a weak centre (defence, foreign affairs, communications), provinces in three groups, and a Constituent Assembly; no Pakistan.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "dad",
+      "prompt": "When was Direct Action Day?",
+      "answer": "16 August 1946; the 'Great Calcutta Killing' followed.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "interim",
+      "prompt": "When did the Interim Government take office?",
+      "answer": "2 September 1946, headed by Nehru; the League joined in October.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "attlee",
+      "prompt": "What did Attlee announce on 20 February 1947?",
+      "answer": "British withdrawal by June 1948; Mountbatten to replace Wavell.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "june3",
+      "prompt": "What did the 3 June Plan provide?",
+      "answer": "Partition of Punjab and Bengal by vote of their assemblies; referendums in the NWFP and Sylhet; transfer on dominion status.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "act",
+      "prompt": "When did the Indian Independence Act receive assent?",
+      "answer": "18 July 1947; two dominions from 15 August 1947; paramountcy lapsed.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "After 1945 Britain lacked the will and means to hold India: war debt, a Labour government, an unreliable army and services, and waves of popular protest. The open question was **unity or partition**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Popular upsurge",
+              "text": "INA trial protests (November 1945), RIN mutiny (February 1946), strikes, Tebhaga, Telangana."
+            },
+            {
+              "label": "Cabinet Mission",
+              "text": "Pethick-Lawrence, Cripps, A.V. Alexander; March–June 1946."
+            },
+            {
+              "label": "Constituent Assembly",
+              "text": "First met **9 December 1946**; League boycotted."
+            },
+            {
+              "label": "Boundary",
+              "text": "Radcliffe awards published **17 August 1947**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Partition, integration and independence: 1940 to 1956\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Winter 1945–46",
+              "Elections polarise",
+              "League's sweep of Muslim seats"
+            ],
+            [
+              "March–June 1946",
+              "Cabinet Mission Plan; both accept, then differ on grouping",
+              "Nehru's press statement of 10 July; League withdraws acceptance 29 July"
+            ],
+            [
+              "August 1946–March 1947",
+              "Direct Action; riots spread",
+              "Calcutta, Noakhali, Bihar, Punjab"
+            ],
+            [
+              "September 1946",
+              "Interim Government",
+              "Functioned as two blocs after the League's entry"
+            ],
+            [
+              "20 February 1947",
+              "Deadline announced",
+              "Attlee's statement"
+            ],
+            [
+              "3 June 1947",
+              "Mountbatten Plan accepted",
+              "Date advanced to 15 August 1947"
+            ],
+            [
+              "July–August 1947",
+              "Act, boundary awards, transfer",
+              "Massive migration and violence in Punjab"
+            ]
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "transfer-timeline",
+          "svg": "<svg viewBox=\"0 0 520 258\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vertical timeline of nine dates from March 1946 to 15 August 1947.\"><line x1=\"104\" y1=\"14\" x2=\"104\" y2=\"244\" stroke=\"#555\" stroke-width=\"2\"/><circle cx=\"104\" cy=\"24\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"28\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">Mar 1946</tspan><tspan x=\"118\" text-anchor=\"start\">Cabinet Mission arrives</tspan></text><circle cx=\"104\" cy=\"50\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"54\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">16 May 1946</tspan><tspan x=\"118\" text-anchor=\"start\">Three-tier plan</tspan></text><circle cx=\"104\" cy=\"76\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"80\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">16 Aug 1946</tspan><tspan x=\"118\" text-anchor=\"start\">Direct Action Day</tspan></text><circle cx=\"104\" cy=\"102\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"106\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">2 Sep 1946</tspan><tspan x=\"118\" text-anchor=\"start\">Interim Government</tspan></text><circle cx=\"104\" cy=\"128\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"132\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">9 Dec 1946</tspan><tspan x=\"118\" text-anchor=\"start\">Constituent Assembly meets</tspan></text><circle cx=\"104\" cy=\"154\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"158\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">20 Feb 1947</tspan><tspan x=\"118\" text-anchor=\"start\">Attlee's deadline</tspan></text><circle cx=\"104\" cy=\"180\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"184\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">3 Jun 1947</tspan><tspan x=\"118\" text-anchor=\"start\">Mountbatten Plan</tspan></text><circle cx=\"104\" cy=\"206\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"210\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">18 Jul 1947</tspan><tspan x=\"118\" text-anchor=\"start\">Indian Independence Act</tspan></text><circle cx=\"104\" cy=\"232\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"236\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">15 Aug 1947</tspan><tspan x=\"118\" text-anchor=\"start\">Transfer of power</tspan></text></svg>",
+          "alt": "Vertical timeline of nine dates from March 1946 to 15 August 1947.",
+          "caption": "Seventeen months from the Cabinet Mission to the transfer; ten weeks from the 3 June Plan."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Cabinet Mission Statement",
+              "16 May 1946",
+              "Rejected Pakistan as unworkable; offered grouping"
+            ],
+            [
+              "Gandhi in Noakhali",
+              "1946–47",
+              "Walked through riot-hit villages; fast in Calcutta, September 1947"
+            ],
+            [
+              "Congress resolution accepting partition of Punjab",
+              "March 1947",
+              "Shift in Congress thinking before Mountbatten"
+            ],
+            [
+              "V.P. Menon",
+              "1947",
+              "Drafted the dominion-status formula that enabled early transfer"
+            ],
+            [
+              "Ayesha Jalal",
+              "1985",
+              "Jinnah wanted parity in a loose union; Pakistan as bargaining counter"
+            ],
+            [
+              "Bipan Chandra",
+              "1988",
+              "Partition as outcome of colonial divide-and-rule and League communalism; Congress failure to carry Muslim masses"
+            ],
+            [
+              "Maulana Azad, India Wins Freedom",
+              "1959",
+              "Held Congress leaders' haste and the 10 July statement partly responsible"
+            ],
+            [
+              "Urvashi Butalia; Ritu Menon and Kamla Bhasin",
+              "1998",
+              "Partition 'from below': women, violence, memory"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Responsibility",
+              "text": "Each account stresses a different actor: British policy and haste, the League's demand, Congress's acceptance."
+            },
+            {
+              "label": "Why Congress accepted",
+              "text": "To stop spreading violence, get a strong centre, and end the Interim Government's deadlock; it never accepted the two-nation theory."
+            },
+            {
+              "label": "Speed",
+              "text": "Advancing the date from June 1948 to August 1947 left ten weeks for dividing a country; boundary awards came after independence."
+            },
+            {
+              "label": "Princely states",
+              "text": "Lapse of paramountcy left about 565 states technically free."
+            },
+            {
+              "label": "Human cost",
+              "text": "Estimates run from several hundred thousand to a million dead and over ten million displaced."
+            },
+            {
+              "label": "Alternatives",
+              "text": "Whether the Cabinet Mission's loose union could have worked remains debated."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done (1947–50)",
+              "text": "Integration of states (Patel, V.P. Menon); rehabilitation of refugees; Nehru–Liaquat Pact, 1950, on minorities."
+            },
+            {
+              "label": "Constitutional response",
+              "text": "Strong centre, single citizenship, secular state, no separate electorates."
+            },
+            {
+              "label": "Remembrance",
+              "text": "14 August observed as Partition Horrors Remembrance Day since 2021."
+            },
+            {
+              "label": "Neutral practice",
+              "text": "State the positions of the British, Congress and League with dates; cite two historians."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Distinguish long-term causes (separate electorates, 1909–35) from short-term triggers (1946–47)."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Freedom came with partition because trust between the parties collapsed faster than a constitution could be agreed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Partition was the result of the failure of the Cabinet Mission Plan and the haste of 1947.\" Critically examine. (15 marks)",
+          "steps": [
+            "Intro: situation in 1945–46; election results.",
+            "Cabinet Mission Plan: scheme; acceptance; dispute over grouping; breakdown.",
+            "Direct Action to deadlock: riots; Interim Government's paralysis.",
+            "Haste: Attlee's deadline; Mountbatten's advance of date; Radcliffe.",
+            "Deeper causes: separate electorates, wartime growth of the League, Congress–League distrust (Jalal; Bipan Chandra; Azad).",
+            "Conclusion: 1946–47 events were triggers acting on older structures.",
+            "For 10 marks: merge haste with Direct Action."
+          ],
+          "answer": "The Plan's failure and the rushed timetable were immediate causes; decades of communal representation and mistrust made partition the available exit."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: causes of Partition; wants long and short term, several historians."
+            },
+            {
+              "angle": "Why: Congress accepted partition; wants reasons without endorsing them."
+            },
+            {
+              "angle": "Evaluate: Cabinet Mission Plan; wants merits, ambiguities, failure."
+            },
+            {
+              "angle": "Discuss: role of popular upsurges of 1945–46 in the British decision; wants INA, RIN, strikes."
+            },
+            {
+              "angle": "Assess: Mountbatten's role in the transfer of power; wants speed and consequences."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

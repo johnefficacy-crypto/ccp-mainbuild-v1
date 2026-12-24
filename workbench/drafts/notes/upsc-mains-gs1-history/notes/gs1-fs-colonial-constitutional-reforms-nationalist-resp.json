@@ -1,0 +1,325 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-fs-colonial-constitutional-reforms-nationalist-resp",
+  "title": "Colonial constitutional reforms and the nationalist response (1861–1942)",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Revolt of 1857 and Freedom Struggle",
+    "topic_id": "bf7df2a9-ca55-4f93-a53a-4b0212e4381f",
+    "microtopic_id": "4324e1ff-2477-4f16-b45f-3575257a7ba7",
+    "microtopic_name": "Colonial constitutional reforms and nationalist response"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Indian Councils Acts, 1861, 1892 and 1909",
+    "Government of India Acts, 1919 and 1935",
+    "Report of the Indian Statutory (Simon) Commission (1930); Nehru Report (1928)",
+    "NCERT Class XII, Themes in Indian History Part III, Theme 15: Framing the Constitution",
+    "Bipan Chandra et al., India's Struggle for Independence (Penguin)"
+  ],
+  "one_line": "From 1861 to 1935 Britain conceded representation in small instalments, usually after agitation and paired with safeguards and communal electorates; nationalists rejected each as inadequate, worked it tactically and raised their demand.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "y1909",
+      "prompt": "What did the Morley–Minto reforms introduce?",
+      "answer": "Separate electorates for Muslims; an Indian (S.P. Sinha) on the Viceroy's Executive Council; enlarged councils.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "dyarchy",
+      "prompt": "What was dyarchy under the 1919 Act?",
+      "answer": "Provincial subjects split into 'reserved' (governor and councillors) and 'transferred' (ministers responsible to the legislature).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "simon",
+      "prompt": "Why was the Simon Commission boycotted?",
+      "answer": "Appointed 1927 with no Indian member; arrived February 1928.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nehru",
+      "prompt": "Key proposals of the Nehru Report, 1928?",
+      "answer": "Dominion status, joint electorates with reserved seats, fundamental rights, linguistic provinces.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "y1935",
+      "prompt": "Three features of the 1935 Act?",
+      "answer": "Provincial autonomy; an all-India federation (never formed); three legislative lists and a Federal Court.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "y1937",
+      "prompt": "What happened in the 1937 elections?",
+      "answer": "Congress formed ministries in seven, later eight, of eleven provinces; resigned in October–November 1939.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "cripps",
+      "prompt": "What did Cripps offer in 1942?",
+      "answer": "Dominion status and a constituent body after the war, with provinces free to opt out; rejected.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "British constitutional policy sought to **rally collaborators** and blunt agitation without parting with real power: 'reform' followed by 'repression'. The declared goal changed only in **1917** (responsible government) and **1929** (dominion status)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constant features",
+              "text": "Executive irresponsible to the legislature at the centre; governor's and viceroy's overriding powers; communal representation."
+            },
+            {
+              "label": "Nationalist demands",
+              "text": "Elected majorities (1885), swaraj (1906), dominion status (1928), complete independence (1929), a **Constituent Assembly** (1934 onwards)."
+            },
+            {
+              "label": "Pattern",
+              "text": "Reject, contest elections, use office or obstruct, return to struggle."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Constitutional reforms: Regulating Act 1773 to the Indian Independence Act 1947\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Indian Councils Act 1861",
+              "Nominated non-officials; portfolio system; ordinances",
+              "Legislative power restored to Bombay and Madras"
+            ],
+            [
+              "Indian Councils Act 1892",
+              "Indirect election; budget discussion",
+              "Moderates dissatisfied"
+            ],
+            [
+              "Act of 1909",
+              "Elected members; separate electorates",
+              "Congress condemned communal electorates"
+            ],
+            [
+              "Act of 1919",
+              "Dyarchy; bicameral centre; direct election on a narrow franchise",
+              "Congress called it inadequate; Swarajists entered councils 1923"
+            ],
+            [
+              "1927–32",
+              "Simon boycott; Nehru Report; Round Table Conferences",
+              "Jinnah's Fourteen Points 1929; Gandhi at the second conference 1931"
+            ],
+            [
+              "Act of 1935",
+              "Provincial autonomy; safeguards; wider franchise (about 30 million voters)",
+              "Nehru: 'a machine with strong brakes but no engine'"
+            ],
+            [
+              "1939–42",
+              "War without consent; August Offer; Cripps",
+              "Ministries resign; Gandhi: 'post-dated cheque'"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Montagu's Declaration",
+              "20 August 1917",
+              "First statement of responsible government as goal"
+            ],
+            [
+              "Montagu–Chelmsford Report",
+              "1918",
+              "Basis of the 1919 Act"
+            ],
+            [
+              "Muddiman Committee",
+              "1924",
+              "Reviewed dyarchy; minority report declared it unworkable"
+            ],
+            [
+              "Irwin's Declaration",
+              "31 October 1929",
+              "Dominion status as the 'natural issue' of progress"
+            ],
+            [
+              "Communal Award (Ramsay MacDonald)",
+              "August 1932",
+              "Separate electorates extended, including to the Depressed Classes"
+            ],
+            [
+              "M.N. Roy; Congress demand",
+              "1934; 1935",
+              "Idea and official demand for a Constituent Assembly"
+            ],
+            [
+              "Congress ministries",
+              "1937–39",
+              "Civil liberties, tenancy and debt laws; showed capacity to govern"
+            ],
+            [
+              "Constitution of India",
+              "1950",
+              "Drew federal scheme, emergency provisions, governor's office and lists from the 1935 Act"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Communal electorates",
+              "text": "Introduced 1909, widened 1919, 1932 and 1935; hardened separate political identities."
+            },
+            {
+              "label": "Dyarchy's defects",
+              "text": "Ministers without finance or control over the services; governors could override."
+            },
+            {
+              "label": "Federation of 1935",
+              "text": "Princes given nominated, weighted representation as a conservative block; they never joined."
+            },
+            {
+              "label": "Safeguards",
+              "text": "Special responsibilities and Section 93 let governors suspend ministries."
+            },
+            {
+              "label": "Council entry debate",
+              "text": "Swarajists (C.R. Das, Motilal Nehru) versus no-changers; office acceptance in 1937 similarly divided Congress."
+            },
+            {
+              "label": "War and consent",
+              "text": "Linlithgow's declaration of war for India in 1939 without consultation exposed the limits of autonomy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Nationalist gains",
+              "text": "Legislative experience, administrative training, proof that Congress could win and govern."
+            },
+            {
+              "label": "From reform to self-determination",
+              "text": "The demand for a Constituent Assembly was conceded in principle in 1940 and met in 1946."
+            },
+            {
+              "label": "Continuity",
+              "text": "Much of the 1935 Act's structure was adapted in the Constitution, with responsible government and adult franchise added."
+            },
+            {
+              "label": "Break",
+              "text": "Universal adult suffrage (Article 326) and abolition of separate electorates."
+            },
+            {
+              "label": "Use in answers",
+              "text": "One line on what each Act gave, one on what it withheld, one on the response."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Reforms conceded form to preserve power; the national movement used the forms to claim the power."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The Government of India Act, 1935 was a step forward in form but a restraint in substance.\" Critically examine, with the nationalist response. (15 marks)",
+          "steps": [
+            "Intro: background of Simon, Round Table Conferences, White Paper.",
+            "Advance: provincial autonomy, wider franchise, federal idea, Federal Court.",
+            "Restraint: safeguards, governor's powers, dyarchy at the centre, princes' weightage, communal electorates.",
+            "Response: Congress 'charter of slavery'; contested 1937 and formed ministries; League's position.",
+            "Working: 1937–39 record; resignation over the war.",
+            "Conclusion: basis of the Constitution's structure, minus its colonial restraints.",
+            "For 10 marks: merge response with working."
+          ],
+          "answer": "The 1935 Act widened Indian participation in the provinces while reserving decisive power to the Crown's agents; Congress opposed it yet used it."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: the 1935 Act; wants gains, restraints, response."
+            },
+            {
+              "angle": "Trace: growth of communal representation 1909–35; wants each step and effect."
+            },
+            {
+              "angle": "Evaluate: dyarchy; wants scheme, defects, Muddiman findings."
+            },
+            {
+              "angle": "Discuss: Nehru Report and its significance; wants proposals and reactions."
+            },
+            {
+              "angle": "Assess: Congress ministries of 1937–39; wants achievements and limits."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

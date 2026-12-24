@@ -1,0 +1,334 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-med-consolidation-and-expansion-under-akbar",
+  "title": "Consolidation and expansion under Akbar: mansab, zabt and sulh-i-kul",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Medieval India",
+    "topic_id": "466003f2-97e7-4131-a364-0e1648d6a2d0",
+    "microtopic_id": "350fa181-f113-4dd3-9404-7bd1e1a8d16c",
+    "microtopic_name": "Consolidation and expansion under Akbar"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part II, Themes 8 and 9: Peasants, Zamindars and the State; Kings and Chronicles",
+    "NCERT Class VII, Our Pasts II, chapter 4",
+    "Abul Fazl, Akbarnama and Ain-i-Akbari; Badauni, Muntakhab-ut-Tawarikh",
+    "Irfan Habib, The Agrarian System of Mughal India (1963)",
+    "Satish Chandra, History of Medieval India (Orient BlackSwan)"
+  ],
+  "one_line": "Akbar (1556–1605) turned a conquest state into an empire by binding a mixed nobility through the mansab system, standardising land revenue under zabt, and adopting sulh-i-kul, peace with all, as state policy.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "jizya",
+      "prompt": "When did Akbar abolish the pilgrim tax and jizya?",
+      "answer": "1563 and 1564.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "dahsala",
+      "prompt": "What was the dahsala system?",
+      "answer": "1580: revenue fixed in cash on the average produce and prices of the previous ten years; Todar Mal.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "mansab",
+      "prompt": "What did zat and sawar denote?",
+      "answer": "Zat: personal rank and pay. Sawar: number of cavalry to be maintained.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ibadat",
+      "prompt": "When was the Ibadat Khana built?",
+      "answer": "1575, at Fatehpur Sikri; opened to all faiths in 1578.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "mahzar",
+      "prompt": "What was the Mahzar of 1579?",
+      "answer": "A declaration by ulema that the emperor could choose among interpretations of law.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "haldi",
+      "prompt": "Date and commanders at Haldighati?",
+      "answer": "1576; Man Singh for Akbar against Rana Pratap.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "subas",
+      "prompt": "How many subas did Akbar create in 1580?",
+      "answer": "Twelve; fifteen by the end of the reign.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Akbar** inherited a small, insecure kingdom in 1556. By 1605 the empire ran from Kabul to Bengal and to the Godavari, with uniform provincial government and a nobility drawn from Turanis, Iranis, Rajputs, Indian Muslims and Afghans."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Regency",
+              "text": "Bairam Khan to **1560**."
+            },
+            {
+              "label": "Provinces",
+              "text": "**12 subas (1580)**, each with subadar, diwan, bakhshi, sadr, qazi: checks by division of powers."
+            },
+            {
+              "label": "Core policies",
+              "text": "**Mansabdari**, **zabt**, Rajput alliance, **sulh-i-kul**."
+            },
+            {
+              "label": "Chroniclers",
+              "text": "Abul Fazl (official), Badauni (critic)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Mughal administration: mansab, jagir and the zabt revenue system\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "1556–1560",
+              "Survival and regency",
+              "Second Panipat; Bairam Khan dismissed"
+            ],
+            [
+              "1561–1576",
+              "Conquest of the north",
+              "Malwa 1561; Chittor 1568; Gujarat 1572–73; Bengal 1576"
+            ],
+            [
+              "1562–1564",
+              "Rajput policy and equal treatment",
+              "Amber alliance 1562; pilgrim tax and jizya abolished"
+            ],
+            [
+              "1573–1580",
+              "Administrative system",
+              "Dagh; mansabs; dahsala 1580; subas"
+            ],
+            [
+              "1575–1582",
+              "Religious inquiry",
+              "Ibadat Khana; Mahzar 1579; Tauhid-i-Ilahi 1582"
+            ],
+            [
+              "1581–1601",
+              "North-west and Deccan",
+              "Kabul 1581; Kashmir 1586; Sindh 1591; Qandahar 1595; Asirgarh 1601"
+            ],
+            [
+              "Culture",
+              "Persian translations, painting, architecture",
+              "Razmnama; Fatehpur Sikri; Buland Darwaza"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Ain-i-Akbari (Abul Fazl)",
+              "about 1595–98",
+              "Statistics of revenue, prices, mansabs; theory of kingship as divine light (farr-i-izadi)"
+            ],
+            [
+              "Muntakhab-ut-Tawarikh (Badauni)",
+              "1590s",
+              "Orthodox criticism of Akbar's religious policy"
+            ],
+            [
+              "Jesuit missions (Monserrate)",
+              "1580 onwards",
+              "Eyewitness of the court and debates"
+            ],
+            [
+              "Irfan Habib",
+              "1963",
+              "State took a third to half of the produce; agrarian relations"
+            ],
+            [
+              "Iqtidar Alam Khan",
+              "1968",
+              "Religious policy followed the changing composition of the nobility"
+            ],
+            [
+              "Satish Chandra",
+              "—",
+              "Mansabdari and Rajput alliance as a ruling coalition"
+            ],
+            [
+              "S.A.A. Rizvi",
+              "1975",
+              "Intellectual history of Akbar's reign"
+            ],
+            [
+              "Fatehpur Sikri",
+              "UNESCO 1986",
+              "Fusion of Gujarati, Rajput and Persian elements"
+            ],
+            [
+              "Amartya Sen, The Argumentative Indian",
+              "2005",
+              "Akbar on reason over tradition: 'rahi aql'"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Din-i-Ilahi",
+              "text": "A new religion (Badauni, Vincent Smith) or a small order of disciples loyal to the emperor; it had no scripture, priesthood or more than a few members."
+            },
+            {
+              "label": "Rajput policy",
+              "text": "Partnership for most; Mewar resisted (Chittor 1568, Haldighati 1576)."
+            },
+            {
+              "label": "Peasant burden",
+              "text": "Zabt gave certainty but demand was high and collected in cash; exposure to price falls."
+            },
+            {
+              "label": "Motives",
+              "text": "Conviction, political need for a broad base, or both."
+            },
+            {
+              "label": "Jagir system's seed of crisis",
+              "text": "Transfers prevented local roots but encouraged short-term extraction."
+            },
+            {
+              "label": "Orthodox reaction",
+              "text": "Revolt of 1580–81 in Bengal and Bihar backed by a fatwa; later Naqshbandi criticism."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Administrative legacy",
+              "text": "Province, district (sarkar) and pargana framework; cadastral survey tradition."
+            },
+            {
+              "label": "Constitutional echo",
+              "text": "Equal treatment irrespective of faith is cited alongside Ashoka as a precedent for Indian secularism; use as analogy."
+            },
+            {
+              "label": "Composite culture",
+              "text": "Persian–Sanskrit translation bureau; Mughal painting; Hindustani music (Tansen)."
+            },
+            {
+              "label": "Checks and balances",
+              "text": "Separation of subadar and diwan as an early safeguard against provincial autocracy."
+            },
+            {
+              "label": "Done (ASI and UNESCO)",
+              "text": "Fatehpur Sikri and Agra Fort (1983) inscribed and conserved."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Akbar's achievement was institutional: a system that worked for a century after him."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Akbar's religious policy was an instrument of imperial consolidation.\" Critically examine. (15 marks)",
+          "steps": [
+            "Intro: sulh-i-kul; phases from 1562 to 1582.",
+            "Political logic: broad-based nobility; Rajput alliance; abolition of jizya (Iqtidar Alam Khan).",
+            "Intellectual logic: Ibadat Khana debates; Abul Fazl's theory; personal inquiry.",
+            "Institutional steps: Mahzar 1579; Tauhid-i-Ilahi 1582; what they were not.",
+            "Criticism: Badauni; revolt of 1580–81; limits of reach beyond the court.",
+            "Conclusion: conviction and statecraft reinforced each other; result was a stable, plural ruling class.",
+            "For 10 marks: merge institutional steps with intellectual logic."
+          ],
+          "answer": "Sulh-i-kul was both Akbar's conviction and his method of binding a diverse nobility and population to the throne."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: religious policy and consolidation; wants phases and historians."
+            },
+            {
+              "angle": "Discuss: mansabdari system; wants ranks, pay, merits, defects."
+            },
+            {
+              "angle": "Evaluate: Akbar's Rajput policy; wants terms, gains, exceptions."
+            },
+            {
+              "angle": "Examine: land revenue under Akbar; wants zabt, dahsala, effect on peasants."
+            },
+            {
+              "angle": "Compare: Abul Fazl and Badauni as sources; wants standpoint and use."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-anc-sangam-period-south-indian-dynasties",
+  "title": "Sangam period: Cheras, Cholas, Pandyas and early Tamil society",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Ancient India (Pre-history to Post-Mauryan)",
+    "topic_id": "28cc47d7-b842-4f80-92f8-b4d15f65aad0",
+    "microtopic_id": "61465f94-fbde-4b4a-b5b2-d3c75a7450e4",
+    "microtopic_name": "Sangam period south Indian dynasties"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part I, Theme 2",
+    "Ashoka's Major Rock Edicts II and XIII (Cholas, Pandyas, Keralaputras, Satiyaputras)",
+    "Tamil Nadu State Department of Archaeology: Keeladi excavation report (2019)",
+    "R.S. Sharma, India's Ancient Past (Oxford University Press), chapter on the Sangam age"
+  ],
+  "one_line": "Sangam literature shows three Tamil kingdoms and many chiefs in a society organised by eco-zones (tinai), heroic values and overseas trade, in transition from chiefdom to state between about 300 BCE and 300 CE.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "three",
+      "prompt": "Capitals and emblems of the three kingdoms?",
+      "answer": "Cheras: Vanji, bow. Cholas: Uraiyur and Puhar, tiger. Pandyas: Madurai, fish.",
+      "section_key": "core"
+    },
+    {
+      "key": "tolk",
+      "prompt": "What is the Tolkappiyam?",
+      "answer": "The earliest extant Tamil grammar and poetics, attributed to Tolkappiyar.",
+      "section_key": "core"
+    },
+    {
+      "key": "tinai",
+      "prompt": "Name the five tinais.",
+      "answer": "Kurinji (hills), mullai (pasture), marudam (farmland), neydal (coast), palai (dry land).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "karikala",
+      "prompt": "For what is Karikala Chola remembered?",
+      "answer": "Victory at Venni and the Kallanai (Grand Anicut) on the Kaveri.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "epics",
+      "prompt": "Authors of the two Tamil epics?",
+      "answer": "Silappadikaram by Ilango Adigal; Manimekalai by Sittalai Sattanar.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ashoka",
+      "prompt": "Which Ashokan edicts name the Tamil powers?",
+      "answer": "Major Rock Edicts II and XIII.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "kural",
+      "prompt": "Who wrote the Tirukkural?",
+      "answer": "Tiruvalluvar; it belongs to the later Pathinenkilkanakku collection.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Sangam age** is named after assemblies of poets patronised by the Pandyas at Madurai. Its corpus (**Ettuttokai**, **Pattuppattu**, **Tolkappiyam**) is secular bardic poetry on love (**akam**) and war and public life (**puram**)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Polities",
+              "text": "Three crowned kings (**muvendar**) and lesser chiefs (**velir**)."
+            },
+            {
+              "label": "Period",
+              "text": "About **300 BCE–300 CE**, by cross-reference with Ashoka, Kharavela and Greco-Roman texts."
+            },
+            {
+              "label": "Economy",
+              "text": "Paddy in river valleys, pepper and pearls, Roman trade."
+            },
+            {
+              "label": "After",
+              "text": "The **Kalabhra** interregnum, then Pallavas and Pandyas from the 6th century."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Post-Mauryan period and the Sangam age: dynasties, art schools and Tamil kingdoms\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Cheras",
+              "West coast and Kongu; pepper trade through Muziris",
+              "Senguttuvan and the Pattini (Kannagi) cult"
+            ],
+            [
+              "Cholas",
+              "Kaveri delta; irrigation; port of Puhar (Kaveripattinam)",
+              "Karikala: Venni; Kallanai"
+            ],
+            [
+              "Pandyas",
+              "Madurai; pearls of Korkai; patrons of the Sangam",
+              "Nedunjeliyan, victor of Talaiyalanganam"
+            ],
+            [
+              "Society",
+              "Five tinais, each with its occupation and deity; bards honoured; varna weak",
+              "Panar and viraliyar; brahmanas present but few"
+            ],
+            [
+              "Polity",
+              "Kingship based on war booty and gift-giving, not a bureaucracy",
+              "Hero stones (nadukal) for fallen warriors"
+            ],
+            [
+              "Trade",
+              "Yavana ships, gold for pepper; inland barter",
+              "Roman coin hoards; Arikamedu; Muziris"
+            ],
+            [
+              "Women and religion",
+              "Women poets; Murugan chief deity; later Buddhist and Jaina influence",
+              "Avvaiyar; Manimekalai is a Buddhist epic"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Ashoka, MRE II and XIII",
+              "3rd century BCE",
+              "Tamil kingdoms as independent neighbours"
+            ],
+            [
+              "Hathigumpha inscription",
+              "1st century BCE",
+              "A Tamil confederacy broken by Kharavela"
+            ],
+            [
+              "Periplus; Ptolemy's Geography",
+              "1st–2nd century CE",
+              "Muziris, Tyndis, Poduke (Arikamedu)"
+            ],
+            [
+              "Muziris papyrus",
+              "2nd century CE",
+              "A loan contract for a cargo from Muziris to Alexandria"
+            ],
+            [
+              "Tamil-Brahmi inscriptions (Iravatham Mahadevan)",
+              "2003 study",
+              "Literacy and Jaina presence in early Tamilakam"
+            ],
+            [
+              "Silappadikaram; Manimekalai",
+              "post-Sangam",
+              "Urban life, justice, trade, religious pluralism"
+            ],
+            [
+              "Keeladi excavations (Vaigai valley)",
+              "from 2015; report 2019",
+              "Urban, literate settlement; State report dates the earliest layer to the 6th century BCE"
+            ],
+            [
+              "K.A. Nilakanta Sastri",
+              "1955",
+              "Classic narrative of Sangam polity"
+            ],
+            [
+              "R. Champakalakshmi; Rajan Gurukkal",
+              "1990s",
+              "Chiefdoms and redistribution rather than full states"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Dating",
+              "text": "Poems were composed over centuries and anthologised later; the three-Sangam legend is not history."
+            },
+            {
+              "label": "State or chiefdom",
+              "text": "Absence of regular taxation and officials suggests redistributive chiefdoms; older scholars saw kingdoms."
+            },
+            {
+              "label": "Keeladi chronology",
+              "text": "The State report's early dates and their implication for Tamil-Brahmi's age are under scholarly discussion."
+            },
+            {
+              "label": "North–south interaction",
+              "text": "How far Sanskritic ideas had penetrated; the poems mention Vedic sacrifices by kings."
+            },
+            {
+              "label": "Heroic bias",
+              "text": "Bardic praise exaggerates royal exploits; commoners appear mainly as landscape types."
+            },
+            {
+              "label": "Trade dependence",
+              "text": "Prosperity tied to Roman demand declined with it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done (Government of India)",
+              "text": "Tamil declared a classical language in 2004; Central Institute of Classical Tamil, Chennai."
+            },
+            {
+              "label": "Done (State)",
+              "text": "Keeladi site museum opened in 2023."
+            },
+            {
+              "label": "Done (Union Budget 2020-21)",
+              "text": "Adichanallur among five proposed iconic sites."
+            },
+            {
+              "label": "Method",
+              "text": "Read poems with epigraphy, coins and excavation; none is sufficient alone."
+            },
+            {
+              "label": "Legacy",
+              "text": "Kallanai still regulates the Kaveri; Tirukkural's ethics cited in public life."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Sangam society shows an Indian tradition that was literate, mercantile and largely non-hierarchical by varna."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "How far does Sangam literature reflect the society and economy of early Tamilakam? (15 marks)",
+          "steps": [
+            "Intro: corpus, date range, bardic and secular character.",
+            "Society: tinai scheme, occupations, weak varna, women poets.",
+            "Polity: muvendar and velir; war, gifts, hero stones.",
+            "Economy: paddy, pepper, pearls; Roman trade corroborated by Periplus and coin hoards.",
+            "Limits as a source: heroic exaggeration, uncertain dates; corroboration from Tamil-Brahmi and excavations.",
+            "Conclusion: a reliable mirror of values and livelihoods when read with archaeology.",
+            "For 10 marks: drop polity; keep society, economy, limits."
+          ],
+          "answer": "The poems are a vivid and largely dependable picture of livelihoods and values, but their chronology and politics need archaeological support."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "How far / evaluate: Sangam literature as a source; wants content and limits."
+            },
+            {
+              "angle": "Discuss: tinai concept; wants ecology linked to economy and culture."
+            },
+            {
+              "angle": "Examine: Indo-Roman trade in the south; wants ports, goods, evidence."
+            },
+            {
+              "angle": "Comment: significance of Keeladi; wants findings, with the dating caution."
+            },
+            {
+              "angle": "Compare: Sangam polity with contemporary northern states; wants chiefdom versus bureaucratic kingdom."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

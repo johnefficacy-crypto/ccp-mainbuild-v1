@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-med-establishment-of-the-mughal-empire",
+  "title": "Establishment of the Mughal empire: Humayun, Sher Shah and the Afghan interlude",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Medieval India",
+    "topic_id": "466003f2-97e7-4131-a364-0e1648d6a2d0",
+    "microtopic_id": "8abe5f3c-d74c-4c3b-b9cf-1781677ac566",
+    "microtopic_name": "Establishment of the Mughal empire"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VII, Our Pasts II, chapter 4",
+    "Abbas Khan Sarwani, Tarikh-i-Sher Shahi; Gulbadan Begum, Humayun-nama",
+    "Satish Chandra, History of Medieval India (Orient BlackSwan), chapters on Humayun and the Sur empire",
+    "UNESCO World Heritage List: Humayun's Tomb, Delhi (1993)"
+  ],
+  "one_line": "Babur's conquest was nearly lost under Humayun (1530–40) to Sher Shah Sur, whose five-year reign built the revenue, road and currency framework that the restored Mughals inherited after 1555–56.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "chausa",
+      "prompt": "Where did Sher Shah defeat Humayun?",
+      "answer": "Chausa (1539) and Kanauj or Bilgram (1540).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "exile",
+      "prompt": "Where did Humayun take refuge?",
+      "answer": "At the Safavid court of Shah Tahmasp in Persia.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "rupiya",
+      "prompt": "Which coin did Sher Shah standardise?",
+      "answer": "The silver rupiya of about 178 grains, with the copper dam.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "patta",
+      "prompt": "What were patta and qabuliyat?",
+      "answer": "The state's title deed to the peasant stating the demand, and the peasant's written acceptance.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "road",
+      "prompt": "Which road did Sher Shah restore, and with what facilities?",
+      "answer": "The route from Sonargaon to the Indus (Grand Trunk Road), with sarais every two kos.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "p2",
+      "prompt": "Date and parties of the Second Battle of Panipat?",
+      "answer": "5 November 1556; Akbar and Bairam Khan against Hemu.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "kalinjar",
+      "prompt": "Where did Sher Shah die?",
+      "answer": "At the siege of Kalinjar, 1545.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The years **1530–1556** decided whether Mughal rule would last. **Humayun** inherited an unconsolidated conquest, rival brothers and resurgent Afghans; **Sher Shah Sur** created a compact, well-administered Afghan empire in between."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Humayun",
+              "text": "Ruled **1530–40** and **1555–56**."
+            },
+            {
+              "label": "Sur empire",
+              "text": "**1540–55**; Sher Shah (**1540–45**), Islam Shah (1545–53)."
+            },
+            {
+              "label": "Administrative units",
+              "text": "Sarkar (shiqdar-i-shiqdaran, munsif-i-munsifan) and pargana (shiqdar, amin)."
+            },
+            {
+              "label": "Restoration",
+              "text": "Sirhind, **1555**; Second Panipat, **1556**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Mughal empire: rulers, battles and succession, 1526-1857\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "1530–1536",
+              "Humayun divides territory among brothers; campaigns in Gujarat and Malwa",
+              "Kamran holds Kabul and the Punjab; Bahadur Shah of Gujarat"
+            ],
+            [
+              "1537–1540",
+              "Sher Khan takes Bengal; Humayun defeated twice",
+              "Chausa 1539; Kanauj 1540"
+            ],
+            [
+              "1540–1545",
+              "Sher Shah's reforms and conquests",
+              "Malwa, Raisen, Marwar (Sammel, 1544)"
+            ],
+            [
+              "1540–1555",
+              "Humayun in Sindh, Persia, Kabul",
+              "Akbar born at Amarkot, 1542; Qandahar taken with Persian help"
+            ],
+            [
+              "1545–1555",
+              "Sur decline after Islam Shah",
+              "Rival claimants; Hemu as chief minister of Adil Shah"
+            ],
+            [
+              "1555–1556",
+              "Mughal return; Humayun's death; Akbar's accession",
+              "Kalanaur coronation; Second Panipat"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Tarikh-i-Sher Shahi (Abbas Khan Sarwani)",
+              "about 1580",
+              "Main source for Sher Shah; written for Akbar"
+            ],
+            [
+              "Humayun-nama (Gulbadan Begum)",
+              "about 1587",
+              "A woman's view of the Mughal household"
+            ],
+            [
+              "Land measurement and schedule of rates (ray)",
+              "1540–45",
+              "One-third of produce; basis for Akbar's zabt"
+            ],
+            [
+              "Sarais as dak chowkis",
+              "1540–45",
+              "Postal relay and market centres; about 1,700 by tradition"
+            ],
+            [
+              "Customs reform",
+              "1540–45",
+              "Duty only at the frontier and at the point of sale"
+            ],
+            [
+              "K.R. Qanungo, Sher Shah",
+              "1921",
+              "Portrays him as a nation-building reformer"
+            ],
+            [
+              "Later revision",
+              "—",
+              "Many measures revived Alauddin Khalji's dagh and measurement; innovation lay in execution"
+            ],
+            [
+              "Purana Qila and Sasaram tomb",
+              "1540s",
+              "Afghan architecture between Lodi and Mughal styles"
+            ],
+            [
+              "Humayun's Tomb",
+              "1570; UNESCO 1993",
+              "First garden-tomb; prototype for the Taj Mahal"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Humayun's failures",
+              "text": "Division of the empire, delay after victories, underestimating Sher Khan; hostile brothers."
+            },
+            {
+              "label": "Structural weakness",
+              "text": "Babur left no revenue system or loyal nobility; Timurid custom gave every prince a claim."
+            },
+            {
+              "label": "Sher Shah",
+              "text": "innovator or reviver: Earlier historians credit originality; later work stresses continuity with the Sultanate."
+            },
+            {
+              "label": "Short reign",
+              "text": "Five years limited implementation to the core provinces."
+            },
+            {
+              "label": "Afghan polity",
+              "text": "Tribal equality of chiefs made the Sur state depend on a strong ruler; it broke up in a decade."
+            },
+            {
+              "label": "Source bias",
+              "text": "Sarwani wrote under Mughal patronage decades later."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Continuity to Akbar",
+              "text": "Measurement, pargana records, branding of horses, rupiya and roads passed into the Mughal system through Todar Mal."
+            },
+            {
+              "label": "Currency legacy",
+              "text": "The rupee's name and silver standard descend from Sher Shah's coin."
+            },
+            {
+              "label": "Infrastructure lesson",
+              "text": "Roads, sarais and safe passage as state investment in trade."
+            },
+            {
+              "label": "Persian connection",
+              "text": "Humayun's exile brought Safavid painters (Mir Sayyid Ali, Abdus Samad) and began the Mughal school."
+            },
+            {
+              "label": "Done (ASI and Aga Khan Trust for Culture)",
+              "text": "Humayun's Tomb conserved; Purana Qila excavated and protected."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "The Mughal empire of Akbar stood on a Sur foundation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Assess the contribution of Sher Shah Sur to the administrative system of medieval India. (15 marks)",
+          "steps": [
+            "Intro: 1540–45; Afghan interlude between Humayun's two reigns.",
+            "Revenue: measurement, classification, one-third demand, patta and qabuliyat.",
+            "Administration and justice: sarkar and pargana officers; local responsibility for crime.",
+            "Economy: rupiya and dam; roads and sarais; customs at two points.",
+            "Army: dagh and chehra; direct recruitment.",
+            "Assessment: reviver and systematiser; forerunner of Akbar; limits of a short reign.",
+            "For 10 marks: merge army into administration; keep revenue and economy."
+          ],
+          "answer": "Sher Shah systematised earlier practices into a working revenue, currency and road framework that Akbar adopted and enlarged."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Assess: Sher Shah's contribution; wants measures and their afterlife."
+            },
+            {
+              "angle": "Account for: Humayun's failure against Sher Shah; wants personal and structural causes."
+            },
+            {
+              "angle": "Compare: Sher Shah and Akbar as administrators; wants continuity and scale."
+            },
+            {
+              "angle": "Examine: Afghan theory of kingship and its limits; wants tribal polity."
+            },
+            {
+              "angle": "Comment: significance of the Second Battle of Panipat; wants the alternative it closed."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

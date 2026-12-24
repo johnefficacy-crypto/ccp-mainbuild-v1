@@ -1,0 +1,334 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-anc-the-mauryan-empire",
+  "title": "The Mauryan Empire: state, dhamma and decline",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Ancient India (Pre-history to Post-Mauryan)",
+    "topic_id": "28cc47d7-b842-4f80-92f8-b4d15f65aad0",
+    "microtopic_id": "498072eb-d2e5-4f95-8fc5-d74e0e14eb11",
+    "microtopic_name": "The Mauryan Empire"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part I, Theme 2: Kings, Farmers and Towns",
+    "NCERT Class VI, Our Pasts I, chapter 8: Ashoka, the Emperor Who Gave Up War",
+    "Ashoka's Major Rock Edicts V, XII, XIII and Pillar Edict VII",
+    "Kautilya, Arthashastra (R. Shamasastry edition, 1909)",
+    "R.S. Sharma, India's Ancient Past (Oxford University Press)"
+  ],
+  "one_line": "The Mauryas (about 321–185 BCE) built the first subcontinental state on a paid bureaucracy and army; Ashoka added an ethical policy of dhamma, and the empire declined from fiscal, administrative and succession weaknesses.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "dates",
+      "prompt": "When did the Mauryan empire begin and end?",
+      "answer": "About 321 BCE (Chandragupta) to 185 BCE, when Pushyamitra Shunga killed Brihadratha.",
+      "section_key": "core"
+    },
+    {
+      "key": "prinsep",
+      "prompt": "Who deciphered Ashokan Brahmi, and when?",
+      "answer": "James Prinsep, 1837.",
+      "section_key": "core"
+    },
+    {
+      "key": "kalinga",
+      "prompt": "Which edict describes the Kalinga war?",
+      "answer": "Major Rock Edict XIII; the war was fought about 261 BCE.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "mre12",
+      "prompt": "What does Major Rock Edict XII teach?",
+      "answer": "Respect for all sects and restraint in speech about others' sects.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sapt",
+      "prompt": "Name the seven limbs of the saptanga state.",
+      "answer": "Swami, amatya, janapada, durga, kosha, danda, mitra.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "city",
+      "prompt": "How was Pataliputra administered, per Megasthenes?",
+      "answer": "By six committees of five members each.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "emblem",
+      "prompt": "When was the Sarnath lion capital adopted as the State Emblem?",
+      "answer": "26 January 1950.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Mauryan empire** stretched from Afghanistan to Karnataka with its capital at **Pataliputra**. It is known from the Arthashastra, Megasthenes' Indica, Ashoka's inscriptions and archaeology."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rulers",
+              "text": "Chandragupta (**about 321–297 BCE**), Bindusara, **Ashoka (about 268–232 BCE)**."
+            },
+            {
+              "label": "Sources",
+              "text": "Inscriptions in Brahmi, Kharoshthi, Greek and Aramaic; deciphered **1837**."
+            },
+            {
+              "label": "Provinces",
+              "text": "Taxila, Ujjain, Tosali, Suvarnagiri under princes (kumaras)."
+            },
+            {
+              "label": "Dhamma",
+              "text": "A code of conduct, not Buddhism as state religion: tolerance, non-injury, welfare, obedience to elders."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Mauryan empire: rulers, Ashoka's edicts and administration\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Foundation",
+              "Chandragupta overthrows the Nandas; treaty with Seleucus",
+              "About 305 BCE: four provinces ceded for 500 elephants"
+            ],
+            [
+              "State and economy",
+              "Paid officials and army; state control of mines, forests, trade",
+              "Saptanga theory; land tax of one-fourth to one-sixth"
+            ],
+            [
+              "City and espionage",
+              "Municipal committees; spies and overseers",
+              "Megasthenes: six boards of five"
+            ],
+            [
+              "Kalinga and after",
+              "War about 261 BCE; remorse; dhamma-vijaya",
+              "Major Rock Edict XIII"
+            ],
+            [
+              "Dhamma in practice",
+              "Dhamma-mahamatras; welfare works; missions",
+              "MRE V (officers); MRE XII (tolerance); MRE II (medical care)"
+            ],
+            [
+              "Art",
+              "Monolithic polished pillars; rock-cut caves; stupas",
+              "Sarnath capital; Barabar caves for Ajivikas"
+            ],
+            [
+              "Decline",
+              "Weak successors, partition, revolt in provinces",
+              "185 BCE: Pushyamitra Shunga's coup"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Megasthenes, Indica",
+              "about 300 BCE",
+              "Seven 'castes'; city administration; survives in fragments"
+            ],
+            [
+              "Arthashastra rediscovered (R. Shamasastry)",
+              "1905; pub. 1909",
+              "Statecraft; date and single authorship debated"
+            ],
+            [
+              "Maski edict",
+              "found 1915",
+              "Names 'Ashoka' with the title Devanampiya"
+            ],
+            [
+              "Junagadh inscription of Rudradaman",
+              "150 CE",
+              "Sudarshana lake built under Chandragupta: state irrigation"
+            ],
+            [
+              "Kandahar bilingual edict",
+              "3rd century BCE",
+              "Greek and Aramaic: empire's reach and audience"
+            ],
+            [
+              "H.C. Raychaudhuri",
+              "1923",
+              "Ashoka's pacifism weakened the army; disputed, since the army was not disbanded"
+            ],
+            [
+              "D.D. Kosambi",
+              "1956",
+              "Fiscal crisis: debased punch-marked coins, new taxes"
+            ],
+            [
+              "Romila Thapar, Asoka and the Decline of the Mauryas",
+              "1961",
+              "Top-heavy bureaucracy, no national consciousness; later, 'metropole–core–periphery' model"
+            ],
+            [
+              "R.S. Sharma",
+              "—",
+              "Spread of iron and skills to outlying regions ended Magadha's advantage"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "How centralised",
+              "text": "Older view of a uniform bureaucratic empire versus Thapar's and Fussman's view of uneven control beyond the core."
+            },
+            {
+              "label": "Arthashastra as source",
+              "text": "Normative, with later layers; cannot be read as a description of Mauryan practice."
+            },
+            {
+              "label": "Dhamma's nature",
+              "text": "Personal Buddhist faith, a tool of imperial integration, or both."
+            },
+            {
+              "label": "Brahmanical reaction",
+              "text": "H.P. Sastri blamed Ashoka's ban on sacrifices; critics note he honoured brahmanas in edicts."
+            },
+            {
+              "label": "Pacifism thesis",
+              "text": "Ashoka warned forest tribes of his power (MRE XIII) and kept capital punishment."
+            },
+            {
+              "label": "Economic strain",
+              "text": "A salaried army and officialdom over a thinly monetised periphery."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "National symbols",
+              "text": "Lion capital adopted as State Emblem on 26 January 1950; 24-spoke wheel in the flag (22 July 1947)."
+            },
+            {
+              "label": "Welfare state idea",
+              "text": "Edicts on roads, wells, hospitals for people and animals are an early statement of state welfare."
+            },
+            {
+              "label": "Tolerance",
+              "text": "MRE XII is the standard ancient citation for inter-faith respect."
+            },
+            {
+              "label": "Administration",
+              "text": "All-India services and district officers are compared with Mauryan rajukas; use only as analogy."
+            },
+            {
+              "label": "Done (ASI)",
+              "text": "Protection of edict sites; Ashokan edict sites along the Mauryan routes are on India's UNESCO Tentative List."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "The Mauryan legacy is the idea of a pan-Indian polity bound by administration and public ethics."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Critically examine the view that Ashoka's policy of dhamma was responsible for the decline of the Mauryan empire. (15 marks)",
+          "steps": [
+            "Intro: dhamma defined from the edicts; decline by 185 BCE.",
+            "The charge: pacifism (Raychaudhuri) and Brahmanical reaction (H.P. Sastri).",
+            "Rebuttal: army retained, tribes warned, brahmanas honoured (MRE III, XIII).",
+            "Structural causes: fiscal strain (Kosambi), over-centralised bureaucracy and weak successors (Thapar), partition.",
+            "Wider cause: diffusion of iron technology to the periphery (Sharma); north-west pressures.",
+            "Conclusion: dhamma was an integrating policy; decline lay in finance, structure and succession.",
+            "For 10 marks: merge the charge and rebuttal; two structural causes."
+          ],
+          "answer": "Dhamma tried to hold a diverse empire together; the empire fell from fiscal and administrative overstretch under weak successors, not from non-violence."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: dhamma and decline; wants historians' positions and evidence from edicts."
+            },
+            {
+              "angle": "Discuss: nature of the Mauryan state; wants centralisation debate."
+            },
+            {
+              "angle": "Evaluate: Arthashastra and Indica as sources; wants strengths and limits."
+            },
+            {
+              "angle": "Comment: Ashoka's dhamma and modern secularism; wants MRE XII, with caution on anachronism."
+            },
+            {
+              "angle": "Examine: Mauryan art as court art; wants pillars, polish, Persian-influence debate."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

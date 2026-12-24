@@ -1,0 +1,347 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wh-post-cold-war-world",
+  "title": "Post-Cold War world: from the unipolar moment to multipolarity",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "World History",
+    "topic_id": "b47fed60-c53b-41ee-a992-f0a5e98945c6",
+    "microtopic_id": "bc3eac1a-7020-4677-8834-001bf4605bf0",
+    "microtopic_name": "Post-Cold War world"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Contemporary World Politics, chapters on the end of bipolarity, contemporary centres of power and globalisation",
+    "Marrakesh Agreement establishing the WTO (1994); Treaty on European Union (Maastricht, 1992)",
+    "G20 New Delhi Leaders' Declaration (September 2023)",
+    "Ministry of External Affairs, Annual Report 2023-24"
+  ],
+  "one_line": "After 1991 US primacy and globalisation defined the order; the 2001 attacks, the 2008 crisis, China's rise and the Ukraine war have moved it towards a contested multipolar system in which India pursues strategic autonomy.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "uni",
+      "prompt": "Who coined the 'unipolar moment'?",
+      "answer": "Charles Krauthammer, 1990.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "theses",
+      "prompt": "Which two theses defined the 1990s debate?",
+      "answer": "Fukuyama's 'end of history' (1989; book 1992) and Huntington's 'clash of civilizations' (1993; book 1996).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "wto",
+      "prompt": "When was the WTO established, and when did China join?",
+      "answer": "1 January 1995; China joined in December 2001.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "y911",
+      "prompt": "What followed the attacks of 11 September 2001?",
+      "answer": "US-led war in Afghanistan (2001–21) and the invasion of Iraq (2003).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "gfc",
+      "prompt": "Which forum was raised to leaders' level in the 2008 crisis?",
+      "answer": "The G20; first leaders' summit in Washington, November 2008.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "brics",
+      "prompt": "When did BRIC leaders first meet?",
+      "answer": "2009, Yekaterinburg; South Africa joined in 2010.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ukr",
+      "prompt": "When did Russia's full-scale invasion of Ukraine begin?",
+      "answer": "24 February 2022; Crimea was annexed in 2014.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Soviet collapse ended bipolarity. The 1990s saw **US unipolarity**, enlargement of NATO and the EU, and rapid **globalisation**. Since about 2008 power has diffused towards **China** and other emerging states."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Features",
+              "text": "Economic interdependence; intra-state and ethnic conflict; terrorism; climate and pandemics as security issues."
+            },
+            {
+              "label": "Institutions",
+              "text": "WTO (1995), EU (Maastricht, 1992), G20, BRICS, SCO."
+            },
+            {
+              "label": "Strains",
+              "text": "Unilateral interventions; financial crises; populism and trade restrictions."
+            },
+            {
+              "label": "India",
+              "text": "Reforms (1991), nuclear tests (1998), partnerships with all major powers."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "brics-members",
+              "claim": "BRICS full members",
+              "value": "Ten: five founders, four from January 2024, Indonesia from January 2025",
+              "as_of": "2025-01-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "BRICS chair statements; Ministry of External Affairs"
+            },
+            {
+              "key": "nato-members",
+              "claim": "NATO member states",
+              "value": "32 (Finland joined April 2023, Sweden March 2024)",
+              "as_of": "2024-03-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NATO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "1991–2001",
+              "Unipolar moment; liberal optimism",
+              "Gulf War 1991; Yugoslav wars; Dayton 1995; NATO in Kosovo 1999"
+            ],
+            [
+              "1992–2004",
+              "Integration and enlargement",
+              "Maastricht; euro 1999; NATO and EU enlargements 1999 and 2004"
+            ],
+            [
+              "2001–2011",
+              "War on terror",
+              "Afghanistan 2001; Iraq 2003"
+            ],
+            [
+              "2008–2010",
+              "Global financial crisis; rise of the G20 and BRICS",
+              "Lehman collapse September 2008"
+            ],
+            [
+              "2011–2016",
+              "Arab uprisings; Crimea; Brexit vote",
+              "Syria's civil war; 2014; 2016"
+            ],
+            [
+              "2017–2021",
+              "US–China rivalry; pandemic",
+              "Tariff war from 2018; COVID-19 from 2020; US exit from Afghanistan August 2021"
+            ],
+            [
+              "2022 onwards",
+              "War in Europe; fragmentation of globalisation",
+              "Ukraine; sanctions; supply-chain 'de-risking'"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Francis Fukuyama",
+              "1989; 1992",
+              "Liberal democracy as the end point; later qualified"
+            ],
+            [
+              "Samuel Huntington",
+              "1993; 1996",
+              "Culture and religion as fault lines of conflict"
+            ],
+            [
+              "John Mearsheimer, The Tragedy of Great Power Politics",
+              "2001",
+              "Realist: rivalry returns with China's rise"
+            ],
+            [
+              "Joseph Stiglitz, Globalization and Its Discontents",
+              "2002",
+              "Critique of IMF-led liberalisation"
+            ],
+            [
+              "Responsibility to Protect",
+              "2005",
+              "UN World Summit outcome; applied in Libya 2011; contested since"
+            ],
+            [
+              "India–US civil nuclear agreement",
+              "2008",
+              "NSG waiver; end of nuclear isolation"
+            ],
+            [
+              "Paris Agreement",
+              "2015",
+              "Universal climate framework"
+            ],
+            [
+              "India's G20 presidency",
+              "2023",
+              "African Union admitted as a permanent member; 'Voice of the Global South'"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Unipolar, multipolar or bipolar again",
+              "text": "US military primacy persists; China is an economic peer; middle powers hedge."
+            },
+            {
+              "label": "Intervention",
+              "text": "Humanitarian intervention and regime change (Kosovo, Iraq, Libya) versus sovereignty."
+            },
+            {
+              "label": "Globalisation's losers",
+              "text": "Inequality and job loss in old industrial regions; backlash and protectionism."
+            },
+            {
+              "label": "Institutional paralysis",
+              "text": "Security Council vetoes; WTO Appellate Body non-functional since 2019."
+            },
+            {
+              "label": "NATO enlargement",
+              "text": "Seen in the West as the free choice of states; by Russia as a threat; cited in debates on the Ukraine war."
+            },
+            {
+              "label": "Non-traditional threats",
+              "text": "Terrorism, cyber, pandemics and climate outrun state-centred institutions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "India's approach",
+              "text": "Strategic autonomy and multi-alignment: Quad and BRICS and SCO together."
+            },
+            {
+              "label": "India's stated position on Ukraine",
+              "text": "Dialogue and diplomacy; 'this is not an era of war' (Prime Minister, Samarkand, September 2022)."
+            },
+            {
+              "label": "Reformed multilateralism",
+              "text": "Expansion of the Security Council (G4 proposal); voice for developing countries in the IMF and World Bank."
+            },
+            {
+              "label": "Global South",
+              "text": "Debt relief, climate finance, digital public infrastructure as Indian offers."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Three turning points (1991, 2001, 2008) and a fourth (2022)."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "The post-Cold War order is giving way to bargaining among several powers under weaker rules."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The post-Cold War unipolar moment has given way to a multipolar world.\" Examine, and discuss India's response. (15 marks)",
+          "steps": [
+            "Intro: 1991; US primacy and globalisation.",
+            "Unipolar phase: Gulf War, NATO and EU enlargement, WTO.",
+            "Erosion: Iraq and Afghanistan; 2008 crisis; China's rise; Russia's assertion.",
+            "Multipolar features: G20, BRICS, regional powers; weakened institutions.",
+            "India's response: strategic autonomy, multi-alignment, Global South leadership, call for reformed multilateralism.",
+            "Conclusion: multipolarity without settled rules; India's interest in a rules-based, plural order.",
+            "For 10 marks: merge the unipolar phase into the intro."
+          ],
+          "answer": "US dominance has yielded to a more plural distribution of power; India responds by engaging all poles while pressing for reformed institutions."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: unipolarity to multipolarity; wants turning points and evidence."
+            },
+            {
+              "angle": "Critically evaluate: globalisation since 1991; wants gains, discontents, current retreat."
+            },
+            {
+              "angle": "Discuss: 'end of history' and 'clash of civilizations' theses; wants claims and critiques."
+            },
+            {
+              "angle": "Analyse: India's foreign policy shift after the Cold War; wants continuity and change."
+            },
+            {
+              "angle": "Assess: relevance of the UN in the present order; wants failures and reform."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-pi-linguistic-reorganisation-of-states",
+  "title": "Linguistic reorganisation of states",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Post-Independence Consolidation",
+    "topic_id": "3bfce028-bfe2-49e2-bb57-5d11a8330332",
+    "microtopic_id": "45968189-9bef-40d6-80b7-2d2d64653b01",
+    "microtopic_name": "Linguistic reorganisation of states"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Politics in India since Independence, chapter 1: Challenges of Nation Building",
+    "Report of the States Reorganisation Commission (1955)",
+    "States Reorganisation Act, 1956; Constitution (Seventh Amendment) Act, 1956",
+    "Constitution of India, Articles 3, 4, 350A and 350B",
+    "Bipan Chandra, Mridula Mukherjee and Aditya Mukherjee, India Since Independence (Penguin), chapter 8"
+  ],
+  "one_line": "After initial reluctance, the Union redrew State boundaries on language in 1956 on the States Reorganisation Commission's report; the principle, tempered by unity and viability, has since accommodated regional demands within the federation.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "dhar",
+      "prompt": "What did the Dhar Commission (1948) recommend?",
+      "answer": "Reorganisation on administrative convenience, not language.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "jvp",
+      "prompt": "Who formed the JVP Committee?",
+      "answer": "Jawaharlal Nehru, Vallabhbhai Patel and Pattabhi Sitaramayya, December 1948; it deferred linguistic states.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "andhra",
+      "prompt": "What led to Andhra State?",
+      "answer": "Potti Sriramulu's death on 15 December 1952 after a fast; Andhra formed 1 October 1953.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "src",
+      "prompt": "Who sat on the States Reorganisation Commission?",
+      "answer": "Fazl Ali (chairman), K.M. Panikkar and H.N. Kunzru; appointed 1953, reported 1955.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "act",
+      "prompt": "What did the 1956 Act create?",
+      "answer": "14 States and 6 Union Territories from 1 November 1956; Parts A, B, C, D abolished.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bombay",
+      "prompt": "When was Bombay State divided?",
+      "answer": "1 May 1960, into Maharashtra and Gujarat.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "art3",
+      "prompt": "What does Article 3 require before a State's boundary is altered?",
+      "answer": "President's recommendation and reference of the Bill to the State legislature for its views, which are not binding.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Congress had organised its own provincial committees by language since **Nagpur, 1920**, and the Nehru Report (1928) endorsed linguistic provinces. After Partition the leadership feared that language would add to disintegration."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constitutional route",
+              "text": "**Article 3**: Parliament by simple majority; State's views sought."
+            },
+            {
+              "label": "SRC's four tests",
+              "text": "Unity and security of India; linguistic and cultural homogeneity; financial and administrative viability; welfare of the people."
+            },
+            {
+              "label": "Rejected",
+              "text": "'One language, one State' as an absolute rule."
+            },
+            {
+              "label": "Safeguards",
+              "text": "**Articles 350A, 350B**; Zonal Councils under the 1956 Act."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "1920–1947",
+              "Congress commitment",
+              "Nagpur 1920; Nehru Report 1928"
+            ],
+            [
+              "1948–1952",
+              "Second thoughts",
+              "Dhar Commission; JVP Committee"
+            ],
+            [
+              "1952–1953",
+              "Andhra agitation",
+              "Sriramulu's fast; Andhra State with capital Kurnool"
+            ],
+            [
+              "1953–1956",
+              "SRC and the Act",
+              "Report 1955; 14 States and 6 UTs"
+            ],
+            [
+              "1960–1966",
+              "Bilingual States divided",
+              "Maharashtra–Gujarat 1960; Punjab–Haryana 1966 (Shah Commission)"
+            ],
+            [
+              "1963–1987",
+              "North-East and others",
+              "Nagaland 1963; Meghalaya, Manipur, Tripura 1972; Mizoram, Arunachal Pradesh, Goa 1987"
+            ],
+            [
+              "2000–2019",
+              "Beyond language: development and identity",
+              "Chhattisgarh, Uttarakhand, Jharkhand 2000; Telangana 2014; Jammu and Kashmir reorganised 2019"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "states-uts",
+              "claim": "Number of States and Union Territories",
+              "value": "28 States and 8 Union Territories",
+              "as_of": "2020-01-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Home Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "B.R. Ambedkar, Thoughts on Linguistic States",
+              "1955",
+              "'One State, one language', not 'one language, one State'; favoured smaller States"
+            ],
+            [
+              "SRC Report",
+              "1955",
+              "Language important but not exclusive basis"
+            ],
+            [
+              "Selig Harrison, India: The Most Dangerous Decades",
+              "1960",
+              "Predicted fragmentation on linguistic lines"
+            ],
+            [
+              "Official Languages Act",
+              "1963; amended 1967",
+              "English continues alongside Hindi after the 1965 agitation"
+            ],
+            [
+              "Three-language formula",
+              "1968",
+              "National Policy on Education"
+            ],
+            [
+              "Constitution (Seventh Amendment)",
+              "1956",
+              "Articles 350A (mother-tongue instruction) and 350B (Special Officer for linguistic minorities)"
+            ],
+            [
+              "Babulal Parate v. State of Bombay",
+              "1960",
+              "Parliament not bound by the State legislature's views under Article 3"
+            ],
+            [
+              "Ramachandra Guha",
+              "2007",
+              "Linguistic States strengthened, not weakened, Indian unity"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Unity versus diversity",
+              "text": "Fear of balkanisation (1948–52) against the view that recognition defuses conflict."
+            },
+            {
+              "label": "Linguistic minorities",
+              "text": "Every linguistic State created minorities within it; border disputes persist (Belagavi between Karnataka and Maharashtra)."
+            },
+            {
+              "label": "'Sons of the soil'",
+              "text": "Linguistic identity has at times turned on migrants."
+            },
+            {
+              "label": "Capital and river disputes",
+              "text": "Chandigarh; Kaveri and Krishna waters."
+            },
+            {
+              "label": "New demands",
+              "text": "Vidarbha, Gorkhaland, Bodoland and others on development and ethnicity rather than language."
+            },
+            {
+              "label": "Size and viability",
+              "text": "Whether smaller States govern better is debated; evidence is mixed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "States Reorganisation Act, 1956; Zonal Councils; Inter-State Council (1990) on the Sarkaria Commission's advice."
+            },
+            {
+              "label": "Done",
+              "text": "Commissioner for Linguistic Minorities under Article 350B."
+            },
+            {
+              "label": "SRC principle",
+              "text": "Apply all four tests; language alone is insufficient."
+            },
+            {
+              "label": "Demand for a second SRC",
+              "text": "Raised periodically to examine pending demands by uniform criteria; not constituted."
+            },
+            {
+              "label": "Sixth Schedule and autonomous councils",
+              "text": "Accommodation short of statehood (Bodoland Territorial Region, Gorkhaland Territorial Administration)."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Linguistic federalism converted a feared threat into a source of national cohesion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Linguistic reorganisation strengthened rather than weakened Indian unity.\" Critically examine. (15 marks)",
+          "steps": [
+            "Intro: demand's roots; hesitation after Partition.",
+            "Process: Dhar, JVP, Andhra 1953, SRC 1955, Act of 1956; later creations.",
+            "Strengthened: democratic participation in own language; administration; removed a grievance; no secession on language.",
+            "Strains: border and water disputes, linguistic minorities, nativism, continuing demands.",
+            "Safeguards: Articles 350A–350B, Zonal Councils, three-language formula.",
+            "Conclusion: accommodation worked; future claims need the SRC's multi-test approach.",
+            "For 10 marks: compress the process to two lines."
+          ],
+          "answer": "By conceding linguistic States under tests of unity and viability, India turned language from a divisive demand into an organising principle of federalism."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: effect on unity; wants gains, strains, safeguards."
+            },
+            {
+              "angle": "Trace: evolution of policy from Dhar to the SRC; wants reasons for the change."
+            },
+            {
+              "angle": "Discuss: basis of State formation after 2000; wants development and identity beyond language."
+            },
+            {
+              "angle": "Examine: problems of linguistic minorities; wants constitutional safeguards and gaps."
+            },
+            {
+              "angle": "Evaluate: case for smaller States or a second SRC; wants both arguments."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

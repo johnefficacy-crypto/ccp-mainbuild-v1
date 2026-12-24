@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-anc-rise-of-jainism-and-buddhism",
+  "title": "Rise of Jainism and Buddhism: causes, teachings and impact",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Ancient India (Pre-history to Post-Mauryan)",
+    "topic_id": "28cc47d7-b842-4f80-92f8-b4d15f65aad0",
+    "microtopic_id": "f5d3943e-c846-4012-b26d-894554cd8ed5",
+    "microtopic_name": "Rise of Jainism and Buddhism"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VI, Our Pasts I, chapter 7: New Questions and Ideas",
+    "NCERT Class XII, Themes in Indian History Part I, Theme 4: Thinkers, Beliefs and Buildings",
+    "R.S. Sharma, India's Ancient Past (Oxford University Press), chapter on Jainism and Buddhism",
+    "Vinaya Pitaka and Sutta Pitaka (Pali canon); Acharanga Sutra"
+  ],
+  "one_line": "Jainism and Buddhism arose in the sixth century BCE Ganga plain as ethical, non-ritual alternatives suited to a new agrarian and urban society; they reshaped Indian language, art, polity and ideas of equality.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "four",
+      "prompt": "State the Four Noble Truths in four words.",
+      "answer": "Suffering, its cause (desire), its cessation (nirvana), the path (Eightfold).",
+      "section_key": "core"
+    },
+    {
+      "key": "vows",
+      "prompt": "Which vow did Mahavira add to Parshvanatha's four?",
+      "answer": "Brahmacharya (celibacy), making five mahavratas.",
+      "section_key": "core"
+    },
+    {
+      "key": "anek",
+      "prompt": "What is anekantavada?",
+      "answer": "The Jaina doctrine that reality has many aspects; syadvada is its method of conditional statement.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "councils",
+      "prompt": "Where were the first and fourth Buddhist councils held?",
+      "answer": "Rajagriha (under Ajatashatru) and Kundalvana, Kashmir (under Kanishka).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "women",
+      "prompt": "Who was the first bhikkhuni?",
+      "answer": "Mahaprajapati Gotami; the Therigatha preserves nuns' verses.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "split",
+      "prompt": "When did Jainism divide into Digambara and Shvetambara?",
+      "answer": "After the migration south under Bhadrabahu and the Pataliputra council, about the 3rd century BCE.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ambedkar",
+      "prompt": "When and where did Ambedkar embrace Buddhism?",
+      "answer": "14 October 1956, Nagpur.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Both were **shramana** traditions that rejected Vedic authority and animal sacrifice and stressed conduct over birth. **Mahavira** (24th tirthankara) and **Gautama Buddha** taught in Prakrit and Pali in the Magadha–Kosala region."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Buddhism",
+              "text": "**Four Noble Truths**, **Eightfold Path**, middle way, anatta (no soul), dependent origination."
+            },
+            {
+              "label": "Jainism",
+              "text": "**Triratna** (right faith, knowledge, conduct); **five vows**; rigorous ahimsa; anekantavada."
+            },
+            {
+              "label": "Common ground",
+              "text": "Karma and rebirth accepted; Vedas, priestly mediation and varna-by-birth questioned."
+            },
+            {
+              "label": "Other sects",
+              "text": "Ajivikas (Makkhali Gosala, fatalism); Charvaka materialism."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Buddhism: life of the Buddha, doctrine, councils and schools\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Religious cause",
+              "Costly sacrifices and priestly monopoly; Upanishadic questioning",
+              "Later Vedic rituals such as ashvamedha"
+            ],
+            [
+              "Social cause",
+              "Kshatriya and vaishya resentment of brahmana primacy",
+              "Both founders were kshatriyas of gana-sanghas"
+            ],
+            [
+              "Economic cause",
+              "Plough agriculture needed cattle; trade needed sanction for lending and sea travel",
+              "Gahapatis and setthis (Anathapindika) were chief donors"
+            ],
+            [
+              "Teachings",
+              "Ethical path open to all; vernacular preaching; organised sangha",
+              "Women admitted: Mahaprajapati Gotami"
+            ],
+            [
+              "Spread",
+              "Royal patronage and missions",
+              "Ashoka; Kanishka; Kharavela and Chandragupta Maurya for Jainism"
+            ],
+            [
+              "Decline of Buddhism in India",
+              "Sectarian splits, Sanskritisation, monastic wealth, Brahmanical revival, loss of patrons, Turkish raids",
+              "Nalanda and Vikramashila sacked about 1200 CE"
+            ],
+            [
+              "Impact",
+              "Pali and Prakrit literature; stupa, chaitya, vihara; universities; ahimsa in ethics",
+              "Sanchi, Ajanta, Nalanda; Jaina trade ethics"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Buddha: Lumbini, Bodh Gaya, Sarnath, Kushinagar",
+              "trad. 563–483 BCE",
+              "Four sites of the life; first sermon is Dhammachakrapravartana"
+            ],
+            [
+              "Mahavira: Kundagrama to Pavapuri",
+              "trad. 540–468 BCE",
+              "Life frame for Jainism"
+            ],
+            [
+              "First Buddhist Council, Rajagriha",
+              "about 483 BCE",
+              "Sutta and Vinaya compiled (Ananda, Upali)"
+            ],
+            [
+              "Third Council, Pataliputra (Ashoka)",
+              "about 250 BCE",
+              "Abhidhamma; missions abroad"
+            ],
+            [
+              "Fourth Council, Kashmir (Kanishka)",
+              "1st century CE",
+              "Mahayana–Hinayana division formalised"
+            ],
+            [
+              "Jaina council, Vallabhi",
+              "5th century CE",
+              "Shvetambara canon written down"
+            ],
+            [
+              "Ashoka's Major Rock Edict XIII",
+              "3rd century BCE",
+              "Dhamma-vijaya; state patronage"
+            ],
+            [
+              "B.R. Ambedkar, The Buddha and His Dhamma",
+              "1957",
+              "Navayana: Buddhism as social emancipation"
+            ],
+            [
+              "D.D. Kosambi",
+              "1956",
+              "Linked ahimsa to the needs of a cattle-using agrarian economy"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Materialist versus ideational causes",
+              "text": "Kosambi and Sharma stress economy; others stress the Upanishadic intellectual ferment."
+            },
+            {
+              "label": "Caste",
+              "text": "Both opposed birth-based claims in doctrine, yet lay followers kept caste; the sangha barred slaves and debtors without consent."
+            },
+            {
+              "label": "Women",
+              "text": "Admission to the sangha was path-breaking, but the eight garudhammas subordinated nuns to monks."
+            },
+            {
+              "label": "Why Buddhism declined but Jainism survived",
+              "text": "Jainism kept a lay–monk bond and mercantile base; Buddhism depended on monasteries."
+            },
+            {
+              "label": "Revival or absorption",
+              "text": "The Buddha as an avatar of Vishnu is read as assimilation by some and co-option by others."
+            },
+            {
+              "label": "Extreme ahimsa",
+              "text": "Jaina rules kept followers out of farming and into trade, limiting mass spread."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constitutional values",
+              "text": "Preamble's equality and fraternity; Ambedkar said he derived liberty, equality, fraternity from the Buddha's teaching."
+            },
+            {
+              "label": "National symbols",
+              "text": "Ashoka's lion capital (State Emblem) and the dharmachakra in the flag."
+            },
+            {
+              "label": "Done (Ministry of Tourism)",
+              "text": "Buddhist Circuit under Swadesh Darshan links Bodh Gaya, Sarnath, Kushinagar and other sites."
+            },
+            {
+              "label": "Done (UNESCO)",
+              "text": "Mahabodhi Temple inscribed 2002; Sanchi 1989; Nalanda Mahavihara 2016."
+            },
+            {
+              "label": "Soft power",
+              "text": "Shared Buddhist heritage in ties with Sri Lanka, South-East and East Asia."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Their lasting gift is the test of conduct over birth and of reasoned debate over authority."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The rise of heterodox sects in the sixth century BCE was as much a product of material change as of spiritual unrest.\" Discuss. (15 marks)",
+          "steps": [
+            "Intro: shramana traditions in the Ganga plain; Mahavira and Buddha.",
+            "Spiritual unrest: ritualism, priestly monopoly, Upanishadic questioning.",
+            "Material change: iron agriculture and cattle; towns, trade and lending; support of gahapatis and setthis.",
+            "Political setting: kshatriya gana-sanghas; kings such as Bimbisara as patrons.",
+            "Teachings as response: ahimsa, simple ethics, vernacular, open sangha.",
+            "Conclusion: ideas spread because they answered new social needs; neither cause alone suffices.",
+            "For 10 marks: drop the political setting; one example per cause."
+          ],
+          "answer": "The sects answered a real spiritual critique, but they took root because farmers, traders and kings of a new economy found their ethics useful."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: causes of the rise of heterodox sects; wants material and intellectual causes weighed."
+            },
+            {
+              "angle": "Compare: Buddhism and Jainism; wants doctrine, practice, social base, fate."
+            },
+            {
+              "angle": "Examine: decline of Buddhism in India; wants internal and external causes."
+            },
+            {
+              "angle": "Evaluate: contribution to Indian culture; wants language, art, education, ethics with sites."
+            },
+            {
+              "angle": "Assess: relevance of Buddhist ideas today; wants constitutional values, Ambedkar, diplomacy."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

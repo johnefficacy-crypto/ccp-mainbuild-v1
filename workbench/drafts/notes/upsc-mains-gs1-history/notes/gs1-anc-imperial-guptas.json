@@ -1,0 +1,334 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-anc-imperial-guptas",
+  "title": "Imperial Guptas: polity, culture and the 'golden age' debate",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Ancient India (Pre-history to Post-Mauryan)",
+    "topic_id": "28cc47d7-b842-4f80-92f8-b4d15f65aad0",
+    "microtopic_id": "5638f39b-4422-473c-9e9a-29f653fb7609",
+    "microtopic_name": "Imperial Guptas"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part I, Theme 2",
+    "NCERT Class XI, An Introduction to Indian Art, chapters on Gupta-period art and temple architecture",
+    "Allahabad pillar inscription (Prayag Prashasti) of Samudragupta; Eran inscription (510 CE)",
+    "Faxian (Fa-Hien), A Record of Buddhistic Kingdoms",
+    "R.S. Sharma, India's Ancient Past (Oxford University Press)"
+  ],
+  "one_line": "The Guptas (about 319–550 CE) presided over classical achievements in Sanskrit literature, science, art and temple building, but through a decentralising polity marked by land grants, declining trade and sharper social hierarchy.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "era",
+      "prompt": "When does the Gupta era begin?",
+      "answer": "319–20 CE, with Chandragupta I.",
+      "section_key": "core"
+    },
+    {
+      "key": "prayag",
+      "prompt": "Who composed the Prayag Prashasti?",
+      "answer": "Harisena, court poet of Samudragupta; engraved on an Ashokan pillar.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "fahien",
+      "prompt": "Which Chinese pilgrim visited under Chandragupta II?",
+      "answer": "Faxian (Fa-Hien), about 399–414 CE.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "arya",
+      "prompt": "What did Aryabhata state in the Aryabhatiya (499 CE)?",
+      "answer": "Earth's rotation on its axis, the cause of eclipses, a value of pi, place-value arithmetic.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "sati",
+      "prompt": "Earliest inscriptional reference to sati?",
+      "answer": "Eran inscription, 510 CE.",
+      "section_key": "issues"
+    },
+    {
+      "key": "admin",
+      "prompt": "Gupta provincial units and officers?",
+      "answer": "Bhukti under an uparika; vishaya under a vishayapati.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "huna",
+      "prompt": "Who repelled the first Huna attack?",
+      "answer": "Skandagupta; later Toramana and Mihirakula ruled parts of the north-west.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Gupta empire** rose from Magadha and eastern Uttar Pradesh. Its rulers were **Chandragupta I**, **Samudragupta**, **Chandragupta II Vikramaditya**, **Kumaragupta I** and **Skandagupta**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Extent",
+              "text": "Direct rule over the Ganga plain; tributary kings beyond, as the Prayag Prashasti shows."
+            },
+            {
+              "label": "Coins",
+              "text": "Largest number of gold coins (**dinaras**) in ancient India; silver after the Shaka conquest."
+            },
+            {
+              "label": "Religion",
+              "text": "Vaishnava rulers; Buddhism and Jainism also patronised."
+            },
+            {
+              "label": "End",
+              "text": "Huna invasions, feudatories' assertion and fiscal weakness by about **550 CE**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Gupta period: rulers, administration, economy and culture\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Samudragupta",
+              "Conquest in the north, tribute in the south; ashvamedha",
+              "Prayag Prashasti: twelve southern kings defeated and reinstated"
+            ],
+            [
+              "Chandragupta II",
+              "Western Kshatrapas defeated; ports of Gujarat gained",
+              "Mehrauli iron pillar; Faxian's visit"
+            ],
+            [
+              "Administration",
+              "Hereditary officials; local boards with guild heads; land grants",
+              "Damodarpur copper plates: nagarashreshthi, sarthavaha"
+            ],
+            [
+              "Economy",
+              "Agrarian expansion through grants; long-distance trade and towns declining",
+              "Fewer gold coins after Skandagupta"
+            ],
+            [
+              "Literature and science",
+              "Classical Sanskrit; decimal system and zero",
+              "Kalidasa; Aryabhata; Varahamihira; Amarasimha"
+            ],
+            [
+              "Art and architecture",
+              "First structural temples; Sarnath and Mathura Buddhas; Ajanta murals",
+              "Deogarh; Bhitargaon (brick); Ajanta under the Vakatakas"
+            ],
+            [
+              "Society",
+              "Varna rules tightened; untouchability noted; women's status fell",
+              "Faxian on chandalas living outside towns"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Prayag Prashasti",
+              "4th century",
+              "Categories of rulers and policies; eulogy, so use with care"
+            ],
+            [
+              "Mehrauli iron pillar",
+              "4th–5th century",
+              "Rust-resistant metallurgy; king 'Chandra'"
+            ],
+            [
+              "Faxian's account",
+              "399–414",
+              "Mild administration, light punishments; says little on the king"
+            ],
+            [
+              "Aryabhatiya",
+              "499",
+              "Peak of Indian mathematics and astronomy"
+            ],
+            [
+              "Eran inscription",
+              "510",
+              "First epigraphic record of sati"
+            ],
+            [
+              "Junagadh inscription of Skandagupta",
+              "5th century",
+              "Sudarshana lake repaired again: continuity of public works"
+            ],
+            [
+              "R.S. Sharma, Indian Feudalism",
+              "1965",
+              "Land grants with immunities produced feudal decentralisation"
+            ],
+            [
+              "B.D. Chattopadhyaya",
+              "1994",
+              "'Integrative polity': local state formation, not decay"
+            ],
+            [
+              "D.N. Jha; D.D. Kosambi",
+              "—",
+              "'Golden age' true for upper classes; a myth for the rest"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "'Golden age'",
+              "text": "Nationalist historians answered colonial slights by glorifying the Guptas; Marxist historians point to hierarchy and peasant subjection."
+            },
+            {
+              "label": "Feudalism debate",
+              "text": "Sharma's thesis versus critics (Harbans Mukhia, Chattopadhyaya) who see no serfdom or see regional growth."
+            },
+            {
+              "label": "Urban decay",
+              "text": "Excavated towns show decline, yet inscriptions mention guilds and merchants in local administration."
+            },
+            {
+              "label": "Women",
+              "text": "Idealised in literature; early marriage, denial of property and sati in practice."
+            },
+            {
+              "label": "Caste",
+              "text": "Proliferation of jatis and harsher disabilities for chandalas."
+            },
+            {
+              "label": "Centralisation",
+              "text": "The empire was a core with tributaries; 'imperial unity' overstated."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Balanced formula",
+              "text": "'Classical age of culture, not a golden age for all'."
+            },
+            {
+              "label": "Done (UNESCO)",
+              "text": "Ajanta Caves inscribed 1983."
+            },
+            {
+              "label": "Done (ASI)",
+              "text": "Deogarh, Bhitargaon, Udayagiri and Eran are centrally protected monuments."
+            },
+            {
+              "label": "Science heritage",
+              "text": "India's first satellite (1975) was named Aryabhata."
+            },
+            {
+              "label": "Local self-government",
+              "text": "Damodarpur plates cited as early participation of merchants and artisans in district boards."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Judge the age by who benefited: cultural summit at court, growing dependence in the village."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The Gupta period was a golden age only for a section of society.\" Critically examine. (15 marks)",
+          "steps": [
+            "Intro: 319–550 CE; origin of the 'golden age' label.",
+            "The case for: literature, science, art, temples, coinage; one name each.",
+            "Polity and economy: tributary empire, land grants, fewer coins, town decline.",
+            "Society: varna rigidity, untouchability (Faxian), women (Eran 510).",
+            "Historiography: nationalist view; Sharma, Jha, Kosambi; Chattopadhyaya's qualification.",
+            "Conclusion: classical in culture, unequal in society.",
+            "For 10 marks: merge polity-economy with society; name two historians."
+          ],
+          "answer": "Gupta India was a cultural high point built on a decentralising, hierarchical order whose gains were confined to courts, temples and upper varnas."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: golden age; wants both ledgers and historiography."
+            },
+            {
+              "angle": "Discuss: Gupta contribution to science and literature; wants names with works."
+            },
+            {
+              "angle": "Evaluate: Indian feudalism thesis; wants land-grant evidence and critics."
+            },
+            {
+              "angle": "Compare: Mauryan and Gupta administration; wants centralised versus decentralised."
+            },
+            {
+              "angle": "Trace: beginnings of temple architecture; wants Deogarh, Bhitargaon, features."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

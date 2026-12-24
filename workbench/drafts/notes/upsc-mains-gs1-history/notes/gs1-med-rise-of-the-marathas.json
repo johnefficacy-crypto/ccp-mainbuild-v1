@@ -1,0 +1,334 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-med-rise-of-the-marathas",
+  "title": "Rise of the Marathas: Shivaji and the making of swarajya",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Medieval India",
+    "topic_id": "466003f2-97e7-4131-a364-0e1648d6a2d0",
+    "microtopic_id": "7448d78f-9447-491e-811f-d5262ef46821",
+    "microtopic_name": "Rise of the Marathas"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VII, Our Pasts II, chapter 10: Eighteenth-Century Political Formations",
+    "Sabhasad Bakhar (1694)",
+    "M.G. Ranade, Rise of the Maratha Power (1900)",
+    "Jadunath Sarkar, Shivaji and His Times (1919)",
+    "Satish Chandra, History of Medieval India (Orient BlackSwan), chapter on the Marathas"
+  ],
+  "one_line": "Geography, the bhakti movement, service under the Deccan sultanates and agrarian tensions prepared the Maratha rise; Shivaji (1630–80) turned these into a compact, centrally run kingdom based on forts, light cavalry and cash-paid officials.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "coron",
+      "prompt": "When and where was Shivaji crowned?",
+      "answer": "1674, at Raigad, as Chhatrapati.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "purandar",
+      "prompt": "Terms of the Treaty of Purandar, 1665?",
+      "answer": "Shivaji surrendered 23 of 35 forts to Jai Singh and agreed to serve the Mughals.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "chauth",
+      "prompt": "Define chauth and sardeshmukhi.",
+      "answer": "One-fourth of revenue from neighbouring territories for protection from raids; a further one-tenth claimed as hereditary sardeshmukh.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ashta",
+      "prompt": "What was the Ashtapradhan?",
+      "answer": "Council of eight ministers headed by the Peshwa; each responsible to the king, not a cabinet.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "afzal",
+      "prompt": "Whom did Shivaji kill at Pratapgad in 1659?",
+      "answer": "Afzal Khan, the Bijapur general.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "navy",
+      "prompt": "Which sea fort did Shivaji build?",
+      "answer": "Sindhudurg, among others, for a coastal navy.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "saints",
+      "prompt": "Name two saints linked with 'Maharashtra dharma'.",
+      "answer": "Tukaram and Samarth Ramdas.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Marathas** rose in the western Deccan in the 17th century as soldiers and revenue officials of Ahmadnagar and Bijapur. **Shivaji**, son of Shahji Bhonsle, built an independent kingdom, **swarajya**, between the Mughals and Bijapur."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Terrain",
+              "text": "Western Ghats, hill forts, narrow passes: ideal for **ganimi kava** (guerrilla war)."
+            },
+            {
+              "label": "Social base",
+              "text": "Maratha–Kunbi peasantry and village officers seeking status."
+            },
+            {
+              "label": "Resources",
+              "text": "Compact home territory plus **chauth** and **sardeshmukhi** from outside it."
+            },
+            {
+              "label": "Successors",
+              "text": "Sambhaji (1680–89), Rajaram, Tarabai."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Regional kingdoms and the Marathas: Shivaji, the Peshwas and eighteenth-century states\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "1646–1659",
+              "Early forts; clash with Bijapur",
+              "Torna 1646; Afzal Khan killed 1659"
+            ],
+            [
+              "1660–1665",
+              "Conflict with the Mughals",
+              "Night attack on Shaista Khan 1663; Surat raided 1664; Purandar 1665"
+            ],
+            [
+              "1666–1670",
+              "Agra visit and escape; recovery",
+              "Escape from Agra 1666; forts retaken; Surat again 1670"
+            ],
+            [
+              "1674",
+              "Coronation as Chhatrapati",
+              "Raigad; new era and coinage"
+            ],
+            [
+              "1677–1678",
+              "Southern campaign",
+              "Gingee and Vellore taken; alliance with Golconda"
+            ],
+            [
+              "Administration",
+              "Ashtapradhan; revenue survey; cash salaries; forts under three officers",
+              "Annaji Datto's assessment; no hereditary jagirs as a rule"
+            ],
+            [
+              "Military",
+              "Light cavalry (bargir and silahdar), infantry (Mavalis), navy",
+              "About 240 forts held at his death"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "M.G. Ranade",
+              "1900",
+              "Rise as a national movement prepared by bhakti saints"
+            ],
+            [
+              "Jadunath Sarkar",
+              "1919",
+              "Shivaji's genius; no lasting national state because of caste divisions"
+            ],
+            [
+              "Satish Chandra",
+              "—",
+              "Socio-economic roots: agrarian tension, upward mobility of Maratha gentry"
+            ],
+            [
+              "Andre Wink, Land and Sovereignty in India",
+              "1986",
+              "'Fitna': power grew by drawing in and co-opting rivals' intermediaries"
+            ],
+            [
+              "Stewart Gordon, The Marathas 1600–1818",
+              "1993",
+              "Deshmukh families, revenue and gradual state-building"
+            ],
+            [
+              "Sabhasad Bakhar",
+              "1694",
+              "Near-contemporary Marathi chronicle"
+            ],
+            [
+              "Maharashtra dharma",
+              "17th century",
+              "Tukaram, Ramdas, Eknath: shared language and ethics across castes"
+            ],
+            [
+              "Jai Singh's Purandar campaign",
+              "1665",
+              "Mughal attempt to co-opt Shivaji; failure at Agra, 1666"
+            ],
+            [
+              "Maratha Military Landscapes of India",
+              "UNESCO 2025",
+              "Twelve forts including Raigad, Pratapgad, Sindhudurg, Gingee"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Nature of the movement",
+              "text": "National and religious (Ranade), personal state-building (Sarkar), or agrarian and social (Chandra); each explains part."
+            },
+            {
+              "label": "Chauth",
+              "text": "Protection payment to Marathas; plunder to those taxed; it financed the state but bred hostility."
+            },
+            {
+              "label": "Religious policy",
+              "text": "Shivaji employed Muslims in army and navy and respected mosques and the Quran, as Khafi Khan concedes; he also used Hindu royal symbols for legitimacy."
+            },
+            {
+              "label": "Coronation",
+              "text": "Needed to outrank other Maratha families and deshmukhs; orthodox objection to his kshatriya status."
+            },
+            {
+              "label": "Institutional limit",
+              "text": "Ashtapradhan depended on the king; after 1680 succession disputes surfaced."
+            },
+            {
+              "label": "Mughal failure",
+              "text": "Aurangzeb neither conciliated nor crushed; Purandar's terms were wasted at Agra."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Administrative legacy",
+              "text": "Regulated revenue, direct dealing with cultivators, salaried officers: a contrast with the later confederacy."
+            },
+            {
+              "label": "Naval legacy",
+              "text": "Coastal forts and fleet; the Indian Navy adopted an ensign inspired by Shivaji's seal in 2022."
+            },
+            {
+              "label": "Done (UNESCO)",
+              "text": "Maratha Military Landscapes inscribed in 2025."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Distinguish Shivaji's compact swarajya from the 18th-century expansionist confederacy."
+            },
+            {
+              "label": "Causation formula",
+              "text": "Geography + bhakti + sultanate service + leadership."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Shivaji showed that a regional power with popular roots could defy an empire."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Account for the rise of the Marathas in the seventeenth century. What was Shivaji's contribution? (15 marks)",
+          "steps": [
+            "Intro: western Deccan; between Mughals and Bijapur.",
+            "Geography and military: Sahyadri forts, guerrilla war, Mavali infantry.",
+            "Social and cultural: bhakti saints, Marathi, Maratha–Kunbi mobility (Ranade, Chandra).",
+            "Political training: service in Ahmadnagar and Bijapur; Malik Ambar; Shahji.",
+            "Shivaji: forts, Ashtapradhan, revenue reform, navy, coronation 1674.",
+            "Conclusion: conditions made it possible; leadership made it a state.",
+            "For 10 marks: merge social with political training."
+          ],
+          "answer": "Favourable terrain, a shared regional culture and military experience were organised by Shivaji into a disciplined, fort-based state."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Account for: Maratha rise; wants weighted causes and historians."
+            },
+            {
+              "angle": "Evaluate: Shivaji's administration; wants civil, revenue, military features."
+            },
+            {
+              "angle": "Critically examine: chauth and sardeshmukhi; wants function and criticism."
+            },
+            {
+              "angle": "Discuss: role of the bhakti movement in Maratha consciousness; wants saints and limits."
+            },
+            {
+              "angle": "Compare: Shivaji's state with the Peshwa-era confederacy; wants centralised versus loose."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

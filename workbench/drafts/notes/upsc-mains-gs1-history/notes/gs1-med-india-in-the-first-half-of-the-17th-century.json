@@ -1,0 +1,334 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-med-india-in-the-first-half-of-the-17th-century",
+  "title": "India in the first half of the seventeenth century: Jahangir and Shah Jahan",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Medieval India",
+    "topic_id": "466003f2-97e7-4131-a364-0e1648d6a2d0",
+    "microtopic_id": "375cb7d7-58c9-4dc0-8ae0-3493df54885b",
+    "microtopic_name": "India in the first half of the 17th century"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part II, Themes 8 and 9",
+    "Jahangir, Tuzuk-i-Jahangiri; Abdul Hamid Lahori, Padshahnama",
+    "Sir Thomas Roe, Embassy (1615-19); Francois Bernier, Travels in the Mogul Empire",
+    "Satish Chandra, History of Medieval India (Orient BlackSwan), chapters on Jahangir and Shah Jahan",
+    "UNESCO World Heritage List: Taj Mahal (1983); Red Fort Complex (2007)"
+  ],
+  "one_line": "Under Jahangir and Shah Jahan (1605–58) the empire was stable and commercially expansive, with art and architecture at their peak; rising expenditure, the jagir gap and a failed Central Asian venture signalled strain.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "mewar",
+      "prompt": "When did Mewar make peace with the Mughals?",
+      "answer": "1615; Rana Amar Singh, under Jahangir.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "roe",
+      "prompt": "Which English envoys came to Jahangir's court?",
+      "answer": "William Hawkins (1608–11) and Sir Thomas Roe (1615–19).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "qand",
+      "prompt": "When was Qandahar finally lost to Persia?",
+      "answer": "1649, after being lost in 1622 and regained in 1638.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "balkh",
+      "prompt": "Which Central Asian campaign failed under Shah Jahan?",
+      "answer": "Balkh and Badakhshan, 1646–47.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "taj",
+      "prompt": "When was the Taj Mahal built?",
+      "answer": "About 1632–53, at Agra, for Mumtaz Mahal.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "famine",
+      "prompt": "Which famine did Peter Mundy describe?",
+      "answer": "The Gujarat and Deccan famine of 1630–32.",
+      "section_key": "issues"
+    },
+    {
+      "key": "dara",
+      "prompt": "Which works are associated with Dara Shukoh?",
+      "answer": "Majma-ul-Bahrain and Sirr-i-Akbar, a Persian translation of the Upanishads (1657).",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The reigns of **Jahangir (1605–27)** and **Shah Jahan (1628–58)** continued Akbar's framework: alliance with Rajputs, mansab–jagir system, zabt revenue. The empire was the world's leading textile exporter and absorbed large inflows of silver."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Political",
+              "text": "Nur Jahan's influence after **1611**; princes' revolts; war of succession **1657–58**."
+            },
+            {
+              "label": "Frontiers",
+              "text": "Qandahar contested with the Safavids; Deccan settled in **1636**."
+            },
+            {
+              "label": "Europeans",
+              "text": "English factory at Surat (**1613**); Dutch on the Coromandel; Portuguese expelled from Hugli (**1632**)."
+            },
+            {
+              "label": "Culture",
+              "text": "Painting under Jahangir; marble architecture under Shah Jahan."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Mughal empire: rulers, battles and succession, 1526-1857\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "1605–1611",
+              "Jahangir's accession; Khusrau's revolt",
+              "Guru Arjan executed, 1606; 'chain of justice'"
+            ],
+            [
+              "1611–1627",
+              "Nur Jahan and her family prominent",
+              "Itimad-ud-daula, Asaf Khan; Mahabat Khan's coup, 1626"
+            ],
+            [
+              "1615",
+              "Mewar reconciled",
+              "Rana Amar Singh; Roe at court"
+            ],
+            [
+              "1628–1636",
+              "Shah Jahan's accession; Deccan settlement",
+              "Ahmadnagar annexed 1633"
+            ],
+            [
+              "1638–1649",
+              "North-west ventures",
+              "Qandahar; Balkh campaign 1646–47"
+            ],
+            [
+              "1639–1656",
+              "Shahjahanabad built",
+              "Red Fort, Jama Masjid; Peacock Throne"
+            ],
+            [
+              "1657–1658",
+              "War of succession",
+              "Dharmat and Samugarh, 1658; Aurangzeb crowned"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Tuzuk-i-Jahangiri",
+              "1605–24",
+              "Emperor's memoir: natural history, twelve ordinances"
+            ],
+            [
+              "Roe's Embassy",
+              "1615–19",
+              "English view of the court; trading privileges"
+            ],
+            [
+              "Bernier, Travels",
+              "1656–68",
+              "Argued absence of private property in land; shaped European ideas of 'oriental despotism'"
+            ],
+            [
+              "Peter Mundy",
+              "1630–32",
+              "Eyewitness of the Gujarat famine"
+            ],
+            [
+              "Mansab changes",
+              "17th century",
+              "Du-aspa sih-aspa (Jahangir); month-scale pay (Shah Jahan): signs of the jama–hasil gap"
+            ],
+            [
+              "W.H. Moreland, From Akbar to Aurangzeb",
+              "1923",
+              "Rising revenue demand; peasant distress"
+            ],
+            [
+              "Irfan Habib",
+              "1963",
+              "Jagir transfers encouraged over-extraction"
+            ],
+            [
+              "Tapan Raychaudhuri; Om Prakash",
+              "1982; 1985",
+              "Expanding trade, bullion inflow, artisan production"
+            ],
+            [
+              "Ustad Mansur; Abul Hasan",
+              "early 17th century",
+              "Naturalist and portrait painting at its height"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "'Golden age' of Shah Jahan",
+              "text": "Magnificence at court alongside a revenue demand raised towards half the produce."
+            },
+            {
+              "label": "Famine relief",
+              "text": "1630–32 exposed limits of state relief despite remissions and kitchens."
+            },
+            {
+              "label": "Jagir strain",
+              "text": "More mansabdars than assignable revenue; reduced contingents accepted officially."
+            },
+            {
+              "label": "Qandahar and Balkh",
+              "text": "Heavy cost, no gain; damaged military prestige."
+            },
+            {
+              "label": "Succession",
+              "text": "No fixed rule; 1658 destroyed princes and senior nobles."
+            },
+            {
+              "label": "European trade",
+              "text": "Brought silver and demand for textiles, but also naval dependence and fortified enclaves."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Balanced formula",
+              "text": "Outward stability with inward fiscal and structural stress."
+            },
+            {
+              "label": "Economic lesson",
+              "text": "India's export strength lay in textiles made by low-cost skilled artisans; state took the surplus, invested little in technology."
+            },
+            {
+              "label": "Plural tradition",
+              "text": "Dara Shukoh's translation project is the reign's reference point for Hindu–Muslim intellectual exchange."
+            },
+            {
+              "label": "Done (ASI and UNESCO)",
+              "text": "Taj Mahal (1983), Agra Fort (1983), Red Fort (2007) inscribed; Taj Trapezium Zone under M.C. Mehta v. Union of India (1996)."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Link the war of succession to the absence of primogeniture."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "The seeds of the 18th-century crisis were sown in the empire's most splendid decades."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The reign of Shah Jahan marked the climax of the Mughal empire, yet it carried the germs of decline.\" Examine. (15 marks)",
+          "steps": [
+            "Intro: 1628–58; continuity of Akbar's system.",
+            "Climax: territorial stability, Deccan treaties, trade and bullion, architecture.",
+            "Strain in finance: higher revenue demand, court and building expenditure, famine 1630–32.",
+            "Strain in structure: jama–hasil gap, month scales; failed Qandahar and Balkh campaigns.",
+            "Political: succession war of 1657–58.",
+            "Conclusion: splendour financed by pressure on the agrarian base.",
+            "For 10 marks: merge the two strain heads."
+          ],
+          "answer": "Shah Jahan's reign shows the empire at its richest and most ordered, with fiscal and jagirdari stresses already visible beneath."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: climax and germs of decline; wants paired evidence."
+            },
+            {
+              "angle": "Assess: role of Nur Jahan in Jahangir's reign; wants influence and its limits."
+            },
+            {
+              "angle": "Discuss: European trading companies in early 17th-century India; wants bases, goods, privileges."
+            },
+            {
+              "angle": "Evaluate: foreign travellers' accounts of Mughal India; wants Roe, Bernier, value and bias."
+            },
+            {
+              "angle": "Analyse: Mughal Central Asian and Qandahar policy; wants aims and failure."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

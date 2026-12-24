@@ -1,0 +1,325 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wh-world-war-ii",
+  "title": "World War II: causes, turning points and the post-war order",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "World History",
+    "topic_id": "b47fed60-c53b-41ee-a992-f0a5e98945c6",
+    "microtopic_id": "fcbca25c-a534-408b-a390-2e894b7f78ee",
+    "microtopic_name": "World War II"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Charter of the United Nations (26 June 1945)",
+    "Atlantic Charter (14 August 1941); Yalta and Potsdam Conference communiques (1945)",
+    "Norman Lowe, Mastering Modern World History (Macmillan), chapters 5-6",
+    "Arjun Dev and Indira Arjun Dev, History of the World (Orient BlackSwan)",
+    "NCERT Class XII, Contemporary World Politics, chapter on international organisations"
+  ],
+  "one_line": "The Second World War (1939–45), caused by fascist expansion and failed collective security, was a global total war that ended European primacy, created the UN and Bretton Woods order, and hastened decolonisation.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "start",
+      "prompt": "Dates that frame the war?",
+      "answer": "1 September 1939 (invasion of Poland) to 2 September 1945 (Japan's formal surrender).",
+      "section_key": "core"
+    },
+    {
+      "key": "barb",
+      "prompt": "What was Operation Barbarossa?",
+      "answer": "Germany's invasion of the USSR, 22 June 1941.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "pearl",
+      "prompt": "When did Japan attack Pearl Harbor?",
+      "answer": "7 December 1941, bringing the USA into the war.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "stalin",
+      "prompt": "Which battle is the turning point on the Eastern Front?",
+      "answer": "Stalingrad, August 1942 to February 1943.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "dday",
+      "prompt": "When was D-Day?",
+      "answer": "6 June 1944, the Allied landing in Normandy.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bomb",
+      "prompt": "Dates of the atomic bombings?",
+      "answer": "Hiroshima 6 August and Nagasaki 9 August 1945.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "un",
+      "prompt": "When did the UN Charter come into force?",
+      "answer": "24 October 1945; signed at San Francisco on 26 June 1945.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The war set the **Axis** (Germany, Italy, Japan) against the **Allies** (Britain, the USSR, the USA, China and others). It joined two conflicts: Hitler's war in Europe and Japan's in Asia and the Pacific."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Causes",
+              "text": "Versailles grievances, Depression, fascist ideology, appeasement, League's failure, Nazi–Soviet Pact."
+            },
+            {
+              "label": "Character",
+              "text": "Total war; civilians targeted; the Holocaust killed about six million Jews."
+            },
+            {
+              "label": "Conferences",
+              "text": "Atlantic Charter 1941; Tehran 1943; Yalta and Potsdam 1945."
+            },
+            {
+              "label": "End",
+              "text": "Germany surrendered 8 May 1945; Japan in August–September 1945."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "1939–1941",
+              "Axis ascendancy",
+              "Blitzkrieg; fall of France June 1940; Battle of Britain"
+            ],
+            [
+              "1941",
+              "War becomes global",
+              "Barbarossa; Pearl Harbor"
+            ],
+            [
+              "1942–1943",
+              "Turning points",
+              "Midway June 1942; El Alamein; Stalingrad"
+            ],
+            [
+              "1944–1945",
+              "Allied victory",
+              "D-Day; fall of Berlin; atomic bombs"
+            ],
+            [
+              "1944–1945",
+              "Planning the peace",
+              "Bretton Woods July 1944; Yalta February 1945; San Francisco June 1945"
+            ],
+            [
+              "Political results",
+              "Two superpowers; Europe divided; decolonisation",
+              "Germany occupied in four zones; India 1947; Indonesia 1949"
+            ],
+            [
+              "Legal and moral results",
+              "War-crimes trials; human rights",
+              "Nuremberg 1945–46; Tokyo 1946–48; Universal Declaration 1948"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Richard Overy, Why the Allies Won",
+              "1995",
+              "Production, technology, Soviet resilience, coalition management"
+            ],
+            [
+              "A.J.P. Taylor",
+              "1961",
+              "Shared blame for the outbreak"
+            ],
+            [
+              "Ian Kershaw",
+              "1998–2000",
+              "Hitler's ideology central to the war and genocide"
+            ],
+            [
+              "Bretton Woods institutions",
+              "1944",
+              "IMF and World Bank; dollar-gold system"
+            ],
+            [
+              "Marshall Plan",
+              "1948",
+              "US aid for European recovery"
+            ],
+            [
+              "Justice Radhabinod Pal's dissent at Tokyo",
+              "1948",
+              "Questioned 'victors' justice'"
+            ],
+            [
+              "India in the war",
+              "1939–45",
+              "About 2.5 million in the Indian Army, the largest volunteer force; Bengal famine 1943; Quit India; INA"
+            ],
+            [
+              "Sterling balances",
+              "1945",
+              "Britain owed India over a billion pounds: creditor colony"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why the Axis lost",
+              "text": "Overstretch on two fronts, inferior resources, strategic errors (Barbarossa, declaring war on the USA)."
+            },
+            {
+              "label": "Atomic bombs",
+              "text": "Justified as shortening the war and saving lives; criticised as unnecessary against a near-defeated Japan and as a signal to the USSR."
+            },
+            {
+              "label": "Yalta",
+              "text": "Realistic recognition of Soviet presence in Eastern Europe, or a sell-out."
+            },
+            {
+              "label": "Strategic bombing",
+              "text": "Dresden, Tokyo: military necessity versus moral cost."
+            },
+            {
+              "label": "Colonial hypocrisy",
+              "text": "Atlantic Charter's self-determination not meant for colonies, said Churchill."
+            },
+            {
+              "label": "Scale",
+              "text": "Estimated deaths of sixty million or more, mostly civilians."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done (1945)",
+              "text": "UN with Security Council and veto for five permanent members; ICJ; ECOSOC."
+            },
+            {
+              "label": "Done (economy)",
+              "text": "IMF, World Bank, GATT (1947)."
+            },
+            {
+              "label": "Done (law)",
+              "text": "Nuremberg principles; Genocide Convention and Universal Declaration (1948); Geneva Conventions (1949)."
+            },
+            {
+              "label": "Reform debate",
+              "text": "Security Council still reflects 1945; India's claim to permanent membership (G4)."
+            },
+            {
+              "label": "For India",
+              "text": "War weakened Britain, created sterling balances, radicalised politics: independence in 1947."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "The war ended European empire and created the institutions the world still uses."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Assess the impact of the Second World War on the world order and on the process of decolonisation. (15 marks)",
+          "steps": [
+            "Intro: scale and dates.",
+            "Power shift: decline of Britain and France; USA and USSR as superpowers; division of Europe.",
+            "Institutions: UN, Bretton Woods, human-rights law.",
+            "Decolonisation: weakened metropoles, Japanese conquests broke colonial prestige, Atlantic Charter, nationalist armies; India, Indonesia, Indo-China.",
+            "Cold War and nuclear age.",
+            "Conclusion: bipolar, institutional, post-imperial order.",
+            "For 10 marks: merge Cold War into power shift."
+          ],
+          "answer": "The war replaced a Europe-centred imperial order with two superpowers, global institutions and a wave of new nations."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Assess: impact on world order and decolonisation; wants power, institutions, colonies."
+            },
+            {
+              "angle": "Analyse: causes of the war; wants long-term and immediate."
+            },
+            {
+              "angle": "Why: the Allies won; wants resources, strategy, coalition."
+            },
+            {
+              "angle": "Critically examine: use of atomic bombs; wants both arguments."
+            },
+            {
+              "angle": "Discuss: India and the Second World War; wants contribution, costs, political effects."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
