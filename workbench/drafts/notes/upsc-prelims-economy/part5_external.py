@@ -282,7 +282,7 @@ def build():
               ("Integration ladder", "Preferential trade agreement → free trade area → customs union (common external tariff) → common market → economic union."),
               ("Agreements", "CEPA with the UAE (2022); ECTA with Australia (2022); TEPA with EFTA (signed 2024, in force 1 October 2025); CETA with the United Kingdom (signed 24 July 2025). India left the RCEP talks in November 2019."),
               ("Trade remedies", "The DGTR recommends anti-dumping, countervailing and safeguard duties.")),
-            FIG(F("fta-watch", "Recent trade agreements", "EU FTA talks concluded January 2026 (signature pending); New Zealand FTA signed 27 April 2026; US talks continuing", "2026-09-11", "Department of Commerce", stale_by=SOON))),
+            FIG({**F("fta-watch", "Recent trade agreements", "NZ FTA signed 27 April 2026; EU FTA signed 16 December 2026; US interim deal agreed 14 December 2026, not yet in force", "2026-12-16", "Department of Commerce", stale_by=SOON), "revised_at": "2026-12-24T10:00:00+05:30"})),
          S("apply", "Applying it",
             WE("Consider the following: (1) Under WTO rules, direct payments to farmers not linked to production fall in the green box. (2) The de minimis limit for developing countries is 5% of the value of production. (3) National treatment means equal tariffs for all trading partners. How many are correct?",
                ["Statement 1: decoupled income support is green box. Correct.",

@@ -216,9 +216,9 @@
             {
               "key": "upi-fy26",
               "claim": "UPI volume, 2025-26",
-              "value": "About 218.6 billion transactions in the year; monthly volumes above 24 billion by August 2026",
+              "value": "About 241.6 billion transactions worth about ₹314 lakh crore; monthly volumes above 24 billion by August 2026",
               "as_of": "2026-03-31",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "NPCI"
             },

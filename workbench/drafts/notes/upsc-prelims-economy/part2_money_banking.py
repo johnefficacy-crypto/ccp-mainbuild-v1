@@ -556,7 +556,7 @@ def build():
               ("Safety", "Card **tokenisation** (2022) replaces card numbers with tokens; payment data must be stored in India (April 2018 direction); two-factor authentication."),
               ("Other terms", "Prepaid payment instruments (wallets); payment aggregators need RBI authorisation; **Digital Payments Index** (RBI, base March 2018 = 100)."),
               ("Digital public infrastructure", "India Stack: Aadhaar (identity), UPI (payments), DigiLocker and account aggregators (data).")),
-            FIG(F("upi-fy26", "UPI volume, 2025-26", "About 218.6 billion transactions in the year; monthly volumes above 24 billion by August 2026", "2026-03-31", "NPCI", stale_by=HALF),
+            FIG({**F("upi-fy26", "UPI volume, 2025-26", "About 241.6 billion transactions worth about ₹314 lakh crore; monthly volumes above 24 billion by August 2026", "2026-03-31", "NPCI", stale_by=HALF), "revised_at": "2026-12-24T10:00:00+05:30"},
                 F("upi-limit", "UPI per-transaction limit", "₹1 lakh in general; ₹5 lakh for specified categories; up to ₹10 lakh for some verified merchants (September 2025)", "2025-09-15", "NPCI", stale_by=HALF))),
          S("apply", "Applying it",
             WE("Consider the following: (1) UPI is operated by the Reserve Bank of India. (2) RTGS settles transactions in batches. (3) e-RUPI is a central bank digital currency. How many are correct?",
