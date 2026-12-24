@@ -1,0 +1,322 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-sec-social-media-and-internal-security",
+  "title": "Social media and internal-security threats: misuse, regulation and rights",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Internal Security",
+    "topic_id": "a0066022-5184-4ae9-b0b8-05edfc283e8c",
+    "microtopic_id": "26a1506e-c212-48b3-ab7d-ac33f38f6292",
+    "microtopic_name": "Social media and internal-security threats"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Information Technology Act, 2000 (as amended in 2008): Sections 69A and 79",
+    "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+    "Shreya Singhal v. Union of India (2015); Anuradha Bhasin v. Union of India (2020)",
+    "Tehseen S. Poonawalla v. Union of India (2018)"
+  ],
+  "one_line": "Social media speeds up rumours, radicalisation and influence operations; India regulates through Section 69A and the 2021 intermediary rules, within the limits set by Shreya Singhal and Anuradha Bhasin.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "s-69a",
+      "prompt": "What does Section 69A of the IT Act allow?",
+      "answer": "The Centre to direct blocking of online content on grounds such as sovereignty, security of the State and public order.",
+      "section_key": "core"
+    },
+    {
+      "key": "s-79",
+      "prompt": "What is 'safe harbour'?",
+      "answer": "Section 79 protects intermediaries from liability for user content if they observe due diligence and act on lawful orders.",
+      "section_key": "core"
+    },
+    {
+      "key": "ssmi",
+      "prompt": "Who is a significant social media intermediary?",
+      "answer": "A platform with over 50 lakh registered users in India; it must appoint compliance, nodal and grievance officers in India.",
+      "section_key": "core"
+    },
+    {
+      "key": "trace",
+      "prompt": "What is the traceability rule?",
+      "answer": "Rule 4(2): significant messaging platforms must enable identification of the first originator of a message on a court or Section 69 order.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "singhal",
+      "prompt": "What did Shreya Singhal (2015) decide?",
+      "answer": "Struck down Section 66A as vague and overbroad; upheld Section 69A; read down Section 79 to require a court or government order.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "poona",
+      "prompt": "What did Tehseen Poonawalla (2018) direct?",
+      "answer": "Nodal officers and preventive, remedial and punitive steps against mob lynching, including curbing inflammatory messages.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Social media gives every user reach without an editor. The same features that help citizens and police also aid **rumour, hate, recruitment and foreign influence**. Regulation rests on the **IT Act (Sections 69A, 79)** and the **Intermediary Rules 2021**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Threat forms",
+              "text": "Fake news and communal rumour; online radicalisation and recruitment; mobilisation of violent crowds; deepfakes; honey-trapping of personnel; doxxing."
+            },
+            {
+              "label": "Rules 2021",
+              "text": "Due diligence, grievance redress in fixed time, officers resident in India, monthly compliance reports, traceability for large messaging services."
+            },
+            {
+              "label": "Limits",
+              "text": "Article **19(1)(a)** with restrictions only under **19(2)**; proportionality test."
+            },
+            {
+              "label": "Positive use",
+              "text": "Disaster alerts, police outreach, counter-speech, crowd-sourced leads."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Data protection and digital governance' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Communal and mob violence",
+              "Morphed videos and rumours trigger violence faster than the State can respond",
+              "Exodus of North-Eastern people from Bengaluru (2012); lynchings over child-lifting rumours (2018)"
+            ],
+            [
+              "Radicalisation",
+              "Closed groups and encrypted channels used for propaganda and recruitment",
+              "NIA cases on online ISIS modules"
+            ],
+            [
+              "Influence operations",
+              "Coordinated inauthentic accounts run from abroad",
+              "Blocking of channels and handles under Section 69A"
+            ],
+            [
+              "Operational security",
+              "Personnel targeted for information",
+              "Advisories restricting app use by armed forces"
+            ],
+            [
+              "Rights",
+              "Blocking, shutdowns and traceability affect speech and privacy",
+              "*Anuradha Bhasin* (2020); *Puttaswamy* (2017)"
+            ],
+            [
+              "Platform accountability",
+              "Algorithms amplify outrage; moderation in Indian languages is thin",
+              "Grievance Appellate Committees (2022)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Blocking Rules under Section 69A",
+              "2009",
+              "Procedure and confidentiality of blocking orders"
+            ],
+            [
+              "Shreya Singhal",
+              "2015",
+              "Limits on speech offences; intermediary liability"
+            ],
+            [
+              "Telecom suspension rules",
+              "2017",
+              "Legal basis for internet shutdowns"
+            ],
+            [
+              "Tehseen Poonawalla",
+              "2018",
+              "Anti-lynching directions"
+            ],
+            [
+              "Anuradha Bhasin",
+              "2020",
+              "Shutdown orders must be published, necessary and proportionate"
+            ],
+            [
+              "Intermediary Rules",
+              "2021",
+              "Due diligence and traceability"
+            ],
+            [
+              "Grievance Appellate Committees",
+              "2022",
+              "Appeal against platform decisions"
+            ],
+            [
+              "Bombay High Court on the Fact Check Unit rule",
+              "2024",
+              "2023 amendment struck down as unconstitutional"
+            ],
+            [
+              "Bharatiya Nyaya Sanhita, Section 353",
+              "2023",
+              "False statements and rumours causing public mischief"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Speed and scale",
+              "text": "Virality outpaces verification and police response."
+            },
+            {
+              "label": "Encryption",
+              "text": "End-to-end encryption blocks lawful access; breaking it weakens everyone's security."
+            },
+            {
+              "label": "Jurisdiction",
+              "text": "Platforms and data sit abroad; compliance varies."
+            },
+            {
+              "label": "Over-breadth risk",
+              "text": "Vague grounds and secrecy of blocking orders invite challenge."
+            },
+            {
+              "label": "Shutdowns",
+              "text": "Blunt tool with economic and humanitarian cost."
+            },
+            {
+              "label": "Capacity",
+              "text": "Few police units can do open-source intelligence or handle regional-language content."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Intermediary Rules 2021; I4C social media labs; advisories on deepfakes; fact-check units in several States and PIB."
+            },
+            {
+              "label": "Done",
+              "text": "Temporary Suspension of Telecommunication Services Rules 2024 under the new telecom law."
+            },
+            {
+              "label": "Supreme Court in *Bhasin*",
+              "text": "Publish orders, review them periodically, use the least restrictive measure."
+            },
+            {
+              "label": "Standing Committee on Communications and IT",
+              "text": "Codify shutdown criteria and study their effectiveness."
+            },
+            {
+              "label": "Counter-speech",
+              "text": "Rapid official rebuttal, community influencers and digital literacy in schools."
+            },
+            {
+              "label": "Platform duty",
+              "text": "Risk assessments, local-language moderation and transparency on algorithms and takedowns."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Social media has become a force multiplier for threats to internal security. Examine, and discuss how the State can respond without undermining free speech. (15 marks)",
+          "steps": [
+            "Intro: reach without gatekeeping; Article 19(1)(a) and 19(2).",
+            "Threats: rumour-led violence (2012, 2018), radicalisation, influence operations, deepfakes, honey-traps.",
+            "State tools: Section 69A, Intermediary Rules 2021, traceability, shutdowns, criminal law.",
+            "Rights limits: *Shreya Singhal*, *Bhasin*, privacy; Fact Check Unit ruling 2024.",
+            "Balanced response: targeted and transparent orders, platform accountability, counter-speech, police capacity, literacy.",
+            "Conclusion: narrow, reviewable restrictions plus resilience of users.",
+            "For 10 marks: merge State tools and rights limits."
+          ],
+          "answer": "The threat is real but so are the constitutional limits; targeted, transparent action and platform accountability work better than blanket curbs."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: social media as a security threat; wants forms with Indian cases."
+            },
+            {
+              "angle": "Critically examine: Intermediary Rules 2021; wants aims, traceability and rights objections."
+            },
+            {
+              "angle": "Discuss: internet shutdowns; wants legal basis, *Bhasin* test, costs."
+            },
+            {
+              "angle": "Analyse: online radicalisation; wants process and counter-measures."
+            },
+            {
+              "angle": "Comment: deepfakes and elections or public order; wants law and platform role."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-env-recent-marine-coastal-degradation",
+  "title": "Recent developments: marine and coastal ecosystem degradation",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Environment, Ecology and Bio-diversity",
+    "topic_id": "a139fb79-c0d6-4006-a918-07f4b3179e07",
+    "microtopic_id": "76558b71-03c7-4831-a443-e8cc4629059e",
+    "microtopic_name": "Recent developments: marine & coastal ecosystem degradation"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Agreement under UNCLOS on Marine Biological Diversity of Areas beyond National Jurisdiction (BBNJ Agreement, 2023)",
+    "WTO Agreement on Fisheries Subsidies (2022)",
+    "Coastal Regulation Zone Notification, 2019",
+    "Forest Survey of India, India State of Forest Report 2023 (mangrove cover)"
+  ],
+  "one_line": "Marine heat, plastic, shipping accidents and overfishing are degrading seas and coasts; the High Seas Treaty and fisheries-subsidy rules are new global tools India must now implement.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "bbnj",
+      "prompt": "What are the four pillars of the BBNJ Agreement?",
+      "answer": "Marine genetic resources with benefit sharing; area-based tools including marine protected areas; environmental impact assessment; capacity building and technology transfer.",
+      "section_key": "core"
+    },
+    {
+      "key": "bleach",
+      "prompt": "What causes coral bleaching?",
+      "answer": "Heat stress makes corals expel their symbiotic algae (zooxanthellae); prolonged stress kills the coral.",
+      "section_key": "core"
+    },
+    {
+      "key": "fourth",
+      "prompt": "When was the fourth global bleaching event declared?",
+      "answer": "April 2024 by NOAA; earlier global events were in 1998, 2010 and 2014-17.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "wto",
+      "prompt": "What does the WTO fisheries agreement prohibit?",
+      "answer": "Subsidies for illegal, unreported and unregulated fishing, for overfished stocks and for unregulated high-seas fishing.",
+      "section_key": "core"
+    },
+    {
+      "key": "isa",
+      "prompt": "Which body regulates seabed mining beyond national jurisdiction?",
+      "answer": "The International Seabed Authority, Kingston, under UNCLOS Part XI.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "mangrove",
+      "prompt": "What is India's mangrove cover?",
+      "answer": "About 4,992 sq km (ISFR 2023), a small decline from 2021; West Bengal and Gujarat have the most.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Standing background.** India has a coast of about 7,500 km (by the older measure), an EEZ of about 2 million sq km, and reefs, mangroves, seagrass and lagoons that protect shores and fisheries. Law: **CRZ 2019**, Wild Life (Protection) Act, **UNCLOS 1982**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Stressors",
+              "text": "Marine heatwaves and acidification, sewage and nutrient run-off, plastics, oil and chemical spills, overfishing, coastal construction, sand mining."
+            },
+            {
+              "label": "Global tools",
+              "text": "BBNJ Agreement (**2023**); WTO fisheries subsidies agreement (**2022**); Kunming-Montreal 30 by 30 target."
+            },
+            {
+              "label": "National",
+              "text": "MISHTI (2023) for mangroves; Deep Ocean Mission (2021); Pradhan Mantri Matsya Sampada Yojana."
+            },
+            {
+              "label": "Institutions",
+              "text": "MoES, INCOIS, NCCR, NCSCM; Coast Guard for pollution response."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Marine ecosystems and coral reefs' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Warming",
+              "Mass bleaching in Lakshadweep and Gulf of Mannar reefs",
+              "Fourth global bleaching event, 2024"
+            ],
+            [
+              "Shipping",
+              "Container losses and fires off Kerala exposed response gaps",
+              "MSC Elsa 3 sinking and plastic pellets, May 2025"
+            ],
+            [
+              "Plastics",
+              "No global treaty yet",
+              "Talks failed at Busan (2024) and Geneva (2025)"
+            ],
+            [
+              "High seas",
+              "New treaty allows protected areas beyond national waters",
+              "BBNJ in force 2026"
+            ],
+            [
+              "Fisheries",
+              "Subsidy disciplines against overfishing; India seeks space for small fishers",
+              "WTO agreement in force 2025"
+            ],
+            [
+              "Seabed minerals",
+              "Exploration expands as rules for exploitation are debated",
+              "India's exploration contracts with the ISA in the Indian Ocean"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "UNCLOS",
+              "1982",
+              "Maritime zones; duty to protect the marine environment (Part XII)"
+            ],
+            [
+              "Indian Ocean tsunami",
+              "2004",
+              "Value of mangroves and shelterbelts"
+            ],
+            [
+              "CRZ Notification",
+              "2019",
+              "Coastal regulation"
+            ],
+            [
+              "Deep Ocean Mission",
+              "2021",
+              "Samudrayaan; seabed resources; ocean climate services"
+            ],
+            [
+              "Dugong Conservation Reserve, Palk Bay",
+              "2022",
+              "First in India; seagrass protection"
+            ],
+            [
+              "BBNJ Agreement adopted",
+              "2023",
+              "High seas biodiversity"
+            ],
+            [
+              "MISHTI",
+              "2023",
+              "Mangrove plantation along the coast"
+            ],
+            [
+              "Third UN Ocean Conference, Nice",
+              "2025",
+              "Push for BBNJ ratification and ocean finance"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "bbnj",
+              "claim": "BBNJ Agreement",
+              "value": "60 ratifications reached September 2025; in force 17 January 2026; India's ratification status to be checked",
+              "as_of": "2026-01-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "UN Treaty Collection; Ministry of Earth Sciences"
+            },
+            {
+              "key": "wto",
+              "claim": "WTO Agreement on Fisheries Subsidies",
+              "value": "Entered into force 15 September 2025 after acceptance by two-thirds of members",
+              "as_of": "2025-09-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "World Trade Organization"
+            },
+            {
+              "key": "elsa",
+              "claim": "MSC Elsa 3",
+              "value": "Container ship sank off Kochi on 25 May 2025; plastic pellets washed ashore in Kerala and Tamil Nadu",
+              "as_of": "2025-05-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Directorate General of Shipping; Indian Coast Guard"
+            },
+            {
+              "key": "coast",
+              "claim": "Length of India's coastline (revised measure)",
+              "value": "About 11,098 km, against 7,516.6 km by the older method",
+              "as_of": "2025-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Home Affairs Annual Report; National Hydrographic Office"
+            },
+            {
+              "key": "plastic",
+              "claim": "Global plastics treaty talks",
+              "value": "Busan (2024) and Geneva (August 2025) sessions ended without agreed text",
+              "as_of": "2025-08-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "UNEP Intergovernmental Negotiating Committee"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Response capacity",
+              "text": "Oil-spill and hazardous-cargo contingency planning is thin outside major ports."
+            },
+            {
+              "label": "Data",
+              "text": "Reef, seagrass and fish-stock monitoring is patchy."
+            },
+            {
+              "label": "Livelihood trade-offs",
+              "text": "Subsidy cuts and protected areas affect small-scale fishers."
+            },
+            {
+              "label": "Coastal squeeze",
+              "text": "Ports, sea walls and tourism leave no room for mangroves to migrate inland."
+            },
+            {
+              "label": "Governance beyond borders",
+              "text": "Enforcement on the high seas depends on flag States."
+            },
+            {
+              "label": "Seabed mining risk",
+              "text": "Sediment plumes and loss of unknown species; a precautionary pause is sought by several States."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "India signed the BBNJ Agreement (September 2024); MISHTI; coral restoration trials; marine litter monitoring."
+            },
+            {
+              "label": "Done",
+              "text": "Revised measurement of coastline length; shoreline management plans; national oil-spill contingency plan."
+            },
+            {
+              "label": "BBNJ",
+              "text": "Domestic law and an institutional home for high-seas obligations."
+            },
+            {
+              "label": "WTO stance",
+              "text": "Special and differential treatment for artisanal fishers in the second-phase talks."
+            },
+            {
+              "label": "NCCR",
+              "text": "Soft shore protection and no-build setbacks based on the hazard line."
+            },
+            {
+              "label": "Liability",
+              "text": "Accede to and apply conventions on hazardous cargo and wreck removal; hold owners to polluter pays."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Recent events have exposed the vulnerability of India's marine and coastal ecosystems. Discuss, with reference to new global ocean governance instruments. (15 marks)",
+          "steps": [
+            "Intro: India's coast and EEZ; services of reefs and mangroves.",
+            "Recent evidence: 2024 bleaching, 2025 ship casualties off Kerala, mangrove dip in ISFR 2023, plastic pollution.",
+            "New instruments: BBNJ (four pillars), WTO fisheries subsidies, 30 by 30; stalled plastics treaty.",
+            "India's position and steps: signed BBNJ, MISHTI, Deep Ocean Mission; concerns for small fishers.",
+            "Gaps and way forward: spill response, monitoring, coastal space, liability, domestic BBNJ law.",
+            "Conclusion: blue economy depends on a healthy ocean.",
+            "For 10 marks: merge India's position into the way forward."
+          ],
+          "answer": "Heat, spills and plastic are outpacing protection; India should implement the new ocean treaties while defending small fishers and building response capacity."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: threats to coastal and marine ecosystems; wants recent evidence."
+            },
+            {
+              "angle": "Examine: BBNJ Agreement; wants pillars and significance for India."
+            },
+            {
+              "angle": "Analyse: WTO fisheries subsidies and India; wants sustainability against livelihood."
+            },
+            {
+              "angle": "Comment: shipping accidents and marine pollution; wants liability and preparedness."
+            },
+            {
+              "angle": "Critically examine: deep-sea mining; wants resource need against ecological risk."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

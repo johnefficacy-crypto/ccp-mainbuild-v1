@@ -1,0 +1,367 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-env-recent-climate-mitigation-industrial-transition",
+  "title": "Recent developments: climate mitigation and industrial transition",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Environment, Ecology and Bio-diversity",
+    "topic_id": "a139fb79-c0d6-4006-a918-07f4b3179e07",
+    "microtopic_id": "d594130c-6968-4204-a72c-1813a5c423a0",
+    "microtopic_name": "Recent developments: climate mitigation & industrial transition"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "India's Updated First Nationally Determined Contribution (2022) and Long-Term Low Emission Development Strategy (2022)",
+    "Energy Conservation (Amendment) Act, 2022; Carbon Credit Trading Scheme, 2023",
+    "National Green Hydrogen Mission (MNRE, 2023); Taxonomy of Green Steel (Ministry of Steel, 2024)",
+    "Regulation (EU) 2023/956 establishing a Carbon Border Adjustment Mechanism"
+  ],
+  "one_line": "India met its 2030 non-fossil capacity target early and is building a carbon market, green hydrogen and green steel base, while carbon border taxes and finance gaps shape the industrial transition.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "hard",
+      "prompt": "Which are the 'hard-to-abate' sectors?",
+      "answer": "Steel, cement, aluminium, fertiliser, refining and petrochemicals, heavy transport: process heat and process emissions are hard to electrify.",
+      "section_key": "core"
+    },
+    {
+      "key": "cbam",
+      "prompt": "Which goods does the EU CBAM cover first?",
+      "answer": "Iron and steel, aluminium, cement, fertilisers, electricity and hydrogen.",
+      "section_key": "core"
+    },
+    {
+      "key": "gs",
+      "prompt": "How does India's taxonomy define green steel?",
+      "answer": "Steel with emission intensity below 2.2 tonnes CO2 equivalent per tonne of finished steel; star ratings by threshold.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "nghm",
+      "prompt": "What is the National Green Hydrogen Mission target?",
+      "answer": "At least 5 million tonnes a year of green hydrogen by 2030; outlay Rs 19,744 crore.",
+      "section_key": "core"
+    },
+    {
+      "key": "ccts",
+      "prompt": "How does India's compliance carbon market set targets?",
+      "answer": "Greenhouse-gas emission-intensity targets per unit of output for obligated entities; over-achievers earn tradable certificates.",
+      "section_key": "core"
+    },
+    {
+      "key": "ncqg",
+      "prompt": "What did COP29 decide on finance?",
+      "answer": "A new collective goal of at least 300 billion dollars a year by 2035, within a 1.3 trillion dollar aspiration.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Standing background.** India's NDC seeks a **45%** cut in emission intensity and **50%** non-fossil power capacity by 2030, and net zero by **2070**. Power is decarbonising fastest; the harder task is **industry**, which needs clean heat, hydrogen, carbon capture and scrap-based production."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Tools",
+              "text": "PAT scheme (2012) evolving into the **Carbon Credit Trading Scheme (2023)**; PLI schemes for solar modules and batteries."
+            },
+            {
+              "label": "Hydrogen",
+              "text": "National Green Hydrogen Mission (**2023**): SIGHT incentives for electrolysers and production."
+            },
+            {
+              "label": "Trade pressure",
+              "text": "EU **CBAM**: reporting from October 2023, charges from 2026."
+            },
+            {
+              "label": "Supply chain",
+              "text": "Critical minerals and storage decide the pace of transition."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Carbon markets and climate metrics' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Power",
+              "Non-fossil capacity target met ahead of time; generation share lags capacity",
+              "Coal still supplies most units generated"
+            ],
+            [
+              "Carbon pricing",
+              "Compliance market with sector intensity targets",
+              "First targets notified in 2025"
+            ],
+            [
+              "Steel",
+              "World's first national green steel taxonomy",
+              "Threshold 2.2 tCO2e per tonne"
+            ],
+            [
+              "Trade",
+              "CBAM raises cost for steel and aluminium exporters",
+              "India has raised it at the WTO and in EU trade talks"
+            ],
+            [
+              "Finance",
+              "Global goal agreed but far below developing-country asks",
+              "NCQG at COP29"
+            ],
+            [
+              "Just transition",
+              "Coal districts and MSMEs need support",
+              "NITI Aayog and coal ministry work on mine closure"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Perform, Achieve and Trade",
+              "2012",
+              "Precursor to the carbon market"
+            ],
+            [
+              "Updated NDC",
+              "2022",
+              "2030 targets"
+            ],
+            [
+              "National Green Hydrogen Mission",
+              "2023",
+              "Clean feedstock and fuel for industry"
+            ],
+            [
+              "Carbon Credit Trading Scheme",
+              "2023",
+              "Indian Carbon Market"
+            ],
+            [
+              "COP28 Global Stocktake",
+              "2023",
+              "'Transitioning away from fossil fuels'; triple renewables by 2030"
+            ],
+            [
+              "Green steel taxonomy",
+              "2024",
+              "Definition and star rating"
+            ],
+            [
+              "COP29 Baku",
+              "2024",
+              "Finance goal; Article 6 rules"
+            ],
+            [
+              "National Critical Mineral Mission",
+              "2025",
+              "Securing lithium, cobalt, rare earths"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nf50",
+              "claim": "Non-fossil share of installed power capacity",
+              "value": "Crossed 50% in mid-2025, five years ahead of the 2030 target",
+              "as_of": "2025-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of New and Renewable Energy; CEA"
+            },
+            {
+              "key": "ccts",
+              "claim": "First CCTS emission-intensity targets",
+              "value": "Notified in 2025 for aluminium, cement, chlor-alkali, pulp and paper; start of trading to be checked",
+              "as_of": "2025-10-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Bureau of Energy Efficiency; MoEFCC"
+            },
+            {
+              "key": "cbam",
+              "claim": "EU CBAM timeline",
+              "value": "Transitional reporting October 2023 to December 2025; definitive phase from 1 January 2026",
+              "as_of": "2026-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "European Commission"
+            },
+            {
+              "key": "cop31",
+              "claim": "COP31, Antalya, November 2026",
+              "value": "Ran 9-22 November; cover decision reported as not adopted for want of consensus",
+              "as_of": "2026-11-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "UNFCCC"
+            },
+            {
+              "key": "ndc35",
+              "claim": "India's NDC for 2031-2035",
+              "value": "Reported as submitted April 2026: emission intensity 47% below 2005 by 2035; confirm",
+              "as_of": "2026-04-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "UNFCCC NDC registry; MoEFCC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Cost of clean industry",
+              "text": "Green hydrogen and carbon capture remain far costlier than fossil routes."
+            },
+            {
+              "label": "Grid integration",
+              "text": "Storage, transmission and flexible coal operation lag renewable additions."
+            },
+            {
+              "label": "CBAM exposure",
+              "text": "Exporters face carbon costs abroad before a domestic price is in place."
+            },
+            {
+              "label": "Finance",
+              "text": "High cost of capital; concessional and grant finance is scarce."
+            },
+            {
+              "label": "MSMEs",
+              "text": "Small foundries, kilns and textile units lack technology and credit."
+            },
+            {
+              "label": "Jobs and regions",
+              "text": "Coal-bearing States depend on coal revenue and employment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Carbon market framework and first sector targets; green hydrogen tenders; green steel taxonomy; storage viability-gap funding."
+            },
+            {
+              "label": "Done",
+              "text": "Nuclear Energy Mission and opening of the sector; critical-mineral mission and recycling incentives."
+            },
+            {
+              "label": "Long-term strategy 2022",
+              "text": "Hydrogen, electrification, material efficiency and CCUS for industry."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "CCUS policy framework (2022) and just-transition planning for coal regions."
+            },
+            {
+              "label": "Trade stance",
+              "text": "Seek recognition of India's carbon price under CBAM and contest unilateral measures."
+            },
+            {
+              "label": "Finance",
+              "text": "Climate taxonomy, sovereign green bonds and blended finance to lower capital cost."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "India has decarbonised its power capacity faster than promised, but industrial decarbonisation is the harder test. Discuss recent policy measures and the constraints they face. (15 marks)",
+          "steps": [
+            "Intro: NDC targets; 50% non-fossil capacity reached in 2025; industry as next frontier.",
+            "Measures: carbon market (2023; first targets 2025), green hydrogen mission, green steel taxonomy, PLI, critical minerals.",
+            "External push: CBAM from 2026; COP outcomes on finance and fossil transition.",
+            "Constraints: technology cost, finance, grid and storage, MSMEs, coal regions.",
+            "Way forward: domestic carbon price credited abroad, demand creation for green products, just transition, cheap capital.",
+            "Conclusion: competitiveness will increasingly depend on carbon intensity.",
+            "For 10 marks: merge the external push into measures."
+          ],
+          "answer": "Power has moved; steel, cement and chemicals need a carbon price, clean hydrogen and cheap finance, with trade measures adding urgency."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: industrial decarbonisation; wants sectors, tools and constraints."
+            },
+            {
+              "angle": "Examine: effect of CBAM on India; wants mechanism, exposure and response."
+            },
+            {
+              "angle": "Evaluate: Indian Carbon Market; wants design and risks."
+            },
+            {
+              "angle": "Analyse: green hydrogen and green steel policies; wants targets and cost barriers."
+            },
+            {
+              "angle": "Comment: outcome of recent COPs for developing countries; wants finance and equity."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

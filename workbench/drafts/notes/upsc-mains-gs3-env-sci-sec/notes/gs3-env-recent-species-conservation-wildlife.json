@@ -1,0 +1,367 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-env-recent-species-conservation-wildlife",
+  "title": "Recent developments: species conservation and wildlife management",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Environment, Ecology and Bio-diversity",
+    "topic_id": "a139fb79-c0d6-4006-a918-07f4b3179e07",
+    "microtopic_id": "b760b5e5-7807-4ca6-a920-6070a5761e1f",
+    "microtopic_name": "Recent developments: species conservation & wildlife management"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Wild Life (Protection) Act, 1972, as amended in 2022",
+    "National Tiger Conservation Authority, Status of Tigers, Co-predators and Prey in India 2022",
+    "M. K. Ranjitsinh v. Union of India (2024)",
+    "Framework Agreement on the Establishment of the International Big Cat Alliance (2024)"
+  ],
+  "one_line": "Counts of tigers, lions and dolphins are up and new alliances and reintroductions are under way; rising human-wildlife conflict and survey methods that revise numbers are the management test.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "ibca",
+      "prompt": "Which seven big cats does the IBCA cover?",
+      "answer": "Tiger, lion, leopard, snow leopard, cheetah, jaguar and puma; launched April 2023, headquartered in India.",
+      "section_key": "core"
+    },
+    {
+      "key": "cheetah",
+      "prompt": "When and where did Project Cheetah begin?",
+      "answer": "17 September 2022 at Kuno National Park, Madhya Pradesh, with cheetahs from Namibia; South African animals came in 2023.",
+      "section_key": "core"
+    },
+    {
+      "key": "gib",
+      "prompt": "What did M. K. Ranjitsinh (2024) decide?",
+      "answer": "Recalled the blanket undergrounding order for power lines in bustard habitat, set up an expert committee, and recognised a right against adverse effects of climate change.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "sched",
+      "prompt": "What did the 2022 amendment do to the schedules?",
+      "answer": "Reduced them from six to four and added a schedule for CITES-listed specimens.",
+      "section_key": "core"
+    },
+    {
+      "key": "conflict",
+      "prompt": "Which State declared human-wildlife conflict a State-specific disaster in 2024?",
+      "answer": "Kerala, in March 2024.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "dolphin",
+      "prompt": "What did the first river dolphin survey find?",
+      "answer": "6,327 river dolphins, almost all Ganges river dolphins, with Uttar Pradesh recording the most.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Standing background.** Species conservation rests on the **Wild Life (Protection) Act 1972** (amended **2022**), protected areas and flagship projects: **Project Tiger (1973)**, **Project Elephant (1992)**, Project Dolphin and Project Lion (2020), Project Snow Leopard, Project Cheetah (2022)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Institutions",
+              "text": "NTCA, Wildlife Institute of India, Central Zoo Authority, Wildlife Crime Control Bureau, State wildlife boards."
+            },
+            {
+              "label": "Method",
+              "text": "Camera traps, DNA-based mark-recapture and distance sampling have replaced pugmark and total counts."
+            },
+            {
+              "label": "Global",
+              "text": "CITES (1973), CMS (1979), CBD; India-led **International Big Cat Alliance**."
+            },
+            {
+              "label": "Legal turn",
+              "text": "Courts weigh species survival against infrastructure and energy transition."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Indian fauna and endemic species' and 'In-situ conservation' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Tiger",
+              "Population and number of reserves at a high",
+              "3,682 tigers (2022); 58 reserves"
+            ],
+            [
+              "Lion",
+              "Growing and spreading beyond Gir; single-population risk remains",
+              "891 lions (2025)"
+            ],
+            [
+              "Elephant",
+              "DNA-based estimate lower than earlier counts; methods differ",
+              "About 22,400 (2025 release)"
+            ],
+            [
+              "Cheetah",
+              "Reintroduction with second site added",
+              "Kuno and Gandhi Sagar, Madhya Pradesh"
+            ],
+            [
+              "Bustard",
+              "Renewable-energy lines against a critically endangered bird",
+              "*Ranjitsinh* (2024); captive breeding in Rajasthan"
+            ],
+            [
+              "Conflict",
+              "Deaths, crop loss and demands to cull",
+              "Kerala's disaster declaration and proposed State amendment"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Project Tiger",
+              "1973",
+              "Flagship model; 50 years in 2023"
+            ],
+            [
+              "Centre for Environmental Law, WWF v. Union of India",
+              "2013",
+              "Second home for lions; species-best-interest standard"
+            ],
+            [
+              "Wild Life (Protection) Amendment Act",
+              "2022",
+              "CITES, four schedules"
+            ],
+            [
+              "Project Cheetah",
+              "2022",
+              "First inter-continental large-carnivore translocation"
+            ],
+            [
+              "International Big Cat Alliance",
+              "2023",
+              "India-led treaty-based body"
+            ],
+            [
+              "Snow leopard assessment (SPAI)",
+              "2024",
+              "718 animals; first national estimate"
+            ],
+            [
+              "Ranjitsinh judgment",
+              "2024",
+              "Balancing bustard and clean energy; climate right"
+            ],
+            [
+              "River dolphin survey",
+              "2025",
+              "Baseline for Project Dolphin"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "tr",
+              "claim": "Tiger reserves",
+              "value": "58; Madhav (Madhya Pradesh) notified March 2025",
+              "as_of": "2025-03-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "National Tiger Conservation Authority"
+            },
+            {
+              "key": "lion",
+              "claim": "Asiatic lion population",
+              "value": "891 in the 2025 estimation, up from 674 in 2020",
+              "as_of": "2025-05-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Gujarat Forest Department"
+            },
+            {
+              "key": "eleph",
+              "claim": "Wild elephant population",
+              "value": "About 22,400 on the DNA-based estimate released in 2025; 29,964 in 2017 by another method",
+              "as_of": "2025-10-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "MoEFCC; Wildlife Institute of India"
+            },
+            {
+              "key": "dolphin",
+              "claim": "River dolphins (first survey)",
+              "value": "6,327; Uttar Pradesh recorded the most",
+              "as_of": "2025-03-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "MoEFCC; Wildlife Institute of India"
+            },
+            {
+              "key": "cites",
+              "claim": "CITES CoP20",
+              "value": "Samarkand, Uzbekistan, November-December 2025",
+              "as_of": "2025-12-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "CITES Secretariat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Conflict",
+              "text": "Elephants, leopards, tigers and wild pigs outside reserves; compensation slow."
+            },
+            {
+              "label": "Small, isolated populations",
+              "text": "Lions in one landscape; bustards near extinction."
+            },
+            {
+              "label": "Cheetah debate",
+              "text": "Supporters cite restoring a lost species and grasslands; critics cite mortality, limited space and prey."
+            },
+            {
+              "label": "Linear and energy infrastructure",
+              "text": "Power lines, roads and railways in key habitats."
+            },
+            {
+              "label": "Numbers and methods",
+              "text": "New methods revise totals and complicate trends."
+            },
+            {
+              "label": "State demands",
+              "text": "Calls to permit culling of 'vermin' test the central law."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "New tiger reserves; IBCA agreement in force and headquarters agreement signed (2025); bustard and vulture breeding centres."
+            },
+            {
+              "label": "Done",
+              "text": "Guidelines on human-wildlife conflict for ten species (2023); early-warning systems for elephants."
+            },
+            {
+              "label": "Supreme Court",
+              "text": "Expert committee to balance bustard conservation with transmission lines."
+            },
+            {
+              "label": "National Wildlife Action Plan 2017-31",
+              "text": "Corridors and landscape management beyond reserves."
+            },
+            {
+              "label": "Project Elephant",
+              "text": "Secure identified corridors; reduce train and electrocution deaths."
+            },
+            {
+              "label": "Cheetah Action Plan",
+              "text": "A metapopulation across several fenced or managed sites."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Rising wildlife numbers in India have brought new management challenges. Discuss with reference to recent developments. (15 marks)",
+          "steps": [
+            "Intro: flagship projects; latest counts of tiger, lion, dolphin.",
+            "Successes: 58 tiger reserves, lion growth, first dolphin and snow leopard baselines, IBCA.",
+            "New challenges: conflict (Kerala 2024), animals outside reserves, lower elephant estimate, bustard decline.",
+            "Contested choices: cheetah reintroduction, culling demands, renewable lines in bustard habitat (*Ranjitsinh*).",
+            "Way forward: corridors, conflict mitigation and compensation, second homes, science-led review.",
+            "Conclusion: from counting animals to managing shared landscapes.",
+            "For 10 marks: merge contested choices into challenges."
+          ],
+          "answer": "Recovery of flagship species is real; the next phase is coexistence outside reserves and hard choices where energy and wildlife overlap."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: recent trends in species conservation; wants counts, projects, caveats."
+            },
+            {
+              "angle": "Critically examine: Project Cheetah; wants aims, results and both views."
+            },
+            {
+              "angle": "Analyse: human-wildlife conflict; wants causes and policy options."
+            },
+            {
+              "angle": "Examine: *Ranjitsinh* judgment; wants conservation-energy balance and climate right."
+            },
+            {
+              "angle": "Comment: International Big Cat Alliance; wants purpose and India's role."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

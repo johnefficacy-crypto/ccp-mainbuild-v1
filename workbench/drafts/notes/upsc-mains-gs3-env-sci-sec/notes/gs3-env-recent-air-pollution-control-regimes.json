@@ -1,0 +1,367 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-env-recent-air-pollution-control-regimes",
+  "title": "Recent developments: air pollution and control regimes",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Environment, Ecology and Bio-diversity",
+    "topic_id": "a139fb79-c0d6-4006-a918-07f4b3179e07",
+    "microtopic_id": "f2ae88fa-34ec-4090-ab2e-81ad921e95f1",
+    "microtopic_name": "Recent developments: air pollution & control regimes"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Commission for Air Quality Management in NCR and Adjoining Areas Act, 2021",
+    "National Clean Air Programme (MoEFCC, 2019) and PRANA portal",
+    "M. C. Mehta v. Union of India (W.P. (C) 13029 of 1985), Supreme Court orders of 2024 and 2025",
+    "MoEFCC notifications on emission standards for thermal power plants (2015, as amended)"
+  ],
+  "one_line": "Air-quality policy now runs on NCAP city plans and the CAQM's graded response in the NCR; recent moves on stubble fines, power-plant norms and old vehicles show a regime still settling its tools.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "grap",
+      "prompt": "What are the four GRAP stages?",
+      "answer": "Stage I 'poor' (AQI 201-300), II 'very poor' (301-400), III 'severe' (401-450), IV 'severe plus' (above 450).",
+      "section_key": "core"
+    },
+    {
+      "key": "caqm",
+      "prompt": "Which body runs GRAP?",
+      "answer": "The Commission for Air Quality Management, a statutory body under the 2021 Act, for Delhi-NCR and adjoining areas.",
+      "section_key": "core"
+    },
+    {
+      "key": "ncap",
+      "prompt": "What is the NCAP's target?",
+      "answer": "Up to 40% cut in PM10, or meeting national standards, by 2025-26 on a 2017-18 base, in 131 cities.",
+      "section_key": "core"
+    },
+    {
+      "key": "fgd",
+      "prompt": "What does flue-gas desulphurisation remove?",
+      "answer": "Sulphur dioxide from coal power-plant exhaust; India set the norms in 2015 and extended deadlines several times.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "insitu",
+      "prompt": "Name two in-situ and two ex-situ options for paddy straw.",
+      "answer": "In-situ: Happy Seeder, bio-decomposer. Ex-situ: biomass pellets for co-firing, compressed biogas, packaging.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "art21",
+      "prompt": "What did the Supreme Court restate in October 2024 on clean air?",
+      "answer": "Living in a pollution-free environment is a fundamental right under Article 21; governments must enforce stubble-burning law.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Standing background.** Air quality is regulated by the Air Act **1981** and NAAQS **2009**. Two regimes sit on top: the **National Clean Air Programme (2019)** for 131 cities, and the **CAQM (2021 Act)** with the **Graded Response Action Plan** for Delhi-NCR."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "NCAP",
+              "text": "City action plans, performance-linked grants, PM10 focus; target year **2025-26**."
+            },
+            {
+              "label": "CAQM and GRAP",
+              "text": "Four stages keyed to forecast AQI; powers over States, with penalties under Section 14."
+            },
+            {
+              "label": "Sector norms",
+              "text": "BS-VI (2020); power-plant SO2 and NOx norms (2015); biomass co-firing; dust and construction rules."
+            },
+            {
+              "label": "Judicial track",
+              "text": "Continuing *M. C. Mehta* proceedings supervise crackers, stubble, vehicles and GRAP."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Air pollution and its control' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Stubble burning",
+              "Penalties raised; in-situ machines and ex-situ uses promoted",
+              "Fines doubled in November 2024"
+            ],
+            [
+              "Power plants",
+              "Location-based easing of SO2 norms",
+              "July 2025 notification on flue-gas desulphurisation"
+            ],
+            [
+              "Old vehicles",
+              "Fuel denial and age-based bans contested",
+              "10-year diesel and 15-year petrol limits in Delhi under review"
+            ],
+            [
+              "Emergency measures",
+              "GRAP revised; cloud seeding tried",
+              "Trials over Delhi, October 2025"
+            ],
+            [
+              "Firecrackers",
+              "From blanket ban to regulated 'green' crackers",
+              "Supreme Court orders ahead of Diwali"
+            ],
+            [
+              "Standards",
+              "WHO tightened guidelines; India's NAAQS revision pending",
+              "WHO 2021: PM2.5 annual 5 micrograms per cubic metre"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "NAAQS",
+              "2009",
+              "Baseline standards"
+            ],
+            [
+              "Power-plant emission norms",
+              "2015",
+              "SO2, NOx, mercury limits; repeated extensions"
+            ],
+            [
+              "NCAP",
+              "2019",
+              "City-level programme"
+            ],
+            [
+              "CAQM Act",
+              "2021",
+              "Airshed regulator"
+            ],
+            [
+              "15th Finance Commission air-quality grants",
+              "2021-26",
+              "Performance-linked money for million-plus cities"
+            ],
+            [
+              "Revised GRAP",
+              "2024",
+              "Stricter stage triggers and school and work-from-home steps"
+            ],
+            [
+              "Supreme Court on Article 21 and stubble burning",
+              "2024",
+              "Clean air as a right; enforcement duty"
+            ],
+            [
+              "Vehicle Scrapping Policy",
+              "2021",
+              "Fitness-based retirement of old vehicles"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fine",
+              "claim": "Stubble-burning environmental compensation",
+              "value": "Doubled in November 2024: Rs 5,000 (under 2 acres), Rs 10,000 (2-5 acres), Rs 30,000 (over 5 acres)",
+              "as_of": "2024-11-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "MoEFCC; CAQM"
+            },
+            {
+              "key": "fgd",
+              "claim": "Flue-gas desulphurisation norms",
+              "value": "July 2025 notification exempted most coal plants; units near NCR and large cities must comply by end-2027",
+              "as_of": "2025-07-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "MoEFCC Gazette notification"
+            },
+            {
+              "key": "ncap",
+              "claim": "NCAP target year",
+              "value": "2025-26 for up to 40% PM10 reduction in 131 cities; final assessment to be checked",
+              "as_of": "2024-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "MoEFCC; CPCB PRANA portal"
+            },
+            {
+              "key": "cloud",
+              "claim": "Cloud-seeding trials over Delhi",
+              "value": "Sorties flown in October 2025 with IIT Kanpur; results reported as inconclusive",
+              "as_of": "2025-10-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Government of NCT of Delhi; IIT Kanpur"
+            },
+            {
+              "key": "elv",
+              "claim": "Old-vehicle restrictions in Delhi-NCR",
+              "value": "Fuel-denial plan of July 2025 deferred; Supreme Court barred coercive action in August 2025 pending review",
+              "as_of": "2025-08-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "CAQM directions; Supreme Court orders"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Shifting deadlines",
+              "text": "Repeated extensions for power plants weaken regulatory credibility; Government cites cost and low-sulphur coal."
+            },
+            {
+              "label": "Seasonal firefighting",
+              "text": "GRAP acts after pollution spikes; year-round sources get less attention."
+            },
+            {
+              "label": "Farm economics",
+              "text": "Fines without viable straw markets penalise small farmers."
+            },
+            {
+              "label": "PM10 metric",
+              "text": "Road-dust control improves PM10 numbers more than health-relevant PM2.5."
+            },
+            {
+              "label": "Fund use",
+              "text": "Cities have under-spent NCAP money, much of it on dust control."
+            },
+            {
+              "label": "Evidence base",
+              "text": "Cloud seeding and smog towers show little proven benefit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Higher stubble penalties; subsidy for crop-residue machines; mandated biomass co-firing in power plants near Delhi."
+            },
+            {
+              "label": "Done",
+              "text": "Revised GRAP; electric-bus procurement; BS-VI and CNG-only entry rules for commercial vehicles in Delhi."
+            },
+            {
+              "label": "Supreme Court",
+              "text": "States must prosecute violations and not only collect nominal fines; CAQM to use its statutory powers."
+            },
+            {
+              "label": "Standing Committee on Environment",
+              "text": "Spend NCAP funds on industry and transport sources; set PM2.5 targets."
+            },
+            {
+              "label": "Experts and CAQM",
+              "text": "Airshed plans across Punjab, Haryana, Uttar Pradesh, Rajasthan and Delhi."
+            },
+            {
+              "label": "Next phase",
+              "text": "Revised NAAQS and a successor to NCAP with health-based targets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Recent regulatory changes on air pollution suggest that India is still searching for the right balance between cost and clean air. Critically examine. (15 marks)",
+          "steps": [
+            "Intro: NCAP 2019 and CAQM 2021 as the two regimes; Article 21 restated in 2024.",
+            "Tightening: higher stubble fines, revised GRAP, co-firing, commercial-vehicle rules.",
+            "Easing: July 2025 FGD relaxation for most plants; pause on old-vehicle fuel ban; regulated green crackers.",
+            "Reading both: cost-effectiveness arguments against credibility and health burden.",
+            "What is missing: PM2.5 targets, airshed governance, revised NAAQS, farm alternatives.",
+            "Conclusion: predictable, health-based standards matter more than episodic measures.",
+            "For 10 marks: merge 'reading both' into the conclusion."
+          ],
+          "answer": "The regime is strong on emergency response and weak on steady source control; the next step is health-based targets enforced across the airshed."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: recent changes in air-pollution regulation; wants tightening and easing with reasons."
+            },
+            {
+              "angle": "Evaluate: GRAP and CAQM; wants powers, record, limits."
+            },
+            {
+              "angle": "Discuss: relaxing power-plant SO2 norms; wants Government rationale and health critique."
+            },
+            {
+              "angle": "Analyse: stubble-burning policy; wants penalty, incentive and market options."
+            },
+            {
+              "angle": "Comment: judicial role in air-quality governance; wants *M. C. Mehta* and its limits."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

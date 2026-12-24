@@ -1,0 +1,363 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-sec-data-protection-trafficking-credit-cycle",
+  "title": "Data protection, trafficking and the credit cycle: three security-linked risks",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Internal Security",
+    "topic_id": "a0066022-5184-4ae9-b0b8-05edfc283e8c",
+    "microtopic_id": "bcc1c454-fbd5-42de-937d-71ee1d28580f",
+    "microtopic_name": "Data protection, trafficking and the credit cycle"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Digital Personal Data Protection Act, 2023; Justice K. S. Puttaswamy v. Union of India (2017)",
+    "Constitution of India, Article 23; Immoral Traffic (Prevention) Act, 1956; Bharatiya Nyaya Sanhita, 2023, Section 143",
+    "Narcotic Drugs and Psychotropic Substances Act, 1985",
+    "UN Convention against Transnational Organized Crime and its Trafficking Protocol (2000)"
+  ],
+  "one_line": "Personal data, trafficked people and trafficked drugs are all exploited by criminal and hostile networks; India answers with the DPDP Act 2023, anti-trafficking law and the NDPS Act.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "dpdp",
+      "prompt": "Who are the two main parties under the DPDP Act 2023?",
+      "answer": "The Data Principal (the individual) and the Data Fiduciary (who decides the purpose and means of processing).",
+      "section_key": "core"
+    },
+    {
+      "key": "pen",
+      "prompt": "What is the maximum penalty under the DPDP Act?",
+      "answer": "Up to Rs 250 crore, for failure to take reasonable security safeguards against a breach.",
+      "section_key": "core"
+    },
+    {
+      "key": "a23",
+      "prompt": "What does Article 23 prohibit?",
+      "answer": "Traffic in human beings, begar and other forms of forced labour.",
+      "section_key": "core"
+    },
+    {
+      "key": "ndps",
+      "prompt": "Which Act and agency deal with drug trafficking?",
+      "answer": "The NDPS Act 1985 and the Narcotics Control Bureau (1986), with NCORD (2016) for coordination.",
+      "section_key": "core"
+    },
+    {
+      "key": "gc",
+      "prompt": "Which two drug-producing regions flank India?",
+      "answer": "The Golden Crescent (Afghanistan, Iran, Pakistan) to the west and the Golden Triangle (Myanmar, Laos, Thailand) to the east.",
+      "section_key": "core"
+    },
+    {
+      "key": "cycle",
+      "prompt": "What is the credit cycle?",
+      "answer": "The recurring expansion and contraction of credit: booms raise leverage and weak loans; busts bring bad debts and a credit squeeze.",
+      "section_key": "credit-cycle"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This unit joins three themes. **Data protection** guards citizens' digital identity; **human and drug trafficking** fund organised crime and terror; the **credit cycle** matters to security only through financial stability and fraud. Each has a distinct law."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Data",
+              "text": "Privacy is a fundamental right (*Puttaswamy*, **2017**); **DPDP Act 2023**: consent, purpose limitation, breach notice, Data Protection Board."
+            },
+            {
+              "label": "Human trafficking",
+              "text": "**Article 23**; ITPA **1956**; BNS Section **143**; Anti-Human Trafficking Units; Palermo Protocol ratified **2011**."
+            },
+            {
+              "label": "Drug trafficking",
+              "text": "**NDPS Act 1985**; Article 47; NCB; India sits between the Golden Crescent and the Golden Triangle."
+            },
+            {
+              "label": "Common thread",
+              "text": "Cross-border networks, digital platforms, cash and crypto, and corruption at entry points."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Data protection and digital governance' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Data as security asset",
+              "Leaked identity and financial data enable fraud, profiling and espionage",
+              "Large breaches of health and identity records reported since 2022"
+            ],
+            [
+              "State access",
+              "Security exemptions must stay necessary and proportionate",
+              "DPDP Section 17; *Puttaswamy* three-fold test"
+            ],
+            [
+              "Human trafficking",
+              "Forced labour, sexual exploitation, cyber-slavery in scam compounds abroad",
+              "Indians rescued from South-East Asian scam centres (2024-25)"
+            ],
+            [
+              "Narco-terror",
+              "Drug money funds terror and insurgency",
+              "Heroin through Punjab and J&K; drones; Mundra port seizure of about 3,000 kg (2021)"
+            ],
+            [
+              "Sea and darknet routes",
+              "Containers, dhows, courier parcels and crypto payments",
+              "NCB and Navy seizures in the Arabian Sea"
+            ],
+            [
+              "Social cost",
+              "Addiction and exploitation weaken human capital",
+              "Nasha Mukt Bharat Abhiyaan (2020)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Immoral Traffic (Prevention) Act",
+              "1956",
+              "Core anti-trafficking law for sexual exploitation"
+            ],
+            [
+              "NDPS Act",
+              "1985",
+              "Offences graded by quantity; forfeiture of property"
+            ],
+            [
+              "UNTOC and Trafficking Protocol",
+              "2000",
+              "Global definition of trafficking in persons"
+            ],
+            [
+              "Bachpan Bachao Andolan v. Union of India",
+              "2011",
+              "Directions on child trafficking and missing children"
+            ],
+            [
+              "Puttaswamy judgment",
+              "2017",
+              "Privacy as a fundamental right"
+            ],
+            [
+              "Justice B. N. Srikrishna Committee",
+              "2018",
+              "Draft data protection framework"
+            ],
+            [
+              "NCORD mechanism",
+              "2016; 2019",
+              "Four-tier Centre-State coordination on narcotics"
+            ],
+            [
+              "DPDP Act",
+              "2023",
+              "India's first data protection statute"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rules",
+              "claim": "DPDP Rules, 2025",
+              "value": "Notified 14 November 2025; phased over 18 months",
+              "as_of": "2025-11-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Electronics and Information Technology"
+            },
+            {
+              "key": "gnpa",
+              "claim": "Gross NPA ratio of scheduled commercial banks",
+              "value": "About 2.3% in March 2025, a multi-decade low (peak about 11.2% in March 2018)",
+              "as_of": "2025-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Reserve Bank of India, Financial Stability Report"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Wide exemptions",
+              "text": "Critics say State exemptions and the Board's design dilute privacy; Government cites security and sovereignty needs."
+            },
+            {
+              "label": "No comprehensive trafficking law",
+              "text": "The 2018 Bill lapsed; provisions are scattered across statutes."
+            },
+            {
+              "label": "Low conviction",
+              "text": "Victims turn hostile; inter-State and cross-border investigation is weak."
+            },
+            {
+              "label": "Porous routes",
+              "text": "Long borders and coast, container volumes and courier services."
+            },
+            {
+              "label": "Synthetic drugs",
+              "text": "Precursor diversion and clandestine labs; pharmaceutical opioids."
+            },
+            {
+              "label": "Rehabilitation",
+              "text": "Shelter, compensation and de-addiction services fall short."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "DPDP Act and Rules; CERT-In breach reporting; Anti-Human Trafficking Units; NIA empowered for trafficking cases (2019)."
+            },
+            {
+              "label": "Done",
+              "text": "NCORD and NCB's national narcotics helpline; maritime seizures; Nasha Mukt Bharat campaign."
+            },
+            {
+              "label": "Srikrishna Committee",
+              "text": "Independent regulator and narrow, law-backed exemptions for State processing."
+            },
+            {
+              "label": "Supreme Court",
+              "text": "Victim-centred approach: rescue, rehabilitation, compensation, witness protection."
+            },
+            {
+              "label": "UNTOC",
+              "text": "Mutual legal assistance and joint investigation with source and transit countries."
+            },
+            {
+              "label": "Demand side",
+              "text": "Treat addiction as a health issue; de-addiction centres and school programmes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "credit-cycle",
+      "title": "The credit cycle, briefly",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Meaning",
+              "text": "Credit expands in good times as lenders relax standards, then contracts when defaults rise; the swings amplify the business cycle."
+            },
+            {
+              "label": "Indian experience",
+              "text": "Lending boom of 2004-11, then bad loans and the 'twin balance sheet' problem; clean-up through the Asset Quality Review (2015) and the Insolvency and Bankruptcy Code (2016)."
+            },
+            {
+              "label": "Security link",
+              "text": "Booms hide fraud, wilful default and laundering; busts strain banks and public finances. Tools: countercyclical capital buffer, provisioning, credit bureaus and the Central Fraud Registry."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Drug and human trafficking are no longer only law-and-order problems but threats to internal security. Examine, bringing out the role of technology and data in both the threat and the response. (15 marks)",
+          "steps": [
+            "Intro: Article 23; NDPS Act; India between Golden Crescent and Golden Triangle.",
+            "Security link: narco-terror funding, organised networks, cyber-slavery, corruption at borders.",
+            "Technology in the threat: darknet, crypto, drones, social-media recruitment, stolen personal data.",
+            "Technology in the response: data analytics, NCORD portal, financial trails under PMLA; DPDP Act safeguards on data.",
+            "Gaps: scattered trafficking law, low conviction, rehabilitation, exemptions debate.",
+            "Conclusion: follow the money and data; protect victims; cooperate across borders.",
+            "For 10 marks: merge the two technology heads."
+          ],
+          "answer": "Trafficking networks and data misuse feed each other and fund violence; law enforcement must pair financial and digital investigation with victim protection and privacy safeguards."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: trafficking as a security threat; wants narco-terror and organised crime link."
+            },
+            {
+              "angle": "Critically examine: DPDP Act 2023; wants rights, duties, exemptions and both views."
+            },
+            {
+              "angle": "Discuss: India's vulnerability to drug trafficking; wants geography, routes, response."
+            },
+            {
+              "angle": "Analyse: gaps in anti-human-trafficking law; wants statutes, lapsed Bill, rehabilitation."
+            },
+            {
+              "angle": "Comment: privacy versus security; wants *Puttaswamy* test applied."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

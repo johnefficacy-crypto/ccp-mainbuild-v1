@@ -1,0 +1,318 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-sec-organized-crime",
+  "title": "Organized crime: forms, terror linkage and the legal response",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Internal Security",
+    "topic_id": "a0066022-5184-4ae9-b0b8-05edfc283e8c",
+    "microtopic_id": "c2d2c7ef-ad01-4557-acd6-5b819250b417",
+    "microtopic_name": "Organized crime"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Bharatiya Nyaya Sanhita, 2023, Sections 111 and 112",
+    "Maharashtra Control of Organised Crime Act, 1999",
+    "UN Convention against Transnational Organized Crime (Palermo, 2000)",
+    "N. N. Vohra Committee Report (1993)"
+  ],
+  "one_line": "Organised crime runs for profit through continuing syndicates and overlaps with terrorism in funding, logistics and personnel; India now defines it centrally in the Bharatiya Nyaya Sanhita.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "def",
+      "prompt": "How does the UNTOC define an organised criminal group?",
+      "answer": "A structured group of three or more persons, existing for a period, acting in concert to commit serious crime for financial or material benefit.",
+      "section_key": "core"
+    },
+    {
+      "key": "bns",
+      "prompt": "Which BNS sections deal with organised crime?",
+      "answer": "Section 111 (organised crime by a syndicate) and Section 112 (petty organised crime).",
+      "section_key": "core"
+    },
+    {
+      "key": "mcoca",
+      "prompt": "What makes MCOCA 1999 stringent?",
+      "answer": "Confessions to senior police officers are admissible, bail is restricted, and interception is allowed with approval.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "vohra",
+      "prompt": "What did the Vohra Committee (1993) report?",
+      "answer": "A nexus among crime syndicates, politicians and officials, running a 'parallel government' in places.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "diff",
+      "prompt": "How do organised crime and terrorism differ?",
+      "answer": "Organised crime seeks profit and avoids attention; terrorism seeks political ends and publicity. Methods and networks overlap.",
+      "section_key": "core"
+    },
+    {
+      "key": "proto",
+      "prompt": "Name the three protocols to the UNTOC.",
+      "answer": "On trafficking in persons, smuggling of migrants, and illicit manufacturing of and trafficking in firearms.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Organised crime** is continuing unlawful activity by a structured group for material gain, using violence, intimidation or corruption. India ratified the **UNTOC** in **2011**. The **Bharatiya Nyaya Sanhita 2023 (Section 111)** gives the first national definition; several States have special laws."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Forms",
+              "text": "Drug, arms and human trafficking; extortion and contract killing; smuggling of gold and wildlife; counterfeit currency; cyber fraud; illegal mining and sand mafias."
+            },
+            {
+              "label": "State laws",
+              "text": "MCOCA **1999** (also applied in Delhi); Karnataka, Gujarat, Uttar Pradesh and others."
+            },
+            {
+              "label": "Agencies",
+              "text": "State police crime branches; NIA, NCB, DRI, ED, CBI as Interpol's national bureau; Wildlife Crime Control Bureau."
+            },
+            {
+              "label": "Enablers",
+              "text": "Corruption, weak witness protection, cash economy, porous borders, prisons used as command posts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Terror linkage",
+              "Crime networks supply funds, arms, safe houses and routes",
+              "Mumbai blasts 1993"
+            ],
+            [
+              "Narco-terror",
+              "Drug proceeds finance militancy",
+              "Punjab and J&K cases investigated by the NIA"
+            ],
+            [
+              "Counterfeit currency",
+              "Fake notes as economic subversion",
+              "FICN made a terrorist act under UAPA (2012 amendment)"
+            ],
+            [
+              "Political economy",
+              "Syndicates capture contracts, land and local bodies",
+              "Vohra Committee 1993"
+            ],
+            [
+              "Transnational",
+              "Leaders operate from abroad; proceeds parked overseas",
+              "Extradition of Abu Salem (2005)"
+            ],
+            [
+              "Digital",
+              "Cyber-fraud rings and darknet markets",
+              "I4C mapping of fraud hotspots"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Vohra Committee",
+              "1993",
+              "Crime-politics-bureaucracy nexus"
+            ],
+            [
+              "MCOCA",
+              "1999",
+              "Model State law"
+            ],
+            [
+              "UNTOC (Palermo Convention)",
+              "2000",
+              "Global framework; India ratified 2011"
+            ],
+            [
+              "State of Maharashtra v. Bharat Shanti Lal Shah",
+              "2008",
+              "MCOCA largely upheld; interception provisions valid"
+            ],
+            [
+              "ARC 5th Report",
+              "2007",
+              "Federal agency for organised and inter-State crime"
+            ],
+            [
+              "UAPA amendment on counterfeit currency",
+              "2012",
+              "Economic security as terror"
+            ],
+            [
+              "Witness Protection Scheme (Mahender Chawla v. Union of India)",
+              "2018",
+              "Scheme given force of law by the Supreme Court"
+            ],
+            [
+              "Fugitive Economic Offenders Act",
+              "2018",
+              "Assets of absconders"
+            ],
+            [
+              "Bharatiya Nyaya Sanhita",
+              "2023",
+              "Central definition and punishment"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Federal gaps",
+              "text": "Crime crosses States and borders; police jurisdiction does not."
+            },
+            {
+              "label": "Nexus",
+              "text": "Political and official protection blunts enforcement."
+            },
+            {
+              "label": "Evidence",
+              "text": "Witness intimidation; leaders insulated from the act."
+            },
+            {
+              "label": "Convergence",
+              "text": "Same hawala, arms and document-forgery networks serve criminals and terrorists."
+            },
+            {
+              "label": "Prisons",
+              "text": "Gang leaders run operations from jail with phones."
+            },
+            {
+              "label": "Data",
+              "text": "No national database dedicated to organised crime groups."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "BNS Sections 111-112; NIA mandate widened (2019) to trafficking, counterfeit currency, arms and cyber terrorism."
+            },
+            {
+              "label": "Done",
+              "text": "NATGRID and CCTNS linking; Interpol notices and extradition treaties; attachment under PMLA."
+            },
+            {
+              "label": "ARC 5th Report",
+              "text": "Notify select inter-State and organised crimes as 'federal crimes' for a central agency."
+            },
+            {
+              "label": "Vohra Committee",
+              "text": "A nodal point to collate intelligence on the nexus."
+            },
+            {
+              "label": "Malimath Committee 2003",
+              "text": "Witness protection and admissibility reforms."
+            },
+            {
+              "label": "International",
+              "text": "Use the UNTOC for mutual legal assistance, joint teams and asset recovery."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Examine the linkages between organised crime and terrorism in India. How adequate is the legal and institutional framework to deal with them? (15 marks)",
+          "steps": [
+            "Intro: UNTOC definition; BNS Section 111; profit against political motive.",
+            "Linkages: funding (drugs, extortion, FICN), logistics (arms, routes, documents), personnel; 1993 Mumbai blasts.",
+            "Convergence trends: narco-terror, cyber fraud, hawala and crypto.",
+            "Framework: MCOCA-type laws, BNS, UAPA, PMLA, NIA, NCB; UNTOC ratified 2011.",
+            "Adequacy: federal gaps, nexus (Vohra), witness protection, prisons; ARC's federal-crime proposal.",
+            "Conclusion: attack the money and the nexus, with Centre-State cooperation.",
+            "For 10 marks: merge convergence trends into linkages."
+          ],
+          "answer": "Crime and terror share money and logistics; a central definition helps, but breaking the nexus needs inter-State investigation, witness protection and financial tracing."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: crime-terror nexus; wants similarities, differences, linkages."
+            },
+            {
+              "angle": "Discuss: forms of organised crime in India; wants typology with examples."
+            },
+            {
+              "angle": "Evaluate: legal framework; wants State laws, BNS, gaps."
+            },
+            {
+              "angle": "Analyse: Vohra Committee findings and relevance today; wants nexus and remedies."
+            },
+            {
+              "angle": "Suggest measures: tackling transnational organised crime; wants UNTOC tools."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

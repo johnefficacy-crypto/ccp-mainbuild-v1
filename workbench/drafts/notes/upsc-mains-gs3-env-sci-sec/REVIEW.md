@@ -1,6 +1,6 @@
 # UPSC Mains GS3: Environment, Science and Technology, Internal Security, Disaster Management — notes for review
 
-Run `MAINS-GS3-ENV`, drafted 2026-12-24. 40 of 68 catalogue units written; total 34,578 words. All notes are unverified drafts in the fixed Mains shape (guide 9.2).
+Run `MAINS-GS3-ENV`, drafted 2026-12-24. 56 of 68 catalogue units written; total 48,336 words. All notes are unverified drafts in the fixed Mains shape (guide 9.2).
 
 **No web access.** Every dated fact sits in a `figures` block with `stale_by` 2027-05-31 and is listed below. Rows marked *Prelims* were carried from the neighbouring Prelims notes (which used web research) so the two trees agree; this run could not confirm them.
 
@@ -48,6 +48,22 @@ Run `MAINS-GS3-ENV`, drafted 2026-12-24. 40 of 68 catalogue units written; total
 | gs3-sec-security-challenges-in-border-areas | Security challenges in border areas | 861 | 6 | 1 |
 | gs3-sec-security-forces-and-their-mandate | Various security forces and their mandate | 802 | 6 | 0 |
 | gs3-sec-police-reforms-in-india | Police reforms in India | 812 | 6 | 0 |
+| gs3-sec-basics-of-cyber-security | Basics of cyber security | 874 | 6 | 0 |
+| gs3-sec-cyber-warfare | Cyber warfare | 793 | 6 | 0 |
+| gs3-sec-social-media-and-internal-security | Social media and internal-security threats | 837 | 6 | 0 |
+| gs3-sec-data-protection-trafficking-credit-cycle | Data protection, trafficking and the credit cycle | 964 | 7 | 0 |
+| gs3-sec-money-laundering-and-black-money | Money laundering and black money | 849 | 6 | 0 |
+| gs3-sec-organized-crime | Organized crime | 771 | 6 | 0 |
+| gs3-dm-management-preparedness-and-mitigation | Disaster management, preparedness and mitigation | 837 | 6 | 1 |
+| gs3-dm-natural-and-man-made-disasters | Natural and man-made disasters | 818 | 6 | 1 |
+| gs3-dm-landslide-vulnerability-ghats-himalayas | Landslide vulnerability of the Western Ghats and Himalayas | 861 | 6 | 2 |
+| gs3-env-recent-air-pollution-control-regimes | Recent developments: air pollution & control regimes | 916 | 7 | 0 |
+| gs3-env-recent-climate-mitigation-industrial-transition | Recent developments: climate mitigation & industrial transition | 900 | 6 | 0 |
+| gs3-env-recent-forest-and-land-degradation | Recent developments: forest & land degradation | 903 | 7 | 0 |
+| gs3-env-recent-marine-coastal-degradation | Recent developments: marine & coastal ecosystem degradation | 896 | 6 | 0 |
+| gs3-env-recent-species-conservation-wildlife | Recent developments: species conservation & wildlife management | 827 | 6 | 0 |
+| gs3-env-recent-waste-and-materials-management | Recent developments: waste & materials management | 843 | 6 | 0 |
+| gs3-env-recent-wetlands-and-water-security | Recent developments: wetlands & water security | 869 | 6 | 0 |
 
 ## Facts to verify
 
@@ -104,6 +120,45 @@ Run `MAINS-GS3-ENV`, drafted 2026-12-24. 40 of 68 catalogue units written; total
 | gs3-sec-terrorism-threat-to-india | Operation Sindoor | Indian military strikes of 7-10 May 2025, after the Pahalgam attack of 22 April 2025 | 2025-05-10 | Ministry of Defence; Ministry of External Affairs | Prelims |
 | gs3-sec-security-challenges-in-border-areas | Vibrant Villages Programme-II | Approved April 2025 for villages on other international land borders; outlay Rs 6,839 crore | 2025-04-04 | Ministry of Home Affairs; PIB | this run |
 | gs3-sec-police-reforms-in-india | Police per lakh population | About 153 in position against about 196 sanctioned (1 January 2022) | 2023-03-31 | Bureau of Police Research and Development | this run |
+| gs3-sec-basics-of-cyber-security | UN Convention against Cybercrime | Adopted 24 December 2024; opened for signature at Hanoi, 25 October 2025; 40 ratifications needed | 2025-10-25 | UN Office on Drugs and Crime; UN Treaty Collection | Prelims |
+| gs3-sec-basics-of-cyber-security | National cyber security policy in force | National Cyber Security Policy, 2013; no successor strategy notified | 2026-11-30 | MeitY; National Security Council Secretariat | Prelims |
+| gs3-sec-data-protection-trafficking-credit-cycle | DPDP Rules, 2025 | Notified 14 November 2025; phased over 18 months | 2025-11-14 | Ministry of Electronics and Information Technology | Prelims |
+| gs3-sec-data-protection-trafficking-credit-cycle | Gross NPA ratio of scheduled commercial banks | About 2.3% in March 2025, a multi-decade low (peak about 11.2% in March 2018) | 2025-06-30 | Reserve Bank of India, Financial Stability Report | this run |
+| gs3-env-recent-air-pollution-control-regimes | Stubble-burning environmental compensation | Doubled in November 2024: Rs 5,000 (under 2 acres), Rs 10,000 (2-5 acres), Rs 30,000 (over 5 acres) | 2024-11-06 | MoEFCC; CAQM | this run |
+| gs3-env-recent-air-pollution-control-regimes | Flue-gas desulphurisation norms | July 2025 notification exempted most coal plants; units near NCR and large cities must comply by end-2027 | 2025-07-11 | MoEFCC Gazette notification | this run |
+| gs3-env-recent-air-pollution-control-regimes | NCAP target year | 2025-26 for up to 40% PM10 reduction in 131 cities; final assessment to be checked | 2024-12-31 | MoEFCC; CPCB PRANA portal | Prelims |
+| gs3-env-recent-air-pollution-control-regimes | Cloud-seeding trials over Delhi | Sorties flown in October 2025 with IIT Kanpur; results reported as inconclusive | 2025-10-28 | Government of NCT of Delhi; IIT Kanpur | Prelims |
+| gs3-env-recent-air-pollution-control-regimes | Old-vehicle restrictions in Delhi-NCR | Fuel-denial plan of July 2025 deferred; Supreme Court barred coercive action in August 2025 pending review | 2025-08-12 | CAQM directions; Supreme Court orders | this run |
+| gs3-env-recent-climate-mitigation-industrial-transition | Non-fossil share of installed power capacity | Crossed 50% in mid-2025, five years ahead of the 2030 target | 2025-06-30 | Ministry of New and Renewable Energy; CEA | Prelims |
+| gs3-env-recent-climate-mitigation-industrial-transition | First CCTS emission-intensity targets | Notified in 2025 for aluminium, cement, chlor-alkali, pulp and paper; start of trading to be checked | 2025-10-08 | Bureau of Energy Efficiency; MoEFCC | Prelims |
+| gs3-env-recent-climate-mitigation-industrial-transition | EU CBAM timeline | Transitional reporting October 2023 to December 2025; definitive phase from 1 January 2026 | 2026-01-01 | European Commission | Prelims |
+| gs3-env-recent-climate-mitigation-industrial-transition | COP31, Antalya, November 2026 | Ran 9-22 November; cover decision reported as not adopted for want of consensus | 2026-11-22 | UNFCCC | Prelims |
+| gs3-env-recent-climate-mitigation-industrial-transition | India's NDC for 2031-2035 | Reported as submitted April 2026: emission intensity 47% below 2005 by 2035; confirm | 2026-04-24 | UNFCCC NDC registry; MoEFCC | Prelims |
+| gs3-env-recent-forest-and-land-degradation | ISFR 2023 headline | 8,27,357 sq km (25.17%); net gain of 1,445 sq km over ISFR 2021 | 2024-12-21 | Forest Survey of India | this run |
+| gs3-env-recent-forest-and-land-degradation | India in FAO Global Forest Resources Assessment 2025 | Ninth in total forest area; third in annual net gain | 2025-10-21 | FAO; MoEFCC | Prelims |
+| gs3-env-recent-forest-and-land-degradation | Definition of the Aravalli hills | Supreme Court accepted a 100 m elevation criterion in November 2025, then kept it in abeyance in December 2025 | 2025-12-29 | Supreme Court of India orders | this run |
+| gs3-env-recent-forest-and-land-degradation | Revised Green India Mission document | Released June 2025; priority landscapes include the Aravallis, Western Ghats and Himalayas | 2025-06-17 | MoEFCC | this run |
+| gs3-env-recent-forest-and-land-degradation | Land undergoing degradation | 97.85 million hectares, 29.77% of area (2018-19) | 2021-06-17 | Space Applications Centre, ISRO | this run |
+| gs3-env-recent-marine-coastal-degradation | BBNJ Agreement | 60 ratifications reached September 2025; in force 17 January 2026; India's ratification status to be checked | 2026-01-17 | UN Treaty Collection; Ministry of Earth Sciences | Prelims |
+| gs3-env-recent-marine-coastal-degradation | WTO Agreement on Fisheries Subsidies | Entered into force 15 September 2025 after acceptance by two-thirds of members | 2025-09-15 | World Trade Organization | this run |
+| gs3-env-recent-marine-coastal-degradation | MSC Elsa 3 | Container ship sank off Kochi on 25 May 2025; plastic pellets washed ashore in Kerala and Tamil Nadu | 2025-05-25 | Directorate General of Shipping; Indian Coast Guard | this run |
+| gs3-env-recent-marine-coastal-degradation | Length of India's coastline (revised measure) | About 11,098 km, against 7,516.6 km by the older method | 2025-01-01 | Ministry of Home Affairs Annual Report; National Hydrographic Office | this run |
+| gs3-env-recent-marine-coastal-degradation | Global plastics treaty talks | Busan (2024) and Geneva (August 2025) sessions ended without agreed text | 2025-08-15 | UNEP Intergovernmental Negotiating Committee | Prelims |
+| gs3-env-recent-species-conservation-wildlife | Tiger reserves | 58; Madhav (Madhya Pradesh) notified March 2025 | 2025-03-09 | National Tiger Conservation Authority | Prelims |
+| gs3-env-recent-species-conservation-wildlife | Asiatic lion population | 891 in the 2025 estimation, up from 674 in 2020 | 2025-05-21 | Gujarat Forest Department | Prelims |
+| gs3-env-recent-species-conservation-wildlife | Wild elephant population | About 22,400 on the DNA-based estimate released in 2025; 29,964 in 2017 by another method | 2025-10-14 | MoEFCC; Wildlife Institute of India | Prelims |
+| gs3-env-recent-species-conservation-wildlife | River dolphins (first survey) | 6,327; Uttar Pradesh recorded the most | 2025-03-03 | MoEFCC; Wildlife Institute of India | Prelims |
+| gs3-env-recent-species-conservation-wildlife | CITES CoP20 | Samarkand, Uzbekistan, November-December 2025 | 2025-12-05 | CITES Secretariat | Prelims |
+| gs3-env-recent-waste-and-materials-management | Solid Waste Management Rules, 2026 | Notified January 2026; in force 1 April 2026; replace the 2016 Rules | 2026-04-01 | MoEFCC Gazette notification | Prelims |
+| gs3-env-recent-waste-and-materials-management | End-of-Life Vehicles Rules, 2025 | Notified January 2025; in force 1 April 2025 | 2025-04-01 | MoEFCC Gazette notification | this run |
+| gs3-env-recent-waste-and-materials-management | C&D Waste Management Rules, 2025 | In force 1 April 2026; EPR for projects with built-up area of 20,000 sq m and above | 2026-04-01 | MoEFCC Gazette notification | this run |
+| gs3-env-recent-waste-and-materials-management | Critical-mineral recycling incentive scheme | Rs 1,500 crore, approved September 2025 under the National Critical Mineral Mission | 2025-09-03 | Ministry of Mines; PIB | this run |
+| gs3-env-recent-waste-and-materials-management | Global plastics treaty talks | Geneva session (August 2025) ended without agreed text; later status to be checked | 2025-08-15 | UNEP Intergovernmental Negotiating Committee | Prelims |
+| gs3-env-recent-wetlands-and-water-security | Ramsar sites in India | 100 reported by mid-2026 (26 in 2014); most in Asia | 2026-07-01 | Ramsar Sites Information Service; MoEFCC | Prelims |
+| gs3-env-recent-wetlands-and-water-security | Wetland City accreditation | Indore and Udaipur, January 2025: first Indian cities on the list | 2025-01-24 | Ramsar Convention Secretariat; MoEFCC | this run |
+| gs3-env-recent-wetlands-and-water-security | Jal Jeevan Mission | Extended to 2028 in Budget 2025-26 | 2025-02-01 | Union Budget 2025-26; Ministry of Jal Shakti | this run |
+| gs3-env-recent-wetlands-and-water-security | Indus Waters Treaty | Held in abeyance by India from 23 April 2025; later status to be checked | 2025-04-23 | Ministry of External Affairs | this run |
+| gs3-env-recent-wetlands-and-water-security | Ganga Waters Treaty with Bangladesh | Thirty-year term from 12 December 1996; renewal outcome to be checked | 2026-12-12 | Ministry of External Affairs; Ministry of Jal Shakti | this run |
 
 ## Contested units
 
@@ -131,12 +186,22 @@ These need a neutrality read (guide 9.6).
 | gs3-sec-terrorism-threat-to-india | Cross-border terrorism and anti-terror law: India's official position, court rulings and rights criticism are stated without comment on other States beyond official findings. |
 | gs3-sec-security-challenges-in-border-areas | Fencing, Free Movement Regime and BSF jurisdiction: Union, State and community positions are each stated. |
 | gs3-sec-police-reforms-in-india | Political control of police: State governments' and reformers' positions are both noted. |
+| gs3-sec-social-media-and-internal-security | Online speech regulation, traceability and shutdowns: Government's security rationale and court and civil-liberty objections are both stated. |
+| gs3-sec-data-protection-trafficking-credit-cycle | State exemptions under the DPDP Act: Government rationale and critics' concerns both stated. |
+| gs3-sec-money-laundering-and-black-money | Breadth and use of the PMLA: Supreme Court rulings, Government position and criticism are each stated; demonetisation is described by stated aims and RBI data only. |
+| gs3-dm-landslide-vulnerability-ghats-himalayas | Gadgil and Kasturirangan zoning: conservation recommendations and State and resident objections are both stated. |
+| gs3-env-recent-air-pollution-control-regimes | FGD relaxation, old-vehicle bans and crackers: Government, court and public-health positions are each stated. |
+| gs3-env-recent-climate-mitigation-industrial-transition | CBAM and climate finance: EU rationale and developing-country objections both stated. |
+| gs3-env-recent-forest-and-land-degradation | Forest-law amendment, Aravalli definition, Great Nicobar and Hasdeo: Government rationale and objections are both stated; court status must be re-checked. |
+| gs3-env-recent-species-conservation-wildlife | Project Cheetah, culling demands and bustard versus power lines: supporting and critical views are both stated. |
+| gs3-env-recent-wetlands-and-water-security | Indus Waters Treaty abeyance and river interlinking: India's stated position and the concerns raised are described neutrally. |
 
 ## Catalogue defects and scope notes
 
 | note | note for reviewer |
 |---|---|
 | gs3-st-foundational-science | Unit name is broad ('Foundational science'). Written as basic research, everyday applications and Indian contributions, matching the UPSC syllabus line; confirm scope. |
+| gs3-sec-data-protection-trafficking-credit-cycle | Catalogue defect (guide 9.7): the unit mixes three subjects. Data protection and human and drug trafficking are covered as security issues; the credit cycle is one short extra section (`credit-cycle`). |
 
 ## Overlaps
 
@@ -193,35 +258,34 @@ These need a neutrality read (guide 9.6).
 | gs3-sec-security-challenges-in-border-areas | pre-sci-ir-relations-with-neighbouring-countries | Border management as internal security; the Prelims note keeps bilateral treaties and river and boundary facts. |
 | gs3-sec-security-forces-and-their-mandate | pre-sci-internal-security-forces-and-paramilitary | Overlaps, over-deployment and reform; the Prelims notes keep raising dates, roles and ranks. |
 | gs3-sec-security-forces-and-their-mandate | pre-sci-armed-forces-structure-and-ranks | Overlaps, over-deployment and reform; the Prelims notes keep raising dates, roles and ranks. |
+| gs3-sec-basics-of-cyber-security | pre-sci-cybersecurity-and-cyber-threats | Preparedness and institutional gaps; the Prelims note keeps attack types and IT Act sections. |
+| gs3-sec-cyber-warfare | pre-sci-cybersecurity-and-cyber-threats | State-on-State conflict, doctrine and deterrence; the Prelims note keeps attack types and agencies. |
+| gs3-sec-social-media-and-internal-security | pre-sci-data-protection-and-digital-governance | Security misuse and the speech-regulation balance; the Prelims note keeps the DPDP Act and digital-governance facts. |
+| gs3-sec-data-protection-trafficking-credit-cycle | pre-sci-data-protection-and-digital-governance | Data and trafficking as security risks; the Prelims note keeps DPDP Act provisions and DPI facts. |
+| gs3-env-recent-air-pollution-control-regimes | pre-geo-env-air-pollution-and-its-control | Recent regulatory moves and their logic; the Prelims note keeps pollutants, standards and devices. |
+| gs3-env-recent-climate-mitigation-industrial-transition | pre-geo-env-carbon-markets-and-climate-metrics | Industrial transition and trade pressure; the Prelims note keeps carbon-market terms. |
+| gs3-env-recent-forest-and-land-degradation | pre-geo-env-deforestation-and-afforestation | Recent data and disputes; the Prelims notes keep programmes and Act provisions. |
+| gs3-env-recent-forest-and-land-degradation | pre-geo-env-forest-laws-and-forest-rights | Recent data and disputes; the Prelims notes keep programmes and Act provisions. |
+| gs3-env-recent-marine-coastal-degradation | pre-geo-env-marine-ecosystems-and-coral-reefs | Recent stresses and new ocean governance; the Prelims note keeps reef and marine-ecosystem facts. |
+| gs3-env-recent-species-conservation-wildlife | pre-geo-env-indian-fauna-and-endemic-species | Recent counts, projects and management debates; the Prelims notes keep species and site lists. |
+| gs3-env-recent-species-conservation-wildlife | pre-geo-env-in-situ-conservation-parks-sanctuaries | Recent counts, projects and management debates; the Prelims notes keep species and site lists. |
+| gs3-env-recent-waste-and-materials-management | pre-geo-env-solid-wastes-and-e-waste | New rules and the circularity shift; the Prelims notes keep rule provisions and categories. |
+| gs3-env-recent-waste-and-materials-management | pre-geo-env-plastic-waste-and-microplastics | New rules and the circularity shift; the Prelims notes keep rule provisions and categories. |
+| gs3-env-recent-wetlands-and-water-security | pre-geo-env-wetlands-and-ramsar-sites | Recent designations, missions and treaty questions; the Prelims notes keep site lists and criteria. |
+| gs3-env-recent-wetlands-and-water-security | pre-geo-env-degradation-of-lakes-inland-water-bodies | Recent designations, missions and treaty questions; the Prelims notes keep site lists and criteria. |
 
 ## Not written
 
 | unit | reason |
 |---|---|
-| Disaster management, preparedness and mitigation | out of budget |
-| Landslide vulnerability of the Western Ghats and Himalayas | out of budget |
-| Natural and man-made disasters | out of budget |
 | Recent developments: case studies & sector-specific disaster risk | out of budget |
 | Recent developments: early-warning & technology in disaster management | out of budget |
 | Recent developments: institutional & policy frameworks | out of budget |
-| Recent developments: air pollution & control regimes | out of budget |
-| Recent developments: climate mitigation & industrial transition | out of budget |
-| Recent developments: forest & land degradation | out of budget |
-| Recent developments: marine & coastal ecosystem degradation | out of budget |
-| Recent developments: species conservation & wildlife management | out of budget |
-| Recent developments: waste & materials management | out of budget |
-| Recent developments: wetlands & water security | out of budget |
-| Basics of cyber security | out of budget |
-| Cyber warfare | out of budget |
-| Data protection, trafficking and the credit cycle | out of budget |
-| Money laundering and black money | out of budget |
-| Organized crime | out of budget |
 | Recent developments: border & territorial security | out of budget |
 | Recent developments: cyber & information security | out of budget |
 | Recent developments: defence preparedness & terror financing | out of budget |
 | Recent developments: internal conflict & law-and-order | out of budget |
 | Recent developments: maritime & space security | out of budget |
-| Social media and internal-security threats | out of budget |
 | Recent developments: AI, digital technology & recognition | out of budget |
 | Recent developments: biotechnology & medical science | out of budget |
 | Recent developments: frontier physics & materials science | out of budget |

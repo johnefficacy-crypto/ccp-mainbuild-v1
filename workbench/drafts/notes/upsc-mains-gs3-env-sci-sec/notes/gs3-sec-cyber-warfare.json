@@ -1,0 +1,322 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-sec-cyber-warfare",
+  "title": "Cyber warfare: the fifth domain, doctrine and deterrence",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Internal Security",
+    "topic_id": "a0066022-5184-4ae9-b0b8-05edfc283e8c",
+    "microtopic_id": "d58d7c5d-184f-4f33-b935-efc1f41517e2",
+    "microtopic_name": "Cyber warfare"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Joint Doctrine for Cyberspace Operations (Headquarters Integrated Defence Staff, 2024)",
+    "Report of the UN Group of Governmental Experts on Developments in the Field of Information and Telecommunications in the Context of International Security (A/70/174, 2015)",
+    "Information Technology Act, 2000 (as amended in 2008): Sections 66F, 70 and 70A",
+    "Tallinn Manual 2.0 on the International Law Applicable to Cyber Operations (2017)"
+  ],
+  "one_line": "Cyber warfare is State use of cyber operations to disrupt or coerce; attribution is hard and norms are thin, so India needs resilient infrastructure, a joint cyber force and clear doctrine.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "fifth",
+      "prompt": "Why is cyberspace called the fifth domain?",
+      "answer": "It is treated as a domain of warfare alongside land, sea, air and space.",
+      "section_key": "core"
+    },
+    {
+      "key": "stux",
+      "prompt": "What was Stuxnet?",
+      "answer": "A worm discovered in 2010 that damaged centrifuges at Iran's Natanz enrichment plant: the first known cyber weapon causing physical damage.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "dca",
+      "prompt": "What is the Defence Cyber Agency?",
+      "answer": "A tri-service agency approved in 2018-19 under the Integrated Defence Staff to handle military cyber threats.",
+      "section_key": "core"
+    },
+    {
+      "key": "gge",
+      "prompt": "What did the 2015 UN GGE report agree?",
+      "answer": "Eleven voluntary norms of responsible State behaviour, including not attacking critical infrastructure in peacetime.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "tallinn",
+      "prompt": "What is the Tallinn Manual?",
+      "answer": "A non-binding expert study (2013; 2.0 in 2017) on how international law applies to cyber operations.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "attr",
+      "prompt": "What is the attribution problem?",
+      "answer": "The difficulty of proving who launched an attack, since operations are routed through proxies and third countries.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Cyber warfare** is the use of cyber operations by or on behalf of a State to damage, disrupt or spy on another State's systems for strategic ends. It differs from cyber crime in **actor and purpose**. Militaries treat cyberspace as the **fifth domain**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Forms",
+              "text": "Espionage, sabotage of infrastructure, denial of service, data manipulation, influence operations; often in the 'grey zone' below armed conflict."
+            },
+            {
+              "label": "India's set-up",
+              "text": "**Defence Cyber Agency**; NCIIPC; CERT-In; National Cyber Security Coordinator; Joint Doctrine for Cyberspace Operations (**2024**)."
+            },
+            {
+              "label": "Law",
+              "text": "UN Charter rules on use of force are held to apply; no treaty specific to cyber conflict."
+            },
+            {
+              "label": "Features",
+              "text": "Low cost, deniability, speed, blurred line between civilian and military targets."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Cybersecurity and cyber threats' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Critical infrastructure",
+              "Grids, pipelines, banking and transport can be disabled remotely",
+              "Ukraine power grid attacks (2015, 2016)"
+            ],
+            [
+              "Military",
+              "Command, communication and weapon systems depend on networks",
+              "Stuxnet (2010)"
+            ],
+            [
+              "Hybrid warfare",
+              "Cyber strikes accompany kinetic and information campaigns",
+              "Georgia 2008; Ukraine since 2022"
+            ],
+            [
+              "Espionage",
+              "Theft of defence and commercial secrets",
+              "SolarWinds supply-chain compromise (2020)"
+            ],
+            [
+              "Deterrence",
+              "Hard to signal and to retaliate proportionately",
+              "Attribution delays; escalation risk"
+            ],
+            [
+              "Norms",
+              "Voluntary, with major powers divided",
+              "UN GGE and Open-Ended Working Group tracks"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Estonia attacks",
+              "2007",
+              "First nationwide denial-of-service campaign; NATO centre in Tallinn"
+            ],
+            [
+              "Stuxnet",
+              "2010",
+              "Physical damage through code"
+            ],
+            [
+              "Tallinn Manual",
+              "2013; 2017",
+              "Applying international law to cyber operations"
+            ],
+            [
+              "UN GGE consensus report",
+              "2015",
+              "Norms of responsible behaviour"
+            ],
+            [
+              "WannaCry and NotPetya",
+              "2017",
+              "Global spill-over of State-linked malware"
+            ],
+            [
+              "Naresh Chandra Task Force",
+              "2012",
+              "Recommended a cyber command"
+            ],
+            [
+              "Defence Cyber Agency",
+              "2019",
+              "Tri-service capability"
+            ],
+            [
+              "SolarWinds",
+              "2020",
+              "Supply-chain espionage"
+            ],
+            [
+              "Joint Doctrine for Cyberspace Operations",
+              "2024",
+              "First Indian military doctrine for the domain"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Attribution",
+              "text": "Technical and political difficulty in naming the attacker."
+            },
+            {
+              "label": "No command",
+              "text": "An agency, not a full cyber command; civil and military roles overlap."
+            },
+            {
+              "label": "Import dependence",
+              "text": "Foreign chips, telecom gear and software may carry backdoors."
+            },
+            {
+              "label": "Civil-military boundary",
+              "text": "Most critical infrastructure is privately run and outside military protection."
+            },
+            {
+              "label": "Legal ambiguity",
+              "text": "When a cyber operation is a 'use of force' or 'armed attack' is unsettled."
+            },
+            {
+              "label": "Talent",
+              "text": "Shortage of offensive and defensive specialists; retention against private pay."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Defence Cyber Agency; joint doctrine; trusted-source rules for telecom equipment; sectoral CERTs and drills."
+            },
+            {
+              "label": "Done",
+              "text": "India takes part in the UN Open-Ended Working Group and bilateral cyber dialogues."
+            },
+            {
+              "label": "Naresh Chandra Task Force",
+              "text": "Raise the agency to a full tri-service cyber command."
+            },
+            {
+              "label": "Kargil Review Committee logic",
+              "text": "Integrate technical intelligence; NTRO as the technical arm."
+            },
+            {
+              "label": "Resilience",
+              "text": "Air-gapping and redundancy for grids and strategic networks; regular stress tests."
+            },
+            {
+              "label": "Indigenisation",
+              "text": "Domestic chips, operating systems and encryption for strategic systems."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "What is cyber warfare? Discuss the challenges it poses to India's security and the steps needed to build credible cyber deterrence. (15 marks)",
+          "steps": [
+            "Intro: define; fifth domain; grey-zone character.",
+            "Global cases: Estonia 2007, Stuxnet 2010, Ukraine grid 2015; lessons.",
+            "India's exposure: digitalised grids, banks, defence networks; imported equipment; hostile neighbours with cyber units.",
+            "Challenges: attribution, legal ambiguity, private ownership of infrastructure, no command, talent.",
+            "Steps: cyber command, doctrine in practice, resilience standards, indigenous technology, norm-building at the UN.",
+            "Conclusion: deterrence by denial (resilience) first, by punishment second.",
+            "For 10 marks: cut global cases to one line."
+          ],
+          "answer": "Because attribution is slow and norms are weak, India's best deterrent is resilient infrastructure backed by an integrated military cyber capability."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: cyber warfare as a security challenge; wants definition, cases, India's exposure."
+            },
+            {
+              "angle": "Distinguish: cyber crime, cyber terrorism and cyber warfare; wants actor and intent."
+            },
+            {
+              "angle": "Examine: need for a cyber command; wants present set-up and gaps."
+            },
+            {
+              "angle": "Analyse: international law and norms in cyberspace; wants GGE, Tallinn, limits."
+            },
+            {
+              "angle": "Suggest: protecting critical infrastructure; wants resilience measures."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-dm-management-preparedness-and-mitigation",
+  "title": "Disaster management, preparedness and mitigation: framework and the shift to risk reduction",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Disaster Management",
+    "topic_id": "91d9414b-72dc-4d2a-9848-0687e9eec7f6",
+    "microtopic_id": "301095c0-baea-4fd3-963e-1de5fed159e6",
+    "microtopic_name": "Disaster management, preparedness and mitigation"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Disaster Management Act, 2005 (as amended in 2025)",
+    "National Disaster Management Plan (NDMA, 2016; revised 2019)",
+    "Sendai Framework for Disaster Risk Reduction 2015-2030",
+    "Second Administrative Reforms Commission, 3rd Report: Crisis Management, From Despair to Hope (2006)"
+  ],
+  "one_line": "The Disaster Management Act 2005 moved India from relief to risk reduction through NDMA, SDMAs and DDMAs; mitigation funding and local capacity remain the weak links.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "auth",
+      "prompt": "Who chairs the NDMA, SDMA and DDMA?",
+      "answer": "The Prime Minister, the Chief Minister, and the District Collector (with the elected head of the local body as co-chair).",
+      "section_key": "core"
+    },
+    {
+      "key": "cycle",
+      "prompt": "Name the phases of the disaster management cycle.",
+      "answer": "Pre-disaster: prevention, mitigation, preparedness. Post-disaster: response, recovery, reconstruction.",
+      "section_key": "core"
+    },
+    {
+      "key": "sendai",
+      "prompt": "What are the four priorities of the Sendai Framework?",
+      "answer": "Understand risk; strengthen risk governance; invest in risk reduction for resilience; enhance preparedness and 'build back better'.",
+      "section_key": "core"
+    },
+    {
+      "key": "funds",
+      "prompt": "Which funds does the Act create?",
+      "answer": "National and State Disaster Response Funds and National and State Disaster Mitigation Funds.",
+      "section_key": "core"
+    },
+    {
+      "key": "fc15",
+      "prompt": "How did the 15th Finance Commission split disaster funds?",
+      "answer": "80% for response and 20% for mitigation, within National and State Disaster Risk Management Funds.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ten",
+      "prompt": "What is the Prime Minister's Ten Point Agenda?",
+      "answer": "A 2016 agenda on disaster risk reduction: risk cover for all, women's leadership, risk mapping, technology, local capacity.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ndrf",
+      "prompt": "Under which section is the NDRF constituted?",
+      "answer": "Section 44 of the Disaster Management Act 2005; it is drawn from CAPF battalions.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Disaster management** is a continuous cycle of **prevention, mitigation, preparedness, response and recovery** (Section 2(e), DM Act). The **2005 Act** created a three-tier structure and marked a shift from a relief-centric to a **proactive, risk-reduction** approach."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Institutions",
+              "text": "**NDMA** (Prime Minister), **SDMA** (Chief Minister), **DDMA** (Collector); National Executive Committee; **NIDM**; **NDRF** (Section 44)."
+            },
+            {
+              "label": "Plans",
+              "text": "National Policy **2009**; National Disaster Management Plan **2016**, revised **2019**, aligned to Sendai."
+            },
+            {
+              "label": "Finance",
+              "text": "NDRF and SDRF for response; mitigation funds operationalised after the 15th Finance Commission."
+            },
+            {
+              "label": "Global",
+              "text": "Yokohama **1994**; Hyogo **2005-15**; Sendai **2015-30**: four priorities, seven targets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Mitigation",
+              "Structural (embankments, shelters, codes) and non-structural (zoning, insurance, awareness)",
+              "National Cyclone Risk Mitigation Project"
+            ],
+            [
+              "Preparedness",
+              "Early warning, drills, stockpiles, trained volunteers",
+              "Aapda Mitra community volunteers"
+            ],
+            [
+              "Response",
+              "Specialised forces and unified command",
+              "NDRF battalions; Incident Response System"
+            ],
+            [
+              "Recovery",
+              "Build back better, livelihoods, psychosocial care",
+              "Post-Disaster Needs Assessment"
+            ],
+            [
+              "Federal",
+              "Disaster management is not in any List; States lead, Centre supports",
+              "Act passed under Concurrent Entry 23 (social security)"
+            ],
+            [
+              "Development link",
+              "Risk-blind development creates new disasters",
+              "Sendai Priority 3; mainstreaming in plans"
+            ]
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "cycle",
+          "svg": "<svg viewBox=\"0 0 490 118\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"flow diagram\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker></defs><rect x=\"10\" y=\"24\" width=\"104\" height=\"44\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"62\" y=\"43\" font-size=\"11\" text-anchor=\"middle\">Mitigation</text><text x=\"62\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">codes, zoning</text><line x1=\"114\" y1=\"46\" x2=\"130\" y2=\"46\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"132\" y=\"24\" width=\"104\" height=\"44\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"184\" y=\"43\" font-size=\"11\" text-anchor=\"middle\">Preparedness</text><text x=\"184\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">warning, drills</text><line x1=\"236\" y1=\"46\" x2=\"252\" y2=\"46\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"254\" y=\"24\" width=\"104\" height=\"44\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"306\" y=\"43\" font-size=\"11\" text-anchor=\"middle\">Response</text><text x=\"306\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">rescue, relief</text><line x1=\"358\" y1=\"46\" x2=\"374\" y2=\"46\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"376\" y=\"24\" width=\"104\" height=\"44\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"428\" y=\"43\" font-size=\"11\" text-anchor=\"middle\">Recovery</text><text x=\"428\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">build back better</text><path d=\"M428,70 L428,94 L62,94 L62,72\" fill=\"none\" stroke=\"#555\" stroke-dasharray=\"4 3\" marker-end=\"url(#a)\"/><text x=\"245\" y=\"110\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">lessons feed the next round of mitigation</text></svg>",
+          "alt": "Four boxes: mitigation, preparedness, response, recovery, with a dashed arrow from recovery back to mitigation.",
+          "caption": "The disaster management cycle; draw it as a circle with the event between preparedness and response."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Odisha super cyclone",
+              "1999",
+              "About 10,000 deaths; led to OSDMA and shelters"
+            ],
+            [
+              "High Powered Committee (J. C. Pant)",
+              "2001",
+              "Holistic approach; basis of the 2005 Act"
+            ],
+            [
+              "Disaster Management Act",
+              "2005",
+              "Statutory three-tier system"
+            ],
+            [
+              "ARC 3rd Report",
+              "2006",
+              "Crisis management; local bodies and community first"
+            ],
+            [
+              "Cyclone Phailin",
+              "2013",
+              "Mass evacuation; deaths under 50"
+            ],
+            [
+              "Sendai Framework; NDMP",
+              "2015; 2016",
+              "Risk reduction targets; national plan"
+            ],
+            [
+              "PM's Ten Point Agenda",
+              "2016",
+              "India's DRR priorities"
+            ],
+            [
+              "Coalition for Disaster Resilient Infrastructure",
+              "2019",
+              "India-led global partnership"
+            ],
+            [
+              "15th Finance Commission",
+              "2020",
+              "Mitigation funds; risk-based State allocations"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Relief bias",
+              "text": "Spending and attention still peak after the event; mitigation funds are under-used."
+            },
+            {
+              "label": "Weak districts and local bodies",
+              "text": "DDMAs lack staff and plans; panchayats and municipalities have little role or money."
+            },
+            {
+              "label": "Compliance",
+              "text": "Building codes and land-use zoning are poorly enforced."
+            },
+            {
+              "label": "Coordination",
+              "text": "Many agencies; the Act's centralised design was tested in COVID-19."
+            },
+            {
+              "label": "Data",
+              "text": "Loss accounting and risk maps are incomplete."
+            },
+            {
+              "label": "Vulnerable groups",
+              "text": "Women, children, elderly, disabled and migrants are missed in plans."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "NDRF expansion; State Disaster Response Forces; impact-based forecasts; Common Alerting Protocol alerts on phones."
+            },
+            {
+              "label": "Done",
+              "text": "2025 amendment: Urban Disaster Management Authorities, statutory State response forces and a national disaster database."
+            },
+            {
+              "label": "ARC 3rd Report",
+              "text": "Empower local bodies; make the district plan the core; integrate with development planning."
+            },
+            {
+              "label": "15th Finance Commission",
+              "text": "Earmarked windows for mitigation, capacity building and recovery."
+            },
+            {
+              "label": "NDMP 2019",
+              "text": "Clear matrix of responsibility by hazard and by level; social inclusion as a cross-cutting theme."
+            },
+            {
+              "label": "Sendai",
+              "text": "Risk-informed investment; insurance and risk transfer; 'build back better'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "The Disaster Management Act, 2005 marked a paradigm shift from relief to risk reduction. How far has this shift been realised in practice? (15 marks)",
+          "steps": [
+            "Intro: disaster management cycle; 2005 Act and three-tier structure.",
+            "Evidence of shift: NDMP aligned to Sendai, NDRF, early warning and evacuation (1999 against Phailin 2013), mitigation funds.",
+            "Where relief still dominates: weak DDMAs, poor code enforcement, under-used mitigation money, urban floods and landslides recurring.",
+            "Structural issues: centralisation, little role for local bodies, data gaps.",
+            "Way forward: ARC 3rd Report, 15th Finance Commission windows, 2025 amendment, community preparedness, insurance.",
+            "Conclusion: lives saved show progress; losses will fall only when development is risk-informed.",
+            "For 10 marks: merge the structural head into 'where relief dominates'."
+          ],
+          "answer": "India has built the institutions and cut cyclone deaths; the shift is incomplete until mitigation is funded, codes enforced and districts empowered."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Evaluate: paradigm shift under the 2005 Act; wants evidence both ways."
+            },
+            {
+              "angle": "Discuss: disaster management cycle; wants each phase with Indian examples."
+            },
+            {
+              "angle": "Examine: role of local bodies and community; wants ARC view and practice."
+            },
+            {
+              "angle": "Analyse: financing of disaster management; wants funds and Finance Commission design."
+            },
+            {
+              "angle": "Explain: Sendai Framework and India's alignment; wants priorities, targets, NDMP."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
