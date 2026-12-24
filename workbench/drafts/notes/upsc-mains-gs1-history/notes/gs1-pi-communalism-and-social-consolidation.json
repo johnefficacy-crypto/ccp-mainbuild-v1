@@ -1,0 +1,325 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-pi-communalism-and-social-consolidation",
+  "title": "Communalism and social consolidation since Independence",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Post-Independence Consolidation",
+    "topic_id": "3bfce028-bfe2-49e2-bb57-5d11a8330332",
+    "microtopic_id": "7143e3e6-2be3-47d6-b717-8025a612c635",
+    "microtopic_name": "Communalism and social consolidation"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Politics in India since Independence, chapters 1 and 8",
+    "Constitution of India, Preamble, Articles 14-16, 25-30, 44, 51A(e)",
+    "S.R. Bommai v. Union of India (1994); M. Siddiq v. Mahant Suresh Das (2019)",
+    "Report of the Sachar Committee (2006)",
+    "Places of Worship (Special Provisions) Act, 1991"
+  ],
+  "one_line": "India answered Partition with a secular Constitution of equal citizenship and minority rights; communal mobilisation and violence have nonetheless recurred, and the debate on what secularism requires of the state remains open.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "def",
+      "prompt": "Define communalism in one line.",
+      "answer": "The belief that people of one religion share common secular interests, different from and opposed to those of other religions.",
+      "section_key": "core"
+    },
+    {
+      "key": "a42",
+      "prompt": "When was 'secular' added to the Preamble?",
+      "answer": "Forty-second Amendment, 1976.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bommai",
+      "prompt": "What did S.R. Bommai (1994) hold on secularism?",
+      "answer": "Secularism is part of the basic structure; a State government acting against it may face Article 356.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "pow",
+      "prompt": "What does the Places of Worship Act, 1991 provide?",
+      "answer": "Religious character of a place of worship as on 15 August 1947 is to be maintained; Ayodhya excepted.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "pact",
+      "prompt": "What was the Nehru–Liaquat Pact?",
+      "answer": "April 1950 agreement on protection of minorities in India and Pakistan.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sachar",
+      "prompt": "What did the Sachar Committee (2006) examine?",
+      "answer": "Social, economic and educational status of Muslims; found deficits in education, jobs and credit.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "abhiram",
+      "prompt": "What did Abhiram Singh v. C.D. Commachen (2017) decide?",
+      "answer": "Appeal to the religion, caste or language of candidate or voter is a corrupt practice under Section 123(3) of the Representation of the People Act.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Communalism** is a modern political ideology, not religiosity. Bipan Chandra describes three stages: shared interests of a community; divergent interests of communities; mutually hostile interests. Independent India rejected it as the basis of the state."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constitutional design",
+              "text": "Equal citizenship; freedom of religion (Articles 25–28); minority rights (29–30); no separate electorates."
+            },
+            {
+              "label": "Indian secularism",
+              "text": "Equal respect for all religions with **principled distance**, not strict separation."
+            },
+            {
+              "label": "Directive",
+              "text": "Uniform civil code (Article 44)."
+            },
+            {
+              "label": "Penal law",
+              "text": "Promoting enmity and outraging religious feelings are offences (Sections 196 and 299, Bharatiya Nyaya Sanhita)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "1947–1950",
+              "Partition violence; refugees; Gandhi's assassination",
+              "30 January 1948; Nehru–Liaquat Pact 1950"
+            ],
+            [
+              "1950s–1970s",
+              "Relative calm, then riots",
+              "Jabalpur 1961; National Integration Council 1961; Ahmedabad 1969"
+            ],
+            [
+              "1984",
+              "Anti-Sikh violence after Indira Gandhi's assassination",
+              "Nanavati Commission report 2005"
+            ],
+            [
+              "1985–1992",
+              "Shah Bano; Ayodhya movement; demolition",
+              "Muslim Women Act 1986; 6 December 1992"
+            ],
+            [
+              "1992–2002",
+              "Riots and inquiries",
+              "Bombay 1992–93 (Srikrishna Commission); Gujarat 2002 (Nanavati–Mehta Commission)"
+            ],
+            [
+              "2006–2019",
+              "Committees and judgments",
+              "Sachar 2006; Ayodhya verdict 2019"
+            ],
+            [
+              "Continuing",
+              "Local flashpoints; online hate speech",
+              "Supreme Court directions on hate speech, 2022–23"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Constituent Assembly on separate electorates",
+              "1947–49",
+              "Abolished on the Advisory Committee's report (Patel)"
+            ],
+            [
+              "S.R. Bommai",
+              "1994",
+              "Secularism as basic structure"
+            ],
+            [
+              "Mohd. Ahmed Khan v. Shah Bano Begum",
+              "1985",
+              "Maintenance under Section 125 CrPC; triggered the personal-law debate"
+            ],
+            [
+              "Liberhan Commission",
+              "report 2009",
+              "Inquiry into the 1992 demolition"
+            ],
+            [
+              "M. Siddiq (Ayodhya)",
+              "2019",
+              "Title to the deity; alternative five-acre site; 1992 demolition called a violation of law"
+            ],
+            [
+              "Rajeev Bhargava",
+              "1998",
+              "'Principled distance' model of Indian secularism"
+            ],
+            [
+              "T.N. Madan; Ashis Nandy",
+              "1987; 1988",
+              "Critique: Western secularism ill-fits a religious society; tolerance must draw on tradition"
+            ],
+            [
+              "Shayara Bano v. Union of India",
+              "2017",
+              "Instant triple talaq invalid; followed by the 2019 Act"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "What causes it",
+              "text": "Colonial legacy and elite competition; economic rivalry; electoral mobilisation; rumour and now social media."
+            },
+            {
+              "label": "Two critiques of state practice",
+              "text": "Some argue secularism has meant 'appeasement' of minorities (personal law, Shah Bano); others argue the state has tilted to majoritarian sentiment. Both claim equal citizenship."
+            },
+            {
+              "label": "Uniform civil code",
+              "text": "Gender justice and national integration versus minority autonomy and diversity."
+            },
+            {
+              "label": "Administration",
+              "text": "Inquiry commissions name failures of police neutrality; low conviction rates."
+            },
+            {
+              "label": "Conversion laws and cow protection",
+              "text": "Defended as preventing coercion or cruelty; criticised as enabling vigilantism."
+            },
+            {
+              "label": "Socio-economic deficits",
+              "text": "Sachar's findings; ghettoisation after riots."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "National Integration Council; Ministry of Minority Affairs (2006); Prime Minister's 15-Point Programme; rapid action forces."
+            },
+            {
+              "label": "Law",
+              "text": "Section 123(3) RPA; Places of Worship Act, 1991; BNS provisions; Supreme Court's 2018 guidelines on mob violence (Tehseen Poonawalla)."
+            },
+            {
+              "label": "Second ARC (Fifth Report, Public Order, 2007)",
+              "text": "District peace committees; accountability of officers; special courts."
+            },
+            {
+              "label": "Police reform",
+              "text": "Prakash Singh (2006) directions to insulate police from political pressure."
+            },
+            {
+              "label": "Society",
+              "text": "Education for fraternity (Article 51A(e)); inter-community economic links; responsible media."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Social consolidation rests on impartial law enforcement and equal opportunity, the two things communal politics denies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Analyse the causes of the persistence of communalism in independent India and evaluate the measures taken to contain it. (15 marks)",
+          "steps": [
+            "Intro: definition; Partition's legacy; secular Constitution.",
+            "Causes: historical, economic, political mobilisation, administrative laxity, media.",
+            "Constitutional and legal measures: Articles 25–30; Bommai; RPA Section 123(3); 1991 Act.",
+            "Institutional record: commissions (Srikrishna, Liberhan, Nanavati); Sachar; police reform.",
+            "Debates: appeasement versus majoritarianism claims; uniform civil code.",
+            "Conclusion: impartial state, speedy justice, socio-economic inclusion.",
+            "For 10 marks: merge the institutional record into measures."
+          ],
+          "answer": "Communalism persists because political mobilisation finds social and administrative weaknesses to exploit; the remedy is an impartial state and equal opportunity."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Analyse: causes and remedies; wants structured causes and named measures."
+            },
+            {
+              "angle": "Discuss: distinctiveness of Indian secularism; wants principled distance and critiques."
+            },
+            {
+              "angle": "Critically examine: uniform civil code debate; wants Article 44, judgments, both sides."
+            },
+            {
+              "angle": "Evaluate: role of police and administration in communal violence; wants commission findings and reforms."
+            },
+            {
+              "angle": "Comment: communalism as a modern phenomenon; wants ideology distinguished from religion."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

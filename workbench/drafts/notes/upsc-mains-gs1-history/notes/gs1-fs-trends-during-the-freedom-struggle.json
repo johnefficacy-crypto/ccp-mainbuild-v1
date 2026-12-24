@@ -1,0 +1,335 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-fs-trends-during-the-freedom-struggle",
+  "title": "Trends during the freedom struggle: ideologies and social forces",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Revolt of 1857 and Freedom Struggle",
+    "topic_id": "bf7df2a9-ca55-4f93-a53a-4b0212e4381f",
+    "microtopic_id": "5e65c1f7-f5cf-4b0a-ba05-6f1bdcf361db",
+    "microtopic_name": "Trends during the freedom struggle"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part III, Themes 13 and 15",
+    "Bipan Chandra et al., India's Struggle for Independence (Penguin), chapters 18-19, 24-30",
+    "Karachi Resolution on Fundamental Rights and Economic Programme (1931)",
+    "B.R. Ambedkar, Annihilation of Caste (1936)",
+    "Sekhar Bandyopadhyay, From Plassey to Partition and After (Orient BlackSwan), chapters 6-7"
+  ],
+  "one_line": "The national movement was a broad front, not a single party line: constitutionalists, Gandhians, socialists, communists, capitalists, workers, peasants, women, Dalit and States' people's movements and communal parties contested its direction and shaped the Constitution.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "swaraj",
+      "prompt": "Who founded the Swaraj Party, and why?",
+      "answer": "C.R. Das and Motilal Nehru, 1923, to enter the councils and obstruct from within.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "csp",
+      "prompt": "When was the Congress Socialist Party formed?",
+      "answer": "1934; Jayaprakash Narayan, Acharya Narendra Dev, Minoo Masani.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "aituc",
+      "prompt": "When was AITUC founded, and who presided?",
+      "answer": "1920, Bombay; Lala Lajpat Rai.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "aispc",
+      "prompt": "What was the All India States' People's Conference?",
+      "answer": "Founded 1927 to coordinate praja mandals in princely states; Nehru its president in 1939.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "mahad",
+      "prompt": "What happened at Mahad in 1927?",
+      "answer": "Ambedkar led a satyagraha for Dalits' right to draw water from the Chavdar tank.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ficci",
+      "prompt": "When was FICCI formed?",
+      "answer": "1927; G.D. Birla and Purshottamdas Thakurdas.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "lahore",
+      "prompt": "What did the Muslim League resolve at Lahore in March 1940?",
+      "answer": "That Muslim-majority areas in the north-west and east be grouped into 'independent states'.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Within and around the Congress several **ideological trends** competed. The Congress survived as an umbrella by accommodating them; where it could not (the League, at times Ambedkar and the communists), parallel movements grew."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Axis 1, method",
+              "text": "Council entry versus mass struggle; non-violence versus armed action."
+            },
+            {
+              "label": "Axis 2, society",
+              "text": "Class harmony (Gandhi's trusteeship) versus class struggle (Left)."
+            },
+            {
+              "label": "Axis 3, nation",
+              "text": "Composite nationalism versus communal and separate-nation claims."
+            },
+            {
+              "label": "Axis 4, inclusion",
+              "text": "Caste, gender and the princely states."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Swarajists and No-changers",
+              "Council entry versus constructive work, 1923–26",
+              "Swaraj Party won 42 of 101 elected Central Assembly seats in 1923"
+            ],
+            [
+              "Left within Congress",
+              "Socialism, planning, agrarian reform",
+              "Nehru and Bose; CSP 1934; National Planning Committee 1938"
+            ],
+            [
+              "Communists",
+              "Workers' and peasants' organisation; breaks with Congress in 1929–34 and 1942",
+              "CPI 1925; Meerut Conspiracy Case 1929"
+            ],
+            [
+              "Capitalists",
+              "Supported Congress against imperial economic policy; opposed radical labour action",
+              "FICCI 1927; Bombay Plan 1944"
+            ],
+            [
+              "Workers and peasants",
+              "Unions and kisan sabhas",
+              "AITUC 1920; AIKS 1936; Faizpur agrarian programme 1936"
+            ],
+            [
+              "Dalit movement",
+              "Political rights and social dignity",
+              "Mahad 1927; Poona Pact 1932; Scheduled Castes Federation 1942"
+            ],
+            [
+              "Women",
+              "From participants to organisers",
+              "AIWC 1927; Sarojini Naidu Congress president 1925"
+            ],
+            [
+              "States' people",
+              "Democracy in princely India",
+              "AISPC 1927; Haripura resolution 1938"
+            ],
+            [
+              "Communal politics",
+              "Separate electorates to separate nation",
+              "Muslim League 1906; Hindu Mahasabha 1915; Lahore resolution 1940"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Karachi resolution",
+              "1931",
+              "Convergence of Gandhian and socialist trends: rights, living wage, state ownership of key industries"
+            ],
+            [
+              "Nehru, presidential address at Lucknow",
+              "1936",
+              "Socialism as the solution to India's problems"
+            ],
+            [
+              "Gandhi's trusteeship",
+              "1930s",
+              "Owners as trustees; rejection of class war"
+            ],
+            [
+              "Ambedkar, Annihilation of Caste",
+              "1936",
+              "Political freedom without social reform is hollow"
+            ],
+            [
+              "Justice Party; Self-Respect Movement (Periyar)",
+              "1916; 1925",
+              "Non-Brahmin assertion in Madras"
+            ],
+            [
+              "Bombay Plan",
+              "1944",
+              "Industrialists accept planning and a large public sector"
+            ],
+            [
+              "Bipan Chandra",
+              "1988",
+              "Congress as a 'movement', an open-ended front of classes"
+            ],
+            [
+              "Sumit Sarkar, Modern India",
+              "1983",
+              "'History from below': popular initiatives often ran ahead of leaders"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Unity versus radicalism",
+              "text": "Congress restrained class demands to keep landlords and industrialists within the front."
+            },
+            {
+              "label": "Left disunity",
+              "text": "Communists' shifts with Comintern lines (1929, 1942) isolated them from the mainstream at key moments."
+            },
+            {
+              "label": "Caste",
+              "text": "Congress treated untouchability as a social and religious question; Ambedkar demanded political safeguards."
+            },
+            {
+              "label": "Communalism",
+              "text": "Separate electorates and elite competition; Congress mass-contact with Muslims (1937) failed."
+            },
+            {
+              "label": "Princely states",
+              "text": "Congress stayed aloof until 1938; people's movements grew on their own."
+            },
+            {
+              "label": "Women",
+              "text": "Mobilised in numbers, but leadership and personal-law reform lagged."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Synthesis in the Constitution",
+              "text": "Fundamental Rights (liberal), Directive Principles (socialist and Gandhian), reservations (Ambedkarite), federalism with integration (States' people)."
+            },
+            {
+              "label": "Planning",
+              "text": "National Planning Committee (1938) to the Planning Commission (1950)."
+            },
+            {
+              "label": "Labour and land",
+              "text": "Trade Unions Act, 1926; post-1947 zamindari abolition drew on kisan sabha demands."
+            },
+            {
+              "label": "Lesson",
+              "text": "Pluralism inside a common front gave the movement resilience and India's democracy its consensus style."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Organise by axis of debate, not by a list of parties."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Freedom was won by a coalition, and the republic was designed as its compromise."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The Indian national movement was a broad front of diverse ideological trends.\" Discuss how these trends shaped the vision of independent India. (15 marks)",
+          "steps": [
+            "Intro: Congress as umbrella; four axes of debate.",
+            "Method: Swarajists, Gandhians, revolutionaries.",
+            "Social and economic: socialists, communists, capitalists; Karachi 1931; planning.",
+            "Inclusion: Dalit, women's and States' people's movements.",
+            "Nation: composite nationalism versus communal politics.",
+            "Outcome: Constitution as synthesis; Partition as the failure to accommodate one trend.",
+            "For 10 marks: merge method into the intro."
+          ],
+          "answer": "Competing liberal, Gandhian, socialist, Ambedkarite and regional currents were held in one movement, and their compromise became the Constitution."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: diversity of trends and their legacy; wants axes and constitutional outcomes."
+            },
+            {
+              "angle": "Examine: role of the Left in the national movement; wants contribution and limits."
+            },
+            {
+              "angle": "Assess: Ambedkar's and Gandhi's approaches to caste; wants each side's strongest case."
+            },
+            {
+              "angle": "Analyse: attitude of Indian capitalists to the movement; wants support and caution."
+            },
+            {
+              "angle": "Evaluate: Swarajists' work in the legislatures; wants obstruction, gains, decline."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wh-french-revolution",
+  "title": "French Revolution: causes, course and legacy",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "World History",
+    "topic_id": "b47fed60-c53b-41ee-a992-f0a5e98945c6",
+    "microtopic_id": "028918a2-4769-4d8c-9dab-1e42fcb46b1c",
+    "microtopic_name": "French Revolution"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class IX, India and the Contemporary World I, chapter 1: The French Revolution",
+    "Declaration of the Rights of Man and of the Citizen (26 August 1789)",
+    "Arjun Dev and Indira Arjun Dev, History of the World (Orient BlackSwan), chapter on the French Revolution",
+    "Norman Lowe, Mastering Modern World History (Macmillan)"
+  ],
+  "one_line": "The French Revolution (1789–99) destroyed absolute monarchy and feudal privilege in France and gave the world the ideas of popular sovereignty, citizenship and rights, though it passed through terror and ended in Napoleon's rule.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "bastille",
+      "prompt": "When was the Bastille stormed?",
+      "answer": "14 July 1789.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "oath",
+      "prompt": "What was the Tennis Court Oath?",
+      "answer": "20 June 1789: the National Assembly swore not to disperse until it gave France a constitution.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "decl",
+      "prompt": "When was the Declaration of the Rights of Man adopted?",
+      "answer": "26 August 1789.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "king",
+      "prompt": "When was Louis XVI executed?",
+      "answer": "21 January 1793.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "terror",
+      "prompt": "Who led the Reign of Terror, and when did it end?",
+      "answer": "Robespierre and the Committee of Public Safety, 1793–94; ended with his fall in July 1794 (Thermidor).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nap",
+      "prompt": "When did Napoleon seize power?",
+      "answer": "9 November 1799 (18 Brumaire); the Civil Code followed in 1804.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "gouges",
+      "prompt": "Who wrote the Declaration of the Rights of Woman?",
+      "answer": "Olympe de Gouges, 1791; she was guillotined in 1793.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In 1789 France was an absolute monarchy over a society of three estates. Bankruptcy forced Louis XVI to call the **Estates-General** (5 May 1789); the Third Estate declared itself the **National Assembly**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Slogan",
+              "text": "**Liberty, equality, fraternity**."
+            },
+            {
+              "label": "Core changes",
+              "text": "Feudal dues abolished (4 August 1789); Church lands nationalised; constitutional monarchy (1791); republic (September 1792)."
+            },
+            {
+              "label": "Social forces",
+              "text": "Bourgeoisie led; peasants and the urban sans-culottes pushed it further."
+            },
+            {
+              "label": "Phases",
+              "text": "Moderate (1789–92), radical (1792–94), Directory (1795–99)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Political causes",
+              "Absolutism; no representative body since 1614",
+              "Divine right; lettres de cachet"
+            ],
+            [
+              "Social causes",
+              "Privileged clergy and nobility; tax burden on the Third Estate",
+              "Abbé Sieyès, 'What is the Third Estate?' (1789)"
+            ],
+            [
+              "Economic causes",
+              "War debt (including the American war), bad harvest of 1788, bread prices",
+              "Half the budget went on debt interest"
+            ],
+            [
+              "Intellectual causes",
+              "Enlightenment critique",
+              "Montesquieu, Voltaire, Rousseau"
+            ],
+            [
+              "Course",
+              "Assembly to republic to terror to Directory",
+              "Bastille; 1791 Constitution; execution of the king; Thermidor"
+            ],
+            [
+              "Consequences in France",
+              "End of feudalism; uniform law; careers open to talent",
+              "Napoleonic Code 1804; metric system"
+            ],
+            [
+              "Consequences abroad",
+              "Nationalism and liberalism spread; revolts in colonies",
+              "Haitian Revolution 1791–1804; 1830 and 1848 revolutions"
+            ]
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "fr-timeline",
+          "svg": "<svg viewBox=\"0 0 520 258\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vertical timeline of nine events from May 1789 to November 1799.\"><line x1=\"104\" y1=\"14\" x2=\"104\" y2=\"244\" stroke=\"#555\" stroke-width=\"2\"/><circle cx=\"104\" cy=\"24\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"28\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">May 1789</tspan><tspan x=\"118\" text-anchor=\"start\">Estates-General meets</tspan></text><circle cx=\"104\" cy=\"50\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"54\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">Jul 1789</tspan><tspan x=\"118\" text-anchor=\"start\">Bastille falls</tspan></text><circle cx=\"104\" cy=\"76\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"80\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">Aug 1789</tspan><tspan x=\"118\" text-anchor=\"start\">Feudal dues abolished; Declaration of Rights</tspan></text><circle cx=\"104\" cy=\"102\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"106\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1791</tspan><tspan x=\"118\" text-anchor=\"start\">Constitutional monarchy</tspan></text><circle cx=\"104\" cy=\"128\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"132\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">Sep 1792</tspan><tspan x=\"118\" text-anchor=\"start\">Republic</tspan></text><circle cx=\"104\" cy=\"154\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"158\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">Jan 1793</tspan><tspan x=\"118\" text-anchor=\"start\">King executed</tspan></text><circle cx=\"104\" cy=\"180\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"184\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1793-94</tspan><tspan x=\"118\" text-anchor=\"start\">Reign of Terror</tspan></text><circle cx=\"104\" cy=\"206\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"210\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1795</tspan><tspan x=\"118\" text-anchor=\"start\">Directory</tspan></text><circle cx=\"104\" cy=\"232\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"236\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">Nov 1799</tspan><tspan x=\"118\" text-anchor=\"start\">Napoleon's coup</tspan></text></svg>",
+          "alt": "Vertical timeline of nine events from May 1789 to November 1799.",
+          "caption": "Three phases: moderate to 1792, radical to 1794, Directory to 1799."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Declaration of the Rights of Man",
+              "1789",
+              "Men born free and equal; sovereignty in the nation; source for later bills of rights"
+            ],
+            [
+              "Edmund Burke, Reflections on the Revolution in France",
+              "1790",
+              "Conservative critique: abstract rights lead to tyranny"
+            ],
+            [
+              "Thomas Paine, Rights of Man",
+              "1791",
+              "Defence of the Revolution"
+            ],
+            [
+              "Alexis de Tocqueville, The Old Regime and the Revolution",
+              "1856",
+              "Continuity: the Revolution completed the monarchy's centralisation"
+            ],
+            [
+              "Georges Lefebvre",
+              "1939",
+              "Marxist reading: a bourgeois revolution with peasant and popular revolutions inside it"
+            ],
+            [
+              "Alfred Cobban; François Furet",
+              "1955; 1978",
+              "Revisionists: not a class revolution; politics and ideas drove it"
+            ],
+            [
+              "Abolition of slavery in French colonies",
+              "1794; 1848",
+              "Abolished by the Convention, restored by Napoleon in 1802, ended in 1848"
+            ],
+            [
+              "Tipu Sultan and the Jacobin Club of Mysore",
+              "1797",
+              "Indian echo; Rammohan Roy later welcomed the 1830 revolution"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Limits of equality",
+              "text": "Active citizens were tax-paying men; women got the vote in France only in 1946."
+            },
+            {
+              "label": "Terror",
+              "text": "Thousands guillotined in the name of virtue; revolution consumed its leaders."
+            },
+            {
+              "label": "Colonies and slavery",
+              "text": "Rights proclaimed at home were withheld from the enslaved until revolt forced the issue."
+            },
+            {
+              "label": "From republic to empire",
+              "text": "Instability brought a military dictator within ten years."
+            },
+            {
+              "label": "War",
+              "text": "Revolutionary and Napoleonic wars (1792–1815) spread ideas by conquest."
+            },
+            {
+              "label": "Class character",
+              "text": "Bourgeois gains in property and law; the poor gained less."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Legacy (ideas)",
+              "text": "Popular sovereignty, written constitution, secular citizenship, rights."
+            },
+            {
+              "label": "Legacy (India)",
+              "text": "Preamble's liberty, equality and fraternity; Ambedkar on fraternity as the condition of the other two."
+            },
+            {
+              "label": "Legacy (law)",
+              "text": "Civil Code as model for codification worldwide."
+            },
+            {
+              "label": "Counter-lesson",
+              "text": "Rights need institutions and restraint; Burke's warning."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Distinguish immediate from long-term causes and French from world consequences."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "The Revolution failed to keep its republic but changed for good what people expect from the state."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The French Revolution was more significant for the ideas it unleashed than for the changes it made in France.\" Discuss. (15 marks)",
+          "steps": [
+            "Intro: 1789–99; slogan.",
+            "Changes in France: feudalism, Church, monarchy, law; limits (women, poor, slaves).",
+            "Reversals: Terror, Directory, Napoleon.",
+            "Ideas unleashed: rights, nation, citizenship, republic; Declaration of 1789.",
+            "World impact: Europe (1830, 1848, unifications), Haiti, Latin America, India.",
+            "Conclusion: institutional gains were partial; the vocabulary of modern politics was permanent.",
+            "For 10 marks: merge changes with reversals."
+          ],
+          "answer": "France's own republic was short-lived, but the Revolution made rights, citizenship and national sovereignty the common language of politics everywhere."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: ideas versus changes; wants both, with world impact."
+            },
+            {
+              "angle": "Analyse: causes of the Revolution; wants long-term and immediate."
+            },
+            {
+              "angle": "Critically examine: the Reign of Terror; wants circumstances and judgement."
+            },
+            {
+              "angle": "Assess: Napoleon as heir or betrayer of the Revolution; wants Code against empire."
+            },
+            {
+              "angle": "Examine: the Revolution and women or slaves; wants de Gouges, Haiti, limits of universality."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

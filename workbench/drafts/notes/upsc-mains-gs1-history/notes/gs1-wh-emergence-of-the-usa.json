@@ -1,0 +1,324 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wh-emergence-of-the-usa",
+  "title": "Emergence of the USA: revolution, constitution, civil war and world power",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "World History",
+    "topic_id": "b47fed60-c53b-41ee-a992-f0a5e98945c6",
+    "microtopic_id": "148a93f6-0e07-4057-98a1-5f4751a4b757",
+    "microtopic_name": "Emergence of the USA"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Declaration of Independence (4 July 1776); Constitution of the United States (1787) and Bill of Rights (1791)",
+    "NCERT Class XI, Themes in World History, Theme: Displacing Indigenous Peoples",
+    "Arjun Dev and Indira Arjun Dev, History of the World (Orient BlackSwan), chapters on the American Revolution and Civil War",
+    "Norman Lowe, Mastering Modern World History (Macmillan)"
+  ],
+  "one_line": "The United States was made by a colonial revolt for self-government (1776), a federal constitution (1787), a civil war that ended slavery (1861–65) and industrial expansion that made it a world power by 1917.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "decl",
+      "prompt": "Who drafted the Declaration of Independence?",
+      "answer": "Thomas Jefferson; adopted 4 July 1776.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "paris",
+      "prompt": "Which treaty recognised American independence?",
+      "answer": "Treaty of Paris, 1783.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "const",
+      "prompt": "When was the Constitution framed and the Bill of Rights added?",
+      "answer": "Philadelphia Convention 1787; in force 1789; first ten amendments 1791.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "monroe",
+      "prompt": "What did the Monroe Doctrine (1823) declare?",
+      "answer": "The Americas closed to further European colonisation; US to stay out of European affairs.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "emanc",
+      "prompt": "When was the Emancipation Proclamation issued?",
+      "answer": "1 January 1863, by Lincoln; slavery abolished by the 13th Amendment, 1865.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "amend",
+      "prompt": "What did the 14th and 15th Amendments provide?",
+      "answer": "Citizenship and equal protection (1868); vote not to be denied on grounds of race (1870).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "y1898",
+      "prompt": "What did the US gain in 1898?",
+      "answer": "From the Spanish–American War: the Philippines, Puerto Rico and Guam; Cuba a protectorate.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Thirteen British colonies on the Atlantic coast, self-governing in practice, resisted new taxes after the Seven Years' War (1763). The cry **'no taxation without representation'** became a claim to independence."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Ideas",
+              "text": "Locke's natural rights; consent of the governed; republicanism."
+            },
+            {
+              "label": "Constitution",
+              "text": "Federalism, separation of powers, checks and balances, judicial review (Marbury v. Madison, 1803)."
+            },
+            {
+              "label": "Expansion",
+              "text": "Louisiana Purchase (1803); 'Manifest Destiny'; removal of Native Americans."
+            },
+            {
+              "label": "Fault line",
+              "text": "Slave South versus free-labour, industrial North."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "1763–1775",
+              "Taxes and resistance",
+              "Stamp Act 1765; Boston Tea Party 1773"
+            ],
+            [
+              "1775–1783",
+              "War of Independence",
+              "Lexington 1775; Saratoga 1777; French alliance; Yorktown 1781"
+            ],
+            [
+              "1781–1791",
+              "From confederation to federation",
+              "Articles of Confederation; Constitution; Bill of Rights"
+            ],
+            [
+              "1803–1850",
+              "Westward expansion",
+              "Louisiana Purchase; Indian Removal Act 1830; Mexican War 1846–48"
+            ],
+            [
+              "1861–1865",
+              "Civil War",
+              "Secession; Gettysburg 1863; Union victory"
+            ],
+            [
+              "1865–1877",
+              "Reconstruction and its failure",
+              "Amendments 13–15; then segregation ('Jim Crow')"
+            ],
+            [
+              "1870–1917",
+              "Industrial giant and overseas power",
+              "Railroads, steel, oil; 1898 war; Open Door policy 1899; entry into the First World War 1917"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Thomas Paine, Common Sense",
+              "1776",
+              "Case for independence and republic"
+            ],
+            [
+              "The Federalist Papers (Hamilton, Madison, Jay)",
+              "1787–88",
+              "Defence of the Constitution; factions and checks"
+            ],
+            [
+              "Charles Beard, An Economic Interpretation of the Constitution",
+              "1913",
+              "Framers' property interests"
+            ],
+            [
+              "Bernard Bailyn, The Ideological Origins of the American Revolution",
+              "1967",
+              "Ideas of liberty, not economics, drove the revolt"
+            ],
+            [
+              "Frederick Jackson Turner, frontier thesis",
+              "1893",
+              "Frontier shaped American democracy and individualism"
+            ],
+            [
+              "Lincoln's Gettysburg Address",
+              "1863",
+              "'Government of the people, by the people, for the people'"
+            ],
+            [
+              "Plessy v. Ferguson",
+              "1896",
+              "'Separate but equal' upheld; overturned by Brown v. Board of Education, 1954"
+            ],
+            [
+              "Influence on India",
+              "1950",
+              "Fundamental Rights, judicial review, Preamble's opening words, office of Vice-President"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Liberty with slavery",
+              "text": "The Declaration's equality excluded enslaved Africans, women and Native Americans."
+            },
+            {
+              "label": "Native peoples",
+              "text": "Expansion meant dispossession and forced removal ('Trail of Tears')."
+            },
+            {
+              "label": "Causes of the Civil War",
+              "text": "Slavery and its extension, states' rights, tariff and economic systems; historians weigh them differently."
+            },
+            {
+              "label": "Reconstruction's failure",
+              "text": "Legal freedom without land or protection; segregation until the 1960s."
+            },
+            {
+              "label": "Revolution or conservative revolt",
+              "text": "Social order of property survived; contrast with France."
+            },
+            {
+              "label": "Anti-colonial power as coloniser",
+              "text": "The Philippines after 1898."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "World significance",
+              "text": "First successful colonial revolt; first modern written federal constitution; model for Latin American independence and the French Revolution."
+            },
+            {
+              "label": "Federal lesson",
+              "text": "Union is perpetual; secession settled by war; compare India's 'Union of States' (Article 1)."
+            },
+            {
+              "label": "Rights lesson",
+              "text": "Amendments and courts extended rights over time; Civil Rights Act, 1964."
+            },
+            {
+              "label": "Economic lesson",
+              "text": "Large home market, immigration, railways and resources drove industrial leadership."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Present 1776, 1787 and 1865 as three foundings."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "The United States was founded on a promise of equality that each later generation had to fight to widen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The American Civil War was the second American Revolution.\" Examine. (15 marks)",
+          "steps": [
+            "Intro: 1776's unfinished business; slavery in a republic.",
+            "Causes: slavery's expansion, sectional economies, states' rights, Lincoln's election 1860.",
+            "Course in brief: secession, war, emancipation 1863.",
+            "Revolutionary results: 13th–15th Amendments; federal supremacy; triumph of industrial capitalism.",
+            "Limits: Reconstruction undone; segregation.",
+            "Conclusion: it redefined the nation and citizenship, though equality waited a century.",
+            "For 10 marks: drop the course."
+          ],
+          "answer": "By ending slavery, asserting national supremacy and opening the way to industrial capitalism, the Civil War refounded the republic of 1776."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: Civil War as second revolution; wants results against limits."
+            },
+            {
+              "angle": "Analyse: causes of the American Revolution; wants economic, political, ideological."
+            },
+            {
+              "angle": "Discuss: salient features of the US Constitution and their influence on India; wants specifics."
+            },
+            {
+              "angle": "Assess: significance of the American Revolution for the world; wants France, Latin America, ideas."
+            },
+            {
+              "angle": "Account for: rise of the USA as a world power by 1917; wants economy, expansion, policy."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-med-18th-century-society-economy-and-culture",
+  "title": "Eighteenth-century society, economy and culture",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Medieval India",
+    "topic_id": "466003f2-97e7-4131-a364-0e1648d6a2d0",
+    "microtopic_id": "8384d02b-49b9-4025-8895-508fd22a08ed",
+    "microtopic_name": "18th-century society, economy, and culture"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VII, Our Pasts II, chapter 10",
+    "NCERT Class VIII, Our Pasts III, chapters 2 and 6",
+    "Bipan Chandra, History of Modern India (Orient BlackSwan), chapter on social and economic conditions in the eighteenth century",
+    "P.J. Marshall (ed.), The Eighteenth Century in Indian History (Oxford, 2003)"
+  ],
+  "one_line": "Eighteenth-century India combined political disorder with commercial vitality and regional cultural flowering, but social hierarchy stayed rigid and science and technology lagged, leaving the country unable to resist colonial conquest.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "urdu",
+      "prompt": "Name three Urdu poets of the century.",
+      "answer": "Mir Taqi Mir, Sauda and Khwaja Mir Dard.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "heer",
+      "prompt": "Who wrote Heer Ranjha?",
+      "answer": "Waris Shah, in Punjabi, 1766.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "khayal",
+      "prompt": "Which musicians developed khayal at Muhammad Shah's court?",
+      "answer": "Sadarang (Niamat Khan) and Adarang.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "wali",
+      "prompt": "Who led Islamic revivalist thought at Delhi?",
+      "answer": "Shah Waliullah (1703–62).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "tipu",
+      "prompt": "Which Indian ruler pursued state-led modernisation?",
+      "answer": "Tipu Sultan: rocketry, state trading, new calendar and coinage, embassies to France and Turkey.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ports",
+      "prompt": "Which port declined and which rose?",
+      "answer": "Surat and Masulipatnam declined; Bombay, Madras and Calcutta rose.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "imam",
+      "prompt": "Who built the Bara Imambara?",
+      "answer": "Asaf-ud-daula of Awadh, 1784, as famine relief work.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The century between Aurangzeb's death (1707) and British paramountcy was long called a **'dark age'**. Research since the 1980s shows regional variation: decay around Delhi, growth in Bengal, Awadh, Maharashtra and the far south until mid-century."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Economy",
+              "text": "Agriculture technically stagnant but extensive; handicrafts world-renowned; village largely self-sufficient."
+            },
+            {
+              "label": "Trade",
+              "text": "Favourable balance paid in silver; textiles, indigo, saltpetre, spices exported."
+            },
+            {
+              "label": "Society",
+              "text": "Caste and patriarchy rigid among all communities."
+            },
+            {
+              "label": "Culture",
+              "text": "Patronage shifted from Delhi to regional courts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Agriculture",
+              "Same tools and crops; heavy revenue demand; revenue farming",
+              "Peasants paid up to half the produce in places"
+            ],
+            [
+              "Manufactures and trade",
+              "Cotton textiles of Dacca, Gujarat, Coromandel; shipbuilding",
+              "Europeans bought with bullion until 1757"
+            ],
+            [
+              "Towns and bankers",
+              "Old imperial cities shrink; regional capitals and ports grow",
+              "Lucknow, Murshidabad, Pune; Jagat Seths; hundis"
+            ],
+            [
+              "Social life",
+              "Caste rules, child marriage, purdah; sati among some upper castes",
+              "Attempts by Sawai Jai Singh and the Maratha general Parshuram Bhau to promote widow remarriage failed"
+            ],
+            [
+              "Education and science",
+              "Traditional pathshalas and madrasas; no scientific advance",
+              "Printing not adopted by Indian courts"
+            ],
+            [
+              "Literature and music",
+              "Urdu, Punjabi, Sindhi, Malayalam, Tamil works; khayal",
+              "Mir; Waris Shah; Shah Abdul Latif; Kunchan Nambiar; Thayumanavar"
+            ],
+            [
+              "Art and architecture",
+              "Rajput and Kangra painting; Awadh buildings; planned Jaipur",
+              "Bara Imambara 1784; Jaipur 1727"
+            ],
+            [
+              "Religion",
+              "Revivalist and devotional currents",
+              "Shah Waliullah; continuing bhakti and Sufi traditions"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Bipan Chandra",
+              "1971",
+              "Stagnant technology, social backwardness, lack of unity explain defeat"
+            ],
+            [
+              "C.A. Bayly",
+              "1983",
+              "Commercialisation and 'intermediate classes' in regional states"
+            ],
+            [
+              "Irfan Habib",
+              "1963 onwards",
+              "No signs of capitalist transformation; crisis real"
+            ],
+            [
+              "P.J. Marshall; Seema Alavi (eds.)",
+              "2003; 2002",
+              "Collections setting out the continuity-versus-change debate"
+            ],
+            [
+              "Tipu Sultan and Haidar Ali",
+              "1761–99",
+              "Infantry on European lines; Mysore rockets; state factories"
+            ],
+            [
+              "William Adam's Reports on indigenous education in Bengal and Bihar",
+              "1835–38",
+              "Evidence of widespread village schools surviving from the 18th century"
+            ],
+            [
+              "Ananda Ranga Pillai's diary",
+              "1736–61",
+              "Commercial and political life at Pondicherry"
+            ],
+            [
+              "Sawai Jai Singh's observatories",
+              "1720s–30s",
+              "Interest in astronomy; relied on naked-eye masonry instruments while Europe used telescopes"
+            ],
+            [
+              "Paul Bairoch's estimates",
+              "1982",
+              "India held about a quarter of world manufacturing output in 1750"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "'Dark age' or 'continuity'",
+              "text": "Depends on region and decade; avoid generalising from Delhi."
+            },
+            {
+              "label": "Science and technology gap",
+              "text": "No interest in Western navigation, printing, artillery science; learning stayed scholastic."
+            },
+            {
+              "label": "Social rigidity",
+              "text": "Caste barred mobility and unity; women's position low across communities."
+            },
+            {
+              "label": "Merchants without power",
+              "text": "Wealthy bankers financed rulers but did not seek political authority or invest in production."
+            },
+            {
+              "label": "Political insecurity",
+              "text": "Wars, plunder and transit duties disrupted trade routes, especially in the north."
+            },
+            {
+              "label": "After 1757",
+              "text": "Company's use of Bengal revenue to buy exports ended the bullion inflow and began the drain."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Balanced formula",
+              "text": "Economic and cultural vitality within an unreformed social and technological order."
+            },
+            {
+              "label": "Composite culture",
+              "text": "Urdu, Kathak, khayal and Awadhi cuisine and crafts arose from shared courtly life."
+            },
+            {
+              "label": "Cause of conquest",
+              "text": "Disunity and military-technical lag, not economic poverty, let the Company prevail."
+            },
+            {
+              "label": "Lesson for answers",
+              "text": "Use Tipu Sultan as the exception that shows what modernisation required."
+            },
+            {
+              "label": "Done (ASI and UNESCO)",
+              "text": "Jaipur City inscribed 2019; Jantar Mantar 2010."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "India entered colonial rule rich in production but weak in organisation and science."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Was the eighteenth century a 'dark age' in Indian history? Discuss with reference to economy and culture. (15 marks)",
+          "steps": [
+            "Intro: origin of the label; 1707 to 1800.",
+            "Evidence for decline: Delhi–Agra devastation, invasions, revenue farming, insecurity of trade.",
+            "Evidence against: regional capitals, textile exports and bullion, banking networks (Bayly).",
+            "Culture: Urdu poetry, regional literatures, khayal, Kangra painting, Jaipur.",
+            "Real weakness: social rigidity, science and technology, political disunity (Bipan Chandra, Habib).",
+            "Conclusion: a century of regional vitality and structural stagnation; not dark, but vulnerable.",
+            "For 10 marks: merge culture into evidence against."
+          ],
+          "answer": "The century saw regional economic and cultural vigour, but unreformed society, technological stagnation and disunity made India conquerable."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss / critically examine: 'dark age'; wants regional evidence both ways."
+            },
+            {
+              "angle": "Examine: state of trade and industry on the eve of British conquest; wants exports, bankers, limits."
+            },
+            {
+              "angle": "Assess: cultural developments of the 18th century; wants languages, music, painting."
+            },
+            {
+              "angle": "Analyse: why India failed to modernise like Europe; wants social and intellectual causes."
+            },
+            {
+              "angle": "Evaluate: Tipu Sultan as a moderniser; wants measures and constraints."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

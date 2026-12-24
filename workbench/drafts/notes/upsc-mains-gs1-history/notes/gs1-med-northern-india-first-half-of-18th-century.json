@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-med-northern-india-first-half-of-18th-century",
+  "title": "Northern India in the first half of the eighteenth century",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Medieval India",
+    "topic_id": "466003f2-97e7-4131-a364-0e1648d6a2d0",
+    "microtopic_id": "8d10dc91-f061-423c-8b35-10e9f46523b1",
+    "microtopic_name": "Northern India in the first half of the 18th century"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VII, Our Pasts II, chapter 10: Eighteenth-Century Political Formations",
+    "NCERT Class VIII, Our Pasts III, chapter 2",
+    "Muzaffar Alam, The Crisis of Empire in Mughal North India (1986)",
+    "Satish Chandra, History of Medieval India (Orient BlackSwan), chapters on the eighteenth century"
+  ],
+  "one_line": "Between 1707 and 1761 imperial authority shrank to Delhi while successor states (Awadh, Bengal, Hyderabad), new powers (Jats, Sikhs, Rohillas) and invaders (Nadir Shah, Abdali) redrew north India; the emperor remained the source of legitimacy.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "sayyid",
+      "prompt": "Who were the 'king-makers'?",
+      "answer": "The Sayyid brothers, Abdullah Khan and Husain Ali, 1713–20.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nadir",
+      "prompt": "When did Nadir Shah invade and what did he take?",
+      "answer": "1739; won at Karnal, sacked Delhi, carried off the Peacock Throne and the Koh-i-Noor.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "states",
+      "prompt": "Founders of Hyderabad, Awadh and Bengal as autonomous states?",
+      "answer": "Nizam-ul-Mulk (1724), Saadat Khan (1722), Murshid Quli Khan (1717).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "banda",
+      "prompt": "When was Banda Bahadur executed?",
+      "answer": "1716, at Delhi.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "jai",
+      "prompt": "Which city and observatories did Sawai Jai Singh build?",
+      "answer": "Jaipur (1727) and five Jantar Mantars, including Delhi and Jaipur.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "abdali",
+      "prompt": "When did Abdali first invade?",
+      "answer": "1748; he invaded repeatedly until 1767.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "suraj",
+      "prompt": "Which Jat ruler made Bharatpur a major power?",
+      "answer": "Suraj Mal (d. 1763).",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "After **1707** eight emperors reigned in fifty years. Nobles fought for the wazirate; provinces became hereditary charges; revenue stopped flowing to Delhi. Yet new rulers sought imperial titles and struck coins in the emperor's name."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Later Mughals",
+              "text": "Bahadur Shah I (1707–12), Farrukhsiyar (1713–19), **Muhammad Shah (1719–48)**."
+            },
+            {
+              "label": "Court factions",
+              "text": "Turani, Irani, Hindustani."
+            },
+            {
+              "label": "Three kinds of state",
+              "text": "Successor (Awadh, Bengal, Hyderabad); rebel (Marathas, Jats, Sikhs); watan-based (Rajput)."
+            },
+            {
+              "label": "External shocks",
+              "text": "**1739** and **1748–61**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Regional kingdoms and the Marathas: Shivaji, the Peshwas and eighteenth-century states\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "1707–1713",
+              "Conciliation, then ijara (revenue farming) under Zulfiqar Khan",
+              "Jizya dropped; Rajputs restored"
+            ],
+            [
+              "1713–1720",
+              "Sayyid brothers dominate",
+              "Farrukhsiyar deposed 1719; 1717 farman to the English Company"
+            ],
+            [
+              "1717–1724",
+              "Provinces turn autonomous",
+              "Bengal, Awadh, Hyderabad"
+            ],
+            [
+              "1716–1750s",
+              "Sikhs: from Banda's revolt to the misls",
+              "Dal Khalsa organised 1748"
+            ],
+            [
+              "1720s–1760s",
+              "Jats and Rohillas",
+              "Churaman, Badan Singh, Suraj Mal; Ali Muhammad Khan in Rohilkhand"
+            ],
+            [
+              "1737–1739",
+              "Maratha raid on Delhi; Nadir Shah",
+              "Karnal 1739"
+            ],
+            [
+              "1748–1761",
+              "Abdali's invasions; Maratha–Afghan contest",
+              "Punjab lost 1752; Panipat 1761"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Farman of Farrukhsiyar",
+              "1717",
+              "Duty-free trade for the Company in Bengal: root of later disputes"
+            ],
+            [
+              "Nizam-ul-Mulk's reform attempt",
+              "1722–24",
+              "Failed reform as wazir; left for the Deccan"
+            ],
+            [
+              "Muzaffar Alam",
+              "1986",
+              "Regional prosperity and local elites' assertion, not simple collapse, in Awadh and Punjab"
+            ],
+            [
+              "C.A. Bayly, Rulers, Townsmen and Bazaars",
+              "1983",
+              "Merchants, service gentry and towns thrived in successor states"
+            ],
+            [
+              "Irfan Habib; Athar Ali",
+              "1963; 1975",
+              "Agrarian crisis; failure to match Europe's intellectual and technical advance"
+            ],
+            [
+              "Jagat Seths of Murshidabad",
+              "18th century",
+              "Bankers financing provincial rulers"
+            ],
+            [
+              "Sawai Jai Singh",
+              "1699–1743",
+              "Jaipur; astronomical tables Zij-i-Muhammad Shahi"
+            ],
+            [
+              "Safdar Jang's civil war with the Turani faction",
+              "1753",
+              "Faction over empire"
+            ],
+            [
+              "Jantar Mantar, Jaipur",
+              "UNESCO 2010",
+              "Scientific culture in a regional court"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Decline or decentralisation",
+              "text": "Older 'dark century' view against the revisionist picture of regional growth; both accept the centre's collapse."
+            },
+            {
+              "label": "Weak emperors and factions",
+              "text": "Nobles used the throne; no faction could build a stable government."
+            },
+            {
+              "label": "Fiscal collapse",
+              "text": "Khalisa lands given away; jagirs unavailable; ijara squeezed peasants."
+            },
+            {
+              "label": "Military weakness exposed",
+              "text": "Karnal showed outdated command; the north-west frontier (Kabul lost 1739) lay open."
+            },
+            {
+              "label": "Successor states' limits",
+              "text": "Efficient revenue but no military modernisation or political union; Bengal fell in 1757."
+            },
+            {
+              "label": "Constant warfare",
+              "text": "Maratha, Afghan, Jat, Sikh and Rohilla contests devastated the Delhi–Agra region."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Continuity",
+              "text": "Mughal administrative forms, Persian and court culture carried on in Lucknow, Murshidabad, Hyderabad."
+            },
+            {
+              "label": "Legitimacy",
+              "text": "Even the Company took the diwani from Shah Alam II (1765) and issued coins in his name until 1835."
+            },
+            {
+              "label": "Lesson",
+              "text": "Regional strength without a common defence left the field to an organised outsider."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Give one state of each type and one historian from each side."
+            },
+            {
+              "label": "Cross-reference",
+              "text": "Causes of imperial decline are in the Modern India sheet 'Decline of the Mughal empire'."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Power moved from the empire to the regions before it moved to the Company."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The eighteenth century saw not the collapse but the regionalisation of power in north India.\" Discuss. (15 marks)",
+          "steps": [
+            "Intro: 1707–61; shrinking centre.",
+            "Collapse at the centre: later Mughals, factions, 1739.",
+            "Regionalisation: successor states with Mughal forms; Jat, Sikh, Rohilla formations.",
+            "Economy and society: Alam and Bayly on regional prosperity; Habib on crisis.",
+            "Limits: no unity or military reform; Abdali and the Company exploit it.",
+            "Conclusion: redistribution of power, with fatal fragmentation.",
+            "For 10 marks: merge economy with regionalisation."
+          ],
+          "answer": "Imperial authority dissolved into vigorous regional states that kept Mughal forms but could not combine against invaders or the Company."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: collapse versus regionalisation; wants both historiographies."
+            },
+            {
+              "angle": "Examine: rise of autonomous states; wants typology with examples."
+            },
+            {
+              "angle": "Assess: impact of Nadir Shah's invasion; wants material, military, political effects."
+            },
+            {
+              "angle": "Analyse: role of court factions in imperial decline; wants Sayyids, Nizam, wazirate."
+            },
+            {
+              "angle": "Trace: emergence of Sikh and Jat power; wants stages and leaders."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

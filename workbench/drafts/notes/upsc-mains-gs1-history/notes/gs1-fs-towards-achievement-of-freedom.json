@@ -1,0 +1,329 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-fs-towards-achievement-of-freedom",
+  "title": "Towards achievement of freedom: war, offers and Quit India (1939–1945)",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Revolt of 1857 and Freedom Struggle",
+    "topic_id": "bf7df2a9-ca55-4f93-a53a-4b0212e4381f",
+    "microtopic_id": "dbf46e87-df02-451f-8d34-02f628baa0d8",
+    "microtopic_name": "Towards achievement of freedom"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part III, Themes 13 and 14",
+    "Bipan Chandra et al., India's Struggle for Independence (Penguin), chapters 34-36",
+    "Draft Declaration of the Cripps Mission (March 1942); Quit India Resolution (8 August 1942)",
+    "Wavell Plan and Simla Conference papers (June 1945)",
+    "Sekhar Bandyopadhyay, From Plassey to Partition and After (Orient BlackSwan), chapter 8"
+  ],
+  "one_line": "The Second World War made Britain bid for Indian cooperation (August Offer, Cripps) while refusing wartime power; the Congress answered with resignation, individual satyagraha and Quit India, while the League consolidated its Pakistan demand.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "resign",
+      "prompt": "When and why did Congress ministries resign?",
+      "answer": "October–November 1939, after the Viceroy declared India at war without consultation and refused to state war aims.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "august",
+      "prompt": "What did the August Offer (1940) promise?",
+      "answer": "Dominion status as the goal, an expanded Executive Council, a post-war constitution-making body, and no transfer to a system minorities rejected.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "indiv",
+      "prompt": "Who were the first two individual satyagrahis in 1940?",
+      "answer": "Vinoba Bhave and Jawaharlal Nehru.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "cripps",
+      "prompt": "Why did the Cripps Mission fail?",
+      "answer": "No immediate transfer of defence; provinces' right to secede; only post-war dominion status.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "rajaji",
+      "prompt": "What was the Rajaji Formula (1944)?",
+      "answer": "League to back independence; after the war a plebiscite in Muslim-majority districts on separation.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "simla",
+      "prompt": "Why did the Simla Conference (1945) fail?",
+      "answer": "Jinnah insisted the League alone nominate all Muslim members of the Executive Council.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "famine",
+      "prompt": "When was the Bengal famine?",
+      "answer": "1943; about three million deaths by later estimates.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The war years changed the equation: Britain needed India's men and resources; Japan reached India's border in 1942; the United States and China pressed for a settlement; Labour joined Churchill's coalition."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Congress position",
+              "text": "Support to the Allies only for a free India; no participation by a subject nation."
+            },
+            {
+              "label": "League position",
+              "text": "Supported the war effort conditionally; **Lahore Resolution, March 1940**; observed 'Deliverance Day' in December 1939."
+            },
+            {
+              "label": "British position",
+              "text": "No constitutional change in war; minority veto."
+            },
+            {
+              "label": "Others",
+              "text": "Communists backed the 'people's war' after 1941; Hindu Mahasabha and Liberals joined councils."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Partition, integration and independence: 1940 to 1956\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "September 1939",
+              "India declared belligerent",
+              "Linlithgow's declaration; Congress Working Committee asks for war aims"
+            ],
+            [
+              "1940",
+              "Offer and limited protest",
+              "August Offer; individual satyagraha from October"
+            ],
+            [
+              "March–April 1942",
+              "Cripps Mission",
+              "'Post-dated cheque'; talks break on defence"
+            ],
+            [
+              "August 1942",
+              "Quit India",
+              "Bombay resolution; mass arrests; uprising"
+            ],
+            [
+              "1943–1944",
+              "Famine; Gandhi's fast and release; talks",
+              "Bengal famine; Gandhi–Jinnah talks, September 1944"
+            ],
+            [
+              "June 1945",
+              "Wavell Plan",
+              "Simla Conference fails"
+            ],
+            [
+              "July–August 1945",
+              "Labour government; war ends",
+              "Attlee Prime Minister; elections announced"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Linlithgow's statement",
+              "October 1939",
+              "Dominion status 'in the future'; consultative committee only"
+            ],
+            [
+              "Atlantic Charter",
+              "August 1941",
+              "Self-determination; Churchill said it did not apply to India"
+            ],
+            [
+              "Roosevelt and Chiang Kai-shek",
+              "1942",
+              "External pressure behind the Cripps Mission"
+            ],
+            [
+              "Quit India Resolution",
+              "8 August 1942",
+              "Immediate end of British rule; provisional government; 'Do or Die'"
+            ],
+            [
+              "Bengal Famine Inquiry (Woodhead) Commission",
+              "1945",
+              "Official report on the 1943 famine"
+            ],
+            [
+              "Amartya Sen, Poverty and Famines",
+              "1981",
+              "Famine from entitlement failure, not absolute shortage"
+            ],
+            [
+              "Desai–Liaquat Pact",
+              "1945",
+              "Informal Congress–League parity proposal for an interim government"
+            ],
+            [
+              "Ayesha Jalal, The Sole Spokesman",
+              "1985",
+              "Jinnah used the Pakistan demand as a bargaining counter for parity at the centre"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Was Quit India ill-timed",
+              "text": "Launched with Japan at the gates; Gandhi argued that Britain's presence invited invasion."
+            },
+            {
+              "label": "League's gains",
+              "text": "With Congress in jail (1942–45) the League formed ministries and built a mass base."
+            },
+            {
+              "label": "Minority veto",
+              "text": "The August Offer and Cripps gave the League an effective veto on constitutional advance."
+            },
+            {
+              "label": "Communist stand",
+              "text": "Support for the war after 1941 set the party against Quit India."
+            },
+            {
+              "label": "Rajaji Formula",
+              "text": "Seen by critics as conceding the principle of partition; Jinnah rejected it as a 'moth-eaten' Pakistan."
+            },
+            {
+              "label": "War economy",
+              "text": "Inflation, shortages and the Bengal famine deepened hostility to the Raj."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "What was settled by 1945",
+              "text": "Independence after the war was no longer in question; its form and the unity of India were."
+            },
+            {
+              "label": "British calculation",
+              "text": "An exhausted Britain, indebted to India through sterling balances, could not hold India by force."
+            },
+            {
+              "label": "Institutional step",
+              "text": "Wavell's proposal for an Indian Executive Council except the Viceroy and Commander-in-Chief."
+            },
+            {
+              "label": "Lesson",
+              "text": "Bargaining positions hardened in the absence of trust; parity and veto questions returned in 1946."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Three actors, three positions, at each stage."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "The war made independence certain and partition possible."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Examine how the Second World War altered the course of the Indian freedom struggle between 1939 and 1945. (15 marks)",
+          "steps": [
+            "Intro: declaration of war without consent; three actors.",
+            "Constitutional bids: August Offer, Cripps; why they failed.",
+            "Nationalist response: resignation, individual satyagraha, Quit India.",
+            "Communal equation: Lahore Resolution; League's wartime growth; Gandhi–Jinnah talks; Simla.",
+            "Economic and international: famine, inflation, sterling balances, Allied pressure, Labour's victory.",
+            "Conclusion: independence assured, unity endangered.",
+            "For 10 marks: merge economic factors into the conclusion."
+          ],
+          "answer": "The war weakened Britain, radicalised the Congress and strengthened the League, so that by 1945 the question was not whether but how power would be transferred."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: impact of the war on the freedom struggle; wants political, communal, economic strands."
+            },
+            {
+              "angle": "Critically examine: Cripps Mission; wants proposals, objections, motives."
+            },
+            {
+              "angle": "Evaluate: Quit India's timing and consequences; wants both views."
+            },
+            {
+              "angle": "Account for: growth of the Muslim League 1939–45; wants British policy and Congress absence."
+            },
+            {
+              "angle": "Discuss: Wavell Plan and the Simla Conference; wants parity and nomination issues."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

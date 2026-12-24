@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-anc-pastoral-and-farming-communities",
+  "title": "Pastoral and farming communities: Neolithic and Chalcolithic India",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Ancient India (Pre-history to Post-Mauryan)",
+    "topic_id": "28cc47d7-b842-4f80-92f8-b4d15f65aad0",
+    "microtopic_id": "449b586b-e5ee-4534-aad3-8fb255c299d2",
+    "microtopic_name": "Pastoral and farming communities"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VI, Our Pasts I, chapter 3: From Gathering to Growing Food",
+    "NCERT Class XII, Themes in Indian History Part I, Theme 1",
+    "R.S. Sharma, India's Ancient Past (Oxford University Press), chapters on the Neolithic and Chalcolithic",
+    "Archaeological Survey of India: Indian Archaeology, A Review (excavation reports)"
+  ],
+  "one_line": "Between about 7000 and 1000 BCE, regional farming and herding cultures arose independently across the subcontinent; they created the village base on which later urbanisation and states were built.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "mehr",
+      "prompt": "Which site shows the earliest farming and cotton in the subcontinent?",
+      "answer": "Mehrgarh on the Bolan river, Balochistan, from about 7000 BCE.",
+      "section_key": "core"
+    },
+    {
+      "key": "burz",
+      "prompt": "What is distinctive about Burzahom?",
+      "answer": "Pit dwellings, bone tools and dogs buried with their masters; Kashmir valley.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ash",
+      "prompt": "What are the ash mounds of the southern Neolithic?",
+      "answer": "Burnt cattle-dung heaps at sites such as Utnur and Budihal: evidence of cattle pastoralism.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "rice",
+      "prompt": "Which Ganga-valley sites give early rice?",
+      "answer": "Koldihwa and Mahagara in the Belan valley; Lahuradewa in Uttar Pradesh.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "jorwe",
+      "prompt": "Largest Jorwe site and what it shows?",
+      "answer": "Daimabad is largest; Inamgaon shows a chief's house, granary and an irrigation channel.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ahar",
+      "prompt": "Which Chalcolithic culture is named 'Tambavati' for its copper?",
+      "answer": "Ahar (Banas) culture of south-east Rajasthan; sites Ahar, Gilund, Balathal.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ocp",
+      "prompt": "Which pottery is linked with the copper hoards of the doab?",
+      "answer": "Ochre Coloured Pottery (OCP).",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Neolithic** (polished tools, domestication, pottery) and **Chalcolithic** (copper with stone) cultures mark the shift from food gathering to **food production**. They were regional, non-urban and mostly without writing."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Period",
+              "text": "Mehrgarh from about **7000 BCE**; most Indian Neolithic cultures **2500–1000 BCE**; Chalcolithic cultures about **2100–700 BCE**."
+            },
+            {
+              "label": "Crops",
+              "text": "Wheat and barley in the north-west; rice in the Ganga valley and east; millets and pulses in the Deccan."
+            },
+            {
+              "label": "Animals",
+              "text": "Cattle, sheep, goat; pastoralism dominant in the southern Deccan."
+            },
+            {
+              "label": "Settlement",
+              "text": "Mud and wattle-and-daub houses; no burnt brick outside the Harappan zone."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Human evolution and prehistory: stone ages and key Indian sites\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "North-west",
+              "Earliest farming; mud-brick storage; later cotton",
+              "Mehrgarh, about 7000 BCE"
+            ],
+            [
+              "Kashmir",
+              "Pit dwellings; bone tools; hunting with farming",
+              "Burzahom, Gufkral"
+            ],
+            [
+              "Ganga valley and east",
+              "Rice cultivation; cattle pens; bone tools",
+              "Koldihwa, Mahagara, Chirand"
+            ],
+            [
+              "North-east",
+              "Shouldered axes, cord-marked pottery; links with South-East Asia",
+              "Daojali Hading (Assam)"
+            ],
+            [
+              "Southern Deccan",
+              "Cattle pastoralism with millet farming; ash mounds",
+              "Utnur, Budihal, Sanganakallu, Paiyampalli"
+            ],
+            [
+              "Rajasthan and Malwa",
+              "Copper smelting; Black-and-Red Ware; fortified villages",
+              "Ahar, Gilund, Kayatha, Navdatoli"
+            ],
+            [
+              "Western Deccan",
+              "Painted Jorwe ware; chiefdoms; child burials under floors",
+              "Inamgaon, Daimabad, Nevasa"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Mehrgarh (J.-F. Jarrige)",
+              "1974–86",
+              "Farming began locally, not by diffusion from West Asia alone"
+            ],
+            [
+              "V. Gordon Childe",
+              "1936",
+              "'Neolithic Revolution': food production as the turning point"
+            ],
+            [
+              "Burzahom excavation (ASI)",
+              "1960–71",
+              "Regional adaptation: pit houses for cold climate"
+            ],
+            [
+              "Inamgaon (Deccan College: H.D. Sankalia, M.K. Dhavalikar)",
+              "1968–83",
+              "Best evidence for ranked society, storage and irrigation in a Chalcolithic village"
+            ],
+            [
+              "Daimabad bronzes",
+              "1974",
+              "Bronze chariot and animals: late Harappan–Deccan contact"
+            ],
+            [
+              "Ash-mound studies (F.R. Allchin)",
+              "1963",
+              "Cattle-pen interpretation of Deccan ash mounds"
+            ],
+            [
+              "Lahuradewa",
+              "2000s",
+              "Early rice in the middle Ganga plain; an independent centre of rice use"
+            ],
+            [
+              "Copper hoards and OCP",
+              "2000–1500 BCE",
+              "Doab cultures before Painted Grey Ware"
+            ],
+            [
+              "R.S. Sharma on Chalcolithic limits",
+              "—",
+              "No plough-based surplus, no writing: why villages did not become cities"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Dating",
+              "text": "Early dates for Koldihwa and Lahuradewa rice are debated; wild versus cultivated rice is hard to separate."
+            },
+            {
+              "label": "Diffusion or independent origin",
+              "text": "West Asian founder crops versus local domestication of zebu cattle and rice."
+            },
+            {
+              "label": "Limits of the Chalcolithic",
+              "text": "Little evidence of the plough or of intensive farming on heavy black soil; high child mortality in Jorwe burials."
+            },
+            {
+              "label": "Social inequality",
+              "text": "Chief's house and granary at Inamgaon show ranking, but no state."
+            },
+            {
+              "label": "Pastoralists under-recorded",
+              "text": "Mobile herders leave thin deposits, so farming is over-represented."
+            },
+            {
+              "label": "Relation to Harappa",
+              "text": "Contemporary but technologically behind; reasons for non-urban trajectory debated."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done (ASI and universities)",
+              "text": "Problem-oriented excavation at Inamgaon and Burzahom set the standard for village archaeology."
+            },
+            {
+              "label": "Burzahom",
+              "text": "On India's UNESCO Tentative List as a Neolithic settlement."
+            },
+            {
+              "label": "Science",
+              "text": "Archaeobotany and isotope studies to separate wild from domesticated plants and herding from hunting."
+            },
+            {
+              "label": "Legacy",
+              "text": "Regional crop zones (wheat, rice, millet) fixed in this period persist in Indian agriculture."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Link millets of the southern Neolithic to the International Year of Millets, 2023 (UN General Assembly)."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Village farming, not the city, is the continuous thread of Indian history."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Examine the regional diversity of Neolithic and Chalcolithic cultures in India and assess their contribution to later developments. (15 marks)",
+          "steps": [
+            "Intro: shift to food production; Mehrgarh about 7000 BCE; regional, non-urban cultures.",
+            "Regional patterns: north-west wheat-barley, Ganga rice, Deccan millet-cattle, north-east shouldered axes; one site each.",
+            "Chalcolithic advance: copper, painted pottery, ranked villages (Inamgaon, Ahar).",
+            "Limits: no plough surplus, no writing, high child mortality; hence no cities.",
+            "Contribution: crop zones, village settlement, craft traditions, base for second urbanisation with iron.",
+            "Conclusion: diversity of ecological adaptation is the lasting inheritance.",
+            "For 10 marks: merge the regional patterns into a three-row list and drop Chalcolithic limits."
+          ],
+          "answer": "Independent regional adaptations to ecology produced India's durable village and crop base, but without the surplus needed for cities."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: regional variation in early farming; wants crops and sites by zone."
+            },
+            {
+              "angle": "Discuss: why Chalcolithic cultures did not urbanise; wants technology and surplus limits."
+            },
+            {
+              "angle": "Analyse: pastoralism in early India; wants ash mounds and the under-recording problem."
+            },
+            {
+              "angle": "Comment: Mehrgarh and the origins of agriculture; wants the local-origin argument."
+            },
+            {
+              "angle": "Evaluate: continuity from Neolithic villages to present agriculture; wants crop zones and millets."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

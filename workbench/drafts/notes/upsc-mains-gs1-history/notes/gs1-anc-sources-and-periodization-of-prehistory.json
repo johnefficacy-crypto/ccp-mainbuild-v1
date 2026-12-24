@@ -1,0 +1,334 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-anc-sources-and-periodization-of-prehistory",
+  "title": "Sources and periodisation of Indian prehistory",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Ancient India (Pre-history to Post-Mauryan)",
+    "topic_id": "28cc47d7-b842-4f80-92f8-b4d15f65aad0",
+    "microtopic_id": "d943d07b-3ed6-42de-9882-517961fb4d31",
+    "microtopic_name": "Sources and periodization of Indian pre-history"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VI, Our Pasts I, chapters 1-3",
+    "NCERT Class XI, Themes in World History, Theme 1: From the Beginning of Time",
+    "NCERT Class XII, Themes in Indian History Part I, Theme 1",
+    "Ancient Monuments and Archaeological Sites and Remains Act, 1958 (as amended 2010)",
+    "R.S. Sharma, India's Ancient Past (Oxford University Press)"
+  ],
+  "one_line": "Indian prehistory is reconstructed from tools, sites and scientific dating, not texts; the Palaeolithic–Mesolithic–Neolithic–Chalcolithic scheme is a tool-based convention that overlaps across regions.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "foote",
+      "prompt": "Who found India's first Palaeolithic tool, and where?",
+      "answer": "Robert Bruce Foote, at Pallavaram near Chennai, in 1863.",
+      "section_key": "core"
+    },
+    {
+      "key": "three",
+      "prompt": "What separates prehistory, protohistory and history?",
+      "answer": "No writing; writing present but undeciphered or known from others' records (Harappan, Vedic); deciphered written records.",
+      "section_key": "core"
+    },
+    {
+      "key": "micro",
+      "prompt": "Which tool defines the Mesolithic?",
+      "answer": "The microlith: a small blade or point hafted to make composite tools.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "mehrgarh",
+      "prompt": "Earliest farming settlement of the subcontinent?",
+      "answer": "Mehrgarh, Balochistan, from about 7000 BCE: wheat, barley, sheep, goat, cattle.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "c14",
+      "prompt": "Who devised radiocarbon dating and what does it date?",
+      "answer": "Willard Libby, 1949; organic remains up to about 50,000 years old.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "bhim",
+      "prompt": "Who found Bhimbetka and when was it inscribed by UNESCO?",
+      "answer": "V.S. Wakankar, 1957; World Heritage Site, 2003.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "mill",
+      "prompt": "Who introduced the Hindu–Muslim–British periodisation?",
+      "answer": "James Mill, History of British India, 1817.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Prehistory** is the human past before writing. In India it is known from stone tools, faunal remains, rock art and settlement debris; periodisation follows the **three-age system** (stone, bronze, iron), refined by tool type."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Sources",
+              "text": "Archaeological only: tools, pottery, bones, pollen, rock paintings; no texts."
+            },
+            {
+              "label": "Protohistory",
+              "text": "Harappan (script undeciphered) and Vedic (oral texts) phases bridge prehistory and history."
+            },
+            {
+              "label": "Institution",
+              "text": "**ASI, 1861**, first Director-General Alexander Cunningham; John Marshall from 1902."
+            },
+            {
+              "label": "Law",
+              "text": "**AMASR Act, 1958**; 2010 amendment created the National Monuments Authority and prohibited zone of 100 m."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Human evolution and prehistory: stone ages and key Indian sites\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Lower Palaeolithic",
+              "Handaxes and cleavers of quartzite; hunter-gatherers",
+              "Attirampakkam (Tamil Nadu), Hunsgi, Soan valley, Bhimbetka"
+            ],
+            [
+              "Middle Palaeolithic",
+              "Flake tools: scrapers, borers",
+              "Nevasa (Maharashtra); Narmada valley"
+            ],
+            [
+              "Upper Palaeolithic",
+              "Blades and burins; bone tools; first art",
+              "Kurnool caves; ostrich-eggshell beads at Patne"
+            ],
+            [
+              "Mesolithic",
+              "Microliths; early animal keeping; burials; rock art",
+              "Bagor, Adamgarh, Sarai Nahar Rai, Langhnaj"
+            ],
+            [
+              "Neolithic",
+              "Polished stone axes, farming, pottery, villages",
+              "Mehrgarh, Burzahom (pit dwellings), Chirand, Koldihwa"
+            ],
+            [
+              "Chalcolithic",
+              "Copper with stone; painted pottery; regional farming cultures",
+              "Ahar, Kayatha, Malwa, Jorwe (Inamgaon, Daimabad)"
+            ],
+            [
+              "Iron Age (megalithic)",
+              "Iron tools, Black-and-Red Ware, megalith burials in the south",
+              "Brahmagiri, Adichanallur"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Three-age system (C.J. Thomsen)",
+              "1836",
+              "Origin of stone–bronze–iron periodisation"
+            ],
+            [
+              "R.B. Foote, Pallavaram handaxe",
+              "1863",
+              "Start of Indian prehistoric studies"
+            ],
+            [
+              "V. Gordon Childe, 'Neolithic Revolution'",
+              "1936",
+              "Farming as the decisive break, not a tool type"
+            ],
+            [
+              "Radiocarbon dating (Libby)",
+              "1949",
+              "Absolute chronology; replaced guesswork from stratigraphy"
+            ],
+            [
+              "Bhimbetka rock shelters",
+              "1957; 2003",
+              "Wakankar's discovery; UNESCO site; Mesolithic art as a source for daily life"
+            ],
+            [
+              "Hathnora skull-cap (Arun Sonakia)",
+              "1982",
+              "Only archaic hominin fossil from India; Narmada valley"
+            ],
+            [
+              "Mehrgarh excavations (J.-F. Jarrige)",
+              "1974 onwards",
+              "Indigenous beginnings of farming before Harappa"
+            ],
+            [
+              "Attirampakkam dating",
+              "2011",
+              "Acheulian tools dated to about 1.5 million years"
+            ],
+            [
+              "Thermoluminescence and potassium–argon",
+              "20th century",
+              "Dating of pottery and volcanic layers beyond radiocarbon range"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Uneven chronology",
+              "text": "Stages overlap: Neolithic villages in the south coexisted with Harappan cities; 'ages' are not uniform dates."
+            },
+            {
+              "label": "Fossil poverty",
+              "text": "India has abundant tools but almost no hominin fossils, so makers are inferred."
+            },
+            {
+              "label": "Tool-centred bias",
+              "text": "Classifying by stone tools under-reports wood, fibre and bone, and the role of women in gathering."
+            },
+            {
+              "label": "Colonial periodisation",
+              "text": "Mill's Hindu–Muslim–British division read religion into periods; ancient–medieval–modern is itself borrowed from Europe."
+            },
+            {
+              "label": "Site loss",
+              "text": "Quarrying, dams and urban growth destroy unprotected sites; many Acheulian localities lie outside protection."
+            },
+            {
+              "label": "Dating gaps",
+              "text": "Few Indian sites have absolute dates; many sequences rest on typology."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done (ASI)",
+              "text": "Protection of monuments of national importance under the AMASR Act; excavation branches and site museums."
+            },
+            {
+              "label": "Done (UNESCO)",
+              "text": "Bhimbetka inscribed in 2003, giving a management plan for rock art."
+            },
+            {
+              "label": "Antiquities law",
+              "text": "Antiquities and Art Treasures Act, 1972 regulates export and registration."
+            },
+            {
+              "label": "Method",
+              "text": "Multi-disciplinary teams: palaeobotany, archaeozoology, ancient DNA, as at Rakhigarhi (2019 study)."
+            },
+            {
+              "label": "Periodisation",
+              "text": "Use prehistory–protohistory–early historic, defined by evidence type, and state regional variation."
+            },
+            {
+              "label": "Public archaeology",
+              "text": "Site museums and school curricula that present prehistory as a shared human past."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The periodisation of Indian prehistory is a convenience rather than a chronology.\" Discuss with reference to the nature of the sources. (15 marks)",
+          "steps": [
+            "Intro: prehistory defined by absence of writing; three-age scheme; Foote 1863.",
+            "Sources: tools, sites, rock art (Bhimbetka), dating methods (radiocarbon 1949).",
+            "Scheme: Palaeolithic to Chalcolithic with one tool type and one site each.",
+            "Why only a convenience: regional overlap (southern Neolithic alongside Harappa), typological dating, few fossils.",
+            "Value of the scheme: tracks the shift from food gathering to food production (Childe).",
+            "Conclusion: retain the scheme as a technological sequence, dated region by region with scientific methods.",
+            "For 10 marks: drop the dating methods and give three stages only."
+          ],
+          "answer": "The stone-age labels describe technology and subsistence; absolute dates differ by region, so the scheme orders evidence rather than fixing a calendar."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: limits of the three-age scheme in India; wants overlap and regional variation with sites."
+            },
+            {
+              "angle": "Examine: how archaeology compensates for the absence of texts; wants dating methods and what each source reveals."
+            },
+            {
+              "angle": "Evaluate: Mesolithic rock art as a historical source; wants Bhimbetka themes and their limits."
+            },
+            {
+              "angle": "Comment: the Neolithic as a 'revolution'; wants Childe, Mehrgarh, and the gradualist objection."
+            },
+            {
+              "angle": "Critically examine: colonial periodisation of Indian history; wants Mill, its critique, and the alternative."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

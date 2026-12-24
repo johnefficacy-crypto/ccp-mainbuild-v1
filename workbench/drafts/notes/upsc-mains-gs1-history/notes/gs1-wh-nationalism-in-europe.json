@@ -1,0 +1,324 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wh-nationalism-in-europe",
+  "title": "Nationalism in Europe: 1815 to 1871 and after",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "World History",
+    "topic_id": "b47fed60-c53b-41ee-a992-f0a5e98945c6",
+    "microtopic_id": "422e3116-37d0-4f73-bd2f-c9513fc9c8df",
+    "microtopic_name": "Nationalism in Europe"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class X, India and the Contemporary World II, chapter 1: The Rise of Nationalism in Europe",
+    "Arjun Dev and Indira Arjun Dev, History of the World (Orient BlackSwan), chapter on nationalism",
+    "Norman Lowe, Mastering Modern World History (Macmillan)",
+    "Ernest Renan, 'What is a Nation?' (lecture, 1882)"
+  ],
+  "one_line": "After 1815 nationalism moved from a liberal, popular cause (1830, 1848) to a tool of conservative statesmen who unified Italy (1861–70) and Germany (1871) by war, and then became aggressive and imperial before 1914.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "vienna",
+      "prompt": "What did the Congress of Vienna (1815) seek?",
+      "answer": "To restore monarchies and a balance of power after Napoleon; Metternich of Austria was its guiding figure.",
+      "section_key": "core"
+    },
+    {
+      "key": "mazzini",
+      "prompt": "Which societies did Mazzini found?",
+      "answer": "Young Italy (1831) and Young Europe (1834).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "zoll",
+      "prompt": "What was the Zollverein?",
+      "answer": "The Prussian-led customs union of 1834 that bound German states economically.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "frank",
+      "prompt": "What happened at the Frankfurt Parliament?",
+      "answer": "1848–49: liberals offered a German crown to the Prussian king, who refused it.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "italy",
+      "prompt": "Key dates of Italian unification?",
+      "answer": "1861 kingdom under Victor Emmanuel II; Venetia 1866; Rome 1870.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "germany",
+      "prompt": "When and where was the German Empire proclaimed?",
+      "answer": "18 January 1871, Hall of Mirrors, Versailles; William I as Kaiser.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "greece",
+      "prompt": "When was Greek independence recognised?",
+      "answer": "Treaty of Constantinople, 1832.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **nation** is a community believing in a shared identity and claiming self-rule. The French Revolution and Napoleon spread the idea; the Vienna settlement tried to suppress it."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Liberal nationalism",
+              "text": "Constitution, representative government, free markets; middle-class leadership."
+            },
+            {
+              "label": "Romantic nationalism",
+              "text": "Language, folklore, 'spirit of the people' (Herder)."
+            },
+            {
+              "label": "Two routes",
+              "text": "Revolution from below (1830, 1848) and unification from above (Cavour, Bismarck)."
+            },
+            {
+              "label": "Symbols",
+              "text": "Marianne (France), Germania (Germany)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "1815–1830",
+              "Conservative order; secret societies",
+              "Carbonari; Greek war of independence 1821–32"
+            ],
+            [
+              "1830 and 1848",
+              "Liberal revolutions; mostly defeated",
+              "July Revolution; Frankfurt Parliament; 'spring of nations'"
+            ],
+            [
+              "Italy, 1859–1870",
+              "Piedmont's diplomacy and war; Garibaldi's south",
+              "Cavour's French alliance 1859; Red Shirts 1860"
+            ],
+            [
+              "Germany, 1862–1871",
+              "Prussian 'blood and iron'",
+              "Wars with Denmark 1864, Austria 1866, France 1870–71"
+            ],
+            [
+              "Britain",
+              "Nation built by gradual union and dominance",
+              "Acts of Union 1707 and 1801"
+            ],
+            [
+              "Balkans, after 1871",
+              "Ottoman decline; rival nationalisms and great-power interference",
+              "Serbia; Balkan Wars 1912–13"
+            ],
+            [
+              "After 1871",
+              "Nationalism turns chauvinist and imperial",
+              "Arms race; Pan-Slavism; road to 1914"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Bismarck's 'blood and iron' speech",
+              "1862",
+              "Unification by force, not speeches and majorities"
+            ],
+            [
+              "Ernest Renan",
+              "1882",
+              "Nation as 'a daily plebiscite': will, not race or language"
+            ],
+            [
+              "J.G. Herder",
+              "18th century",
+              "Volksgeist: culture and language as basis of nation"
+            ],
+            [
+              "Benedict Anderson, Imagined Communities",
+              "1983",
+              "Print capitalism created national consciousness"
+            ],
+            [
+              "Ernest Gellner, Nations and Nationalism",
+              "1983",
+              "Industrial society needs culturally uniform citizens"
+            ],
+            [
+              "Eric Hobsbawm",
+              "1983; 1990",
+              "'Invented traditions'; nationalism made nations, not the reverse"
+            ],
+            [
+              "Frédéric Sorrieu's prints",
+              "1848",
+              "Vision of democratic and social republics (NCERT's opening image)"
+            ],
+            [
+              "Massimo d'Azeglio (attributed)",
+              "1861",
+              "'We have made Italy; now we must make Italians'"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Liberal or authoritarian",
+              "text": "Unification by Prussia and Piedmont sidelined democrats; parliaments stayed weak in Germany."
+            },
+            {
+              "label": "Inclusion",
+              "text": "Liberal nationalists denied votes to women and the propertyless."
+            },
+            {
+              "label": "Minorities",
+              "text": "Poles, Danes, Alsatians in Germany; the south in Italy felt annexed."
+            },
+            {
+              "label": "Civic versus ethnic",
+              "text": "Renan's will-based nation against language-and-blood definitions that later fed racism."
+            },
+            {
+              "label": "Balkan tinderbox",
+              "text": "Competing claims in a multi-ethnic region drew in the great powers."
+            },
+            {
+              "label": "Export to colonies",
+              "text": "Europeans denied to Asia and Africa the self-determination they claimed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Positive legacy",
+              "text": "Self-determination, citizenship, constitutional government."
+            },
+            {
+              "label": "For India",
+              "text": "Mazzini inspired early nationalists; Indian nationalism was anti-colonial and inclusive in aim rather than linguistic."
+            },
+            {
+              "label": "Tagore's caution (Nationalism, 1917)",
+              "text": "Warned against the nation as an organised self-interest that crushes humanity."
+            },
+            {
+              "label": "After 1945",
+              "text": "European integration as an answer to destructive nationalism."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Contrast 1848's liberal nationalism with Bismarck's; then the turn to imperialism."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Nationalism liberated peoples and, unrestrained, set them against one another."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Compare the unification of Italy and Germany. How did they change the character of European nationalism? (15 marks)",
+          "steps": [
+            "Intro: Vienna order; liberal failures of 1848.",
+            "Italy: Mazzini's idea, Cavour's diplomacy, Garibaldi's arms; 1861–70.",
+            "Germany: Zollverein, Bismarck, three wars; 1871.",
+            "Compare: leading state, role of war and diplomacy, popular participation, foreign help.",
+            "Change in character: from liberal-democratic to conservative, militarist; new balance of power; imperial rivalry.",
+            "Conclusion: unification from above; seeds of 1914.",
+            "For 10 marks: a comparison table and two lines on character."
+          ],
+          "answer": "Both nations were made by a strong state's wars and diplomacy rather than by popular revolution, turning nationalism from a liberal into a state-serving force."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Compare: Italian and German unification; wants criteria-wise comparison."
+            },
+            {
+              "angle": "Discuss: role of 1848 in European nationalism; wants aims, failure, legacy."
+            },
+            {
+              "angle": "Examine: how nationalism became imperialism after 1871; wants Balkans, arms race."
+            },
+            {
+              "angle": "Evaluate: Bismarck's methods; wants diplomacy and war."
+            },
+            {
+              "angle": "Comment: nation as 'imagined community'; wants Anderson, Renan applied to Europe."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

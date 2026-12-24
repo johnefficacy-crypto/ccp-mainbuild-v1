@@ -1,0 +1,334 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-med-vijayanagar-empire",
+  "title": "Vijayanagar Empire: polity, economy and culture",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Medieval India",
+    "topic_id": "466003f2-97e7-4131-a364-0e1648d6a2d0",
+    "microtopic_id": "89cb42ab-00da-4440-b7d3-ad0602e402d3",
+    "microtopic_name": "Vijayanagar Empire"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part II, Theme 7: An Imperial Capital, Vijayanagara",
+    "NCERT Class VII, Our Pasts II, chapters on regional states",
+    "Domingo Paes and Fernao Nuniz, chronicles (in Robert Sewell, A Forgotten Empire, 1900)",
+    "UNESCO World Heritage List: Group of Monuments at Hampi (1986)",
+    "Satish Chandra, History of Medieval India (Orient BlackSwan)"
+  ],
+  "one_line": "Vijayanagara (1336–1565 and after) was a militarised southern state resting on nayakas, irrigated agriculture and overseas trade; its court was cosmopolitan, and its rivalry with the Deccan sultanates was strategic as much as religious.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "found",
+      "prompt": "Who founded Vijayanagara, when, and on which river?",
+      "answer": "Harihara and Bukka of the Sangama dynasty, 1336, on the Tungabhadra.",
+      "section_key": "core"
+    },
+    {
+      "key": "dyn",
+      "prompt": "Name the four dynasties.",
+      "answer": "Sangama, Saluva, Tuluva, Aravidu.",
+      "section_key": "core"
+    },
+    {
+      "key": "kdr",
+      "prompt": "Krishnadevaraya's reign and his Telugu work?",
+      "answer": "1509–29; Amuktamalyada.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nayaka",
+      "prompt": "What was the nayankara system?",
+      "answer": "Military chiefs (nayakas) held territories (amaram) in return for troops and tribute.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "talikota",
+      "prompt": "When was the battle of Talikota?",
+      "answer": "1565 (Rakshasa-Tangadi); the Deccan sultanates defeated Rama Raya.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "paes",
+      "prompt": "Which Portuguese traveller described Krishnadevaraya's city?",
+      "answer": "Domingo Paes, about 1520; Nuniz came about 1535.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "doab",
+      "prompt": "Which tract was the bone of contention with the Bahmanis?",
+      "answer": "The Raichur doab between the Krishna and the Tungabhadra.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Vijayanagara**, the 'city of victory' at Hampi, grew into an empire over most of peninsular India. Kings called themselves **Rayas**; contemporaries called the state the Karnataka samrajya."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rivals",
+              "text": "Bahmani kingdom (founded **1347**) and its five successor sultanates; Gajapatis of Odisha."
+            },
+            {
+              "label": "Resources",
+              "text": "Raichur doab, Krishna–Godavari delta, west-coast ports; horses imported through the Portuguese."
+            },
+            {
+              "label": "Institutions",
+              "text": "**Nayankara** (military tenure) and **ayagar** (village servants paid by land)."
+            },
+            {
+              "label": "Capital",
+              "text": "Fortified in seven lines enclosing fields and tanks."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Vijayanagara empire: dynasties, Krishnadevaraya, administration and Hampi\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Sangama (1336–1485)",
+              "Foundation and expansion to both coasts",
+              "Devaraya II recruits Muslim archers; Abdur Razzaq's visit, 1443"
+            ],
+            [
+              "Saluva and Tuluva",
+              "Peak under Krishnadevaraya",
+              "Raichur won 1520; Gajapatis defeated; Ashtadiggajas at court"
+            ],
+            [
+              "Administration",
+              "King, council, nayakas; village left to ayagars",
+              "Nuniz: nayakas maintained fixed contingents"
+            ],
+            [
+              "Economy",
+              "Tank and canal irrigation; textiles, spices, diamonds; horse imports",
+              "Hiriya canal; Kamalapuram tank"
+            ],
+            [
+              "Architecture",
+              "Tall gopurams, kalyana mandapas; Indo-Islamic secular buildings",
+              "Vitthala and Virupaksha temples; Lotus Mahal; elephant stables"
+            ],
+            [
+              "Court ritual",
+              "Mahanavami festival displays power",
+              "Mahanavami dibba"
+            ],
+            [
+              "Decline",
+              "Defeat in 1565; capital sacked; Aravidus shift to Penukonda and Chandragiri",
+              "Nayakas of Madurai, Thanjavur, Gingee become independent"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Nicolo Conti",
+              "about 1420",
+              "Italian account of the city's size"
+            ],
+            [
+              "Abdur Razzaq",
+              "1443",
+              "Persian envoy: seven fortifications, prosperity"
+            ],
+            [
+              "Domingo Paes; Fernao Nuniz",
+              "about 1520; 1535",
+              "Court, markets, army, nayakas"
+            ],
+            [
+              "Colin Mackenzie's survey of Hampi",
+              "1800",
+              "Rediscovery of the site"
+            ],
+            [
+              "Robert Sewell, A Forgotten Empire",
+              "1900",
+              "First modern history; 'Hindu bulwark' reading"
+            ],
+            [
+              "K.A. Nilakanta Sastri",
+              "1955",
+              "Centralised war-state defending Hindu dharma"
+            ],
+            [
+              "Burton Stein, Vijayanagara",
+              "1989",
+              "Segmentary state; nayakas as the base"
+            ],
+            [
+              "Phillip Wagoner, 'Sultan among Hindu Kings'",
+              "1996",
+              "Islamicate dress and titles at court: shared elite culture"
+            ],
+            [
+              "Group of Monuments at Hampi",
+              "UNESCO 1986",
+              "Site reference for architecture"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Religious bulwark or regional power",
+              "text": "Kings fought Hindu Gajapatis, employed Muslims and allied with sultans; sultanates also fought each other."
+            },
+            {
+              "label": "Nature of the state",
+              "text": "Centralised (Sastri) versus segmentary (Stein); nayaka autonomy grew with time."
+            },
+            {
+              "label": "Dependence on nayakas",
+              "text": "Military strength without bureaucratic control; break-up after 1565."
+            },
+            {
+              "label": "Peasant burden",
+              "text": "High revenue demand reported by Nuniz; evidence of migration in inscriptions."
+            },
+            {
+              "label": "Horse and firearms supply",
+              "text": "Reliance on Portuguese trade for cavalry mounts."
+            },
+            {
+              "label": "Talikota",
+              "text": "Rama Raya's meddling in sultanate politics united them against him."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done (UNESCO and ASI)",
+              "text": "Hampi inscribed 1986; conservation with the Hampi World Heritage Area Management Authority."
+            },
+            {
+              "label": "Water heritage",
+              "text": "Tanks and anicuts on the Tungabhadra remain in use; cite for traditional water management."
+            },
+            {
+              "label": "Cultural legacy",
+              "text": "Carnatic music tradition (Purandaradasa), Telugu and Kannada literature, temple-town layout."
+            },
+            {
+              "label": "Successor states",
+              "text": "Nayaka kingdoms carried the art and administrative tradition to the 18th century."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Present the Vijayanagara–Bahmani conflict as a contest over the doab and trade."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "A southern imperial tradition that was regional in base and cosmopolitan in culture."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The conflict between Vijayanagara and the Deccan sultanates was more political than religious.\" Examine. (15 marks)",
+          "steps": [
+            "Intro: 1336 and 1347; two states sharing a frontier.",
+            "Stakes: Raichur doab, Krishna–Godavari delta, Konkan ports and horse trade.",
+            "Evidence against a religious reading: wars with Gajapatis; Muslim soldiers under Devaraya II; alliances with individual sultanates.",
+            "Shared culture: Islamicate court dress and architecture (Wagoner; Lotus Mahal).",
+            "Talikota 1565: outcome of Rama Raya's diplomacy, not a crusade.",
+            "Conclusion: geopolitics and resources drove the conflict; religious idiom was its language.",
+            "For 10 marks: drop shared culture to one line."
+          ],
+          "answer": "Both sides fought over fertile tracts, ports and prestige, allied across faith when convenient, and shared a courtly culture."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: nature of the Vijayanagara–Bahmani conflict; wants stakes and counter-evidence."
+            },
+            {
+              "angle": "Discuss: nayankara system; wants working, merits, role in decline."
+            },
+            {
+              "angle": "Evaluate: foreign travellers as sources; wants what each saw and bias."
+            },
+            {
+              "angle": "Describe and assess: architecture of Hampi; wants religious and secular buildings."
+            },
+            {
+              "angle": "Analyse: causes of decline; wants structure beyond Talikota."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-med-the-deccan-and-the-mughals-up-to-1657",
+  "title": "The Deccan and the Mughals up to 1657",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Medieval India",
+    "topic_id": "466003f2-97e7-4131-a364-0e1648d6a2d0",
+    "microtopic_id": "923f1cf0-2047-4377-bbf9-6dddc35b9287",
+    "microtopic_name": "The Deccan and the Mughals up to 1657"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VII, Our Pasts II, chapter 4",
+    "Satish Chandra, History of Medieval India (Orient BlackSwan), chapters on the Deccan and the Mughals",
+    "Abdul Hamid Lahori, Padshahnama",
+    "Richard M. Eaton, A Social History of the Deccan, 1300-1761 (Cambridge, 2005)"
+  ],
+  "one_line": "From Akbar to Shah Jahan the Mughals moved from seeking suzerainty over the Deccan sultanates to annexing Ahmadnagar (1633) and binding Bijapur and Golconda by treaty (1636), while costs and Maratha strength grew.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "five",
+      "prompt": "Name the five successor states of the Bahmani kingdom.",
+      "answer": "Ahmadnagar (Nizam Shahi), Bijapur (Adil Shahi), Golconda (Qutb Shahi), Berar (Imad Shahi), Bidar (Barid Shahi).",
+      "section_key": "core"
+    },
+    {
+      "key": "chand",
+      "prompt": "Who defended Ahmadnagar against Akbar's army?",
+      "answer": "Chand Bibi, 1595–96; Berar was ceded in 1596.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ambar",
+      "prompt": "Who was Malik Ambar?",
+      "answer": "Abyssinian regent of Ahmadnagar (d. 1626) who used Maratha light cavalry and a Todar Mal-style revenue settlement.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "y1633",
+      "prompt": "When was Ahmadnagar extinguished?",
+      "answer": "1633, with the fall of Daulatabad.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "y1636",
+      "prompt": "What did the treaties of 1636 provide?",
+      "answer": "Bijapur and Golconda accepted Mughal suzerainty and tribute; Bijapur received part of Ahmadnagar's territory.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "murshid",
+      "prompt": "Who reformed Deccan revenue under Aurangzeb as viceroy?",
+      "answer": "Murshid Quli Khan, extending measurement and loans in the 1650s.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "gol",
+      "prompt": "Who built the Gol Gumbaz and the Charminar?",
+      "answer": "Muhammad Adil Shah of Bijapur (1656); Muhammad Quli Qutb Shah of Golconda (1591).",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Deccan** lay between the Narmada and the Krishna. After the Bahmani break-up, five sultanates shared it, combining to defeat Vijayanagara in **1565** and then quarrelling among themselves."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Mughal motives",
+              "text": "Security of Gujarat and Malwa, control of routes and ports, tribute, and imperial prestige."
+            },
+            {
+              "label": "Sultanates' assets",
+              "text": "Rich cotton tracts, Golconda's diamonds and textiles, Maratha and Abyssinian soldiers."
+            },
+            {
+              "label": "Ideological irritant",
+              "text": "Shia rulers naming the Safavid Shah in the khutba."
+            },
+            {
+              "label": "Stages",
+              "text": "Akbar (suzerainty), Jahangir (stalemate), Shah Jahan (settlement of 1636)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Mughal empire: rulers, battles and succession, 1526-1857\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Akbar, 1591–1601",
+              "Embassies, then war",
+              "Berar ceded 1596; Ahmadnagar fort 1600; Asirgarh 1601"
+            ],
+            [
+              "Jahangir, 1605–27",
+              "Malik Ambar recovers Ahmadnagar's lands",
+              "Guerrilla (bargi-giri) tactics; Khurram's settlements of 1617 and 1621"
+            ],
+            [
+              "Shah Jahan, 1628–36",
+              "Khan-i-Jahan Lodi's revolt; Ahmadnagar annexed; treaties",
+              "Daulatabad 1633; treaties of 1636"
+            ],
+            [
+              "1636–56",
+              "Twenty years of peace; Bijapur and Golconda expand south into the Karnataka",
+              "Mir Jumla's conquests for Golconda"
+            ],
+            [
+              "Aurangzeb as viceroy",
+              "1636–44 and 1652–57; revenue reform",
+              "Murshid Quli Khan's settlement"
+            ],
+            [
+              "1656–57",
+              "Attacks on Golconda and Bijapur halted from Agra",
+              "Shah Jahan and Dara order peace; large indemnities"
+            ],
+            [
+              "Culture",
+              "Dakhni literature, painting, domes",
+              "Ibrahim Adil Shah II's Kitab-i-Nauras; Gol Gumbaz; Charminar"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Treaties of 1636",
+              "1636",
+              "High point of a limited-aims policy: suzerainty, not annexation"
+            ],
+            [
+              "Malik Ambar",
+              "d. 1626",
+              "Trained Marathas in mobile warfare; founded Khirki (later Aurangabad)"
+            ],
+            [
+              "Shahji Bhonsle",
+              "1630s",
+              "Maratha kingmaker in Ahmadnagar, then in Bijapur service"
+            ],
+            [
+              "Ibrahim Adil Shah II",
+              "1580–1627",
+              "Called 'Jagadguru'; patron of music; plural court culture"
+            ],
+            [
+              "Golconda diamonds and Masulipatnam",
+              "17th century",
+              "Economic pull; European factories on the coast"
+            ],
+            [
+              "Satish Chandra",
+              "—",
+              "Mughal policy was gradual and political; forward policy after 1656 broke the 1636 settlement"
+            ],
+            [
+              "Jadunath Sarkar",
+              "1912–24",
+              "Saw annexation as inevitable imperial expansion"
+            ],
+            [
+              "Richard Eaton",
+              "2005",
+              "Deccan as a distinct cultural zone of Persianate and local elites"
+            ],
+            [
+              "H.K. Sherwani",
+              "1974",
+              "History of the Qutb Shahi dynasty"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Suzerainty or annexation",
+              "text": "Whether the Mughals should have stopped at 1636; Aurangzeb's later annexations removed buffers against the Marathas."
+            },
+            {
+              "label": "Cost",
+              "text": "Deccan campaigns absorbed revenue and the best generals while yielding deficit provinces."
+            },
+            {
+              "label": "Maratha factor",
+              "text": "Sultanates and Mughals both recruited Maratha sardars, building their strength."
+            },
+            {
+              "label": "Sectarian argument",
+              "text": "Shia–Sunni difference was cited by chroniclers; strategic and fiscal motives were stronger."
+            },
+            {
+              "label": "Divided counsel",
+              "text": "Dara favoured conciliation, Aurangzeb conquest; policy shifted with court politics."
+            },
+            {
+              "label": "Southern expansion",
+              "text": "Bijapur and Golconda overextended in the Karnataka after 1636."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Assessment",
+              "text": "The 1636 settlement gave two decades of stability at low cost; its abandonment in 1656–57 foreshadowed the wars of 1681–1707."
+            },
+            {
+              "label": "Administrative carry-over",
+              "text": "Malik Ambar's and Murshid Quli Khan's settlements shaped later Maratha and Nizam revenue practice."
+            },
+            {
+              "label": "Cultural legacy",
+              "text": "Dakhni Urdu, Deccani painting, Bidri ware, Qutb Shahi and Adil Shahi architecture."
+            },
+            {
+              "label": "Done (ASI and UNESCO Tentative List)",
+              "text": "Monuments and Forts of the Deccan Sultanate (Bijapur, Bidar, Gulbarga, Hyderabad) proposed for inscription."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Show continuity of policy from Akbar to Shah Jahan before discussing Aurangzeb."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "The Deccan was the Mughals' longest frontier problem and eventually their undoing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Trace the evolution of Mughal policy towards the Deccan states from Akbar to Shah Jahan. (15 marks)",
+          "steps": [
+            "Intro: five sultanates; Mughal interest after Gujarat's conquest.",
+            "Akbar: diplomacy, then Berar, Ahmadnagar fort, Asirgarh; aim of suzerainty.",
+            "Jahangir: Malik Ambar's resistance; indecisive settlements.",
+            "Shah Jahan: annexation of Ahmadnagar 1633; treaties of 1636; peace.",
+            "Shift in 1656–57: Aurangzeb's forward moves; halted by the court.",
+            "Conclusion: limited aims served the empire; assessment by Satish Chandra.",
+            "For 10 marks: one line on Jahangir; drop 1656–57."
+          ],
+          "answer": "Mughal Deccan policy was a cautious pursuit of overlordship that reached equilibrium in 1636 and was unsettled only when annexation replaced suzerainty."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Trace: Deccan policy by reign; wants aims and turning points."
+            },
+            {
+              "angle": "Assess: Malik Ambar's role; wants military and administrative contribution."
+            },
+            {
+              "angle": "Examine: significance of the treaties of 1636; wants terms and results."
+            },
+            {
+              "angle": "Discuss: cultural contribution of the Deccan sultanates; wants literature, music, architecture."
+            },
+            {
+              "angle": "Analyse: how the Deccan wars prepared the rise of the Marathas; wants service, training, vacuum."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

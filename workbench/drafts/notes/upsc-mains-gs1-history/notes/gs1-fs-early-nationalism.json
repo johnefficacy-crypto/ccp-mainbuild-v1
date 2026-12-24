@@ -1,0 +1,324 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-fs-early-nationalism",
+  "title": "Early nationalism: associations, the Congress and the Moderates (1858–1905)",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Revolt of 1857 and Freedom Struggle",
+    "topic_id": "bf7df2a9-ca55-4f93-a53a-4b0212e4381f",
+    "microtopic_id": "984aca0c-0adc-4eb8-afa5-972ed1232681",
+    "microtopic_name": "Early nationalism"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VIII, Our Pasts III, chapter 9: The Making of the National Movement",
+    "Bipan Chandra et al., India's Struggle for Independence (Penguin), chapters 4-7",
+    "Dadabhai Naoroji, Poverty and Un-British Rule in India (1901)",
+    "Indian Councils Act, 1892",
+    "Sekhar Bandyopadhyay, From Plassey to Partition and After (Orient BlackSwan), chapter 4"
+  ],
+  "one_line": "Modern nationalism grew from colonial contradictions; the Congress (1885) under the Moderates did not win concessions but built an all-India platform and an economic critique that destroyed the moral basis of British rule.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "inc",
+      "prompt": "When and where did the Congress first meet?",
+      "answer": "28–31 December 1885, Gokuldas Tejpal Sanskrit College, Bombay; W.C. Bonnerjee president; 72 delegates.",
+      "section_key": "core"
+    },
+    {
+      "key": "ia",
+      "prompt": "Who founded the Indian Association, and when?",
+      "answer": "Surendranath Banerjea and Ananda Mohan Bose, 1876, Calcutta.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ilbert",
+      "prompt": "What was the Ilbert Bill controversy?",
+      "answer": "1883: bill to let Indian judges try Europeans was diluted after European agitation; taught Indians the value of organisation.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "safety",
+      "prompt": "Who popularised the 'safety valve' theory?",
+      "answer": "Lala Lajpat Rai (1916) and later R. Palme Dutt, from Hume's reported motives.",
+      "section_key": "issues"
+    },
+    {
+      "key": "act",
+      "prompt": "Which Act is credited to Moderate pressure?",
+      "answer": "Indian Councils Act, 1892: enlarged councils, indirect election, discussion of the budget.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "naoroji",
+      "prompt": "Which seat did Naoroji win in the House of Commons?",
+      "answer": "Finsbury Central, 1892, as a Liberal.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "methods",
+      "prompt": "The Moderates' methods in three words?",
+      "answer": "Prayer, petition, protest: constitutional agitation within the law.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Nationalism** arose from the clash between Indian interests and colonial rule, made visible by political unification, railways, the press, English education and racial arrogance. Its first organised phase is the **Moderate era, 1885–1905**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Triggers",
+              "text": "Lytton's measures (Vernacular Press Act, Arms Act, 1878), ICS age limit lowered, Ilbert Bill (1883)."
+            },
+            {
+              "label": "Leaders",
+              "text": "Naoroji, Pherozeshah Mehta, Banerjea, Gokhale, Ranade, Badruddin Tyabji."
+            },
+            {
+              "label": "Creed",
+              "text": "Faith in British justice; self-government within the empire, by stages."
+            },
+            {
+              "label": "Method",
+              "text": "Resolutions, memorials, delegations to England."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Early nationalism: associations, Congress sessions, Moderates, Swadeshi and Home Rule\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "1851–1876",
+              "Provincial associations",
+              "British Indian Association 1851; East India Association 1866; Poona Sarvajanik Sabha 1870; Indian Association 1876"
+            ],
+            [
+              "1876–1884",
+              "Reaction under Lytton; agitation",
+              "Civil service agitation; Ilbert Bill; Madras Mahajana Sabha 1884"
+            ],
+            [
+              "1885",
+              "Indian National Congress founded",
+              "A.O. Hume as organiser; Bombay session"
+            ],
+            [
+              "1885–1892",
+              "Demand for council reform",
+              "Indian Councils Act 1892"
+            ],
+            [
+              "1890s",
+              "Economic critique matured",
+              "Drain theory adopted 1896; Welby Commission 1895"
+            ],
+            [
+              "1897–1905",
+              "Famine, plague, Curzon's measures; rise of militant criticism",
+              "Calcutta Corporation Act 1899; Universities Act 1904; Partition 1905"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Dufferin's remark",
+              "1888",
+              "Congress represents a 'microscopic minority': official hostility after early tolerance"
+            ],
+            [
+              "Naoroji; R.C. Dutt; Ranade",
+              "1867–1903",
+              "Economic nationalism: drain, deindustrialisation, revenue burden"
+            ],
+            [
+              "House of Commons resolution on simultaneous ICS examinations",
+              "1893",
+              "Moderate success in Britain; not implemented"
+            ],
+            [
+              "Aurobindo Ghose, 'New Lamps for Old'",
+              "1893–94",
+              "Early critique of 'mendicancy'"
+            ],
+            [
+              "Tilak's Ganapati and Shivaji festivals",
+              "1893; 1896",
+              "Mass mobilisation through culture; also raised communal sensitivities"
+            ],
+            [
+              "Bipan Chandra, The Rise and Growth of Economic Nationalism in India",
+              "1966",
+              "Moderates' lasting contribution was the economic critique"
+            ],
+            [
+              "Anil Seal, The Emergence of Indian Nationalism",
+              "1968",
+              "'Cambridge school': elite competition for jobs and patronage"
+            ],
+            [
+              "G.K. Gokhale",
+              "1905",
+              "Servants of India Society; budget speeches as models of criticism"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Safety valve or lightning conductor",
+              "text": "Hume wanted an outlet for discontent; Indian leaders used him to shield the infant organisation (Bipan Chandra)."
+            },
+            {
+              "label": "Narrow social base",
+              "text": "Lawyers, journalists, teachers; peasants and workers untouched."
+            },
+            {
+              "label": "Faith in British fairness",
+              "text": "Underestimated the conflict of interests; appeals were ignored."
+            },
+            {
+              "label": "Limited demands",
+              "text": "Council reform and Indianisation, not self-rule, until 1905."
+            },
+            {
+              "label": "Muslim participation",
+              "text": "Sir Syed advised Muslims to stay out; representation remained thin."
+            },
+            {
+              "label": "Elite thesis",
+              "text": "Cambridge school sees self-interest; nationalist historians see a broad anti-colonial ideology in formation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Achievements",
+              "text": "National platform; trained leaders; all-India public opinion; exposure of exploitation."
+            },
+            {
+              "label": "Concrete gains",
+              "text": "Councils Act 1892; Welby Commission on expenditure; resolution on simultaneous examinations."
+            },
+            {
+              "label": "Ideological gain",
+              "text": "After the drain critique, no nationalist could call British rule beneficial."
+            },
+            {
+              "label": "Bridge to the next phase",
+              "text": "Failures of petitioning produced the Extremist demand for swaraj and boycott."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Judge Moderates by the stage of the movement, not by later standards."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "They sowed what the mass movement reaped."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The Moderates failed in their immediate aims but succeeded in laying the foundations of the national movement.\" Discuss. (15 marks)",
+          "steps": [
+            "Intro: 1885–1905; who the Moderates were.",
+            "Aims and methods: councils, services, expenditure; prayer and petition.",
+            "Failures: meagre 1892 Act; official contempt; narrow base.",
+            "Successes: economic critique; national platform; political education; democratic and secular outlook.",
+            "Debate: safety valve; Cambridge school versus Bipan Chandra.",
+            "Conclusion: foundation-layers; their limits explain the rise of Extremism.",
+            "For 10 marks: drop the debate."
+          ],
+          "answer": "The Moderates won little from the Raj but gave India a national organisation and an unanswerable economic indictment of colonial rule."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: achievements and failures of the Moderates; wants balance."
+            },
+            {
+              "angle": "Examine: factors behind the rise of nationalism; wants colonial contradictions and catalysts."
+            },
+            {
+              "angle": "Critically examine: safety valve theory; wants origin, evidence, rebuttal."
+            },
+            {
+              "angle": "Assess: economic critique of colonialism; wants thinkers and impact."
+            },
+            {
+              "angle": "Compare: Moderates and Extremists; wants aims, methods, social base."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-med-maratha-bid-for-supremacy",
+  "title": "Maratha bid for supremacy: the Peshwas, the confederacy and Panipat",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Medieval India",
+    "topic_id": "466003f2-97e7-4131-a364-0e1648d6a2d0",
+    "microtopic_id": "0202f5e3-d437-4f7d-9d98-baf1de8007b8",
+    "microtopic_name": "Maratha bid for supremacy"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VII, Our Pasts II, chapter 10: Eighteenth-Century Political Formations",
+    "NCERT Class VIII, Our Pasts III, chapter 2: From Trade to Territory",
+    "G.S. Sardesai, New History of the Marathas (1946-48)",
+    "Stewart Gordon, The Marathas 1600-1818 (Cambridge, 1993)",
+    "Satish Chandra, History of Medieval India (Orient BlackSwan)"
+  ],
+  "one_line": "Under the Peshwas (1713–61) the Marathas reached Attock and became India's strongest power, but a loose confederacy living on chauth could not replace the Mughals; Panipat (1761) checked them.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "y1719",
+      "prompt": "What did the Marathas obtain in 1719?",
+      "answer": "Recognition of swarajya and the right to chauth and sardeshmukhi of the six Deccan subas, through the Sayyid brothers.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "baji",
+      "prompt": "Baji Rao I's dates and key victories?",
+      "answer": "Peshwa 1720–40; Palkhed 1728, Delhi raid 1737, Bhopal 1738.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "five",
+      "prompt": "Name the five seats of the confederacy.",
+      "answer": "Peshwa (Pune), Scindia (Gwalior), Holkar (Indore), Gaekwad (Baroda), Bhonsle (Nagpur).",
+      "section_key": "core"
+    },
+    {
+      "key": "panipat",
+      "prompt": "Date and commanders at the Third Battle of Panipat?",
+      "answer": "14 January 1761; Sadashiv Rao Bhau against Ahmad Shah Abdali.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sangola",
+      "prompt": "What did the Sangola agreement of 1750 do?",
+      "answer": "Transferred real authority from the Chhatrapati at Satara to the Peshwa at Pune.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bassein",
+      "prompt": "Which treaty led to the Second Anglo-Maratha War?",
+      "answer": "Treaty of Bassein, 1802: Baji Rao II accepted a subsidiary alliance.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "salbai",
+      "prompt": "Which treaty ended the First Anglo-Maratha War?",
+      "answer": "Treaty of Salbai, 1782.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "After Aurangzeb's death, **Shahu** was released (1707) and, with **Balaji Vishwanath** as Peshwa (1713), ended the civil war with Tarabai. The Peshwas of Pune then led northward expansion through semi-independent sardars: the **Maratha confederacy**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Peshwas",
+              "text": "Balaji Vishwanath (1713–20), **Baji Rao I (1720–40)**, Balaji Baji Rao (1740–61), Madhav Rao I (1761–72)."
+            },
+            {
+              "label": "Method",
+              "text": "Fast cavalry campaigns; revenue claims (chauth, sardeshmukhi) converted into territory."
+            },
+            {
+              "label": "Reach",
+              "text": "Malwa, Gujarat, Bundelkhand, Odisha (1751), Delhi, Punjab (1758)."
+            },
+            {
+              "label": "Rivals",
+              "text": "Nizam, Afghans under Abdali, later the East India Company."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Regional kingdoms and the Marathas: Shivaji, the Peshwas and eighteenth-century states\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "1707–1720",
+              "Civil war ends; imperial sanads",
+              "1719 grants via Husain Ali"
+            ],
+            [
+              "1720–1740",
+              "Baji Rao's northern drive",
+              "Palkhed 1728; Malwa and Bundelkhand; Bassein taken from the Portuguese 1739"
+            ],
+            [
+              "1740–1760",
+              "Widest expansion",
+              "Bengal raids and Odisha 1751; protector of the emperor 1752; Attock 1758"
+            ],
+            [
+              "1761",
+              "Third Panipat",
+              "Heavy losses including Vishwas Rao and Bhau"
+            ],
+            [
+              "1761–1772",
+              "Recovery under Madhav Rao I",
+              "Nizam and Haidar Ali checked; Shah Alam II restored to Delhi 1771–72 by Mahadji Scindia"
+            ],
+            [
+              "1775–1818",
+              "Three Anglo-Maratha wars",
+              "Salbai 1782; Bassein 1802; Peshwaship abolished 1818"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Balaji Vishwanath's settlement",
+              "1719",
+              "Legal basis for Maratha claims within the Mughal framework"
+            ],
+            [
+              "Baji Rao I",
+              "1720–40",
+              "'Strike at the trunk and the branches will fall': forward policy to the north"
+            ],
+            [
+              "Sangola agreement",
+              "1750",
+              "Peshwa as de facto head"
+            ],
+            [
+              "T.S. Shejwalkar, Panipat 1761",
+              "1946",
+              "Military and diplomatic errors of the campaign"
+            ],
+            [
+              "Jadunath Sarkar, Fall of the Mughal Empire",
+              "1932–50",
+              "Narrative of the Maratha–Afghan contest"
+            ],
+            [
+              "Suraj Mal's advice",
+              "1760",
+              "Leave heavy baggage and families behind, fight a mobile war; rejected"
+            ],
+            [
+              "Ibrahim Khan Gardi",
+              "1761",
+              "European-trained infantry and artillery on the Maratha side"
+            ],
+            [
+              "Andre Wink",
+              "1986",
+              "Maratha expansion worked through, not against, Mughal sovereignty"
+            ],
+            [
+              "Nana Phadnavis and Mahadji Scindia",
+              "1772–1800",
+              "Last phase of coordinated Maratha power"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why Panipat was lost",
+              "text": "No north Indian allies (Rajputs, Jats, Sikhs alienated by exactions); supply lines cut; pitched battle instead of guerrilla war; divided command."
+            },
+            {
+              "label": "Structure",
+              "text": "Sardars acted for themselves; Scindia–Holkar rivalry; no common treasury or policy."
+            },
+            {
+              "label": "Fiscal base",
+              "text": "Chauth and tribute rather than settled administration outside the homeland; chronic debt to bankers."
+            },
+            {
+              "label": "Political vision",
+              "text": "Sought control of the emperor, not a new order; did not win over other Indian powers."
+            },
+            {
+              "label": "Technology",
+              "text": "Late and partial adoption of disciplined infantry and artillery; dependence on European officers."
+            },
+            {
+              "label": "Result of 1761",
+              "text": "Did not end Maratha power but cleared space in Bengal and the north for the Company."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Balanced assessment",
+              "text": "The Marathas were the only Indian power with all-India reach after 1740; their failure was organisational."
+            },
+            {
+              "label": "Administrative record",
+              "text": "In the homeland, Peshwa revenue records and Ahilyabai Holkar's rule at Indore show orderly government."
+            },
+            {
+              "label": "Lesson on federalism",
+              "text": "A confederacy without agreed central authority fails against a unified adversary."
+            },
+            {
+              "label": "British gain",
+              "text": "Subsidiary alliances exploited rivalries one house at a time (Bassein 1802)."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Avoid 'Panipat decided who would not rule India' as a full explanation; add structure."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Military reach outran political cohesion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The Third Battle of Panipat did not decide who would rule India, but who would not.\" Examine. (15 marks)",
+          "steps": [
+            "Intro: 14 January 1761; Marathas at their widest reach.",
+            "Road to Panipat: Punjab advance 1758; Abdali's coalition with Najib and Shuja.",
+            "Defeat: allies lost, supply, tactics, leadership.",
+            "Effects: Peshwa's prestige broken; sardars autonomous; Abdali withdrew; Sikhs and the Company gained space.",
+            "Qualification: recovery under Madhav Rao; Delhi regained 1771; decisive blows came in 1803 and 1818.",
+            "Conclusion: Panipat exposed structural weakness that the British later exploited.",
+            "For 10 marks: drop the road to Panipat."
+          ],
+          "answer": "Panipat ended the prospect of a Maratha-led successor to the Mughals without installing the Afghans, leaving a vacuum the Company filled."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: significance of Panipat 1761; wants effects and qualification."
+            },
+            {
+              "angle": "Assess: Baji Rao I's contribution; wants strategy and results."
+            },
+            {
+              "angle": "Analyse: weaknesses of the Maratha confederacy; wants structure, finance, vision."
+            },
+            {
+              "angle": "Why: Marathas failed to replace the Mughals; wants political and organisational causes."
+            },
+            {
+              "angle": "Discuss: Anglo-Maratha relations 1775–1818; wants treaties and causes of British success."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

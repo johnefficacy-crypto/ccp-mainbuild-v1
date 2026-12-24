@@ -1,0 +1,324 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wh-russian-revolution",
+  "title": "Russian Revolution: 1905, February and October 1917, and after",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "World History",
+    "topic_id": "b47fed60-c53b-41ee-a992-f0a5e98945c6",
+    "microtopic_id": "5f433880-b865-48eb-baf5-10097fd18c37",
+    "microtopic_name": "Russian Revolution"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class IX, India and the Contemporary World I, chapter 2: Socialism in Europe and the Russian Revolution",
+    "Lenin, April Theses (1917); Decrees on Peace and on Land (November 1917)",
+    "Arjun Dev and Indira Arjun Dev, History of the World (Orient BlackSwan), chapter on the Russian Revolution",
+    "Norman Lowe, Mastering Modern World History (Macmillan), chapters 16-17"
+  ],
+  "one_line": "War, autocracy and land hunger brought down Tsarism in February 1917; Lenin's Bolsheviks took power in October, promising peace, land and bread, and built the first socialist state, inspiring anti-colonial movements worldwide.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "y1905",
+      "prompt": "What was Bloody Sunday?",
+      "answer": "January 1905: troops fired on petitioners at the Winter Palace; the 1905 Revolution and the Duma followed.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "feb",
+      "prompt": "What happened in the February Revolution?",
+      "answer": "March 1917 (new style): strikes and mutiny in Petrograd; Nicholas II abdicated; Provisional Government formed.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "april",
+      "prompt": "What did the April Theses demand?",
+      "answer": "End the war, land to peasants, nationalise banks, 'all power to the Soviets'.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "oct",
+      "prompt": "Date of the October Revolution?",
+      "answer": "7 November 1917 (25 October old style): Bolsheviks seized Petrograd.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "brest",
+      "prompt": "What was Brest-Litovsk?",
+      "answer": "Treaty of March 1918 taking Russia out of the war at great territorial cost.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nep",
+      "prompt": "What was the New Economic Policy?",
+      "answer": "1921: tax in kind replaced requisition; private trade and small enterprise allowed; state kept the 'commanding heights'.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ussr",
+      "prompt": "When was the USSR formed?",
+      "answer": "December 1922.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Russia in 1914 was an autocracy with a small, concentrated working class, a land-hungry peasantry (serfdom ended only in **1861**) and restless nationalities. Marxists had split in **1903** into **Bolsheviks** (Lenin) and **Mensheviks**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Dual power, 1917",
+              "text": "Provisional Government (Lvov, then Kerensky) alongside the Petrograd Soviet."
+            },
+            {
+              "label": "Bolshevik slogans",
+              "text": "'Peace, land, bread'."
+            },
+            {
+              "label": "After October",
+              "text": "Civil War (1918–21), War Communism, NEP (1921)."
+            },
+            {
+              "label": "Stalin era",
+              "text": "Five-Year Plans (from 1928), collectivisation (1929), purges (1936–38)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Long-term causes",
+              "Autocracy, peasant poverty, harsh factory conditions, national oppression",
+              "Tsar's refusal to share power after 1905"
+            ],
+            [
+              "Immediate causes",
+              "Defeats and losses in the war; food shortage; Rasputin scandal",
+              "Millions of casualties by 1917"
+            ],
+            [
+              "February 1917",
+              "Spontaneous revolution; monarchy ends",
+              "Abdication, March 1917"
+            ],
+            [
+              "March–October 1917",
+              "Provisional Government continues the war; Bolsheviks gain",
+              "July Days; Kornilov affair"
+            ],
+            [
+              "October 1917",
+              "Armed seizure; decrees",
+              "Land to peasants; peace; workers' control; rights of nationalities"
+            ],
+            [
+              "1918–1924",
+              "Survival and consolidation",
+              "Civil War; Cheka; Comintern 1919; NEP; Lenin's death 1924"
+            ],
+            [
+              "1928–1939",
+              "Stalin's 'revolution from above'",
+              "Rapid industrialisation; famine of 1932–33; purges"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "E.H. Carr, A History of Soviet Russia",
+              "1950–78",
+              "Revolution as a modernising force"
+            ],
+            [
+              "Richard Pipes",
+              "1990",
+              "October as a coup by a minority party"
+            ],
+            [
+              "Sheila Fitzpatrick",
+              "1982",
+              "Social history: popular radicalism and upward mobility"
+            ],
+            [
+              "Leon Trotsky, History of the Russian Revolution",
+              "1930",
+              "Participant's account; 'permanent revolution'"
+            ],
+            [
+              "John Reed, Ten Days That Shook the World",
+              "1919",
+              "Eyewitness of October"
+            ],
+            [
+              "M.N. Roy and the Comintern",
+              "1920",
+              "Debate with Lenin on the colonial question; Communist Party of India formed at Tashkent 1920, Kanpur 1925"
+            ],
+            [
+              "Nehru's visit to the USSR",
+              "1927",
+              "Admiration for planning; influence on Indian planning"
+            ],
+            [
+              "Tagore, Letters from Russia",
+              "1930",
+              "Praised mass education; warned of coercion"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Revolution or coup",
+              "text": "Mass support in the cities and soviets versus seizure by a disciplined party; the Constituent Assembly was dissolved in January 1918."
+            },
+            {
+              "label": "Democracy",
+              "text": "One-party rule, secret police and suppression (Kronstadt, 1921)."
+            },
+            {
+              "label": "Was Stalinism inevitable",
+              "text": "Continuity with Lenin's party-state or a break after the NEP."
+            },
+            {
+              "label": "Human cost",
+              "text": "Civil war, collectivisation famine, the Gulag."
+            },
+            {
+              "label": "Peasant question",
+              "text": "Land given in 1917, taken into collectives after 1929."
+            },
+            {
+              "label": "Marx's prediction",
+              "text": "Revolution came in a backward agrarian country, not an advanced capitalist one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Achievements",
+              "text": "Industrial power within two decades; mass literacy; women's legal equality; defeat of Nazi Germany."
+            },
+            {
+              "label": "World impact",
+              "text": "Communist parties worldwide; welfare reforms in the West to pre-empt revolt; support for anti-colonial struggles."
+            },
+            {
+              "label": "For India",
+              "text": "Socialist ideas in the Congress; planning; kisan and trade union movements."
+            },
+            {
+              "label": "End of the experiment",
+              "text": "Dissolution of the USSR, December 1991."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Distinguish February (popular, anti-Tsar) from October (Bolshevik, socialist)."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "The Revolution put economic equality on the world's agenda and showed the cost of pursuing it without liberty."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Why did the Bolsheviks succeed in October 1917? Assess the global significance of the Russian Revolution. (15 marks)",
+          "steps": [
+            "Intro: February to October; dual power.",
+            "Provisional Government's failures: war, land, economy; Kornilov affair.",
+            "Bolshevik strengths: Lenin's leadership, slogans, soviets, Red Guards, organisation (Trotsky).",
+            "Consolidation: decrees, Brest-Litovsk, civil war victory.",
+            "Global significance: first socialist state; inspiration to colonies and labour; Cold War roots; welfare state.",
+            "Conclusion: success of organisation meeting popular demands; contested legacy.",
+            "For 10 marks: drop consolidation."
+          ],
+          "answer": "The Bolsheviks won because they alone promised what soldiers, workers and peasants wanted and had the organisation to seize power; the result reshaped twentieth-century politics."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Why / assess: Bolshevik success and significance; wants causes then impact."
+            },
+            {
+              "angle": "Compare: February and October revolutions; wants nature, actors, results."
+            },
+            {
+              "angle": "Examine: impact of the Russian Revolution on India's freedom struggle; wants ideas, organisations, leaders."
+            },
+            {
+              "angle": "Critically evaluate: Stalin's industrialisation; wants results and costs."
+            },
+            {
+              "angle": "Discuss: NEP as retreat or strategy; wants context and outcome."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

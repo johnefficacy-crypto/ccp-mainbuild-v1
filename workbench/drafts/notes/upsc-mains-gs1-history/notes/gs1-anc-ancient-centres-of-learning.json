@@ -1,0 +1,338 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-anc-ancient-centres-of-learning",
+  "title": "Ancient centres of learning: Takshashila, Nalanda and the mahaviharas",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Ancient India (Pre-history to Post-Mauryan)",
+    "topic_id": "28cc47d7-b842-4f80-92f8-b4d15f65aad0",
+    "microtopic_id": "f3b73205-3dfc-4ebe-b291-106d2c6e4297",
+    "microtopic_name": "Ancient centres of learning"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part I, Theme 4",
+    "Xuanzang, Si-yu-ki; Yijing (I-tsing), A Record of the Buddhist Religion",
+    "UNESCO World Heritage List: Archaeological Site of Nalanda Mahavihara (2016)",
+    "National Education Policy 2020, Introduction and Part II",
+    "Nalanda University Act, 2010"
+  ],
+  "one_line": "Ancient India built residential centres of higher learning (Takshashila, Nalanda, Valabhi, Vikramashila) that drew students from across Asia; they rested on royal and community endowment and declined when patronage and security failed.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "nal",
+      "prompt": "Who founded Nalanda, and when?",
+      "answer": "Kumaragupta I (Shakraditya), 5th century CE.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "vik",
+      "prompt": "Who founded Vikramashila and Odantapuri?",
+      "answer": "Dharmapala founded Vikramashila; Gopala founded Odantapuri. Both were Pala kings.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "lib",
+      "prompt": "Name Nalanda's library complex.",
+      "answer": "Dharmaganja, with Ratnasagara, Ratnodadhi and Ratnaranjaka.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "atisha",
+      "prompt": "Which Vikramashila scholar went to Tibet?",
+      "answer": "Atisha Dipankara Shrijnana, 11th century.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "unesco",
+      "prompt": "When was Nalanda Mahavihara inscribed by UNESCO?",
+      "answer": "2016.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "taxila",
+      "prompt": "Which scholars does tradition link with Takshashila?",
+      "answer": "Panini, Kautilya, Jivaka and Charaka.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "act",
+      "prompt": "Which Act set up the modern Nalanda University?",
+      "answer": "Nalanda University Act, 2010; an East Asia Summit initiative.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Learning began in **gurukulas** and Vedic schools, then in Buddhist **viharas** that grew into **mahaviharas**: endowed, residential institutions with libraries, examinations and international students."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Curriculum",
+              "text": "Vedas, grammar, logic (hetuvidya), medicine, mathematics, astronomy, Buddhist philosophy of all schools."
+            },
+            {
+              "label": "Finance",
+              "text": "Royal land grants and gifts of merchants; Nalanda held revenues of villages."
+            },
+            {
+              "label": "Admission",
+              "text": "Oral test by the **dvarapandita** (gate scholar) at Nalanda and Vikramashila."
+            },
+            {
+              "label": "Reach",
+              "text": "Students from China, Korea, Tibet, Sri Lanka, South-East Asia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Centre",
+            "Period and place",
+            "Character",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Takshashila",
+              "6th century BCE onwards; Gandhara",
+              "Individual teachers, no single campus; medicine, grammar, statecraft",
+              "Jivaka studied medicine here"
+            ],
+            [
+              "Nalanda",
+              "5th–12th century; Magadha",
+              "Mahayana centre; debate, logic, library",
+              "Abbot Shilabhadra taught Xuanzang"
+            ],
+            [
+              "Valabhi",
+              "6th–8th century; Saurashtra",
+              "Hinayana and secular studies under the Maitrakas",
+              "Praised by Yijing as Nalanda's equal"
+            ],
+            [
+              "Vikramashila",
+              "8th–12th century; Bhagalpur",
+              "Vajrayana; board of scholars; titles conferred",
+              "Atisha Dipankara"
+            ],
+            [
+              "Odantapuri and Somapura",
+              "8th century; Bihar and Bengal",
+              "Pala foundations; models for Tibetan monasteries",
+              "Somapura at Paharpur"
+            ],
+            [
+              "Kanchipuram and southern ghatikas",
+              "4th century onwards",
+              "Vedic and Buddhist learning under the Pallavas",
+              "Temple colleges such as Ennayiram under the Cholas"
+            ],
+            [
+              "Pushpagiri",
+              "early centuries CE; Odisha",
+              "Buddhist complex noted by Xuanzang",
+              "Lalitgiri, Ratnagiri, Udayagiri group"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Xuanzang at Nalanda",
+              "7th century",
+              "Numbers of students and teachers; strict discipline; free board"
+            ],
+            [
+              "Yijing (I-tsing)",
+              "671–695",
+              "Daily routine and curriculum at Nalanda and Valabhi"
+            ],
+            [
+              "Balaputradeva's monastery",
+              "9th century",
+              "Srivijaya king endows a vihara at Nalanda under Devapala: international character"
+            ],
+            [
+              "Minhaj-i-Siraj, Tabaqat-i-Nasiri",
+              "13th century",
+              "Account of Bakhtiyar Khalji's raid on a Bihar vihara about 1200"
+            ],
+            [
+              "ASI excavations at Nalanda",
+              "1915–37",
+              "Monasteries, temples, seals"
+            ],
+            [
+              "Somapura Mahavihara, Paharpur",
+              "UNESCO 1985",
+              "Pala architecture in Bangladesh"
+            ],
+            [
+              "Taxila",
+              "UNESCO 1980",
+              "World Heritage Site in Pakistan"
+            ],
+            [
+              "Nalanda University Act",
+              "2010",
+              "Revival as an international university"
+            ],
+            [
+              "National Education Policy",
+              "2020",
+              "Cites Takshashila, Nalanda, Vikramshila, Vallabhi as models of multidisciplinary learning"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Access",
+              "text": "Largely closed to shudras and, outside nunneries, to women; learning tied to varna or monastic vows."
+            },
+            {
+              "label": "Dependence on patrons",
+              "text": "Land-grant finance made institutions vulnerable when dynasties fell."
+            },
+            {
+              "label": "Orality",
+              "text": "Preference for memorised transmission limited diffusion of texts; few manuscripts survive in India."
+            },
+            {
+              "label": "Decline causes",
+              "text": "Loss of Pala patronage, internal Tantric turn, and Turkish raids around 1200; weight of each is debated."
+            },
+            {
+              "label": "'University' label",
+              "text": "Useful analogy, but there were no degrees or secular governance in the modern sense."
+            },
+            {
+              "label": "Science and craft divide",
+              "text": "Theoretical learning was separated from artisans' practical knowledge."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done (Parliament)",
+              "text": "Nalanda University Act, 2010; new campus at Rajgir inaugurated in June 2024."
+            },
+            {
+              "label": "Done (UNESCO)",
+              "text": "Nalanda Mahavihara inscribed 2016."
+            },
+            {
+              "label": "Done (Union government, 2015 Bihar package)",
+              "text": "Central university announced near the Vikramashila site."
+            },
+            {
+              "label": "NEP 2020",
+              "text": "Multidisciplinary universities and 'Indian Knowledge Systems' draw on this heritage."
+            },
+            {
+              "label": "Lesson",
+              "text": "Endowment, autonomy, international openness and debate made the mahaviharas work."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Reviving the model means open access and research culture, not only heritage buildings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Discuss the features of ancient Indian centres of higher learning. What lessons do they hold for higher education today? (15 marks)",
+          "steps": [
+            "Intro: gurukula to mahavihara; Takshashila to Vikramashila.",
+            "Features: residential, endowed, entrance test, broad curriculum, libraries, debate.",
+            "International character: Xuanzang, Yijing, Balaputradeva, Atisha.",
+            "Limits and decline: restricted access, patron dependence, raids about 1200.",
+            "Lessons: multidisciplinarity (NEP 2020), autonomy with assured funding, internationalisation, inclusion.",
+            "Conclusion: the model's strength was open inquiry; its weakness was narrow access.",
+            "For 10 marks: merge features with international character; three lessons."
+          ],
+          "answer": "The mahaviharas succeeded through endowment, rigorous debate and openness to Asia; modern revival must add the inclusiveness they lacked."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: features and lessons; wants specifics from pilgrims' accounts."
+            },
+            {
+              "angle": "Examine: causes of decline of Nalanda and Vikramashila; wants several causes weighed."
+            },
+            {
+              "angle": "Evaluate: role in spreading Indian culture abroad; wants Tibet, China, South-East Asia."
+            },
+            {
+              "angle": "Comment: NEP 2020's invocation of ancient universities; wants what is transferable."
+            },
+            {
+              "angle": "Compare: Takshashila and Nalanda; wants organisation, curriculum, period."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

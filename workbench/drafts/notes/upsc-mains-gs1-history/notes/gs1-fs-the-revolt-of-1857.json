@@ -1,0 +1,330 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-fs-the-revolt-of-1857",
+  "title": "The Revolt of 1857: causes, nature and consequences",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Revolt of 1857 and Freedom Struggle",
+    "topic_id": "bf7df2a9-ca55-4f93-a53a-4b0212e4381f",
+    "microtopic_id": "3b63063a-d46d-4491-b51c-7a098483a3a0",
+    "microtopic_name": "The Revolt of 1857"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part III, Theme 11: Rebels and the Raj",
+    "NCERT Class VIII, Our Pasts III, chapter 5: When People Rebel",
+    "Queen Victoria's Proclamation (1 November 1858); Government of India Act, 1858",
+    "S.N. Sen, Eighteen Fifty-Seven (Publications Division, Government of India, 1957)",
+    "Bipan Chandra et al., India's Struggle for Independence (Penguin), chapter 1"
+  ],
+  "one_line": "The Revolt of 1857 began as a sepoy mutiny and became a civil rebellion across north and central India against annexation, revenue pressure and cultural intrusion; it ended Company rule and reshaped British policy.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "start",
+      "prompt": "When and where did the Revolt begin?",
+      "answer": "10 May 1857, Meerut; sepoys reached Delhi on 11 May and proclaimed Bahadur Shah Zafar emperor.",
+      "section_key": "core"
+    },
+    {
+      "key": "pandey",
+      "prompt": "What happened at Barrackpore on 29 March 1857?",
+      "answer": "Mangal Pandey of the 34th Native Infantry attacked his officers; he was hanged in April.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "leaders",
+      "prompt": "Match leaders to centres: Kanpur, Lucknow, Jhansi, Bihar.",
+      "answer": "Nana Saheb and Tantia Tope; Begum Hazrat Mahal; Rani Lakshmibai; Kunwar Singh of Jagdishpur.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "awadh",
+      "prompt": "Why was Awadh the storm centre?",
+      "answer": "Annexed in 1856; taluqdars dispossessed by the summary settlement; most Bengal Army sepoys came from Awadh.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "act",
+      "prompt": "What did the Government of India Act, 1858 do?",
+      "answer": "Transferred rule to the Crown; Secretary of State with a Council of fifteen; Governor-General became Viceroy.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "sen",
+      "prompt": "S.N. Sen's judgement on the Revolt?",
+      "answer": "It began as a fight for religion and ended as a war of independence.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "azam",
+      "prompt": "What was the Azamgarh Proclamation?",
+      "answer": "25 August 1857: rebel manifesto addressing zamindars, merchants, artisans, public servants and learned men.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Revolt of 1857** was the largest armed challenge to British rule in the 19th century. Its immediate cause was the **greased cartridge** of the Enfield rifle; its roots lay in a hundred years of Company expansion."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Area",
+              "text": "Delhi, Awadh, Rohilkhand, Bundelkhand, Bihar, central India; the south, Punjab and Bengal largely quiet."
+            },
+            {
+              "label": "Symbol",
+              "text": "The Mughal emperor as the rallying point; Hindu–Muslim unity in leadership and ranks."
+            },
+            {
+              "label": "Suppression",
+              "text": "Delhi retaken September 1857; Lucknow March 1858; Jhansi and Gwalior June 1858."
+            },
+            {
+              "label": "End",
+              "text": "**Queen's Proclamation, 1 November 1858**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Political",
+              "Annexations and humiliation of rulers",
+              "Doctrine of Lapse (Satara, Jhansi, Nagpur); Awadh 1856; Nana Saheb's pension stopped"
+            ],
+            [
+              "Economic",
+              "Revenue settlements, ruin of artisans and taluqdars",
+              "Summary Settlement of 1856 in Awadh"
+            ],
+            [
+              "Social and religious",
+              "Fear of conversion and interference",
+              "Religious Disabilities Act 1850; Widow Remarriage Act 1856; missionaries"
+            ],
+            [
+              "Military",
+              "Pay, promotion and service grievances",
+              "General Service Enlistment Act 1856; loss of bhatta; cartridge"
+            ],
+            [
+              "Course",
+              "Mutiny to popular revolt",
+              "Meerut 10 May; Delhi under Bakht Khan; Kanpur, Lucknow, Jhansi, Bareilly, Arrah"
+            ],
+            [
+              "Failure",
+              "Limited spread, no unified command or programme, inferior arms",
+              "Sikh, Gurkha troops and most princes loyal: Canning's 'breakwaters in the storm'"
+            ],
+            [
+              "Consequences",
+              "Crown rule; army and policy reorganised",
+              "Act of 1858; Peel Commission; end of annexation"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "John Lawrence; J.R. Seeley",
+              "19th century",
+              "'Sepoy mutiny': purely military, selfish"
+            ],
+            [
+              "Benjamin Disraeli in Parliament",
+              "July 1857",
+              "Called it a 'national revolt', not a military mutiny"
+            ],
+            [
+              "Karl Marx, New York Daily Tribune",
+              "1857–58",
+              "Revolt as response to colonial exploitation"
+            ],
+            [
+              "V.D. Savarkar, The Indian War of Independence",
+              "1909",
+              "'First war of independence'"
+            ],
+            [
+              "R.C. Majumdar",
+              "1957",
+              "'Neither first, nor national, nor a war of independence'"
+            ],
+            [
+              "S.N. Sen",
+              "1957",
+              "Official centenary history; balanced view"
+            ],
+            [
+              "Eric Stokes; Rudrangshu Mukherjee",
+              "1978; 1984",
+              "Agrarian base; Awadh as a popular revolt of peasants and taluqdars"
+            ],
+            [
+              "Azamgarh Proclamation",
+              "1857",
+              "Evidence of a programme beyond soldiers' grievances"
+            ],
+            [
+              "Peel Commission",
+              "1859",
+              "European share of troops raised; artillery kept in European hands"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Mutiny or national revolt",
+              "text": "Civil participation in Awadh was massive; elsewhere it was limited, and no modern national idea guided it."
+            },
+            {
+              "label": "Feudal leadership",
+              "text": "Dispossessed rulers sought restoration; no vision of a new order."
+            },
+            {
+              "label": "Absentees",
+              "text": "Educated middle class, merchants, Bengal zamindars and most princes stood aloof or opposed."
+            },
+            {
+              "label": "Coordination",
+              "text": "No common plan or command; centres fell one by one."
+            },
+            {
+              "label": "Violence on both sides",
+              "text": "Killings at Kanpur and mass reprisals by British forces shaped later memory."
+            },
+            {
+              "label": "Communal amity versus later policy",
+              "text": "Unity in 1857 led the British to adopt divide and rule."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "British measures",
+              "text": "Crown rule; princes assured (no annexation, adoption allowed); taluqdars restored in Awadh."
+            },
+            {
+              "label": "Army",
+              "text": "Recruitment shifted to 'martial races' (Punjab, Nepal); mixed regiments to prevent unity."
+            },
+            {
+              "label": "Policy",
+              "text": "Caution in social reform; racial distance widened; Indian Councils Act, 1861 associated Indians as nominees."
+            },
+            {
+              "label": "Legacy for nationalism",
+              "text": "Memory of 1857 inspired later revolutionaries; Rani Lakshmibai and Zafar became symbols."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Give the historiographical positions, then a regional judgement (popular in Awadh, military elsewhere)."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "The last great effort of the old order, and the starting point of new methods of struggle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The Revolt of 1857 was much more than a sepoy mutiny but less than a national war of independence.\" Examine. (15 marks)",
+          "steps": [
+            "Intro: 10 May 1857; spread and suppression.",
+            "More than a mutiny: civil rebellion in Awadh and Bihar; peasants, artisans, taluqdars; Azamgarh Proclamation.",
+            "Causes show breadth: political, economic, religious, military.",
+            "Less than national: regional limits, loyal groups, feudal aims, no common programme (Majumdar).",
+            "Assessment: Sen's formula; Stokes and Mukherjee on agrarian roots.",
+            "Conclusion and consequences: end of the Company; new imperial policy.",
+            "For 10 marks: compress causes into one line."
+          ],
+          "answer": "1857 was a popular anti-colonial rising in its core regions, but its feudal leadership and limited reach stopped short of modern nationalism."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: nature of 1857; wants historians and regional evidence."
+            },
+            {
+              "angle": "Analyse: causes of failure; wants organisation, spread, leadership."
+            },
+            {
+              "angle": "Discuss: changes in British policy after 1857; wants army, princes, administration, society."
+            },
+            {
+              "angle": "Why: was Awadh the centre of the revolt; wants annexation, settlement, sepoys."
+            },
+            {
+              "angle": "Assess: Hindu–Muslim unity in 1857 and its aftermath; wants evidence and British response."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

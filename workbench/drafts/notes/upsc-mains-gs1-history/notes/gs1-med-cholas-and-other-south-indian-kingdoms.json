@@ -1,0 +1,339 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-med-cholas-and-other-south-indian-kingdoms",
+  "title": "Cholas and other south Indian kingdoms: state, local self-government and temples",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Medieval India",
+    "topic_id": "466003f2-97e7-4131-a364-0e1648d6a2d0",
+    "microtopic_id": "e61dfc39-64dd-4c72-bb6e-3f9fbd1864fa",
+    "microtopic_name": "Cholas and other south Indian kingdoms"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VII, Our Pasts II, chapter 2",
+    "NCERT Class XI, An Introduction to Indian Art, chapter on temple architecture and sculpture",
+    "Uttaramerur inscriptions of Parantaka I (919 and 921 CE)",
+    "UNESCO World Heritage List: Great Living Chola Temples (1987, 2004)",
+    "Satish Chandra, History of Medieval India (Orient BlackSwan)"
+  ],
+  "one_line": "The Cholas (about 850–1279) combined a strong monarchy, surveyed land revenue and a navy with autonomous village assemblies; with the Pallavas, Chalukyas and Hoysalas they made the temple the centre of economy and culture.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "uttar",
+      "prompt": "What do the Uttaramerur inscriptions record?",
+      "answer": "Rules for electing sabha committees by lot (kudavolai), with qualifications and disqualifications; 919 and 921 CE.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "raja",
+      "prompt": "Who built the Brihadisvara temple, and when?",
+      "answer": "Rajaraja I, completed about 1010 CE at Thanjavur.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "rajendra",
+      "prompt": "Two feats of Rajendra I?",
+      "answer": "Ganga expedition (title Gangaikonda) and naval expedition to Srivijaya, about 1025.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "assemblies",
+      "prompt": "Distinguish ur, sabha and nagaram.",
+      "answer": "Ur: assembly of a peasant village. Sabha: of a brahmadeya village. Nagaram: of merchants in a town.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "stein",
+      "prompt": "Who called the Chola state 'segmentary'?",
+      "answer": "Burton Stein, 1980.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "pallava",
+      "prompt": "Which Pallava king took Vatapi?",
+      "answer": "Narasimhavarman I (Mamalla), 642 CE, defeating Pulakeshin II.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "unesco",
+      "prompt": "Which temples form the 'Great Living Chola Temples'?",
+      "answer": "Thanjavur, Gangaikondacholapuram and Airavatesvara at Darasuram.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "South India from the 6th to the 13th century was shaped by the **Pallavas** (Kanchi), **Chalukyas** (Badami, later Kalyani), **Pandyas**, **Rashtrakutas**, **Cholas** (Thanjavur) and **Hoysalas** (Dwarasamudra)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Chola founders",
+              "text": "**Vijayalaya** (about 850); peak under **Rajaraja I (985–1014)** and **Rajendra I (1014–44)**."
+            },
+            {
+              "label": "Units",
+              "text": "Mandalam, valanadu, nadu, village."
+            },
+            {
+              "label": "Revenue",
+              "text": "Land survey under Rajaraja I; share about one-third; many cesses."
+            },
+            {
+              "label": "Religion",
+              "text": "Bhakti of the Nayanars and Alvars; royal Shaivism."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Early medieval dynasties: Harsha, the tripartite struggle, Pallavas, Chalukyas and Cholas\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Pallavas",
+              "Rock-cut to structural temples; Sanskrit and Tamil",
+              "Mamallapuram rathas; Shore Temple; Kailasanatha, Kanchi"
+            ],
+            [
+              "Chalukyas of Badami",
+              "Experiment in temple forms; contest with Pallavas and Harsha",
+              "Aihole, Pattadakal; Pulakeshin II"
+            ],
+            [
+              "Imperial Cholas",
+              "Conquest of Sri Lanka's north, the Maldives; navy",
+              "Rajaraja I; Rajendra I's Srivijaya raid"
+            ],
+            [
+              "Local government",
+              "Self-governing assemblies with committees (variyams)",
+              "Uttaramerur: tank, garden, annual committees"
+            ],
+            [
+              "Temple economy",
+              "Temple as landlord, employer, bank, patron of arts",
+              "Thanjavur inscriptions list dancers, staff and endowments"
+            ],
+            [
+              "Art",
+              "Dravida vimana at its tallest; bronze casting by lost-wax",
+              "Nataraja bronzes"
+            ],
+            [
+              "Trade",
+              "Merchant guilds abroad; embassies to China",
+              "Ayyavole (Five Hundred), Manigramam"
+            ],
+            [
+              "Hoysalas",
+              "Star-shaped plan, soapstone carving",
+              "Belur, Halebidu, Somanathapura"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Uttaramerur inscriptions",
+              "919; 921",
+              "Earliest detailed record of electoral rules in a village"
+            ],
+            [
+              "Tanjore temple inscriptions of Rajaraja I",
+              "about 1010",
+              "Revenue assignments; temple administration"
+            ],
+            [
+              "K.A. Nilakanta Sastri, The Colas",
+              "1935–37",
+              "Centralised 'Byzantine royalty' with local autonomy"
+            ],
+            [
+              "Burton Stein, Peasant State and Society",
+              "1980",
+              "Segmentary state: real power in the nadu; ritual sovereignty of the king"
+            ],
+            [
+              "Noboru Karashima; Y. Subbarayalu",
+              "1980s",
+              "Inscriptional statistics show growing central control under Rajaraja; question Stein"
+            ],
+            [
+              "Mahabalipuram",
+              "UNESCO 1984",
+              "Pallava art"
+            ],
+            [
+              "Pattadakal",
+              "UNESCO 1987",
+              "Nagara and Dravida side by side"
+            ],
+            [
+              "Great Living Chola Temples",
+              "UNESCO 1987, extended 2004",
+              "Chola architecture"
+            ],
+            [
+              "Sacred Ensembles of the Hoysalas",
+              "UNESCO 2023",
+              "Belur, Halebidu, Somanathapura"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Nature of the state",
+              "text": "Centralised bureaucracy (Sastri) or segmentary polity (Stein); most scholars now take a middle view."
+            },
+            {
+              "label": "Limits of village democracy",
+              "text": "Sabha membership needed land, Vedic learning and age 35–70; most cultivators and labourers were excluded."
+            },
+            {
+              "label": "Agrarian inequality",
+              "text": "Brahmadeya and temple lands worked by tenants and landless labour."
+            },
+            {
+              "label": "Caste",
+              "text": "Right-hand and left-hand (valangai, idangai) divisions; restrictions on lower groups."
+            },
+            {
+              "label": "War finance",
+              "text": "Raids on Sri Lanka and neighbours brought plunder; chronic war with the Western Chalukyas drained resources."
+            },
+            {
+              "label": "Decline",
+              "text": "Rise of feudatories, Pandya revival and Hoysala intervention ended Chola rule by 1279."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constituent Assembly reference",
+              "text": "Uttaramerur is regularly cited as evidence of an indigenous tradition of elected local bodies."
+            },
+            {
+              "label": "73rd Amendment, 1992",
+              "text": "Constitutional panchayats; use Uttaramerur as the historical parallel, noting its narrow franchise."
+            },
+            {
+              "label": "Done (UNESCO and ASI)",
+              "text": "Three Chola temples inscribed and conserved as living temples."
+            },
+            {
+              "label": "Maritime heritage",
+              "text": "Rajendra's expedition is cited in India's Indian Ocean outreach."
+            },
+            {
+              "label": "Idol repatriation",
+              "text": "Stolen Chola bronzes returned from abroad under the Antiquities and Art Treasures Act, 1972 framework."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Chola governance joined a capable centre to working local institutions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Examine the nature of local self-government under the Cholas. How far was it democratic? (15 marks)",
+          "steps": [
+            "Intro: Chola period; ur, sabha, nagaram; Uttaramerur.",
+            "Working: kudavolai, ward-wise selection, variyams, annual tenure, audit and removal.",
+            "Functions: land, irrigation tanks, temples, justice, tax collection for the state.",
+            "Limits: property and learning qualifications; exclusion of most castes and of women.",
+            "State relation: autonomy under royal officials; Sastri versus Stein.",
+            "Conclusion: participatory oligarchy of landholders; a real institution, not modern democracy.",
+            "For 10 marks: merge working and functions; drop the historiography."
+          ],
+          "answer": "Chola village assemblies had rules, rotation and accountability far ahead of their time, but the franchise was confined to propertied, learned landholders."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine / how far: Chola local government; wants working and limits."
+            },
+            {
+              "angle": "Discuss: temple as the centre of Chola society; wants economic, social, cultural roles."
+            },
+            {
+              "angle": "Evaluate: Chola maritime activity; wants motives and results."
+            },
+            {
+              "angle": "Critically examine: 'segmentary state'; wants Stein and his critics."
+            },
+            {
+              "angle": "Compare: Pallava and Chola temple architecture; wants evolution with sites."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

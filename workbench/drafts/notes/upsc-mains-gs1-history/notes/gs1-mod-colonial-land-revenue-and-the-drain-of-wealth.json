@@ -1,0 +1,341 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-mod-colonial-land-revenue-and-the-drain-of-wealth",
+  "title": "Colonial land revenue and the drain of wealth",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Modern Indian History",
+    "topic_id": "c0021aaf-dff9-494c-a9d6-dfddedc55ded",
+    "microtopic_id": "e48e4da6-8be0-41dc-a6c2-66ddfe5ef783",
+    "microtopic_name": "Colonial land revenue and the drain of wealth"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part III, Theme 10: Colonialism and the Countryside",
+    "NCERT Class VIII, Our Pasts III, chapter 3: Ruling the Countryside",
+    "Dadabhai Naoroji, Poverty and Un-British Rule in India (1901)",
+    "R.C. Dutt, The Economic History of India (1901-03)",
+    "Bipan Chandra, History of Modern India (Orient BlackSwan), chapter on economic impact"
+  ],
+  "one_line": "Three settlements (Permanent, Ryotwari, Mahalwari) made land a commodity and revenue a fixed cash charge, impoverishing cultivators; the surplus left India unrequited as the 'drain', the core of the nationalist economic critique.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "ps",
+      "prompt": "Who introduced the Permanent Settlement, when and where?",
+      "answer": "Cornwallis, 1793, in Bengal, Bihar and Orissa; revenue fixed in perpetuity with zamindars.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ryot",
+      "prompt": "Who devised the Ryotwari system?",
+      "answer": "Alexander Read and Thomas Munro in Madras; extended to Bombay; settlement directly with the ryot, revised periodically.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "mahal",
+      "prompt": "Which regulation began the Mahalwari system?",
+      "answer": "Regulation VII of 1822 (Holt Mackenzie); refined by R.M. Bird and James Thomason in the North-Western Provinces.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sunset",
+      "prompt": "What was the 'sunset law'?",
+      "answer": "A zamindar's estate was auctioned if revenue was not paid by sunset of the due date.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "drain",
+      "prompt": "Who first put forward the drain theory, and in which book?",
+      "answer": "Dadabhai Naoroji, from 1867; fully in Poverty and Un-British Rule in India (1901).",
+      "section_key": "core"
+    },
+    {
+      "key": "home",
+      "prompt": "What were Home Charges?",
+      "answer": "Payments in Britain from Indian revenues: interest on debt, pensions, India Office costs, stores, guaranteed railway interest.",
+      "section_key": "core"
+    },
+    {
+      "key": "inc",
+      "prompt": "When did the Congress adopt the drain theory officially?",
+      "answer": "Calcutta session, 1896.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Land revenue was the Company's main income and the motive for conquest. **Drain of wealth** means the transfer of part of India's national product to Britain **without equivalent return**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Three systems",
+              "text": "**Zamindari** (about 19% of British India), **Ryotwari** (about 51%), **Mahalwari** (about 30%)."
+            },
+            {
+              "label": "Common features",
+              "text": "High demand, cash payment, fixed dates, saleability of land."
+            },
+            {
+              "label": "Drain channels",
+              "text": "**Home Charges**, remitted salaries and profits, export surplus unpaid by imports."
+            },
+            {
+              "label": "First phase (1757–1813)",
+              "text": "Bengal's revenue used as 'investment' to buy exports."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Colonial land revenue systems: Permanent, Ryotwari and Mahalwari settlements\"; this sheet holds the arguments."
+        },
+        {
+          "type": "svg_figure",
+          "key": "drain-mechanism",
+          "svg": "<svg viewBox=\"0 0 592 92\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Five boxes in a row: land revenue, investment in Indian goods, export surplus, Home Charges, Britain.\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker></defs><rect x=\"10\" y=\"26\" width=\"100\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"60\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">Land revenue</text><text x=\"60\" y=\"62\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">collected in India</text><line x1=\"110\" y1=\"49\" x2=\"126\" y2=\"49\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"128\" y=\"26\" width=\"100\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"178\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">'Investment'</text><text x=\"178\" y=\"62\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">buys Indian goods</text><line x1=\"228\" y1=\"49\" x2=\"244\" y2=\"49\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"246\" y=\"26\" width=\"100\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"296\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">Export surplus</text><text x=\"296\" y=\"62\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">no return imports</text><line x1=\"346\" y1=\"49\" x2=\"362\" y2=\"49\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"364\" y=\"26\" width=\"100\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"414\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">Home Charges</text><text x=\"414\" y=\"62\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">debt, pensions, stores</text><line x1=\"464\" y1=\"49\" x2=\"480\" y2=\"49\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"482\" y=\"26\" width=\"100\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"532\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">Britain</text><text x=\"532\" y=\"62\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">unrequited gain</text></svg>",
+          "alt": "Five boxes in a row: land revenue, investment in Indian goods, export surplus, Home Charges, Britain.",
+          "caption": "The drain mechanism: India's own revenue paid for its exports, so nothing came back."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Permanent Settlement, 1793",
+              "Zamindars as proprietors; state share fixed at ten-elevenths of the 1793 rental",
+              "Loyal landlord class; sub-infeudation; rack-renting"
+            ],
+            [
+              "Ryotwari, from 1820",
+              "Peasant proprietor pays the state directly; reassessed every 20–30 years",
+              "Demand about half the net produce; state as landlord"
+            ],
+            [
+              "Mahalwari, 1822–33",
+              "Settlement with the village or estate (mahal) jointly",
+              "Saharanpur Rules, 1855, cut demand to half the rental"
+            ],
+            [
+              "Commercialisation",
+              "Cash crops for revenue and export",
+              "Indigo, cotton, opium, jute; food supply exposed"
+            ],
+            [
+              "Indebtedness",
+              "Land mortgaged to moneylenders",
+              "Deccan Riots, 1875"
+            ],
+            [
+              "Famines",
+              "Fixed demand in bad years",
+              "1770; 1876–78; 1896–1900"
+            ],
+            [
+              "Drain",
+              "Export surplus finances remittances",
+              "Naoroji's estimates; Home Charges grew after 1858"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Dadabhai Naoroji, 'England's Debt to India'",
+              "1867",
+              "First statement of the drain; per-capita income estimated at ₹20 a year"
+            ],
+            [
+              "R.C. Dutt",
+              "1901–03",
+              "Land revenue and de-industrialisation as causes of famines"
+            ],
+            [
+              "M.G. Ranade",
+              "1890s",
+              "Dependent colonial economy; need for state-aided industry"
+            ],
+            [
+              "Congress resolution on drain",
+              "1896",
+              "Drain becomes the platform of economic nationalism"
+            ],
+            [
+              "Deccan Agriculturists' Relief Act",
+              "1879",
+              "Response to the 1875 riots"
+            ],
+            [
+              "Bengal Tenancy Act",
+              "1885",
+              "Occupancy rights after the Pabna agitation"
+            ],
+            [
+              "Fifth Report to Parliament",
+              "1812",
+              "Critical review of the Bengal settlement; source for NCERT Theme 10"
+            ],
+            [
+              "Morris D. Morris; Theodore Morison",
+              "1963; 1911",
+              "Counter-view: drain small; rule brought peace, railways, markets"
+            ],
+            [
+              "Utsa Patnaik's estimate",
+              "2018",
+              "Puts the drain of 1765–1938 at about $45 trillion in present value; method debated"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Who gained",
+              "text": "The state and new landlords and moneylenders; cultivators lost customary rights."
+            },
+            {
+              "label": "Permanent Settlement's flaw",
+              "text": "State forfeited future increase while tenants got no protection."
+            },
+            {
+              "label": "Ryotwari's promise",
+              "text": "'Peasant proprietorship' meant the state as an exacting landlord; no remission by right."
+            },
+            {
+              "label": "Size of the drain",
+              "text": "Estimates vary with what is counted; critics treat Home Charges as payment for services."
+            },
+            {
+              "label": "Stagnation",
+              "text": "Little investment in irrigation or improvement relative to revenue taken."
+            },
+            {
+              "label": "Social effect",
+              "text": "Old zamindars ruined, absentee landlords and intermediaries multiplied; rural differentiation grew."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Nationalist response",
+              "text": "Demands to cut revenue and military expenditure, Indianise services and protect industry."
+            },
+            {
+              "label": "Tenancy laws",
+              "text": "Bengal (1885), Punjab Land Alienation Act (1900) restricted transfer to non-agriculturists."
+            },
+            {
+              "label": "After 1947",
+              "text": "Zamindari abolition by States; First Amendment (1951), Articles 31A and 31B and the Ninth Schedule protected land reform."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Quote Naoroji's phrase 'un-British rule' and one figure; then give the counter-view."
+            },
+            {
+              "label": "Linkage",
+              "text": "Revenue pressure explains peasant revolts and the economic roots of nationalism."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Colonial revenue policy turned agriculture into a source of tribute rather than growth."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Examine how the British land revenue settlements and the drain of wealth impoverished the Indian peasantry. (15 marks)",
+          "steps": [
+            "Intro: revenue as the motive of rule; drain defined.",
+            "Settlements: one line each on Permanent, Ryotwari, Mahalwari; common features.",
+            "Effects on peasants: high cash demand, loss of rights, debt, land sales, commercial crops.",
+            "Famines and stagnation: fixed demand, little investment.",
+            "Drain: mechanism (revenue to export surplus to Home Charges); Naoroji and Dutt; counter-view.",
+            "Conclusion: a tribute economy; legacy in land reform after 1947.",
+            "For 10 marks: merge famines into effects."
+          ],
+          "answer": "Revenue settlements extracted a rigid cash surplus from cultivators, and the drain exported it, leaving agriculture without capital."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: impact of revenue settlements; wants mechanisms to outcomes."
+            },
+            {
+              "angle": "Compare: the three settlements; wants unit, tenure, demand, effects."
+            },
+            {
+              "angle": "Critically examine: drain theory; wants components, estimates, critics."
+            },
+            {
+              "angle": "Discuss: commercialisation of agriculture; wants causes and consequences."
+            },
+            {
+              "angle": "Analyse: economic critique as the basis of early nationalism; wants Naoroji, Dutt, Ranade."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

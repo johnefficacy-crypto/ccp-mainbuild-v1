@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-anc-vedic-society",
+  "title": "Vedic society: from tribe to varna-ordered kingdoms",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Ancient India (Pre-history to Post-Mauryan)",
+    "topic_id": "28cc47d7-b842-4f80-92f8-b4d15f65aad0",
+    "microtopic_id": "f38e1c64-04e5-4a79-ab66-8ab9fcc03902",
+    "microtopic_name": "Vedic society"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VI, Our Pasts I, chapters 5-6",
+    "NCERT Class XII, Themes in Indian History Part I, Theme 3: Kinship, Caste and Class",
+    "R.S. Sharma, India's Ancient Past (Oxford University Press), chapters on the Rig Vedic and Later Vedic phases",
+    "Rigveda, Book X, hymn 90 (Purusha Sukta)"
+  ],
+  "one_line": "Between about 1500 and 600 BCE, a pastoral, kin-based Rigvedic society in the Punjab became an agrarian, territorial and varna-stratified order in the Ganga plain; iron, surplus and ritual drove the change.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "dates",
+      "prompt": "Dates of the early and later Vedic phases?",
+      "answer": "About 1500–1000 BCE and 1000–600 BCE.",
+      "section_key": "core"
+    },
+    {
+      "key": "sabha",
+      "prompt": "Name the Rigvedic assemblies.",
+      "answer": "Sabha, samiti, vidatha and gana; women attended the sabha and vidatha.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ten",
+      "prompt": "Where was the Battle of Ten Kings fought?",
+      "answer": "On the Parushni (Ravi); Sudas of the Bharatas won.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "purusha",
+      "prompt": "Where does the four-varna scheme first appear?",
+      "answer": "Purusha Sukta, Rigveda X.90, a late hymn.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "pgw",
+      "prompt": "Which pottery and metal mark the later Vedic phase?",
+      "answer": "Painted Grey Ware and iron (shyama ayas).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "boghaz",
+      "prompt": "Which inscription outside India names Vedic gods?",
+      "answer": "Boghazkoi (Turkey), about 1400 BCE: Indra, Varuna, Mitra, Nasatyas.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "satya",
+      "prompt": "Source of 'Satyameva Jayate'?",
+      "answer": "Mundaka Upanishad.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Vedic age** is known chiefly from the four Vedas and their Brahmanas, Aranyakas and Upanishads, read with Painted Grey Ware archaeology. It records a transition from **jana** (tribe) to **janapada** (territory)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Early Vedic",
+              "text": "**1500–1000 BCE**; Sapta Sindhu region; Rigveda; cattle wealth."
+            },
+            {
+              "label": "Later Vedic",
+              "text": "**1000–600 BCE**; Kuru–Panchala and the upper Ganga; Sama, Yajur, Atharva Vedas; iron and rice."
+            },
+            {
+              "label": "'Arya'",
+              "text": "A linguistic and cultural term in the texts, not a racial one."
+            },
+            {
+              "label": "Source caution",
+              "text": "Texts are priestly, oral and compiled over centuries."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Vedic age: early and later Vedic society, polity and texts\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Economy",
+              "Pastoral with some barley; then plough agriculture with rice and wheat",
+              "'Gavishti' (search for cows) means war; later texts mention ploughs drawn by many oxen"
+            ],
+            [
+              "Polity",
+              "Tribal chief (rajan) checked by assemblies; then hereditary king of a territory",
+              "Sabha and samiti decline; rajasuya, ashvamedha, vajapeya legitimise kings"
+            ],
+            [
+              "Revenue",
+              "Voluntary bali; no regular tax or standing army; then compulsory bali and bhaga",
+              "Officials called bhagadugha and sangrihitri appear"
+            ],
+            [
+              "Society",
+              "Flexible, kin-based; then four varnas with birth-based ranking",
+              "Purusha Sukta; shudras denied upanayana"
+            ],
+            [
+              "Women",
+              "Composed hymns, attended assemblies; later excluded",
+              "Lopamudra, Ghosha, Apala; Gargi and Maitreyi in the Upanishads are exceptions"
+            ],
+            [
+              "Religion",
+              "Nature gods and simple prayers; then elaborate sacrifice, and its critique",
+              "Indra, Agni, Varuna; then Prajapati; Upanishads on atman and brahman"
+            ],
+            [
+              "Institutions",
+              "Gotra, ashramas",
+              "Four ashramas named in the Jabala Upanishad"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Boghazkoi inscription",
+              "about 1400 BCE",
+              "External anchor for dating Indo-Aryan speakers"
+            ],
+            [
+              "Battle of Ten Kings (Rigveda VII)",
+              "—",
+              "Inter-tribal conflict; rise of the Bharatas"
+            ],
+            [
+              "Purusha Sukta (Rigveda X.90)",
+              "late Rigvedic",
+              "First statement of four varnas; cite as origin, note it is a late addition"
+            ],
+            [
+              "Painted Grey Ware sites (Hastinapur, Atranjikhera)",
+              "1000–600 BCE",
+              "Archaeological correlate of the later Vedic phase"
+            ],
+            [
+              "R.S. Sharma",
+              "1983",
+              "Material Culture and Social Formations: iron and surplus explain varna and state"
+            ],
+            [
+              "Romila Thapar, From Lineage to State",
+              "1984",
+              "Lineage society turning into state society in the Ganga valley"
+            ],
+            [
+              "Narasimhan and others, genetic study",
+              "2019",
+              "Steppe-related ancestry entered South Asia in the second millennium BCE"
+            ],
+            [
+              "B.R. Ambedkar, Who Were the Shudras?",
+              "1946",
+              "Shudras as a degraded section of kshatriyas; a critique of racial theories"
+            ],
+            [
+              "Mundaka Upanishad",
+              "later Vedic",
+              "'Satyameva Jayate', the national motto"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Aryan question",
+              "text": "Migration from the Steppe (linguistics, genetics) versus indigenous-origin views; both reject the old 'invasion' model."
+            },
+            {
+              "label": "Dating",
+              "text": "The Rigveda has no fixed date; 1500 BCE is a convention from Boghazkoi and linguistic comparison."
+            },
+            {
+              "label": "Role of iron",
+              "text": "Sharma stresses iron in clearing the Ganga forests; critics note iron was scarce before 600 BCE and fire-clearing sufficed."
+            },
+            {
+              "label": "Varna and jati",
+              "text": "Whether jati grew out of varna or from absorbed tribes and occupations is debated."
+            },
+            {
+              "label": "Position of women",
+              "text": "The 'high status' of Rigvedic women rests on a few names; patriliny was already the norm."
+            },
+            {
+              "label": "Textual bias",
+              "text": "Texts describe elite ritual; pastoralists, forest people and dasas appear only as 'others'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constitution",
+              "text": "Articles 14, 15 and 17 reject birth-based hierarchy that later Vedic texts sanctioned."
+            },
+            {
+              "label": "Legacy",
+              "text": "Assemblies (sabha, samiti) are cited as early deliberative traditions; they were tribal, not representative, bodies."
+            },
+            {
+              "label": "Upanishadic thought",
+              "text": "Questioning of ritual prepared ground for Buddhism and Jainism."
+            },
+            {
+              "label": "Method (NCERT XII)",
+              "text": "Read texts with archaeology and, now, genetics; none alone is sufficient."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Show change as a process (pastoral to agrarian, kin to class) rather than two fixed boxes."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "The period's importance lies in institutions that outlived it: varna, kingship, sacrifice and their critics."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Trace the changes in society and polity from the early Vedic to the later Vedic period. What explains them? (15 marks)",
+          "steps": [
+            "Intro: 1500–600 BCE; from Sapta Sindhu to the Ganga plain; sources.",
+            "Economy: cattle pastoralism to plough agriculture; iron, PGW.",
+            "Polity: rajan with sabha–samiti to territorial, hereditary kingship with sacrifices and regular bali.",
+            "Society: flexible kin groups to four varnas (Purusha Sukta); decline in women's position.",
+            "Explanation: surplus from settled farming; priest–king alliance; expansion eastward (Sharma, Thapar).",
+            "Conclusion: tribe became territory and rank became birth; the reaction came with the Upanishads and heterodox sects.",
+            "For 10 marks: one line each on economy and religion; keep polity and society."
+          ],
+          "answer": "Agrarian surplus in the Ganga plain turned kin-based pastoral tribes into territorial kingdoms legitimised by ritual and ordered by varna."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Trace / explain: changes from early to later Vedic; wants causes, not two lists."
+            },
+            {
+              "angle": "Critically examine: the status of women in the Vedic age; wants evidence and its limits."
+            },
+            {
+              "angle": "Discuss: origin of the varna system; wants Purusha Sukta, material explanations, Ambedkar."
+            },
+            {
+              "angle": "Evaluate: Vedic assemblies as democratic institutions; wants their tribal nature and decline."
+            },
+            {
+              "angle": "Comment: the Aryan debate; wants each position with its evidence, no verdict."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

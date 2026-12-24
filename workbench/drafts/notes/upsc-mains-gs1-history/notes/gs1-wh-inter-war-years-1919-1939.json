@@ -1,0 +1,325 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wh-inter-war-years-1919-1939",
+  "title": "Inter-war years (1919–1939): Depression, fascism and the road to war",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "World History",
+    "topic_id": "b47fed60-c53b-41ee-a992-f0a5e98945c6",
+    "microtopic_id": "e69efc40-8e74-4921-9228-3c22cd90b943",
+    "microtopic_name": "Inter-war years (1919-1939)"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class IX, India and the Contemporary World I, chapter 3: Nazism and the Rise of Hitler",
+    "NCERT Class X, India and the Contemporary World II, chapter 3: The Making of a Global World (Great Depression)",
+    "Covenant of the League of Nations (1919); Kellogg-Briand Pact (1928); Munich Agreement (1938)",
+    "Norman Lowe, Mastering Modern World History (Macmillan), chapters 3-5 and 13-14",
+    "Arjun Dev and Indira Arjun Dev, History of the World (Orient BlackSwan)"
+  ],
+  "one_line": "A flawed peace, the Great Depression and a weak League let regimes in Italy, Germany and Japan revise the Versailles order by force; appeasement delayed and then enlarged the war of 1939.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "crash",
+      "prompt": "When did the Wall Street crash occur?",
+      "answer": "October 1929; it began the Great Depression.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "rome",
+      "prompt": "When did Mussolini take power?",
+      "answer": "After the March on Rome, October 1922.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "hitler",
+      "prompt": "When did Hitler become Chancellor, and which law gave him dictatorial power?",
+      "answer": "30 January 1933; the Enabling Act, March 1933.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "manch",
+      "prompt": "What was the Manchurian crisis?",
+      "answer": "Japan seized Manchuria in 1931; the Lytton Commission condemned it; Japan left the League in 1933.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "munich",
+      "prompt": "What did the Munich Agreement (September 1938) do?",
+      "answer": "Gave the Sudetenland of Czechoslovakia to Germany; high point of appeasement.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "pact",
+      "prompt": "When was the Nazi–Soviet Pact signed?",
+      "answer": "23 August 1939; Germany invaded Poland on 1 September.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "newdeal",
+      "prompt": "What was the New Deal?",
+      "answer": "Franklin Roosevelt's programme from 1933: relief, recovery, reform through public works and regulation.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The twenty years between the wars fall into two halves: fragile recovery and hope in the **1920s** (Locarno, 1925), then depression, dictatorship and aggression in the **1930s**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fascism",
+              "text": "Extreme nationalism, one leader and party, anti-communism, anti-liberalism, glorification of war; **Nazism** added racial anti-Semitism."
+            },
+            {
+              "label": "Depression",
+              "text": "Collapse of trade, prices and employment worldwide."
+            },
+            {
+              "label": "League",
+              "text": "Collective security without the USA or force."
+            },
+            {
+              "label": "Appeasement",
+              "text": "British and French policy of concessions to avoid war."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "1919–1923",
+              "Unstable peace",
+              "Weimar Republic; Ruhr occupation and German hyperinflation 1923"
+            ],
+            [
+              "1924–1929",
+              "Recovery on American loans",
+              "Dawes Plan 1924; Locarno 1925; Kellogg–Briand Pact 1928"
+            ],
+            [
+              "1929–1933",
+              "Great Depression",
+              "US unemployment about a quarter of the workforce; world trade collapsed; tariffs rose"
+            ],
+            [
+              "1922–1934",
+              "Dictatorships consolidate",
+              "Mussolini; Hitler; Stalin; military dominance in Japan"
+            ],
+            [
+              "1931–1936",
+              "Aggression unanswered",
+              "Manchuria 1931; Abyssinia 1935–36; Rhineland remilitarised March 1936"
+            ],
+            [
+              "1936–1939",
+              "Axis forms; rehearsal in Spain",
+              "Spanish Civil War; Rome–Berlin Axis; Anti-Comintern Pact"
+            ],
+            [
+              "1938–1939",
+              "Final crises",
+              "Anschluss March 1938; Munich; Prague March 1939; Poland"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "J.M. Keynes, General Theory",
+              "1936",
+              "State spending to restore demand; basis of post-war policy"
+            ],
+            [
+              "Charles Kindleberger, The World in Depression",
+              "1973",
+              "No hegemon to stabilise the system: Britain unable, USA unwilling"
+            ],
+            [
+              "E.H. Carr, The Twenty Years' Crisis",
+              "1939",
+              "Critique of utopian faith in the League; power realities"
+            ],
+            [
+              "A.J.P. Taylor, The Origins of the Second World War",
+              "1961",
+              "Hitler as opportunist; Western blunders shared responsibility"
+            ],
+            [
+              "Nuremberg Laws",
+              "1935",
+              "Jews stripped of citizenship; road to the Holocaust"
+            ],
+            [
+              "Smoot–Hawley Tariff",
+              "1930",
+              "Protectionism deepened the Depression"
+            ],
+            [
+              "Depression and India",
+              "1929–33",
+              "Agricultural prices halved; peasant distress fed Civil Disobedience; gold exports"
+            ],
+            [
+              "Congress and fascism",
+              "1936–39",
+              "Nehru's refusal to meet Mussolini; support to Republican Spain, China, Abyssinia"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why fascism rose",
+              "text": "Versailles grievances, fear of communism, economic collapse, weak democratic traditions, support of elites."
+            },
+            {
+              "label": "Was appeasement wrong",
+              "text": "Critics see cowardice that fed aggression; defenders cite public war-weariness, unreadiness and doubts about Versailles' justice."
+            },
+            {
+              "label": "League's failure",
+              "text": "Great powers put their own interests first; sanctions on Italy excluded oil."
+            },
+            {
+              "label": "US isolation and Soviet exclusion",
+              "text": "Two strongest powers outside collective security until too late."
+            },
+            {
+              "label": "Economic nationalism",
+              "text": "Tariffs, blocs and competitive devaluation turned recession into depression."
+            },
+            {
+              "label": "Hitler",
+              "text": "planner or opportunist: Intentionalist against Taylor's opportunism thesis."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Lessons institutionalised after 1945",
+              "text": "UN Security Council with enforcement powers; Bretton Woods bodies; GATT against trade wars."
+            },
+            {
+              "label": "Welfare and regulation",
+              "text": "New Deal and Keynesian policy as democratic answers to depression."
+            },
+            {
+              "label": "Human rights",
+              "text": "Universal Declaration (1948) and Genocide Convention (1948) after Nazi crimes."
+            },
+            {
+              "label": "For India",
+              "text": "Depression radicalised peasants and workers; Congress took an anti-fascist stand while opposing imperialism."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Chain: Versailles to Depression to dictators to appeasement to war."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "The inter-war years show how economic collapse and unenforced rules destroy a peace."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The Great Depression, more than the Treaty of Versailles, destroyed the inter-war peace.\" Examine. (15 marks)",
+          "steps": [
+            "Intro: two halves of the period.",
+            "Versailles' role: grievances; but stability of 1924–29 under it.",
+            "Depression: unemployment, collapse of Weimar, Nazi votes; Japan's turn to conquest; protectionism.",
+            "Political failures that followed: League, appeasement, isolation.",
+            "Counterpoint: ideology and Hitler's aims.",
+            "Conclusion: Depression turned manageable grievances into mass support for aggressors.",
+            "For 10 marks: drop the counterpoint."
+          ],
+          "answer": "Versailles supplied the grievance, but the Depression supplied the mass despair that brought aggressive dictatorships to power and paralysed the democracies."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: Depression versus Versailles; wants a causal chain."
+            },
+            {
+              "angle": "Account for: rise of fascism or Nazism; wants conditions and supporters."
+            },
+            {
+              "angle": "Critically evaluate: appeasement; wants both readings."
+            },
+            {
+              "angle": "Assess: failure of the League of Nations; wants structure and cases."
+            },
+            {
+              "angle": "Discuss: impact of the Great Depression on India and the colonial world; wants prices, peasants, politics."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

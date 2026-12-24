@@ -1,0 +1,330 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-mod-deindustrialisation-under-colonial-rule",
+  "title": "Deindustrialisation under colonial rule",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Modern Indian History",
+    "topic_id": "c0021aaf-dff9-494c-a9d6-dfddedc55ded",
+    "microtopic_id": "cff89651-8639-4cde-a526-18bb27b5290f",
+    "microtopic_name": "Deindustrialisation under colonial rule"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VIII, Our Pasts III, chapter 6: Weavers, Iron Smelters and Factory Owners",
+    "NCERT Class X, India and the Contemporary World II, chapter 4: The Age of Industrialisation",
+    "R.C. Dutt, The Economic History of India (1901-03)",
+    "A.K. Bagchi, 'De-industrialization in India in the Nineteenth Century', Journal of Development Studies (1976)",
+    "Indian Fiscal Commission Report (1921-22)"
+  ],
+  "one_line": "Between about 1800 and 1880 India changed from a leading exporter of textiles to an importer of cloth and supplier of raw materials; artisans were pushed onto land, though the scale and causes are debated.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "def",
+      "prompt": "Define deindustrialisation.",
+      "answer": "A fall in the share of industry in national income or workforce; in India, the decline of handicrafts without matching modern industry.",
+      "section_key": "core"
+    },
+    {
+      "key": "y1813",
+      "prompt": "Which Act opened India to British manufactures?",
+      "answer": "Charter Act of 1813, ending the Company's trade monopoly.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bagchi",
+      "prompt": "What did Bagchi find for Gangetic Bihar?",
+      "answer": "Share of population dependent on industry fell from about 18.6% (1809–13) to 8.5% (1901).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "mill",
+      "prompt": "When was the first Indian cotton mill started?",
+      "answer": "1854, Bombay, by Cowasji Nanabhai Davar.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "tisco",
+      "prompt": "When was TISCO founded?",
+      "answer": "1907, at Sakchi (Jamshedpur), by the Tatas.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bairoch",
+      "prompt": "What do Bairoch's estimates show?",
+      "answer": "India's share of world manufacturing fell from about a quarter in 1750 to under 2% in 1900.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "fiscal",
+      "prompt": "Which body recommended 'discriminating protection'?",
+      "answer": "Indian Fiscal Commission, 1921–22; Tariff Board set up 1923.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In the 18th century Indian cottons and silks dominated world markets. After the **Industrial Revolution** and conquest, British policy and machine competition reversed the flow: this is the nationalist thesis of **deindustrialisation**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Phase 1 (to 1813)",
+              "text": "Company monopoly; weavers coerced through gomasthas and advances."
+            },
+            {
+              "label": "Phase 2 (1813–58)",
+              "text": "**One-way free trade**; Lancashire cloth floods India."
+            },
+            {
+              "label": "Phase 3 (after 1858)",
+              "text": "Railways open the interior; modern Indian mills begin under handicaps."
+            },
+            {
+              "label": "Result",
+              "text": "**Ruralisation** and pressure on land."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Loss of export markets",
+              "Heavy British duties and prohibitions on Indian textiles",
+              "Calico Acts 1700 and 1721; high duties till the 1820s"
+            ],
+            [
+              "Loss of home market",
+              "Machine yarn and cloth at low Indian tariffs",
+              "British cotton goods imports rose sharply after 1813"
+            ],
+            [
+              "Loss of patrons",
+              "Courts and nobility dissolved",
+              "Dacca, Murshidabad, Surat decline"
+            ],
+            [
+              "Raw-material export",
+              "Cotton, indigo, jute shipped out; prices of inputs rise for artisans",
+              "Bombay cotton boom of the 1860s"
+            ],
+            [
+              "Railways",
+              "Imports reach villages; freight rates favoured ports",
+              "Network from 1853"
+            ],
+            [
+              "Ruralisation",
+              "Artisans turn cultivators or labourers",
+              "Rising share of workforce on land in successive Censuses"
+            ],
+            [
+              "Modern industry",
+              "Late, enclave, in Indian (cotton) and British (jute, tea, coal) hands",
+              "Bombay mill 1854; Rishra jute mill 1855; TISCO 1907"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "William Bentinck (attributed, 1834–35)",
+              "—",
+              "'The bones of the cotton weavers are bleaching the plains of India', quoted by Marx"
+            ],
+            [
+              "R.C. Dutt",
+              "1901–03",
+              "Tariff discrimination as cause"
+            ],
+            [
+              "A.K. Bagchi",
+              "1976",
+              "Quantitative evidence from Buchanan-Hamilton's surveys of Bihar"
+            ],
+            [
+              "Daniel Thorner",
+              "1962",
+              "Census 1881–1931 shows no large shift; deindustrialisation before 1881 unproven by Census"
+            ],
+            [
+              "Morris D. Morris",
+              "1963",
+              "Cheaper yarn helped weavers; demand grew; no net decline"
+            ],
+            [
+              "Tirthankar Roy",
+              "1999",
+              "Handloom and crafts adapted and survived in new forms"
+            ],
+            [
+              "Paul Bairoch",
+              "1982",
+              "World manufacturing shares"
+            ],
+            [
+              "Swadeshi movement",
+              "1905",
+              "Political answer: boycott and Indian enterprise"
+            ],
+            [
+              "Indian Fiscal Commission",
+              "1921–22",
+              "Discriminating protection; steel protected 1924"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Measurement",
+              "text": "No reliable occupational data before 1881; regional studies cannot be generalised."
+            },
+            {
+              "label": "Technology or policy",
+              "text": "Would machine goods have displaced handlooms anyway; policy removed any chance of protected transition."
+            },
+            {
+              "label": "Spinning versus weaving",
+              "text": "Hand-spinning collapsed; weaving survived on imported yarn."
+            },
+            {
+              "label": "No compensating growth",
+              "text": "Unlike Europe, displaced artisans found no factories to absorb them."
+            },
+            {
+              "label": "Regional variation",
+              "text": "Bengal hit early and hard; western India built mills."
+            },
+            {
+              "label": "State stance",
+              "text": "Laissez-faire in India, tariffs and bounties at home; countervailing excise on Indian mill cloth (1896)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Colonial period",
+              "text": "Discriminating protection from 1923; steel, cotton, sugar, paper, matches protected."
+            },
+            {
+              "label": "Bombay Plan, 1944",
+              "text": "Indian industrialists asked for state-led planning."
+            },
+            {
+              "label": "After 1947",
+              "text": "Industrial Policy Resolutions of 1948 and 1956; public sector in basic industries."
+            },
+            {
+              "label": "Handloom today",
+              "text": "Handlooms (Reservation of Articles for Production) Act, 1985; National Handloom Day on 7 August, marking the Swadeshi movement's launch in 1905."
+            },
+            {
+              "label": "Use in answers",
+              "text": "State the thesis, one number, then the debate."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "India was deindustrialised relative to the world and ruralised at home, whatever the exact numbers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Critically examine the thesis of deindustrialisation of India in the nineteenth century. (15 marks)",
+          "steps": [
+            "Intro: definition; India as textile exporter in 1750.",
+            "Thesis: tariff discrimination, 1813, railways, loss of patrons (Dutt, Naoroji).",
+            "Evidence: collapse of exports, Dacca; Bagchi's Bihar figures; Bairoch's shares.",
+            "Critique: Thorner, Morris, Roy: data gaps, survival of weaving.",
+            "Synthesis: decline severe in spinning and fine textiles; no modern industry to absorb labour; ruralisation.",
+            "Conclusion: thesis holds in direction; magnitude varies by region and craft.",
+            "For 10 marks: merge evidence into the thesis."
+          ],
+          "answer": "Indian handicrafts lost markets to policy-backed machine goods without a compensating industrial revolution, pushing workers onto land; only the magnitude is disputed."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: deindustrialisation thesis; wants evidence and critics."
+            },
+            {
+              "angle": "Explain: one-way free trade; wants tariffs in both directions."
+            },
+            {
+              "angle": "Discuss: impact on artisans and agriculture; wants ruralisation and poverty."
+            },
+            {
+              "angle": "Analyse: growth and limits of modern industry before 1947; wants sectors, ownership, handicaps."
+            },
+            {
+              "angle": "Examine: role of railways in the colonial economy; wants both gains and extractive design."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

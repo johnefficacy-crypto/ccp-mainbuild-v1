@@ -1,0 +1,329 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-pi-re-organisation-and-integration-of-states",
+  "title": "Integration of the princely states and early reorganisation",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Post-Independence Consolidation",
+    "topic_id": "3bfce028-bfe2-49e2-bb57-5d11a8330332",
+    "microtopic_id": "d2d853a4-e3d1-4558-af3c-16f22fb3c16e",
+    "microtopic_name": "Re-organisation and integration of states"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Politics in India since Independence, chapter 1: Challenges of Nation Building",
+    "Indian Independence Act, 1947, Section 7; Instrument of Accession (1947)",
+    "V.P. Menon, The Story of the Integration of the Indian States (1956)",
+    "Constitution (Seventh Amendment) Act, 1956; Constitution (Twenty-sixth Amendment) Act, 1971",
+    "Bipan Chandra, Mridula Mukherjee and Aditya Mukherjee, India Since Independence (Penguin), chapter 6"
+  ],
+  "one_line": "Between 1947 and 1950 about 565 princely states were brought into the Union by accession, merger and democratisation under Patel and V.P. Menon, with force used chiefly in Hyderabad; foreign enclaves followed by 1961.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "dept",
+      "prompt": "When was the States Department created, and who headed it?",
+      "answer": "5 July 1947; Sardar Patel as minister, V.P. Menon as secretary.",
+      "section_key": "core"
+    },
+    {
+      "key": "ioa",
+      "prompt": "What did the Instrument of Accession cede?",
+      "answer": "Defence, external affairs and communications.",
+      "section_key": "core"
+    },
+    {
+      "key": "three",
+      "prompt": "Which three states had not acceded by 15 August 1947?",
+      "answer": "Junagadh, Hyderabad, and Jammu and Kashmir.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "polo",
+      "prompt": "What was Operation Polo?",
+      "answer": "The 'police action' of 13–17 September 1948 that brought Hyderabad into the Union.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "jk",
+      "prompt": "When did Maharaja Hari Singh sign the Instrument of Accession?",
+      "answer": "26 October 1947, after the tribal invasion from Pakistan.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "purse",
+      "prompt": "When were privy purses abolished?",
+      "answer": "Twenty-sixth Amendment, 1971 (Articles 291 and 362 omitted; Article 363A inserted).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "goa",
+      "prompt": "When was Goa integrated?",
+      "answer": "Operation Vijay, 19 December 1961; Twelfth Amendment, 1962.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "With the **lapse of paramountcy** (Indian Independence Act, Section 7) the states, covering about two-fifths of the area, were legally free to join either dominion or neither. Integration was done in three steps."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Accession",
+              "text": "**Instrument of Accession** on three subjects, with a **Standstill Agreement**."
+            },
+            {
+              "label": "Merger",
+              "text": "Small states merged into provinces or grouped into unions (Saurashtra, PEPSU, Rajasthan, Madhya Bharat, Travancore–Cochin)."
+            },
+            {
+              "label": "Democratisation",
+              "text": "Rulers became Rajpramukhs; Part B States under the Constitution; ended by the **Seventh Amendment, 1956**."
+            },
+            {
+              "label": "Levers",
+              "text": "People's movements (praja mandals), geography, patriotism, privy purses."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Partition, integration and independence: 1940 to 1956\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "June–August 1947",
+              "Diplomacy with the princes",
+              "Mountbatten's address to the Chamber of Princes, 25 July 1947; Travancore, Bhopal, Jodhpur persuaded"
+            ],
+            [
+              "Junagadh",
+              "Ruler acceded to Pakistan; popular revolt; plebiscite",
+              "Plebiscite of February 1948 favoured India"
+            ],
+            [
+              "Jammu and Kashmir",
+              "Accession after invasion; reference to the UN",
+              "Accession 26 October 1947; UN reference 1 January 1948; Article 370"
+            ],
+            [
+              "Hyderabad",
+              "Standstill, Razakar violence, military action",
+              "Operation Polo, September 1948"
+            ],
+            [
+              "1948–1950",
+              "Mergers and unions; Constitution's Parts A, B, C",
+              "Manipur and Tripura merged 1949"
+            ],
+            [
+              "1954–1961",
+              "French and Portuguese enclaves",
+              "Pondicherry de facto 1954 (de jure 1962); Dadra and Nagar Haveli 1954; Goa 1961"
+            ],
+            [
+              "1971–1975",
+              "Residual questions",
+              "Privy purses abolished 1971; Sikkim a State by the Thirty-sixth Amendment, 1975"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Patel's appeal to the princes",
+              "5 July 1947",
+              "Invitation to accede on three subjects 'in a spirit of friendliness'"
+            ],
+            [
+              "V.P. Menon",
+              "1956",
+              "Insider's account: 'bloodless revolution'"
+            ],
+            [
+              "Sunderlal Committee report",
+              "1948",
+              "Recorded communal violence in Hyderabad after the police action"
+            ],
+            [
+              "White Paper on Indian States",
+              "1948; 1950",
+              "Official record of mergers and covenants"
+            ],
+            [
+              "Madhav Rao Scindia v. Union of India",
+              "1970",
+              "Presidential derecognition of rulers struck down; led to the 1971 amendment"
+            ],
+            [
+              "Constitution (Application to Jammu and Kashmir) Orders",
+              "1954; 2019",
+              "Extension of the Constitution; C.O. 272 and 273 of August 2019"
+            ],
+            [
+              "In re Article 370 of the Constitution",
+              "2023",
+              "Supreme Court upheld the 2019 changes; directed elections by September 2024"
+            ],
+            [
+              "Ramachandra Guha, India After Gandhi",
+              "2007",
+              "Integration as the first of independent India's achievements"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Jammu and Kashmir",
+              "text": "Accession's finality (India's position), the plebiscite offer and UN resolutions (Pakistan's), and the 2019 reorganisation remain contested."
+            },
+            {
+              "label": "Hyderabad",
+              "text": "Seen as necessary to end Razakar terror and an enclave within India; critics point to violence recorded by Sunderlal."
+            },
+            {
+              "label": "Privy purses",
+              "text": "Abolition in 1971 defended as equality, criticised as breach of covenant."
+            },
+            {
+              "label": "Speed versus consent",
+              "text": "Princes signed; people were consulted formally only in Junagadh."
+            },
+            {
+              "label": "Residual disparities",
+              "text": "Former states often had weaker administration and land relations (Telangana, Rajasthan)."
+            },
+            {
+              "label": "North-East",
+              "text": "Manipur's 1949 merger is disputed by some groups in the State."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constitutional settlement",
+              "text": "Single Union with no right of secession; Article 1; Part B category removed in 1956."
+            },
+            {
+              "label": "Article 3",
+              "text": "Parliament may redraw States; used from 1953 onwards (see the sheet on linguistic reorganisation)."
+            },
+            {
+              "label": "Instruments that worked",
+              "text": "Negotiation first, incentives, popular pressure, force as last resort."
+            },
+            {
+              "label": "Neutral practice",
+              "text": "On Kashmir and Hyderabad, state the legal steps, India's stated position and the criticisms."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Three steps (accession, merger, democratisation) and three exceptions."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Political integration in three years gave the Constitution a single territory to govern."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Discuss the process of integration of the princely states. What challenges did Junagadh, Hyderabad and Kashmir pose? (15 marks)",
+          "steps": [
+            "Intro: lapse of paramountcy; 565 states; States Department.",
+            "Method: accession on three subjects; standstill; merger into unions; Rajpramukhs.",
+            "Levers: Patel–Menon diplomacy, Mountbatten, praja mandals, privy purses.",
+            "Three exceptions: Junagadh (plebiscite), Hyderabad (Operation Polo), Kashmir (accession, UN, Article 370).",
+            "Completion: 1956 amendment; enclaves by 1961; purses ended 1971.",
+            "Conclusion: largely peaceful unification; residual disputes noted.",
+            "For 10 marks: one line per exception."
+          ],
+          "answer": "Persuasion backed by popular pressure and, rarely, force turned a patchwork of states into one Union within three years."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: process of integration; wants steps and instruments."
+            },
+            {
+              "angle": "Evaluate: Sardar Patel's role; wants strategy, not eulogy."
+            },
+            {
+              "angle": "Examine: the Hyderabad or Kashmir question; wants sequence and positions."
+            },
+            {
+              "angle": "Critically examine: abolition of privy purses; wants legal history and arguments."
+            },
+            {
+              "angle": "Assess: role of people's movements in the princely states; wants praja mandals and their effect."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-mod-european-rivalry-and-the-battle-of-plassey",
+  "title": "European rivalry and the Battle of Plassey",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Modern Indian History",
+    "topic_id": "c0021aaf-dff9-494c-a9d6-dfddedc55ded",
+    "microtopic_id": "e7a92242-5450-45ef-89dc-d3b2397e5e7e",
+    "microtopic_name": "European rivalry and the Battle of Plassey"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VIII, Our Pasts III, chapter 2: From Trade to Territory",
+    "Bipan Chandra, History of Modern India (Orient BlackSwan), chapters 3-4",
+    "Sekhar Bandyopadhyay, From Plassey to Partition and After (Orient BlackSwan), chapter 1",
+    "Treaty of Allahabad (1765); Farman of Farrukhsiyar (1717)"
+  ],
+  "one_line": "The English Company outlasted Portuguese, Dutch and French rivals through sea power, finance and Bengal's resources; Plassey (1757), a victory of conspiracy, and Buxar (1764), a victory of arms, made it the ruler of Bengal.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "wandi",
+      "prompt": "Which battle ended French hopes in India?",
+      "answer": "Wandiwash, 22 January 1760: Eyre Coote defeated Lally.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "plassey",
+      "prompt": "Date and outcome of Plassey?",
+      "answer": "23 June 1757; Clive defeated Siraj-ud-daula after Mir Jafar's defection.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "buxar",
+      "prompt": "Who fought at Buxar, and when?",
+      "answer": "22 October 1764: Hector Munro defeated Mir Qasim, Shuja-ud-daula and Shah Alam II.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "diwani",
+      "prompt": "What did the Treaty of Allahabad (1765) grant?",
+      "answer": "Diwani (revenue rights) of Bengal, Bihar and Orissa to the Company.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "dastak",
+      "prompt": "What was a dastak?",
+      "answer": "A pass exempting the Company's goods from duty under the 1717 farman; misused for servants' private trade.",
+      "section_key": "core"
+    },
+    {
+      "key": "carnatic",
+      "prompt": "Which European wars triggered the first and third Carnatic wars?",
+      "answer": "The War of the Austrian Succession and the Seven Years' War.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "dual",
+      "prompt": "What was the dual government of Bengal?",
+      "answer": "1765–72: Company held revenue (diwani), the Nawab held administration (nizamat) without resources.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Europeans came for **spices and textiles**, paid in bullion, and built fortified factories on the coast. Mughal decline and Anglo-French war turned trading companies into territorial powers."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Order of arrival",
+              "text": "Portuguese (**1498**), Dutch, English (charter **1600**), Danes, French (**1664**)."
+            },
+            {
+              "label": "English bases",
+              "text": "Surat **1613**, Madras **1639**, Bombay **1668**, Calcutta **1690**."
+            },
+            {
+              "label": "Bengal dispute",
+              "text": "**1717 farman**, dastaks, fortification of Calcutta."
+            },
+            {
+              "label": "Turning points",
+              "text": "**1757**, **1764**, **1765**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"East India Company expansion: wars, subsidiary alliance and doctrine of lapse\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "1498–1600",
+              "Portuguese sea empire",
+              "Goa 1510; cartaz system"
+            ],
+            [
+              "1602–1759",
+              "Dutch concentrate on the Indies",
+              "Defeated by the English at Bedara, 1759"
+            ],
+            [
+              "1746–1748",
+              "First Carnatic War",
+              "Madras captured; battle of St Thome shows a small disciplined force beating a large army"
+            ],
+            [
+              "1749–1754",
+              "Second Carnatic War",
+              "Dupleix's king-making; Clive at Arcot, 1751; Dupleix recalled"
+            ],
+            [
+              "1756–1757",
+              "Siraj takes Calcutta; Plassey",
+              "Treaty of Alinagar; conspiracy with Mir Jafar and the Jagat Seths"
+            ],
+            [
+              "1758–1763",
+              "Third Carnatic War",
+              "Wandiwash 1760; Treaty of Paris 1763"
+            ],
+            [
+              "1760–1765",
+              "Mir Qasim's resistance; Buxar; diwani",
+              "Capital moved to Munger; inland duties abolished for all; Allahabad 1765"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Farman of Farrukhsiyar",
+              "1717",
+              "Legal root of the Bengal conflict"
+            ],
+            [
+              "Dupleix",
+              "1742–54",
+              "Pioneered subsidiary forces and intervention in Indian successions"
+            ],
+            [
+              "K.M. Panikkar",
+              "1953",
+              "'Plassey was a transaction, not a battle'; 'Vasco da Gama epoch' of sea power"
+            ],
+            [
+              "Bengal 'plunder' after Plassey",
+              "1757–65",
+              "Presents to Company servants; funds for wars against the French"
+            ],
+            [
+              "Sushil Chaudhury, The Prelude to Empire",
+              "2000",
+              "The conspiracy was driven by the English, not a spontaneous revolt of Indian elites"
+            ],
+            [
+              "P.J. Marshall; Rajat Kanta Ray",
+              "1987; 1998",
+              "Stress Indian collaborators and court factions; no prior plan of conquest"
+            ],
+            [
+              "Bengal famine",
+              "1770",
+              "About one-third of the population died by contemporary estimate: result of dual government"
+            ],
+            [
+              "Robert Clive before Parliament",
+              "1772–73",
+              "Inquiry into Company servants' fortunes; led to the Regulating Act"
+            ],
+            [
+              "Treaty of Allahabad",
+              "1765",
+              "Legal title: Company as the emperor's diwan"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why the English beat the French",
+              "text": "Private company with steady finance and naval supremacy against a state-run company starved by Paris; Bengal's revenue after 1757."
+            },
+            {
+              "label": "Why Siraj lost",
+              "text": "Court conspiracy, alienated bankers and generals, half his army idle at Plassey."
+            },
+            {
+              "label": "Plassey versus Buxar",
+              "text": "Plassey gave influence and money; Buxar defeated the emperor and Awadh and gave legal authority."
+            },
+            {
+              "label": "Planned conquest or drift",
+              "text": "'Sub-imperialism' of men on the spot versus deliberate policy."
+            },
+            {
+              "label": "Indian rulers' weakness",
+              "text": "No navy, no unity, reliance on European-trained mercenaries and on bankers."
+            },
+            {
+              "label": "Economic consequence",
+              "text": "Bullion imports stopped; Bengal's revenue financed the Company's 'investment'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Result for governance",
+              "text": "Parliament stepped in with the Regulating Act, 1773."
+            },
+            {
+              "label": "Result for economy",
+              "text": "Beginning of the drain; ruin of Bengal's artisans and peasants."
+            },
+            {
+              "label": "Military lesson",
+              "text": "Disciplined infantry, artillery and regular pay proved superior to cavalry levies."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Explain British success by structure (finance, navy, discipline) before personalities."
+            },
+            {
+              "label": "Cross-reference",
+              "text": "Company government after 1773 is in the sheet on the Regulating Act to the Charter Act 1853."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Commerce created the Company's power; Indian disunity let it become sovereign."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Plassey laid the foundation, but Buxar built the edifice of British rule in India.\" Discuss. (15 marks)",
+          "steps": [
+            "Intro: 1757 and 1764; context of Carnatic wars.",
+            "Plassey: causes (farman, fortification, conspiracy); nature (treachery, small engagement); gains (nawab-making, wealth).",
+            "Between: Mir Qasim's reforms and the trade-duty quarrel.",
+            "Buxar: combined army of three powers defeated; military prestige.",
+            "Allahabad 1765: diwani; Awadh a buffer; emperor a pensioner; dual government.",
+            "Conclusion: influence became legal sovereignty over revenue.",
+            "For 10 marks: drop the 'between' head."
+          ],
+          "answer": "Plassey gave the Company a puppet nawab and Bengal's wealth; Buxar and the diwani gave it military supremacy and a legal claim to rule."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: Plassey and Buxar compared; wants nature and consequences."
+            },
+            {
+              "angle": "Account for: English success over the French; wants structural causes."
+            },
+            {
+              "angle": "Examine: economic consequences of the conquest of Bengal; wants plunder, drain, famine."
+            },
+            {
+              "angle": "Evaluate: Dupleix's contribution to methods of empire; wants what the English copied."
+            },
+            {
+              "angle": "Comment: 'Plassey was a transaction'; wants the conspiracy and its limits as explanation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

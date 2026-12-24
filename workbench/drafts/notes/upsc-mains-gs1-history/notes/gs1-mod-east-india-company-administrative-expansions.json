@@ -1,0 +1,341 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-mod-east-india-company-administrative-expansions",
+  "title": "East India Company's administration: Regulating Act 1773 to Charter Act 1853",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Modern Indian History",
+    "topic_id": "c0021aaf-dff9-494c-a9d6-dfddedc55ded",
+    "microtopic_id": "5fbcda9e-616e-411b-b50c-dd6fc29160c7",
+    "microtopic_name": "East India Company's administrative expansions (Regulating Act 1773"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Regulating Act, 1773; Pitt's India Act, 1784",
+    "Charter Acts of 1793, 1813, 1833 and 1853",
+    "NCERT Class VIII, Our Pasts III, chapter 2",
+    "Bipan Chandra, History of Modern India (Orient BlackSwan), chapters 4-5",
+    "Government of India Act, 1858"
+  ],
+  "one_line": "From 1773 to 1853 Parliament converted a trading company into a governing agency: each Act tightened Crown control, centralised power in the Governor-General and stripped commercial privilege, ending in open competition for the civil service.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "y1773",
+      "prompt": "Three changes of the Regulating Act, 1773?",
+      "answer": "Governor-General of Bengal with a council of four; Supreme Court at Calcutta (1774); ban on private trade and presents.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "y1784",
+      "prompt": "What did Pitt's India Act create?",
+      "answer": "A Board of Control for political affairs alongside the Court of Directors: 'dual control'.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "y1813",
+      "prompt": "What did the Charter Act of 1813 end and begin?",
+      "answer": "Ended the trade monopoly except tea and China trade; ₹1 lakh a year for education; missionaries admitted.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "y1833",
+      "prompt": "Who became the first Governor-General of India, under which Act?",
+      "answer": "William Bentinck, Charter Act of 1833; a Law Member (Macaulay) was added.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "y1853",
+      "prompt": "Two innovations of the Charter Act of 1853?",
+      "answer": "Separate legislative council of twelve; open competitive examination for the covenanted civil service.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "s87",
+      "prompt": "What did Section 87 of the 1833 Act declare?",
+      "answer": "No Indian to be barred from office under the Company by reason of religion, birth, descent or colour.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "y1786",
+      "prompt": "What power did the 1786 Act give Cornwallis?",
+      "answer": "To override his council and to be Commander-in-Chief as well.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "After the diwani (1765) the Company ruled Bengal without accountability. Famine, corruption and the Company's near-bankruptcy (it sought a loan in 1772) brought **parliamentary regulation**, renewed every twenty years with the charter."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Direction of change",
+              "text": "Company autonomy to **Crown control**; presidencies to a **central government**; patronage to **merit**."
+            },
+            {
+              "label": "Instruments in India",
+              "text": "Cornwallis Code (**1793**), civil service, police thanas, district collector."
+            },
+            {
+              "label": "Expansion alongside",
+              "text": "Subsidiary Alliance (**1798**), Doctrine of Lapse (**1848–56**)."
+            },
+            {
+              "label": "End point",
+              "text": "Government of India Act, **1858**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Constitutional reforms: Regulating Act 1773 to the Indian Independence Act 1947\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Regulating Act 1773",
+              "First parliamentary control",
+              "Warren Hastings as Governor-General; Supreme Court under Elijah Impey"
+            ],
+            [
+              "Pitt's India Act 1784",
+              "Dual control; territories called 'British possessions'",
+              "Board of Control of six"
+            ],
+            [
+              "Act of 1786",
+              "Strong executive",
+              "Governor-General may override council"
+            ],
+            [
+              "Charter Act 1793",
+              "Charter renewed; pay of Board from Indian revenues",
+              "Cornwallis's separation of revenue and judicial functions the same year"
+            ],
+            [
+              "Charter Act 1813",
+              "Crown sovereignty asserted; monopoly ended",
+              "Education grant; missionaries"
+            ],
+            [
+              "Charter Act 1833",
+              "Legislative centralisation; Company ceases to trade",
+              "Governor-General of India; Law Commission under Macaulay"
+            ],
+            [
+              "Charter Act 1853",
+              "Legislature separated; patronage ended",
+              "Six additional members with provincial representation; Macaulay Committee, 1854"
+            ]
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "acts-timeline",
+          "svg": "<svg viewBox=\"0 0 520 206\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vertical timeline of seven Acts from 1773 to 1858 with one change each.\"><line x1=\"104\" y1=\"14\" x2=\"104\" y2=\"192\" stroke=\"#555\" stroke-width=\"2\"/><circle cx=\"104\" cy=\"24\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"28\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1773</tspan><tspan x=\"118\" text-anchor=\"start\">Regulating Act: Governor-General of Bengal, Supreme Court</tspan></text><circle cx=\"104\" cy=\"50\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"54\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1784</tspan><tspan x=\"118\" text-anchor=\"start\">Pitt's India Act: Board of Control</tspan></text><circle cx=\"104\" cy=\"76\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"80\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1793</tspan><tspan x=\"118\" text-anchor=\"start\">Charter renewed; Cornwallis Code</tspan></text><circle cx=\"104\" cy=\"102\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"106\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1813</tspan><tspan x=\"118\" text-anchor=\"start\">Trade monopoly ended; education grant</tspan></text><circle cx=\"104\" cy=\"128\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"132\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1833</tspan><tspan x=\"118\" text-anchor=\"start\">Governor-General of India; Law Member</tspan></text><circle cx=\"104\" cy=\"154\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"158\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1853</tspan><tspan x=\"118\" text-anchor=\"start\">Separate legislature; open competition</tspan></text><circle cx=\"104\" cy=\"180\" r=\"5\" fill=\"#2f6f9f\"/><text x=\"118\" y=\"184\" font-size=\"12\"><tspan x=\"92\" text-anchor=\"end\" font-weight=\"bold\">1858</tspan><tspan x=\"118\" text-anchor=\"start\">Crown takes over</tspan></text></svg>",
+          "alt": "Vertical timeline of seven Acts from 1773 to 1858 with one change each.",
+          "caption": "One signature change per Act: the line an examiner looks for."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Amending Act (Act of Settlement)",
+              "1781",
+              "Fixed the Supreme Court's jurisdiction after its clash with the council"
+            ],
+            [
+              "Cornwallis Code",
+              "1793",
+              "Rule of law, separation of powers at district level; Indians excluded from high office"
+            ],
+            [
+              "Wellesley's Subsidiary Alliance",
+              "1798",
+              "Hyderabad first; states pay for British troops and surrender foreign policy"
+            ],
+            [
+              "Section 87, Charter Act 1833",
+              "1833",
+              "Formal equality in appointment; unimplemented, later cited by nationalists"
+            ],
+            [
+              "Act V of 1843",
+              "1843",
+              "Slavery denied legal status, following the 1833 Act's direction"
+            ],
+            [
+              "Doctrine of Lapse (Dalhousie)",
+              "1848–56",
+              "Satara, Jhansi, Nagpur; Awadh annexed 1856 for 'misgovernment'"
+            ],
+            [
+              "Macaulay Committee on the civil service",
+              "1854",
+              "Competitive examination in London"
+            ],
+            [
+              "Indian Penal Code drafted",
+              "1837; enacted 1860",
+              "Product of the first Law Commission"
+            ],
+            [
+              "C.H. Philips, The East India Company 1784–1834",
+              "1940",
+              "Standard study of Home government"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Dual control",
+              "text": "Board and Directors blurred responsibility until 1858."
+            },
+            {
+              "label": "Executive versus judiciary",
+              "text": "1773 left the Supreme Court's powers undefined; conflict with the council until 1781."
+            },
+            {
+              "label": "Over-centralisation",
+              "text": "1833 took legislative power from Bombay and Madras; laws made in Calcutta ignored local conditions."
+            },
+            {
+              "label": "Exclusion of Indians",
+              "text": "No Indian in the legislature until 1861; Section 87 a dead letter; examination held only in London."
+            },
+            {
+              "label": "Purpose",
+              "text": "Reforms served British commercial and industrial interests (free trade after 1813) more than Indian welfare."
+            },
+            {
+              "label": "Annexation by doctrine",
+              "text": "Lapse and the Awadh annexation fed the grievances of 1857."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Legacy (institutions)",
+              "text": "Governor-General in Council, codified law, district administration, merit-based civil service."
+            },
+            {
+              "label": "Legacy (constitutional)",
+              "text": "Separation of legislative from executive business (1853) is the seed of Indian legislatures."
+            },
+            {
+              "label": "Nationalist use",
+              "text": "Demand for simultaneous examinations in India and Indianisation drew on 1833 and 1853."
+            },
+            {
+              "label": "Continuity",
+              "text": "All-India Services under Article 312 descend from the covenanted service; Sardar Patel defended them in the Constituent Assembly (October 1949)."
+            },
+            {
+              "label": "Use in answers",
+              "text": "One signature change per Act, then the trend."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "The Acts built a state for imperial ends whose structures India later inherited and democratised."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Trace the stages by which the British Parliament established control over the East India Company between 1773 and 1853. (15 marks)",
+          "steps": [
+            "Intro: diwani, misrule, 1772 loan; need for regulation.",
+            "1773 and 1784: Governor-General and Supreme Court; Board of Control and dual government.",
+            "1793–1813: renewal; monopoly ended; Crown sovereignty asserted.",
+            "1833: centralised legislation; Company a purely administrative body; Law Member.",
+            "1853: separate legislature; open competition; charter without term.",
+            "Conclusion: gradual transfer made 1858 a formality; Indians remained outside.",
+            "For 10 marks: one line each for 1793 and 1786; keep four milestones."
+          ],
+          "answer": "Step by step Parliament reduced the Company from sovereign merchant to managing agent of the Crown, centralising authority in Calcutta."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Trace: parliamentary control 1773–1853; wants one change per Act and the trend."
+            },
+            {
+              "angle": "Examine: defects of the Regulating Act; wants council, court, presidencies."
+            },
+            {
+              "angle": "Assess: Charter Act of 1833 as a watershed; wants centralisation, law, Section 87."
+            },
+            {
+              "angle": "Discuss: evolution of the civil service under the Company; wants Cornwallis to 1853."
+            },
+            {
+              "angle": "Evaluate: how far these Acts were for India's benefit; wants British interests against side-benefits."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

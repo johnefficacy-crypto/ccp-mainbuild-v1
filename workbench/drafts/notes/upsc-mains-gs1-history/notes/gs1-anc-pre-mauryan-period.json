@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-anc-pre-mauryan-period",
+  "title": "Pre-Mauryan period: mahajanapadas and the rise of Magadha",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Ancient India (Pre-history to Post-Mauryan)",
+    "topic_id": "28cc47d7-b842-4f80-92f8-b4d15f65aad0",
+    "microtopic_id": "828a6d96-5db7-4703-8182-44e53585a29a",
+    "microtopic_name": "Pre-Mauryan period"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VI, Our Pasts I, chapter 6: Kingdoms, Kings and an Early Republic",
+    "NCERT Class XII, Themes in Indian History Part I, Theme 2: Kings, Farmers and Towns",
+    "Anguttara Nikaya (list of sixteen mahajanapadas)",
+    "R.S. Sharma, India's Ancient Past (Oxford University Press)"
+  ],
+  "one_line": "From the sixth century BCE, iron-based agriculture, coinage and towns produced sixteen mahajanapadas; Magadha's resources, location and rulers let it absorb the rest and prepare the Mauryan empire.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "sixteen",
+      "prompt": "Which text lists the sixteen mahajanapadas?",
+      "answer": "The Buddhist Anguttara Nikaya; the Jaina Bhagavati Sutra gives a variant list.",
+      "section_key": "core"
+    },
+    {
+      "key": "second",
+      "prompt": "What is the 'second urbanisation'?",
+      "answer": "Rise of towns in the Ganga plain from the sixth century BCE, with NBPW pottery and punch-marked coins.",
+      "section_key": "core"
+    },
+    {
+      "key": "gana",
+      "prompt": "Name two gana-sanghas.",
+      "answer": "The Vajji confederacy (Vaishali) and the Mallas; also the Shakyas.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "capitals",
+      "prompt": "Magadha's capitals in order?",
+      "answer": "Rajagriha (Girivraja), then Pataliputra, founded by Udayin at the Ganga–Son confluence.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nanda",
+      "prompt": "Who was the first Nanda ruler?",
+      "answer": "Mahapadma Nanda, called 'ekarat' in the Puranas.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "alex",
+      "prompt": "When did Alexander invade, and where did his army halt?",
+      "answer": "326 BCE; defeated Porus on the Hydaspes (Jhelum); the army refused to cross the Hyphasis (Beas).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "persia",
+      "prompt": "Lasting Persian legacy in the north-west?",
+      "answer": "The Kharoshthi script, derived from Aramaic, and the satrapy model.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The period **600–321 BCE** saw the first states, cities and coins of the Ganga plain. The **sixteen mahajanapadas** included monarchies (Magadha, Kosala, Vatsa, Avanti) and oligarchic **gana-sanghas** (Vajji, Malla)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Material base",
+              "text": "Iron ploughshare, wet-rice transplantation, **Northern Black Polished Ware**, punch-marked silver coins."
+            },
+            {
+              "label": "State features",
+              "text": "Standing army, regular taxes (bali, bhaga of one-sixth), officials, fortified capitals."
+            },
+            {
+              "label": "Social change",
+              "text": "Gahapati (landholder) and setthi (merchant-banker) gain wealth; varna rigid in texts."
+            },
+            {
+              "label": "External contact",
+              "text": "Achaemenid rule in Gandhara from about **516 BCE**; Alexander, **327–325 BCE**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Early trade and urban centres: mahajanapadas, coins, guilds and ports\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Haryanka dynasty",
+              "Bimbisara expands by marriage and conquest; Ajatashatru by war",
+              "Anga annexed; Kosala and Vajji defeated; fort at Pataligrama"
+            ],
+            [
+              "Shishunaga dynasty",
+              "Avanti defeated, ending a century of rivalry",
+              "Second Buddhist Council at Vaishali under Kalashoka"
+            ],
+            [
+              "Nanda dynasty",
+              "First non-kshatriya empire; large army and treasury",
+              "Greek accounts: 200,000 infantry, thousands of elephants"
+            ],
+            [
+              "Gana-sanghas",
+              "Collective rule by kshatriya clans through assembly",
+              "Vajji's seven conditions of strength in the Mahaparinibbana Sutta"
+            ],
+            [
+              "Persian contact",
+              "Gandhara a satrapy; tribute and soldiers",
+              "Behistun inscription of Darius I names Gandhara"
+            ],
+            [
+              "Alexander's invasion",
+              "Short campaign; opened routes; cleared small states of the north-west",
+              "Battle of Hydaspes, 326 BCE"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Anguttara Nikaya list",
+              "about 6th century BCE",
+              "Authority for the sixteen states"
+            ],
+            [
+              "Panini, Ashtadhyayi",
+              "about 5th–4th century BCE",
+              "Grammar that also lists janapadas and sanghas"
+            ],
+            [
+              "Ajatashatru's war engines",
+              "5th century BCE",
+              "Mahashilakantaka (catapult) and rathamusala (bladed chariot): military innovation"
+            ],
+            [
+              "Udayin founds Pataliputra",
+              "5th century BCE",
+              "River-confluence capital commanding trade"
+            ],
+            [
+              "Herodotus on the Indian satrapy",
+              "5th century BCE",
+              "Richest province of the Persian empire, paying tribute in gold dust"
+            ],
+            [
+              "Arrian, Anabasis",
+              "2nd century CE",
+              "Greek account of Alexander's campaign"
+            ],
+            [
+              "K.P. Jayaswal, Hindu Polity",
+              "1924",
+              "Read gana-sanghas as republics; nationalist reading"
+            ],
+            [
+              "R.S. Sharma",
+              "1959",
+              "Iron and surplus explain state formation"
+            ],
+            [
+              "Romila Thapar",
+              "1984",
+              "Gana-sanghas as lineage oligarchies, not democracies"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Republic or oligarchy",
+              "text": "Assemblies were confined to kshatriya clan heads; slaves, labourers and women were excluded."
+            },
+            {
+              "label": "Role of iron",
+              "text": "Iron tools near Rajgir helped, but few early ploughshares have been found; ecological and political factors also mattered."
+            },
+            {
+              "label": "Dating the Buddha",
+              "text": "Traditional 563–483 BCE versus the 'short chronology' that shifts events about a century later."
+            },
+            {
+              "label": "Sources",
+              "text": "Buddhist and Jaina texts favour their patrons; Puranic king-lists were compiled much later."
+            },
+            {
+              "label": "Alexander's impact",
+              "text": "Greek writers magnify it; Indian sources ignore it; the lasting effect was indirect, through contact and the Mauryan opening."
+            },
+            {
+              "label": "Fall of the gana-sanghas",
+              "text": "Internal dissension (Vassakara's intrigue in Vajji) and inability to match standing armies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why Magadha (standard five)",
+              "text": "Fertile alluvium; iron and timber nearby; elephants; river-girt capitals; ambitious rulers."
+            },
+            {
+              "label": "Social factor",
+              "text": "Recently 'Aryanised' eastern society, less bound by orthodoxy, used talent regardless of birth."
+            },
+            {
+              "label": "Legacy of the sanghas",
+              "text": "The Buddhist sangha's voting and quorum procedures echo gana practice."
+            },
+            {
+              "label": "Constituent Assembly",
+              "text": "B.R. Ambedkar, 25 November 1949, cited Buddhist sanghas for parliamentary procedure in ancient India."
+            },
+            {
+              "label": "Legacy of contact",
+              "text": "Kharoshthi, coin types and the idea of imperial inscriptions passed to the Mauryas."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Magadha's rise shows resources and institutions, not individual kings alone, building empires."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Account for the rise of Magadha as the dominant power among the mahajanapadas. (15 marks)",
+          "steps": [
+            "Intro: sixteen mahajanapadas; four contenders (Magadha, Kosala, Vatsa, Avanti).",
+            "Geography and resources: alluvium, iron of south Bihar, timber, elephants.",
+            "Strategic capitals: hill-ringed Rajagriha; Pataliputra at river confluence.",
+            "Rulers and methods: Bimbisara's marriages, Ajatashatru's engines, Nanda army and treasury.",
+            "Society and economy: trade on the Ganga, coins, unorthodox openness.",
+            "Conclusion: a combination of material base and policy; the Mauryas inherited a ready state.",
+            "For 10 marks: merge the two geography heads; one ruler example."
+          ],
+          "answer": "Magadha won because surplus, iron, elephants and defensible river capitals were joined to rulers willing to use any means of expansion."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Account for: the rise of Magadha; wants weighted causes with examples."
+            },
+            {
+              "angle": "Examine: nature of gana-sanghas; wants working, limits, and why they fell."
+            },
+            {
+              "angle": "Discuss: the second urbanisation; wants iron, coins, NBPW, trade."
+            },
+            {
+              "angle": "Assess: impact of Persian and Greek contacts; wants script, art, routes, and scale caution."
+            },
+            {
+              "angle": "Analyse: link between economic change and new religions; wants gahapati–setthi support for heterodoxy."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

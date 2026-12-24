@@ -1,0 +1,330 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-anc-india-contacts-with-the-rest-of-asia",
+  "title": "India's contacts with the rest of Asia: trade, religion and culture",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Ancient India (Pre-history to Post-Mauryan)",
+    "topic_id": "28cc47d7-b842-4f80-92f8-b4d15f65aad0",
+    "microtopic_id": "bcf25709-42b7-4b9f-9891-4b292aa9c124",
+    "microtopic_name": "India's contacts with the rest of Asia"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part I, Themes 2 and 4",
+    "NCERT Class VII, Our Pasts II, chapter 2",
+    "Faxian, Xuanzang and Yijing: travel records",
+    "Nalanda copper plate of Devapala; Tanjore inscription of Rajendra I",
+    "Ministry of Culture: Project Mausam concept note (2014)"
+  ],
+  "one_line": "From the Mauryan age to the Cholas, Indian religions, scripts, art and political ideas spread across Asia mainly through traders, monks and brahmanas, by local adoption rather than conquest, and Asia influenced India in return.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "lanka",
+      "prompt": "Who took Buddhism to Sri Lanka?",
+      "answer": "Mahinda and Sanghamitta, Ashoka's son and daughter, to King Devanampiya Tissa.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "china",
+      "prompt": "Which translator rendered Mahayana texts into Chinese at Chang'an?",
+      "answer": "Kumarajiva, about 401 CE.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "tibet",
+      "prompt": "Who established Buddhism in Tibet in the 8th century?",
+      "answer": "Shantarakshita and Padmasambhava, at Samye monastery.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "boro",
+      "prompt": "Where are Borobudur and Angkor Wat, and who built them?",
+      "answer": "Java, Shailendras (8th–9th century); Cambodia, Suryavarman II (12th century).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "chola",
+      "prompt": "When did Rajendra Chola attack Srivijaya?",
+      "answer": "About 1025 CE.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "kalila",
+      "prompt": "Which Indian text became 'Kalila wa Dimna'?",
+      "answer": "The Panchatantra, via Pahlavi into Arabic.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "coedes",
+      "prompt": "Who coined 'Indianised states' of South-East Asia?",
+      "answer": "George Coedès.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India's external contacts ran along two systems: the overland **Silk Route** through Central Asia and the **maritime routes** of the Bay of Bengal and Arabian Sea. What travelled was mainly **Buddhism, Hinduism, Sanskrit, scripts, art forms and ideas of kingship**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Carriers",
+              "text": "Merchants and guilds (Manigramam, Ayyavole), monks, brahmanas, artisans."
+            },
+            {
+              "label": "Mode",
+              "text": "Peaceful and selective adoption by local rulers; the Chola raid of 1025 is the exception."
+            },
+            {
+              "label": "Ports",
+              "text": "Tamralipti, Kaveripattinam, Mamallapuram, Bharuch."
+            },
+            {
+              "label": "Two-way",
+              "text": "Silk, paper, sugar-refining techniques, Greek astronomy and Central Asian cavalry came in."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Sri Lanka",
+              "Theravada Buddhism; Pali chronicles",
+              "Mahinda and Sanghamitta; Dipavamsa, Mahavamsa"
+            ],
+            [
+              "Central Asia and China",
+              "Buddhism along the Silk Route; translation; pilgrim traffic",
+              "Kumarajiva; Faxian, Xuanzang, Yijing; Bodhidharma"
+            ],
+            [
+              "Tibet",
+              "Indian Buddhism and script adapted",
+              "Shantarakshita, Padmasambhava; Atisha (11th century); Thonmi Sambhota's script"
+            ],
+            [
+              "South-East Asia (mainland)",
+              "Kingdoms with Sanskrit titles, Shaiva and Vaishnava cults",
+              "Funan, Champa; Angkor Wat"
+            ],
+            [
+              "South-East Asia (islands)",
+              "Srivijaya as Buddhist and trading power",
+              "Borobudur; Prambanan; Balaputradeva's vihara at Nalanda"
+            ],
+            [
+              "Cholas",
+              "Naval expedition to protect trade to China",
+              "Rajendra I, about 1025; embassies to Song China"
+            ],
+            [
+              "West Asia",
+              "Numerals, medicine, fables to the Arabs",
+              "Indian numerals to Baghdad under the Abbasids"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "George Coedès, The Indianized States of Southeast Asia",
+              "1944",
+              "Classic thesis of cultural spread without conquest"
+            ],
+            [
+              "R.C. Majumdar, 'Greater India'",
+              "1920s–40s",
+              "Saw Hindu 'colonies'; now criticised as nationalist projection"
+            ],
+            [
+              "J.C. van Leur",
+              "1934",
+              "Local rulers took the initiative, inviting brahmanas for legitimacy"
+            ],
+            [
+              "O.W. Wolters",
+              "1982",
+              "'Localisation': Indian elements reworked to local purposes"
+            ],
+            [
+              "Pallava Grantha script",
+              "from 5th century",
+              "Source of Khmer, Javanese (Kawi), Thai and other scripts"
+            ],
+            [
+              "Ramayana traditions",
+              "—",
+              "Ramakien (Thailand), Kakawin Ramayana (Java), Reamker (Cambodia)"
+            ],
+            [
+              "Panchatantra into Kalila wa Dimna",
+              "6th–8th century",
+              "Transmission of literature westward"
+            ],
+            [
+              "Look East (1991) and Act East (2014)",
+              "—",
+              "Present policy frame invoking civilisational links"
+            ],
+            [
+              "ASI conservation at Angkor Wat",
+              "1986–93",
+              "Heritage diplomacy; later work at Ta Prohm and in Laos and Vietnam"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "'Indianisation' or 'localisation'",
+              "text": "Whether India was the active agent or South-East Asians chose and adapted."
+            },
+            {
+              "label": "'Greater India' language",
+              "text": "Implies colonisation; no evidence of political control except the Chola raid."
+            },
+            {
+              "label": "One-way narrative",
+              "text": "India also received technology, crops and ideas; exchange was mutual."
+            },
+            {
+              "label": "Who carried culture",
+              "text": "Traders (vaishya theory), warriors (kshatriya theory) or brahmanas; evidence favours a mix led by local demand."
+            },
+            {
+              "label": "Decline of links",
+              "text": "Fall of Buddhism in India, rise of Islam on sea routes, and European control of trade after 1500."
+            },
+            {
+              "label": "Use and misuse",
+              "text": "Heritage can support diplomacy, but claims of ownership irritate partners."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done (MEA)",
+              "text": "Act East Policy, 2014; Mekong–Ganga Cooperation, 2000, with culture and tourism as a pillar."
+            },
+            {
+              "label": "Done (ASI abroad)",
+              "text": "Conservation at Angkor Wat, Ta Prohm (Cambodia), Vat Phou (Laos), My Son (Vietnam)."
+            },
+            {
+              "label": "Done (Ministry of Culture)",
+              "text": "Project Mausam, 2014, on Indian Ocean maritime cultural routes."
+            },
+            {
+              "label": "Done (Parliament)",
+              "text": "Nalanda University Act, 2010, with East Asia Summit partners."
+            },
+            {
+              "label": "Approach",
+              "text": "Present links as shared heritage; support joint research and conservation."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Ancient India influenced Asia through attraction, the original meaning of soft power."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Indian culture spread to South-East Asia not by conquest but by commerce and conviction.\" Examine. (15 marks)",
+          "steps": [
+            "Intro: routes and period; Coedès' 'Indianised states'.",
+            "Commerce: monsoon trade, guilds, ports; Srivijaya.",
+            "Conviction: Buddhism and Hinduism adopted by courts; Borobudur, Angkor Wat; scripts and Ramayana.",
+            "Agency: van Leur and Wolters on local initiative; contrast with 'Greater India'.",
+            "Exception and limits: Chola raid of 1025; two-way exchange.",
+            "Conclusion: selective local adoption; basis of today's Act East outreach.",
+            "For 10 marks: drop the exception; one monument per head."
+          ],
+          "answer": "South-East Asian rulers chose Indian religions, scripts and kingship ideas brought by traders and priests; force played almost no part."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: mode of cultural spread; wants agency debate and evidence."
+            },
+            {
+              "angle": "Discuss: role of Buddhism in India–Asia links; wants routes, pilgrims, translators."
+            },
+            {
+              "angle": "Evaluate: maritime achievements of the Cholas; wants trade motive and scale."
+            },
+            {
+              "angle": "Analyse: relevance of civilisational links for Act East; wants uses and cautions."
+            },
+            {
+              "angle": "Comment: 'Greater India' concept; wants origin, critique, alternative."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

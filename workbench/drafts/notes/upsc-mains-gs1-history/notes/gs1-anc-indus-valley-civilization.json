@@ -1,0 +1,339 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-anc-indus-valley-civilization",
+  "title": "Indus Valley Civilisation: urbanism, economy and decline",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Ancient India (Pre-history to Post-Mauryan)",
+    "topic_id": "28cc47d7-b842-4f80-92f8-b4d15f65aad0",
+    "microtopic_id": "7d6c2cf2-04cb-4794-b5f4-acd8434df0e2",
+    "microtopic_name": "Indus Valley Civilization"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part I, Theme 1: Bricks, Beads and Bones",
+    "NCERT Class VI, Our Pasts I, chapter 4",
+    "Archaeological Survey of India: excavation reports on Dholavira, Kalibangan and Lothal",
+    "UNESCO World Heritage List: Dholavira, a Harappan City (2021)",
+    "R.S. Sharma, India's Ancient Past (Oxford University Press)"
+  ],
+  "one_line": "The Harappan civilisation (mature phase about 2600–1900 BCE) was a planned, trade-based Bronze Age urban culture with remarkable standardisation but no clear palaces or temples; it de-urbanised gradually, mainly for environmental and economic reasons.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "disc",
+      "prompt": "Who excavated Harappa and Mohenjodaro first?",
+      "answer": "Daya Ram Sahni (Harappa, 1921) and R.D. Banerji (Mohenjodaro, 1922); John Marshall announced the civilisation in 1924.",
+      "section_key": "core"
+    },
+    {
+      "key": "phase",
+      "prompt": "Dates of the mature Harappan phase?",
+      "answer": "About 2600–1900 BCE.",
+      "section_key": "core"
+    },
+    {
+      "key": "brick",
+      "prompt": "What is the standard Harappan brick ratio?",
+      "answer": "1:2:4 (height : width : length).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "meluhha",
+      "prompt": "What did Mesopotamian texts call the Indus region?",
+      "answer": "Meluhha; Dilmun was Bahrain and Magan was Oman.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "dhola",
+      "prompt": "When was Dholavira inscribed by UNESCO, and what is it known for?",
+      "answer": "2021; three-part city, stone architecture, reservoirs and a large signboard.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "rakhi",
+      "prompt": "What did the 2019 Rakhigarhi DNA study report?",
+      "answer": "A Harappan individual without Steppe pastoralist ancestry.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "wheeler",
+      "prompt": "Whose invasion theory of decline is now rejected?",
+      "answer": "Mortimer Wheeler's 'Aryan invasion' reading of skeletons at Mohenjodaro.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Harappan civilisation** was South Asia's first urbanisation: a Bronze Age culture spread over about a million sq km from Shortughai (Afghanistan) to Daimabad, and Sutkagendor to Alamgirpur."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Phases",
+              "text": "Early (to 2600 BCE), **Mature (2600–1900 BCE)**, Late (to about 1300 BCE)."
+            },
+            {
+              "label": "Discovery",
+              "text": "Harappa **1921**, Mohenjodaro **1922**; announced by John Marshall, **1924**."
+            },
+            {
+              "label": "Hallmarks",
+              "text": "Grid plan, citadel and lower town, covered drains, baked bricks, standard weights, steatite seals, undeciphered script."
+            },
+            {
+              "label": "In India",
+              "text": "Dholavira, Lothal, Kalibangan, Rakhigarhi, Banawali, Surkotada."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Harappan civilisation: sites, town planning, economy and decline\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Town planning",
+              "Grid streets, citadel–lower town, drains with inspection holes",
+              "Great Bath at Mohenjodaro; brick ratio 1:2:4"
+            ],
+            [
+              "Water",
+              "Wells, reservoirs, dockyard",
+              "Dholavira reservoirs; Lothal dock"
+            ],
+            [
+              "Agriculture",
+              "Wheat, barley, pulses, sesame, cotton; plough",
+              "Ploughed field at Kalibangan; terracotta plough at Banawali"
+            ],
+            [
+              "Crafts and trade",
+              "Beads, shell, faience, bronze by lost-wax; long-distance trade",
+              "Chanhudaro bead-making; Meluhha in Mesopotamian texts"
+            ],
+            [
+              "Standardisation",
+              "Chert cubical weights; seals; script",
+              "Weights binary in lower and decimal in higher denominations"
+            ],
+            [
+              "Society and polity",
+              "No clear palaces, royal tombs or temples",
+              "'Priest-king' label is a guess"
+            ],
+            [
+              "Religion",
+              "Female figurines, 'proto-Shiva' seal, fire altars",
+              "Fire altars at Kalibangan and Lothal"
+            ],
+            [
+              "Decline",
+              "Gradual de-urbanisation after 1900 BCE; eastward shift",
+              "Late Harappan sites multiply in Gujarat, Haryana, western Uttar Pradesh"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "John Marshall, Mohenjo-daro and the Indus Civilization",
+              "1931",
+              "First synthesis; pushed Indian history back to the third millennium BCE"
+            ],
+            [
+              "Mortimer Wheeler",
+              "1946–47",
+              "Invasion theory from Rigvedic 'Indra the fort-destroyer'; now rejected"
+            ],
+            [
+              "Lothal (S.R. Rao)",
+              "1955–62",
+              "Dockyard and maritime trade"
+            ],
+            [
+              "Kalibangan (B.B. Lal, B.K. Thapar)",
+              "1960–69",
+              "Ploughed field; pre-Harappan phase"
+            ],
+            [
+              "Dholavira (R.S. Bisht)",
+              "1990–2005",
+              "Water harvesting; stone architecture; UNESCO 2021"
+            ],
+            [
+              "Rakhigarhi DNA (Shinde and others)",
+              "2019",
+              "No Steppe ancestry in the sampled individual; continuity of local population"
+            ],
+            [
+              "Gregory Possehl",
+              "2002",
+              "'Faceless' civilisation: no obvious kings; several regional 'domains'"
+            ],
+            [
+              "Jonathan Mark Kenoyer",
+              "1998",
+              "City-states run by competing elites of merchants and landowners"
+            ],
+            [
+              "4.2 kiloyear aridification",
+              "about 2200 BCE",
+              "Weakening monsoon as a factor in decline"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Script",
+              "text": "About 400 signs, short inscriptions, no bilingual text; language unknown."
+            },
+            {
+              "label": "Nature of the state",
+              "text": "Uniformity suggests authority, yet no palaces; empire, city-states or corporate rule remain hypotheses."
+            },
+            {
+              "label": "Decline",
+              "text": "Flood (Raikes), drying of the Ghaggar–Hakra, monsoon weakening, falling Mesopotamian trade; no single cause fits all sites."
+            },
+            {
+              "label": "Vedic link",
+              "text": "Whether Harappans and Vedic people overlapped is contested; fire altars and horse remains are disputed evidence."
+            },
+            {
+              "label": "Nomenclature",
+              "text": "'Indus', 'Harappan' and 'Sindhu–Sarasvati' reflect differing emphases on site distribution."
+            },
+            {
+              "label": "Conservation",
+              "text": "Salinity at Mohenjodaro; encroachment and village cover over Rakhigarhi mounds."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done (UNESCO)",
+              "text": "Dholavira inscribed 2021; Mohenjodaro inscribed 1980."
+            },
+            {
+              "label": "Done (Union Budget 2020-21)",
+              "text": "Five sites proposed as 'iconic' with museums: Rakhigarhi, Hastinapur, Sivasagar, Dholavira, Adichanallur."
+            },
+            {
+              "label": "Done (Ministry of Ports)",
+              "text": "National Maritime Heritage Complex being developed at Lothal."
+            },
+            {
+              "label": "Science",
+              "text": "Ancient DNA, isotope and palaeoclimate studies to test decline theories."
+            },
+            {
+              "label": "Legacy for answers",
+              "text": "Drainage, water harvesting and standard weights as early civic planning."
+            },
+            {
+              "label": "Continuity",
+              "text": "Bullock cart, bangles, sindoor-like pigment, pipal and bull motifs persist in later culture."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The Harappan decline was a transformation rather than a collapse.\" Examine in the light of recent evidence. (15 marks)",
+          "steps": [
+            "Intro: mature phase 2600–1900 BCE; decline debate since Wheeler.",
+            "Older view: invasion and catastrophe; why rejected (no destruction layer, skeletons from different levels).",
+            "Environmental evidence: Ghaggar–Hakra drying, monsoon weakening, Dholavira's water stress.",
+            "Economic evidence: fall in Mesopotamian trade; loss of weights, seals and script.",
+            "Transformation: late Harappan village growth eastwards; crafts and crops continue.",
+            "Conclusion: de-urbanisation with cultural continuity; Rakhigarhi DNA supports population continuity.",
+            "For 10 marks: merge the two evidence heads; drop the older view to one line."
+          ],
+          "answer": "Cities and their standardised apparatus disappeared, but people, crops and crafts continued in smaller eastern settlements: de-urbanisation, not extinction."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: decline theories; wants evidence for and against each, not a list."
+            },
+            {
+              "angle": "Discuss: Harappan town planning and its lessons for urban India; wants drainage, water, zoning."
+            },
+            {
+              "angle": "Evaluate: nature of Harappan polity; wants the absence of palaces and competing models."
+            },
+            {
+              "angle": "Compare: Harappan and Vedic cultures; wants urban versus pastoral, with the dating caveat."
+            },
+            {
+              "angle": "Comment: Harappan contribution to later Indian culture; wants specific continuities."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

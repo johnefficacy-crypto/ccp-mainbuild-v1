@@ -1,0 +1,339 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wh-communism-socialism-and-capitalism",
+  "title": "Communism, socialism and capitalism: ideas, forms and impact on society",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "World History",
+    "topic_id": "b47fed60-c53b-41ee-a992-f0a5e98945c6",
+    "microtopic_id": "3549fc73-7d23-43d3-92b6-0cb02be4cf1e",
+    "microtopic_name": "Communism, Socialism and Capitalism"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class IX, India and the Contemporary World I, chapter 2: Socialism in Europe and the Russian Revolution",
+    "NCERT Class XI, Indian Economic Development, chapter on comparative development",
+    "Karl Marx and Friedrich Engels, The Communist Manifesto (1848); Adam Smith, The Wealth of Nations (1776)",
+    "Constitution of India, Preamble and Articles 38, 39(b), 39(c)",
+    "Property Owners Association v. State of Maharashtra (Supreme Court, 2024)"
+  ],
+  "one_line": "Capitalism organises production through private property and markets, socialism through social ownership or regulation for equality, and communism seeks a classless, stateless society; twentieth-century practice produced mixed economies and welfare states rather than pure types.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "smith",
+      "prompt": "Which book founded classical economics?",
+      "answer": "Adam Smith, The Wealth of Nations, 1776: division of labour, the 'invisible hand'.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "manifesto",
+      "prompt": "When was the Communist Manifesto published?",
+      "answer": "1848, by Marx and Engels; Das Kapital, volume I, in 1867.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "utopian",
+      "prompt": "Name three 'utopian' socialists.",
+      "answer": "Robert Owen, Charles Fourier and Saint-Simon.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "fabian",
+      "prompt": "What is Fabian socialism?",
+      "answer": "Gradual, parliamentary socialism; Fabian Society founded 1884 (the Webbs, Shaw).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bever",
+      "prompt": "Which report founded the British welfare state?",
+      "answer": "Beveridge Report, 1942.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "deng",
+      "prompt": "When did China begin market reforms?",
+      "answer": "1978, under Deng Xiaoping: 'socialism with Chinese characteristics'.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "avadi",
+      "prompt": "When did the Congress adopt the 'socialistic pattern of society'?",
+      "answer": "Avadi session, 1955; 'socialist' entered the Preamble by the 42nd Amendment, 1976.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The three systems differ on **who owns the means of production**, **how resources are allocated** and **how income is distributed**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Capitalism",
+              "text": "Private ownership, profit motive, wage labour, competition, prices set by markets."
+            },
+            {
+              "label": "Socialism",
+              "text": "Social or state ownership of major means of production, or strong regulation and redistribution; 'to each according to work'."
+            },
+            {
+              "label": "Communism",
+              "text": "In Marx, the final stage: no classes, no state; 'to each according to need'. In practice, one-party states with central planning."
+            },
+            {
+              "label": "Mixed economy",
+              "text": "Market with public sector and welfare; most countries today."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Socialism",
+            "definition": "Social ownership or regulation of major means of production; distribution according to work; may be democratic and gradual."
+          },
+          "b": {
+            "term": "Communism",
+            "definition": "In Marxist theory, the classless, stateless stage after socialism; distribution according to need."
+          },
+          "difference": "Socialism is a stage and a broad family; communism is the end state and a specific party doctrine.",
+          "test": "Ask whether a state, wages and classes still exist: if yes, it is at most socialism.",
+          "common_error": "Calling the USSR 'communist society'; it called itself socialist, ruled by a Communist Party."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Strand",
+            "Core idea",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Classical capitalism",
+              "Laissez-faire; industrial revolution",
+              "Adam Smith 1776; factory system"
+            ],
+            [
+              "Early socialism",
+              "Moral critique; cooperative communities",
+              "Owen's New Lanark; Fourier's phalansteries"
+            ],
+            [
+              "Marxism",
+              "Class struggle; surplus value; revolution",
+              "Manifesto 1848; First International 1864; Paris Commune 1871"
+            ],
+            [
+              "Democratic socialism",
+              "Reform through parliament and unions",
+              "Fabians 1884; Bernstein's revisionism; Labour government 1945"
+            ],
+            [
+              "Communist states",
+              "Central planning; one-party rule",
+              "USSR 1917–91; China 1949; Five-Year Plans"
+            ],
+            [
+              "Regulated capitalism",
+              "Keynesian demand management; welfare state",
+              "New Deal 1933; Beveridge 1942; Bretton Woods 1944"
+            ],
+            [
+              "Neoliberal turn and after",
+              "Deregulation, privatisation; then crisis and rethinking",
+              "Thatcher 1979; Reagan 1981; Washington Consensus 1989; 2008 crisis"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Max Weber",
+              "1905",
+              "Cultural roots of capitalism"
+            ],
+            [
+              "J.M. Keynes, General Theory",
+              "1936",
+              "Capitalism needs state management of demand"
+            ],
+            [
+              "F.A. Hayek, The Road to Serfdom",
+              "1944",
+              "Planning threatens liberty"
+            ],
+            [
+              "Joseph Schumpeter",
+              "1942",
+              "'Creative destruction': capitalism's dynamism"
+            ],
+            [
+              "Milton Friedman, Capitalism and Freedom",
+              "1962",
+              "Economic freedom as a condition of political freedom"
+            ],
+            [
+              "Thomas Piketty, Capital in the Twenty-First Century",
+              "2013",
+              "Returns on capital outpace growth: rising inequality"
+            ],
+            [
+              "D.S. Nakara v. Union of India",
+              "1983",
+              "Indian socialism aims at a decent standard of life and social security"
+            ],
+            [
+              "Property Owners Association v. State of Maharashtra",
+              "2024",
+              "Nine-judge bench: not every private property is a 'material resource of the community' under Article 39(b)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Capitalism's record",
+              "text": "Growth and innovation; also inequality, crises (1929, 2008), environmental cost."
+            },
+            {
+              "label": "Socialism's record",
+              "text": "Security, literacy, health; also inefficiency and shortages where markets were suppressed."
+            },
+            {
+              "label": "Communist practice",
+              "text": "Rapid industrialisation at the cost of liberty; famines and purges; collapse in 1989–91."
+            },
+            {
+              "label": "Liberty versus equality",
+              "text": "Hayek and Friedman against Marx and the social democrats; welfare states attempt both."
+            },
+            {
+              "label": "Convergence",
+              "text": "Capitalist states regulate and redistribute; China and Vietnam use markets."
+            },
+            {
+              "label": "New questions",
+              "text": "Platform monopolies, automation, climate change and the role of the state."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Impact on society (capitalism)",
+              "text": "Urbanisation, middle class, consumer culture, wage labour, global inequality."
+            },
+            {
+              "label": "Impact on society (socialism)",
+              "text": "Labour rights, eight-hour day, universal franchise movements, social insurance, women's legal equality."
+            },
+            {
+              "label": "India's path",
+              "text": "Mixed economy; Directive Principles (Articles 38, 39); planning 1951–2014; liberalisation since 1991 with rights-based welfare."
+            },
+            {
+              "label": "Constitutional reading",
+              "text": "'Socialist' means social and economic justice, not abolition of private property (Nakara; the 2024 judgment)."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Define by ownership, allocation, distribution; then history; then convergence."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "The contest of systems ended in hybrids; the live question is the mix of market, state and community."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Distinguish between capitalism, socialism and communism. How have these ideologies shaped modern society? (15 marks)",
+          "steps": [
+            "Intro: three questions: ownership, allocation, distribution.",
+            "Distinguish: one line each, with thinker and slogan.",
+            "Capitalism's impact: industrial growth, classes, globalisation, inequality.",
+            "Socialism's and communism's impact: labour movement, welfare state, revolutions in Russia and China, decolonisation.",
+            "Convergence and critique: Keynes, welfare state, neoliberalism, 2008; China's reforms.",
+            "India: mixed economy and constitutional socialism.",
+            "For 10 marks: a three-column table and four lines on impact."
+          ],
+          "answer": "Capitalism supplied dynamism, socialism the demand for justice; modern societies, including India, are negotiated blends of the two, while communism survives mainly as market-socialist party-states."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Distinguish / discuss: three systems and their effect on society; wants definitions then impact."
+            },
+            {
+              "angle": "Examine: why communism collapsed in Eastern Europe but adapted in China; wants economics and politics."
+            },
+            {
+              "angle": "Critically evaluate: the welfare state as a compromise; wants origins, strains."
+            },
+            {
+              "angle": "Discuss: meaning of 'socialist' in the Indian Constitution; wants Preamble, DPSP, judgments."
+            },
+            {
+              "angle": "Assess: capitalism after 2008; wants inequality, regulation, new debates."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

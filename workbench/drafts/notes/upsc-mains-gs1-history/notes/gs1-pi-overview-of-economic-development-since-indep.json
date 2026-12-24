@@ -1,0 +1,348 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-pi-overview-of-economic-development-since-indep",
+  "title": "Overview of economic development since Independence",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Post-Independence Consolidation",
+    "topic_id": "3bfce028-bfe2-49e2-bb57-5d11a8330332",
+    "microtopic_id": "baf5fbee-9711-4bbe-a3d9-3fe8d62e2dad",
+    "microtopic_name": "Overview of economic development since Independence"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Indian Economic Development, Units I and II",
+    "NCERT Class XII, Politics in India since Independence, chapter 3: Politics of Planned Development",
+    "Industrial Policy Resolution, 1956; Statement on Industrial Policy (24 July 1991)",
+    "Economic Survey 2023-24; NITI Aayog, Multidimensional Poverty in India since 2005-06 (2024)",
+    "Bipan Chandra, Mridula Mukherjee and Aditya Mukherjee, India Since Independence (Penguin), chapters 25-28"
+  ],
+  "one_line": "India moved from state-led, import-substituting planning (1951–90), which built an industrial and food base at slow growth, to market reforms after 1991 that raised growth and cut poverty but left jobs and inequality unresolved.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "pc",
+      "prompt": "When was the Planning Commission set up and replaced?",
+      "answer": "15 March 1950 by Cabinet resolution; replaced by NITI Aayog on 1 January 2015.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "plans",
+      "prompt": "Models of the First and Second Plans?",
+      "answer": "Harrod–Domar (agriculture, irrigation); Mahalanobis (heavy industry).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ipr",
+      "prompt": "What did the Industrial Policy Resolution, 1956 do?",
+      "answer": "Three schedules of industries; public sector at the 'commanding heights'.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "green",
+      "prompt": "When did the Green Revolution begin?",
+      "answer": "1966–67, with high-yielding wheat and rice seeds, in Punjab, Haryana and western Uttar Pradesh.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "banks",
+      "prompt": "When were banks nationalised?",
+      "answer": "14 banks on 19 July 1969; 6 more in 1980.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "y1991",
+      "prompt": "Three pillars of the 1991 reforms?",
+      "answer": "Liberalisation, privatisation, globalisation: delicensing, trade and exchange-rate reform, opening to foreign investment.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "hindu",
+      "prompt": "Who coined the 'Hindu rate of growth'?",
+      "answer": "Raj Krishna, for the roughly 3.5% trend growth of 1950–80.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "At Independence India was poor, agrarian and de-industrialised, with literacy near 18% and life expectancy about 32 years. The leadership chose a **mixed economy** with **planning** to build capacity and self-reliance."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Goals of planning",
+              "text": "Growth, modernisation, self-reliance, equity."
+            },
+            {
+              "label": "Instruments",
+              "text": "Five Year Plans, public sector, licensing, import substitution, land reform."
+            },
+            {
+              "label": "Turning points",
+              "text": "**1966** (food and payments crisis), **1969** (nationalisation), **1991** (reforms)."
+            },
+            {
+              "label": "Since 2015",
+              "text": "Cooperative federalism through NITI Aayog; GST (2017)."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "mpi",
+              "claim": "Multidimensional poverty headcount ratio",
+              "value": "29.17% in 2013-14, projected 11.28% in 2022-23",
+              "as_of": "2024-01-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NITI Aayog"
+            },
+            {
+              "key": "gdp-rank",
+              "claim": "India's rank by nominal GDP",
+              "value": "Fifth-largest economy in 2022-24 by IMF data; IMF projected a move to fourth in 2025-26",
+              "as_of": "2025-04-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "IMF World Economic Outlook"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "1947–1965",
+              "Nehru–Mahalanobis strategy",
+              "Steel plants, dams, IITs; zamindari abolition; growth about 4%"
+            ],
+            [
+              "1965–1980",
+              "Crises and controls",
+              "Wars, droughts, devaluation 1966, plan holiday 1966–69; Green Revolution; MRTP 1969; FERA 1973"
+            ],
+            [
+              "1980s",
+              "Partial liberalisation, higher growth, fiscal strain",
+              "Growth above 5%; rising external debt"
+            ],
+            [
+              "1991",
+              "Balance-of-payments crisis and reform",
+              "Reserves for about two weeks of imports; rupee devalued; New Industrial Policy"
+            ],
+            [
+              "1991–2014",
+              "Opening up; services boom; rights-based welfare",
+              "WTO 1995; FEMA 1999; FRBM 2003; MGNREGA 2005; Food Security Act 2013"
+            ],
+            [
+              "2014 onwards",
+              "Structural reforms and digital public infrastructure",
+              "IBC 2016; GST 2017; JAM trinity; production-linked incentives"
+            ],
+            [
+              "Agriculture and allied",
+              "From shortage to surplus",
+              "Green Revolution; Operation Flood from 1970"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Bombay Plan",
+              "1944",
+              "Industrialists themselves asked for planning and state investment"
+            ],
+            [
+              "Jagdish Bhagwati and Padma Desai, India: Planning for Industrialization",
+              "1970",
+              "Critique of licensing and import substitution"
+            ],
+            [
+              "Sukhamoy Chakravarty, Development Planning: The Indian Experience",
+              "1987",
+              "Defence and self-critique of planning"
+            ],
+            [
+              "Narasimham Committee",
+              "1991; 1998",
+              "Financial sector reform"
+            ],
+            [
+              "Tendulkar Committee",
+              "2009",
+              "Poverty line; 21.9% poor in 2011–12"
+            ],
+            [
+              "Jean Drèze and Amartya Sen, An Uncertain Glory",
+              "2013",
+              "Growth without commensurate social progress"
+            ],
+            [
+              "Jagdish Bhagwati and Arvind Panagariya, Why Growth Matters",
+              "2013",
+              "Growth-first case for poverty reduction"
+            ],
+            [
+              "Constitution (101st Amendment)",
+              "2016",
+              "GST from 1 July 2017"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Was planning a failure",
+              "text": "Critics cite the 'licence raj', inefficiency and slow growth; defenders cite the industrial base, food security, scientific institutions and avoided dependence."
+            },
+            {
+              "label": "Land reform",
+              "text": "Zamindari abolition succeeded; ceilings and tenancy reform were evaded in most States."
+            },
+            {
+              "label": "Jobless growth",
+              "text": "Services-led growth; manufacturing's share stagnant; large informal workforce."
+            },
+            {
+              "label": "Inequality",
+              "text": "Regional and income disparities widened after 1991 by most measures; extent debated."
+            },
+            {
+              "label": "Human development",
+              "text": "Health and education spending low relative to peers (Drèze and Sen)."
+            },
+            {
+              "label": "Agrarian stress",
+              "text": "Small holdings, price risk, groundwater depletion in Green Revolution areas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Poverty reduction; self-sufficiency in foodgrain and milk; external sector stability since 1991."
+            },
+            {
+              "label": "Done",
+              "text": "Direct benefit transfer and digital payments; GST Council as a federal institution."
+            },
+            {
+              "label": "Economic Survey 2023-24",
+              "text": "Emphasis on job creation, skilling, MSMEs and deregulation at State level."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Aspirational Districts for regional balance; SDG India Index."
+            },
+            {
+              "label": "Debate to present",
+              "text": "Growth-led (Bhagwati) and capability-led (Sen) strategies as complementary."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Each phase solved the previous one's problem and created the next one's agenda."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Critically evaluate India's economic development strategy before and after 1991. (15 marks)",
+          "steps": [
+            "Intro: conditions in 1947; choice of mixed economy.",
+            "1951–90 strategy: plans, public sector, import substitution, Green Revolution.",
+            "Assessment: achievements (base, food) and failures (growth, inefficiency, poverty).",
+            "1991 reforms: crisis; LPG measures.",
+            "Assessment: growth, poverty fall, services; jobs, inequality, agriculture.",
+            "Conclusion: continuity of goals, change of instruments; next step is employment-intensive, inclusive growth.",
+            "For 10 marks: one assessment paragraph covering both phases."
+          ],
+          "answer": "Planning built capacity at the cost of efficiency; liberalisation delivered growth and poverty reduction at the cost of uneven jobs and distribution."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically evaluate: pre- and post-1991 strategies; wants balanced ledger."
+            },
+            {
+              "angle": "Examine: Nehru–Mahalanobis model; wants logic, results, critique."
+            },
+            {
+              "angle": "Discuss: Green Revolution's benefits and costs; wants food security, regional and ecological effects."
+            },
+            {
+              "angle": "Assess: land reforms; wants types and uneven outcomes."
+            },
+            {
+              "angle": "Analyse: causes and consequences of the 1991 crisis; wants fiscal, external, political triggers."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

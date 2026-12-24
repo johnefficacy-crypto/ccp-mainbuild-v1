@@ -1,0 +1,329 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-fs-the-struggle-for-swaraj",
+  "title": "The struggle for Swaraj: Swadeshi, the Extremists and Home Rule (1905–1918)",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Revolt of 1857 and Freedom Struggle",
+    "topic_id": "bf7df2a9-ca55-4f93-a53a-4b0212e4381f",
+    "microtopic_id": "f1853e54-83ed-4227-bde0-12350c6e63af",
+    "microtopic_name": "The struggle for Swaraj"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VIII, Our Pasts III, chapter 9",
+    "NCERT Class X, India and the Contemporary World II, chapter 2: Nationalism in India (background)",
+    "Bipan Chandra et al., India's Struggle for Independence (Penguin), chapters 10-13",
+    "Sumit Sarkar, The Swadeshi Movement in Bengal, 1903-1908 (1973)",
+    "Indian Councils Act, 1909; Montagu's Declaration (20 August 1917)"
+  ],
+  "one_line": "The partition of Bengal (1905) turned petitioning into the Swadeshi and boycott movement and made swaraj the Congress goal (1906); after the Surat split and repression, Home Rule and the Lucknow Pact (1916) reunited nationalists.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "partition",
+      "prompt": "When did the partition of Bengal take effect, and when was it annulled?",
+      "answer": "16 October 1905 (Curzon); annulled 1911, when the capital moved to Delhi.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "swaraj",
+      "prompt": "Where was swaraj declared the Congress goal?",
+      "answer": "Calcutta session, 1906, by Dadabhai Naoroji as president.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "surat",
+      "prompt": "When did the Congress split?",
+      "answer": "Surat, 1907; reunited at Lucknow, 1916.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "league",
+      "prompt": "When and where was the Muslim League founded?",
+      "answer": "December 1906, Dacca.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "hrl",
+      "prompt": "Who started the Home Rule Leagues?",
+      "answer": "Tilak (April 1916) and Annie Besant (September 1916).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "pact",
+      "prompt": "What did the Lucknow Pact (1916) contain?",
+      "answer": "Congress–League joint scheme of reforms; Congress accepted separate electorates.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "montagu",
+      "prompt": "What did Montagu declare on 20 August 1917?",
+      "answer": "Progressive realisation of responsible government in India as the goal of British policy.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Swaraj** (self-rule) entered the Congress vocabulary at **Calcutta, 1906**, with three companions: **swadeshi, boycott, national education**. The **Extremists** (Lal–Bal–Pal, Aurobindo) wanted mass passive resistance; Moderates wanted to confine it to Bengal."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Curzon's motive",
+              "text": "Officially administrative convenience; Risley's note: 'Bengal united is a power'."
+            },
+            {
+              "label": "New methods",
+              "text": "Boycott of cloth, schools, courts, titles; samitis; strikes; picketing."
+            },
+            {
+              "label": "Constructive side",
+              "text": "Swadeshi mills, banks, soap and match factories; national schools."
+            },
+            {
+              "label": "State response",
+              "text": "Repression plus reform: **Morley–Minto, 1909**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Early nationalism: associations, Congress sessions, Moderates, Swadeshi and Home Rule\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "1905",
+              "Partition and the boycott resolution",
+              "7 August 1905, Calcutta Town Hall; partition in force 16 October"
+            ],
+            [
+              "1906",
+              "Swaraj as goal; League founded",
+              "Calcutta Congress; Dacca"
+            ],
+            [
+              "1907–1908",
+              "Split; repression; leaders removed",
+              "Surat; Seditious Meetings Act; Tilak sent to Mandalay for six years"
+            ],
+            [
+              "1909–1911",
+              "Reforms and annulment",
+              "Separate electorates; Delhi Durbar 1911"
+            ],
+            [
+              "1914–1916",
+              "War; Home Rule agitation",
+              "Two Leagues; Besant interned 1917"
+            ],
+            [
+              "1916",
+              "Unity at Lucknow",
+              "Extremists readmitted; Congress–League Pact"
+            ],
+            [
+              "1917–1918",
+              "Policy declaration; Montagu–Chelmsford Report",
+              "20 August 1917; report July 1918"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Rabindranath Tagore",
+              "1905",
+              "'Amar Sonar Bangla'; Raksha Bandhan on partition day"
+            ],
+            [
+              "National Council of Education",
+              "1906",
+              "Bengal National College; Aurobindo as principal"
+            ],
+            [
+              "V.O. Chidambaram Pillai's Swadeshi Steam Navigation Company",
+              "1906",
+              "Swadeshi enterprise at Tuticorin"
+            ],
+            [
+              "Swadesh Bandhab Samiti (Ashwini Kumar Dutt)",
+              "1905–08",
+              "Village-level mobilisation in Barisal"
+            ],
+            [
+              "Aurobindo, 'Doctrine of Passive Resistance'",
+              "1907",
+              "Programme later used by Gandhi"
+            ],
+            [
+              "Sumit Sarkar",
+              "1973",
+              "Four trends: moderate, constructive swadeshi, political extremism, terrorism; weak peasant and Muslim reach"
+            ],
+            [
+              "Tilak",
+              "1916",
+              "'Swaraj is my birthright and I shall have it'"
+            ],
+            [
+              "Indian Councils Act",
+              "1909",
+              "Communal electorates: divide and rule institutionalised"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Limited mass base",
+              "text": "Peasants were not mobilised on agrarian demands; movement stayed with the urban middle class and some zamindars."
+            },
+            {
+              "label": "Religious idiom",
+              "text": "Hindu festivals and symbols helped mobilise but distanced many Muslims; Nawab Salimullah backed partition."
+            },
+            {
+              "label": "Split at Surat",
+              "text": "Moderates and Extremists weakened each other; the state crushed the Extremists and ignored the Moderates."
+            },
+            {
+              "label": "Leaderless by 1908",
+              "text": "Tilak jailed, Pal and Aurobindo withdrew, Lajpat Rai deported in 1907."
+            },
+            {
+              "label": "Turn to individual violence",
+              "text": "Youth, without a mass outlet, took to revolutionary groups."
+            },
+            {
+              "label": "Lucknow Pact's price",
+              "text": "Unity in 1916 was bought by accepting separate electorates."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Gains",
+              "text": "Swaraj as declared goal; boycott and passive resistance as techniques; swadeshi industry and national education."
+            },
+            {
+              "label": "Wider participation",
+              "text": "Students, women and sections of labour entered politics for the first time."
+            },
+            {
+              "label": "Home Rule's contribution",
+              "text": "A network of branches and cadres, later used by Gandhi; Montagu's declaration."
+            },
+            {
+              "label": "Cultural legacy",
+              "text": "Bengal school of art (Abanindranath Tagore), patriotic literature, Indian science institutions."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Treat 1905–08 as a rehearsal for the Gandhian movements."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "The period invented the methods; it lacked the mass leader and base to sustain them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Evaluate the Swadeshi movement as the first modern mass movement of India. What were its limitations? (15 marks)",
+          "steps": [
+            "Intro: partition 1905; boycott resolution; swaraj 1906.",
+            "New methods: boycott, picketing, samitis, national education, swadeshi enterprise.",
+            "New participants: students, women, urban workers; spread to Punjab, Maharashtra, Madras.",
+            "Limitations: peasants absent, Muslim alienation, split, repression (Sumit Sarkar).",
+            "Legacy: techniques for Gandhi; annulment 1911; cultural renaissance.",
+            "Conclusion: a 'rehearsal' that widened politics without yet becoming all-class.",
+            "For 10 marks: merge participants into methods."
+          ],
+          "answer": "Swadeshi created the programme and techniques of mass nationalism, but it could not reach peasants or hold Hindu–Muslim unity."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Evaluate: Swadeshi movement; wants methods, reach, limits."
+            },
+            {
+              "angle": "Examine: causes and consequences of the Surat split; wants ideology, tactics, state policy."
+            },
+            {
+              "angle": "Assess: Home Rule movement; wants organisation and results."
+            },
+            {
+              "angle": "Critically examine: Lucknow Pact; wants unity gained and price paid."
+            },
+            {
+              "angle": "Discuss: Extremist ideology and its contribution; wants swaraj, self-reliance, passive resistance."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

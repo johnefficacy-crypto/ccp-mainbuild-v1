@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-med-the-delhi-sultanate-1206-1526",
+  "title": "The Delhi Sultanate (1206–1526): state, economy and society",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Medieval India",
+    "topic_id": "466003f2-97e7-4131-a364-0e1648d6a2d0",
+    "microtopic_id": "11489155-4dd4-4d1d-8c89-bb5a898fb885",
+    "microtopic_name": "The Delhi Sultanate (1206-1526)"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VII, Our Pasts II, chapter 3: The Delhi Sultans",
+    "NCERT Class XII, Themes in Indian History Part II, Theme 5: Through the Eyes of Travellers (Ibn Battuta)",
+    "Ziauddin Barani, Tarikh-i-Firuz Shahi and Fatawa-i-Jahandari; Ibn Battuta, Rihla",
+    "Satish Chandra, History of Medieval India (Orient BlackSwan), chapters 5-9"
+  ],
+  "one_line": "Five dynasties built north India's first lasting centralised state after Harsha on the iqta, a cavalry army and a share of the peasant's produce; it urbanised the economy and began the Indo-Islamic cultural synthesis.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "five",
+      "prompt": "Name the five dynasties in order.",
+      "answer": "Mamluk (1206–90), Khalji (1290–1320), Tughlaq (1320–1414), Sayyid (1414–51), Lodi (1451–1526).",
+      "section_key": "core"
+    },
+    {
+      "key": "iqta",
+      "prompt": "What was the iqta?",
+      "answer": "A transferable revenue assignment to an officer (muqti) who kept troops and remitted the surplus (fawazil).",
+      "section_key": "core"
+    },
+    {
+      "key": "ala",
+      "prompt": "Alauddin Khalji's revenue demand?",
+      "answer": "Half the produce, assessed by measurement, in the Doab; khuts and muqaddams lost privileges.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "token",
+      "prompt": "When did Muhammad bin Tughlaq issue token currency?",
+      "answer": "About 1329–30, in bronze; withdrawn after mass forgery.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "balban",
+      "prompt": "Balban's theory of kingship?",
+      "answer": "King as God's shadow (zill-i-ilahi); sijda and paibos; destroyed the Chalisa.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "timur",
+      "prompt": "When did Timur sack Delhi?",
+      "answer": "1398, under Nasiruddin Mahmud Tughlaq.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "zawabit",
+      "prompt": "What were zawabit?",
+      "answer": "State regulations made by the Sultan, distinct from sharia; Barani accepts them in the Fatawa-i-Jahandari.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Delhi Sultanate** ruled from Delhi for 320 years. Sultans were military rulers who took the caliph's investiture for legitimacy but governed by expediency; the **iqta** bound the nobility to the centre."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Central departments",
+              "text": "Wizarat (finance), Arz (army), Insha (correspondence), Risalat (religious affairs and appeals)."
+            },
+            {
+              "label": "Army",
+              "text": "Cavalry paid in cash under Alauddin; **dagh** (branding) and **chehra** (descriptive roll)."
+            },
+            {
+              "label": "Threat",
+              "text": "Mongols on the north-west from 1221 to the early 14th century."
+            },
+            {
+              "label": "End",
+              "text": "First Battle of Panipat, **1526**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Delhi Sultanate: departments, iqta system and revenue\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Iltutmish (1211–36)",
+              "Real founder; iqta, tanka and jital; caliph's recognition 1229",
+              "Corps of Forty (Chalisa)"
+            ],
+            [
+              "Balban (1266–87)",
+              "Monarchy raised above nobility; frontier forts",
+              "'Blood and iron'"
+            ],
+            [
+              "Alauddin Khalji (1296–1316)",
+              "Price control, standing army, Deccan raids, Mongols repelled",
+              "Diwan-i-Riyasat; Malik Kafur"
+            ],
+            [
+              "Muhammad bin Tughlaq (1325–51)",
+              "Experiments: Daulatabad, token currency, agricultural loans",
+              "Diwan-i-Kohi; Ibn Battuta as qazi"
+            ],
+            [
+              "Firuz Tughlaq (1351–88)",
+              "Canals, welfare, hereditary iqtas; jizya extended",
+              "Diwan-i-Khairat; large slave department"
+            ],
+            [
+              "Break-up (1388–1526)",
+              "Regional sultanates and Vijayanagara rise; Afghans rule Delhi",
+              "Timur 1398; Sikandar Lodi founds Agra, 1504"
+            ],
+            [
+              "Economy and technology",
+              "Towns, coinage, crafts; new devices",
+              "Spinning wheel, Persian wheel, paper, true arch"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Barani, Fatawa-i-Jahandari",
+              "14th century",
+              "Ideal of kingship; admits state law (zawabit) beyond sharia"
+            ],
+            [
+              "Ibn Battuta, Rihla",
+              "in India 1333–47",
+              "Postal system, cities, the Sultan's generosity and severity"
+            ],
+            [
+              "Amir Khusrau",
+              "1253–1325",
+              "Hindavi verse; Khazain-ul-Futuh; cultural synthesis"
+            ],
+            [
+              "Nizamuddin Auliya",
+              "d. 1325",
+              "Chishti distance from the court; popular Sufism"
+            ],
+            [
+              "Mohammad Habib",
+              "1952",
+              "'Urban revolution' under the Turks"
+            ],
+            [
+              "Irfan Habib",
+              "1978–82",
+              "Technology and agrarian economy; rise of a cash nexus"
+            ],
+            [
+              "K.A. Nizami",
+              "1961",
+              "Religion and politics in the 13th century: Sultanate not a theocracy"
+            ],
+            [
+              "Peter Jackson, The Delhi Sultanate",
+              "1999",
+              "Political and military history; Mongol factor"
+            ],
+            [
+              "Qutb Minar and its monuments",
+              "UNESCO 1993",
+              "Aibak to Alauddin: evolution of the style"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Theocracy question",
+              "text": "Ulema influence and jizya versus the Sultans' pragmatic law; Alauddin told Qazi Mughis he did what suited the state."
+            },
+            {
+              "label": "Succession",
+              "text": "No rule of primogeniture; nobles and the army decided, causing instability."
+            },
+            {
+              "label": "Peasant burden",
+              "text": "High demand under Alauddin; famine and Doab revolt under Muhammad bin Tughlaq."
+            },
+            {
+              "label": "Muhammad bin Tughlaq",
+              "text": "Visionary or impractical; chroniclers Barani and Isami were hostile."
+            },
+            {
+              "label": "Firuz's concessions",
+              "text": "Hereditary posts and iqtas bought peace but weakened the centre."
+            },
+            {
+              "label": "Hindu chiefs and intermediaries",
+              "text": "Subordinated but retained in the countryside; rule was thin outside towns and the Doab."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Administrative legacy",
+              "text": "Iqta to jagir; measurement-based revenue from Alauddin to Sher Shah and Akbar."
+            },
+            {
+              "label": "Economic legacy",
+              "text": "Silver tanka as ancestor of the rupee; growth of Delhi, Lahore, Multan."
+            },
+            {
+              "label": "Cultural legacy",
+              "text": "Persian as the language of administration; Hindavi; qawwali; Indo-Islamic architecture."
+            },
+            {
+              "label": "Social movements",
+              "text": "Sufi silsilas and bhakti sants (Kabir, Nanak) questioned orthodoxy on both sides."
+            },
+            {
+              "label": "Done (ASI and UNESCO)",
+              "text": "Qutb complex inscribed 1993; Tughlaqabad, Hauz Khas protected."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "The Sultanate's lasting work was institutional and cultural rather than dynastic."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Evaluate the market reforms of Alauddin Khalji. Were they an economic or a military measure? (15 marks)",
+          "steps": [
+            "Intro: Alauddin 1296–1316; Mongol threat and a large standing army.",
+            "Measures: fixed prices for grain, cloth, horses, slaves; Diwan-i-Riyasat and shahna-i-mandi; state granaries; spies.",
+            "Supporting steps: revenue in kind from the Doab; controlled merchants; cash salaries.",
+            "Purpose: Barani says to maintain the army cheaply; scope limited to Delhi and its region.",
+            "Effects: stable prices in his reign; burden on peasants and traders; collapsed after his death.",
+            "Conclusion: a military-fiscal device with economic side effects.",
+            "For 10 marks: merge measures and supporting steps."
+          ],
+          "answer": "Price control was designed to keep a large cash-paid army affordable; it worked by coercion and did not outlive its author."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Evaluate: Alauddin's market and revenue policy; wants purpose, working, effects."
+            },
+            {
+              "angle": "Critically examine: Muhammad bin Tughlaq's experiments; wants intent against execution."
+            },
+            {
+              "angle": "Discuss: nature of the Sultanate state; wants theocracy debate with evidence."
+            },
+            {
+              "angle": "Assess: iqta system and its evolution; wants Iltutmish to Firuz."
+            },
+            {
+              "angle": "Examine: economic and technological change under the Sultanate; wants specifics."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

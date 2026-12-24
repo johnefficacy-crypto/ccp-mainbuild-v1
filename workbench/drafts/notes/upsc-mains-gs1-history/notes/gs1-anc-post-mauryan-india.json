@@ -1,0 +1,334 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-anc-post-mauryan-india",
+  "title": "Post-Mauryan India (200 BCE–300 CE): polities, trade and art",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Ancient India (Pre-history to Post-Mauryan)",
+    "topic_id": "28cc47d7-b842-4f80-92f8-b4d15f65aad0",
+    "microtopic_id": "44a88757-a860-45f1-b4e4-84c952bb5d93",
+    "microtopic_name": "Post-Mauryan India (200 BC-AD 300)"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part I, Themes 2 and 4",
+    "NCERT Class XI, An Introduction to Indian Art, chapters on post-Mauryan art",
+    "Junagadh rock inscription of Rudradaman (150 CE); Nasik inscription of Gautami Balashri",
+    "Periplus of the Erythraean Sea (1st century CE)",
+    "R.S. Sharma, India's Ancient Past (Oxford University Press)"
+  ],
+  "one_line": "Politically fragmented but economically and culturally creative, the five centuries after the Mauryas saw Central Asian dynasties, Satavahana power, peak Indo-Roman trade, guilds, Mahayana Buddhism and the first Buddha images.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "greek",
+      "prompt": "Who issued the first gold coins in India, and the first coins naming kings?",
+      "answer": "The Indo-Greeks; Menander (Milinda) is the best known.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "rudra",
+      "prompt": "Why is Rudradaman's Junagadh inscription important?",
+      "answer": "150 CE; first long inscription in chaste Sanskrit; records repair of Sudarshana lake.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "kanishka",
+      "prompt": "Which era is linked with Kanishka?",
+      "answer": "The Shaka era of 78 CE, now the basis of the Indian national calendar.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "satav",
+      "prompt": "Which Satavahana practice began a long trend?",
+      "answer": "Earliest recorded royal land grants to brahmanas and Buddhist monks, with fiscal immunities.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "periplus",
+      "prompt": "Which Greek text describes Indian ports?",
+      "answer": "The Periplus of the Erythraean Sea, first century CE; names Barygaza and Muziris.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "schools",
+      "prompt": "Three art schools and their stone?",
+      "answer": "Gandhara: grey schist; Mathura: spotted red sandstone; Amaravati: white limestone.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "kharavela",
+      "prompt": "Which inscription records Kharavela of Kalinga?",
+      "answer": "Hathigumpha inscription, Udayagiri, Odisha.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "After **185 BCE** no single power ruled India. Shungas and Kanvas held Magadha; **Satavahanas** the Deccan; **Indo-Greeks, Shakas, Parthians and Kushanas** the north-west and north. Trade, towns and crafts reached their ancient peak."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Kushana peak",
+              "text": "**Kanishka**, capital Purushapura, second capital Mathura; controlled the Silk Route."
+            },
+            {
+              "label": "Satavahana peak",
+              "text": "**Gautamiputra Satakarni**; capital Pratishthana; lead and potin coins."
+            },
+            {
+              "label": "Economy",
+              "text": "Indo-Roman trade via monsoon winds; guilds (**shreni**) acted as banks."
+            },
+            {
+              "label": "Religion",
+              "text": "**Mahayana**, the bodhisattva ideal and image worship; Bhagavata and Shaiva bhakti."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Post-Mauryan period and the Sangam age: dynasties, art schools and Tamil kingdoms\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Indo-Greeks",
+              "Hellenistic coinage and ideas; Buddhist dialogue",
+              "Milindapanho: Menander and Nagasena"
+            ],
+            [
+              "Shakas",
+              "Western Kshatrapas adopt Sanskrit and irrigation works",
+              "Rudradaman, Junagadh, 150 CE"
+            ],
+            [
+              "Kushanas",
+              "Empire from the Oxus to Varanasi; gold coins; Fourth Buddhist Council",
+              "Kanishka; Ashvaghosha's Buddhacharita"
+            ],
+            [
+              "Satavahanas",
+              "Bridge between north and south; matronymics; land grants",
+              "Nasik inscription of Gautami Balashri; Naneghat inscription of Naganika"
+            ],
+            [
+              "Trade and towns",
+              "Roman gold for pepper, muslin, gems; craft specialisation",
+              "Arikamedu finds; Pliny's complaint of gold drain"
+            ],
+            [
+              "Art schools",
+              "Buddha shown in human form for the first time",
+              "Gandhara, Mathura, Amaravati"
+            ],
+            [
+              "Society and law",
+              "Foreigners absorbed as 'vratya kshatriyas'; Dharmashastra codified",
+              "Manusmriti composed in this period"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Hathigumpha inscription (Kharavela)",
+              "1st century BCE",
+              "Kalinga's revival; Jaina patronage"
+            ],
+            [
+              "Besnagar pillar of Heliodorus",
+              "about 113 BCE",
+              "A Greek envoy as devotee of Vasudeva: assimilation"
+            ],
+            [
+              "Periplus of the Erythraean Sea",
+              "1st century CE",
+              "Ports, goods and monsoon sailing"
+            ],
+            [
+              "Pliny, Natural History",
+              "1st century CE",
+              "Drain of Roman gold to India"
+            ],
+            [
+              "Arikamedu (Mortimer Wheeler)",
+              "1945",
+              "Indo-Roman trading station near Puducherry"
+            ],
+            [
+              "Junagadh inscription",
+              "150 CE",
+              "Sanskrit as court language; public works"
+            ],
+            [
+              "Rabatak inscription",
+              "found 1993",
+              "Kanishka's genealogy and extent of empire"
+            ],
+            [
+              "Charaka Samhita; Natyashastra",
+              "early centuries CE",
+              "Science and aesthetics of the period"
+            ],
+            [
+              "R.S. Sharma, Urban Decay in India",
+              "1987",
+              "Towns peak now and decline after 300 CE"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "'Dark age' label",
+              "text": "Coined for the absence of an empire; evidence shows peak urbanism and trade."
+            },
+            {
+              "label": "Foreign or Indian",
+              "text": "Central Asian rulers adopted Indian titles, gods and languages; 'foreign rule' understates assimilation."
+            },
+            {
+              "label": "Chronology",
+              "text": "Kanishka's accession (78 CE or 127 CE) is disputed."
+            },
+            {
+              "label": "Gandhara art",
+              "text": "Greek, Roman or local inspiration for the first Buddha image; Mathura's independent claim."
+            },
+            {
+              "label": "Land grants",
+              "text": "Whether Satavahana grants begin feudalisation or are only religious endowments."
+            },
+            {
+              "label": "Trade balance",
+              "text": "Roman coin hoards show gain, but dependence on a distant market proved fragile after the 3rd century."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Calendar",
+              "text": "Shaka era adopted for the Indian national calendar from 22 March 1957 (Calendar Reform Committee, 1955)."
+            },
+            {
+              "label": "Done (ASI)",
+              "text": "Protection of Amaravati, Nagarjunakonda, Sanchi's gateways; site museums."
+            },
+            {
+              "label": "Done (Kerala Council for Historical Research)",
+              "text": "Pattanam excavations since 2007 on the Muziris question."
+            },
+            {
+              "label": "Lesson for answers",
+              "text": "Political fragmentation and economic integration can coexist."
+            },
+            {
+              "label": "Cultural synthesis",
+              "text": "Use Heliodorus, Menander and Kanishka's coin deities as examples of pluralism."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "The period supplied India's classical forms: image worship, Sanskrit kavya, guilds and codified law."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The post-Mauryan period was politically fragmented but economically and culturally vibrant.\" Elucidate. (15 marks)",
+          "steps": [
+            "Intro: 200 BCE–300 CE; many dynasties, no empire.",
+            "Political picture: Shungas, Satavahanas, Indo-Greeks, Shakas, Kushanas; one fact each.",
+            "Economy: Indo-Roman trade (Periplus, Arikamedu), Silk Route, coins, guilds.",
+            "Culture: Gandhara, Mathura, Amaravati; Mahayana; Sanskrit inscriptions and literature.",
+            "Society: assimilation of foreigners; Manusmriti; land grants begin.",
+            "Conclusion: integration through trade and culture outlasted political unity.",
+            "For 10 marks: political picture in two lines; keep economy and culture."
+          ],
+          "answer": "Without an empire, India was knit together by trade routes, guilds, shared religion and art, making this a formative classical age."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Elucidate: fragmentation with vibrancy; wants paired evidence."
+            },
+            {
+              "angle": "Compare: Gandhara and Mathura schools; wants material, influence, features."
+            },
+            {
+              "angle": "Examine: Indo-Roman trade and its effects; wants goods, ports, sources, decline."
+            },
+            {
+              "angle": "Assess: contribution of Central Asian contacts; wants coinage, cavalry, dress, art, Buddhism's spread."
+            },
+            {
+              "angle": "Discuss: role of guilds; wants banking, donations, autonomy."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

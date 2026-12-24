@@ -1,0 +1,329 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-fs-revolutionary-nationalism-and-the-ina",
+  "title": "Revolutionary nationalism and the Indian National Army",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Revolt of 1857 and Freedom Struggle",
+    "topic_id": "bf7df2a9-ca55-4f93-a53a-4b0212e4381f",
+    "microtopic_id": "8eeed04f-afc7-4d17-82af-e1d09673187f",
+    "microtopic_name": "Revolutionary nationalism and the INA"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class X, India and the Contemporary World II, chapter 2",
+    "Bipan Chandra et al., India's Struggle for Independence (Penguin), chapters 11, 20 and 37",
+    "Bhagat Singh, 'Why I Am an Atheist' (1930); HSRA manifesto 'The Philosophy of the Bomb' (1930)",
+    "Proclamation of the Provisional Government of Azad Hind (21 October 1943)",
+    "Sekhar Bandyopadhyay, From Plassey to Partition and After (Orient BlackSwan)"
+  ],
+  "one_line": "Revolutionaries moved from individual heroic action (1897–1918) to socialist republicanism under the HSRA (1924–31), and the INA (1942–45) fought from abroad; none overthrew the Raj, but each stirred the nation.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "ghadar",
+      "prompt": "Where and when was the Ghadar Party founded?",
+      "answer": "San Francisco, 1913; Sohan Singh Bhakna president, Lala Har Dayal a key organiser.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "kakori",
+      "prompt": "What was the Kakori action?",
+      "answer": "9 August 1925: HRA members stopped a train near Lucknow and took government cash; Bismil, Ashfaqullah, Roshan Singh and Lahiri were hanged.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "hsra",
+      "prompt": "When was the HRA renamed HSRA?",
+      "answer": "September 1928, at Feroz Shah Kotla, Delhi, adding 'Socialist'.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bomb",
+      "prompt": "Why did Bhagat Singh and B.K. Dutt bomb the Assembly?",
+      "answer": "8 April 1929: to protest the Public Safety and Trade Disputes Bills and 'make the deaf hear'.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "chitt",
+      "prompt": "Who led the Chittagong Armoury Raid?",
+      "answer": "Surya Sen, 18 April 1930.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "azad",
+      "prompt": "When was the Provisional Government of Azad Hind proclaimed?",
+      "answer": "21 October 1943, Singapore, by Subhas Chandra Bose.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "trial",
+      "prompt": "Who were tried at the Red Fort in 1945?",
+      "answer": "Shah Nawaz Khan, P.K. Sahgal and G.S. Dhillon.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Revolutionary nationalism** rejected petitioning and, at times, Gandhian non-violence, holding that armed action would rouse the people and frighten the rulers. It came in two waves, after the decline of Swadeshi and after the withdrawal of Non-Cooperation."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Wave 1 (1897–1918)",
+              "text": "Secret societies in Bengal, Maharashtra, Punjab; centres abroad."
+            },
+            {
+              "label": "Wave 2 (1924–34)",
+              "text": "**HRA/HSRA** in north India; **Surya Sen's** group in Bengal."
+            },
+            {
+              "label": "INA",
+              "text": "First under **Mohan Singh** (1942), then **Bose** (1943–45), from Indian prisoners of war in South-East Asia."
+            },
+            {
+              "label": "Ideological shift",
+              "text": "From religious symbolism to **socialism, secularism, mass action**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rulers, dates and lists are in the Prelims note \"Revolutionary movements and armed struggle: Anushilan to the INA\"; this sheet holds the arguments."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "1897–1909",
+              "Early actions and societies",
+              "Chapekar brothers 1897; Anushilan Samiti 1902; Muzaffarpur 1908 (Khudiram Bose); Dhingra 1909"
+            ],
+            [
+              "1905–1915",
+              "Centres abroad; wartime plans",
+              "India House, London; Ghadar 1913; Komagata Maru 1914; Berlin Committee; Kabul government 1915"
+            ],
+            [
+              "1924–1929",
+              "HRA to HSRA",
+              "Kakori 1925; Saunders killed December 1928; Assembly bomb April 1929"
+            ],
+            [
+              "1929–1931",
+              "Jail struggle and executions",
+              "Jatin Das dies after a 63-day fast; Azad killed February 1931; Bhagat Singh, Rajguru, Sukhdev hanged 23 March 1931"
+            ],
+            [
+              "1930–1934",
+              "Bengal's second wave",
+              "Chittagong raid; Pritilata Waddedar, Kalpana Dutt"
+            ],
+            [
+              "1942–1945",
+              "INA campaign",
+              "Rani of Jhansi Regiment; Imphal–Kohima 1944; flag at Moirang"
+            ],
+            [
+              "1945–1946",
+              "INA trials and upsurge",
+              "Defence by Bhulabhai Desai, Sapru, Nehru; sentences remitted"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Bhagat Singh's writings",
+              "1929–31",
+              "Revolution means change of the social order, not the cult of the bomb"
+            ],
+            [
+              "'The Philosophy of the Bomb' (Bhagwati Charan Vohra)",
+              "1930",
+              "Reply to Gandhi's 'The Cult of the Bomb'"
+            ],
+            [
+              "Naujawan Bharat Sabha",
+              "1926",
+              "Open youth front in Punjab; secular pledge"
+            ],
+            [
+              "Rowlatt (Sedition) Committee Report",
+              "1918",
+              "Official record of the first wave; led to the Rowlatt Act"
+            ],
+            [
+              "Bose at Haripura and Tripuri",
+              "1938; 1939",
+              "Congress president; resigned; Forward Bloc 1939"
+            ],
+            [
+              "Azad Hind recognised by Axis states",
+              "1943",
+              "Andaman and Nicobar renamed Shaheed and Swaraj"
+            ],
+            [
+              "Bipan Chandra",
+              "1988",
+              "Revolutionaries widened the idea of freedom to include social emancipation"
+            ],
+            [
+              "Leonard Gordon, Brothers Against the Raj",
+              "1990",
+              "Standard study of Subhas and Sarat Bose"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Means",
+              "text": "Individual violence could not mobilise masses, and invited repression; revolutionaries themselves said so after 1929."
+            },
+            {
+              "label": "Label",
+              "text": "Colonial records say 'terrorists'; nationalist writing says 'revolutionaries'; the difference lies in aims and targets."
+            },
+            {
+              "label": "Early religious idiom",
+              "text": "Oaths before Kali or the Gita limited Muslim participation in the first wave."
+            },
+            {
+              "label": "Bose and the Axis",
+              "text": "Defended as 'enemy's enemy' for India's freedom; criticised for alliance with fascist powers."
+            },
+            {
+              "label": "INA's military failure",
+              "text": "Dependent on Japanese supply and strategy; collapse after Imphal."
+            },
+            {
+              "label": "Gandhi and Bhagat Singh",
+              "text": "Debate on whether Gandhi could have pressed harder for commutation in 1931."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Impact of the HSRA",
+              "text": "Made 'Inquilab Zindabad' a national slogan; turned youth to socialism."
+            },
+            {
+              "label": "Impact of the INA",
+              "text": "Trials united Congress, League and public opinion; disaffection reached the armed forces (RIN mutiny, 1946)."
+            },
+            {
+              "label": "British reading",
+              "text": "The Indian Army could no longer be relied on to hold India."
+            },
+            {
+              "label": "Commemoration",
+              "text": "23 January observed as Parakram Diwas since 2021; Bose's statue at India Gate unveiled in 2022."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Present revolutionaries as a complementary stream to the mass movement, not its rival."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "They failed in arms and succeeded in spirit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Assess the contribution of the revolutionary nationalists and the INA to the freedom struggle. (15 marks)",
+          "steps": [
+            "Intro: two waves and the INA; why youth turned to arms.",
+            "First wave: societies, Ghadar; patriotism and sacrifice; limits.",
+            "Second wave: HSRA's socialism and secularism; Bhagat Singh's ideas; Chittagong.",
+            "INA: organisation, campaign, trials; communal unity in its ranks.",
+            "Limits: no mass base; dependence on foreign powers.",
+            "Assessment: inspired the nation, radicalised goals, undermined the army's loyalty; hastened British exit.",
+            "For 10 marks: merge the two waves."
+          ],
+          "answer": "Revolutionaries and the INA could not defeat the Raj militarily, but they radicalised nationalism and convinced Britain it could not count on Indian soldiers."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Assess: contribution of revolutionaries; wants impact against limits."
+            },
+            {
+              "angle": "Trace: ideological evolution from Anushilan to HSRA; wants religion to socialism."
+            },
+            {
+              "angle": "Evaluate: Subhas Bose's role; wants Congress years, INA, debate on means."
+            },
+            {
+              "angle": "Discuss: significance of the INA trials; wants public response and effect on the army."
+            },
+            {
+              "angle": "Compare: Gandhian and revolutionary methods; wants aims shared, means differing."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

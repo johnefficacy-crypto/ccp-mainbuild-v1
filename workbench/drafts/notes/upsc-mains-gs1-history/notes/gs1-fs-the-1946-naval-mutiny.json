@@ -1,0 +1,320 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-fs-the-1946-naval-mutiny",
+  "title": "The 1946 Royal Indian Navy mutiny",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Revolt of 1857 and Freedom Struggle",
+    "topic_id": "bf7df2a9-ca55-4f93-a53a-4b0212e4381f",
+    "microtopic_id": "4c421999-dc39-4388-b697-f106d0ac402f",
+    "microtopic_name": "The 1946 Naval Mutiny"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Bipan Chandra et al., India's Struggle for Independence (Penguin), chapter 37: Post-War National Upsurge",
+    "B.C. Dutt, Mutiny of the Innocents (1971)",
+    "Report of the Royal Indian Navy Mutiny Commission of Enquiry (1946)",
+    "Sekhar Bandyopadhyay, From Plassey to Partition and After (Orient BlackSwan), chapter 8",
+    "Sumit Sarkar, Modern India 1885-1947 (Macmillan, 1983), chapter 8"
+  ],
+  "one_line": "The revolt of Royal Indian Navy ratings in February 1946, begun over food and racial abuse and joined by Bombay's workers, showed that the armed forces could no longer be relied on to hold India.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "start",
+      "prompt": "When and where did the mutiny begin?",
+      "answer": "18 February 1946, on HMIS Talwar, the signals school at Bombay.",
+      "section_key": "core"
+    },
+    {
+      "key": "spread",
+      "prompt": "How far did it spread?",
+      "answer": "To 78 ships, 20 shore establishments and about 20,000 ratings; Karachi, Madras, Calcutta, Cochin, Vizag.",
+      "section_key": "core"
+    },
+    {
+      "key": "nscc",
+      "prompt": "What body led the ratings?",
+      "answer": "The Naval Central Strike Committee; M.S. Khan president, Madan Singh vice-president.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "flags",
+      "prompt": "Which flags did the ratings hoist?",
+      "answer": "Congress tricolour, League crescent and the red flag together.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "end",
+      "prompt": "Who persuaded the ratings to surrender, and when?",
+      "answer": "Vallabhbhai Patel, supported by Jinnah; surrender on 23 February 1946.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bombay",
+      "prompt": "What happened in Bombay on 22 February?",
+      "answer": "A general strike and street fighting; over 200 civilians killed by official count.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "hind",
+      "prompt": "Which ship fought at Karachi?",
+      "answer": "HMIS Hindustan, which exchanged fire before surrendering.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **RIN mutiny** was the largest revolt in the Indian armed forces after 1857. It came amid the INA trial protests (November 1945, February 1946) and strikes in the Royal Indian Air Force (January 1946)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Immediate cause",
+              "text": "Bad food, abuse by the commanding officer of Talwar, arrest of rating B.C. Dutt for writing 'Quit India' on the ship."
+            },
+            {
+              "label": "Wider causes",
+              "text": "Racial discrimination in pay and conditions, slow demobilisation, use of Indian troops in Indonesia, INA trials."
+            },
+            {
+              "label": "Demands",
+              "text": "Better food and pay parity; release of INA prisoners and all political prisoners; withdrawal of troops from Indonesia."
+            },
+            {
+              "label": "Duration",
+              "text": "**18–23 February 1946**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Development",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "18 February",
+              "Hunger strike on Talwar",
+              "Slogan: 'No food, no work'"
+            ],
+            [
+              "19 February",
+              "Strike committee; ships in Bombay harbour join",
+              "Union Jack lowered; three flags raised"
+            ],
+            [
+              "20–21 February",
+              "Troops surround barracks; firing at Castle Barracks",
+              "Ratings man ships' guns"
+            ],
+            [
+              "21–22 February",
+              "Karachi fighting; Bombay general strike",
+              "HMIS Hindustan; mill-workers' hartal backed by communists and socialists"
+            ],
+            [
+              "23 February",
+              "Surrender on leaders' advice",
+              "Committee: 'We surrender to India, not to Britain'"
+            ],
+            [
+              "Aftermath",
+              "Enquiry; dismissals; ratings not reinstated",
+              "Commission of Enquiry report, 1946"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "B.C. Dutt, Mutiny of the Innocents",
+              "1971",
+              "Participant's account"
+            ],
+            [
+              "Aruna Asaf Ali",
+              "1946",
+              "Supported the ratings and the Bombay strike, unlike the senior leadership"
+            ],
+            [
+              "Gandhi's statement",
+              "February 1946",
+              "Criticised the violence and 'unholy combination' of Hindus and Muslims for violent ends"
+            ],
+            [
+              "Patel's assurance",
+              "23 February 1946",
+              "Congress would see there was no victimisation"
+            ],
+            [
+              "Attlee's announcement of the Cabinet Mission",
+              "19 February 1946",
+              "Decision predated the mutiny; timing is coincidental but telling"
+            ],
+            [
+              "RIAF strikes; Jabalpur signals unit",
+              "January; late February 1946",
+              "Disaffection across the services"
+            ],
+            [
+              "Sumit Sarkar",
+              "1983",
+              "Popular militancy of 1945–46 as the 'almost revolution' that leaders contained"
+            ],
+            [
+              "Bipan Chandra",
+              "1988",
+              "Upsurge showed nationalist reach into the forces; its communal unity was organisational rather than deep"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why leaders opposed it",
+              "text": "Fear of indiscipline in forces they would soon command; belief that negotiation was near success; distrust of unplanned violence."
+            },
+            {
+              "label": "Left versus Congress view",
+              "text": "A missed revolutionary opportunity, or a brave but leaderless outburst that could only be crushed."
+            },
+            {
+              "label": "Communal unity",
+              "text": "Hindus and Muslims struck together, yet it did not carry over into politics; riots followed within months."
+            },
+            {
+              "label": "No officer or army support",
+              "text": "Ratings were isolated; the army mostly obeyed orders against them."
+            },
+            {
+              "label": "Did it hasten independence",
+              "text": "Reinforced, rather than caused, a British decision already taken."
+            },
+            {
+              "label": "Aftermath",
+              "text": "Promises against victimisation were only partly kept; ratings were not absorbed into the navies after 1947."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Significance",
+              "text": "Signalled the end of the Raj's last pillar, the loyalty of the armed forces."
+            },
+            {
+              "label": "British reading",
+              "text": "Commander-in-Chief Auchinleck reported that Indian forces could not be used reliably against a national movement."
+            },
+            {
+              "label": "Recognition",
+              "text": "The mutiny is commemorated by a memorial in Colaba, Mumbai; the Government later recognised participants as freedom fighters."
+            },
+            {
+              "label": "Civil–military lesson",
+              "text": "Leaders' insistence on discipline shaped independent India's apolitical armed forces."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Place it with the INA trials and strikes as the 'post-war upsurge'."
+            },
+            {
+              "label": "Conclusion line",
+              "text": "Short in days, long in consequence: it told Britain that time had run out."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Assess the significance of the Royal Indian Navy mutiny of 1946 in the last phase of the freedom struggle. (15 marks)",
+          "steps": [
+            "Intro: 18–23 February 1946; scale.",
+            "Causes: service grievances, racial discrimination, INA trials, nationalist mood.",
+            "Course: Talwar, strike committee, Bombay and Karachi, workers' solidarity.",
+            "Attitude of leaders: Patel, Jinnah, Gandhi; Aruna Asaf Ali and the Left.",
+            "Significance: unreliable forces; communal unity in struggle; pressure on Britain; limits.",
+            "Conclusion: confirmed rather than created the decision to leave.",
+            "For 10 marks: merge causes with course."
+          ],
+          "answer": "The mutiny did not win its demands, but it proved that the armed forces, the Raj's final guarantee, shared the nation's mood."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Assess: significance of the RIN mutiny; wants effect on British policy with caution on causation."
+            },
+            {
+              "angle": "Examine: causes of the mutiny; wants immediate and underlying."
+            },
+            {
+              "angle": "Critically examine: nationalist leaders' response; wants reasons and Left critique."
+            },
+            {
+              "angle": "Discuss: post-war popular upsurge of 1945–46; wants INA, RIN, strikes, peasant movements."
+            },
+            {
+              "angle": "Comment: Hindu–Muslim unity in the mutiny; wants evidence and its limits."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
