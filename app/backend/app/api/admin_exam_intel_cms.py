@@ -4435,6 +4435,93 @@ def update_exam_phase_section(
     return {"ok": True, "audit_id": audit_id, "row": updated[0] if updated else existing | patch}
 
 
+_SECTION_SUBJECT_ADD_FIELDS = {"subject_slugs", "dry_run"}
+
+
+def _section_subject_rows(supabase, section_id: str) -> list[dict[str, Any]]:
+    return execute_or_raise(
+        "exam_phase_section_subjects.select",
+        lambda: supabase.table("exam_phase_section_subjects")
+        .select("section_id, subject_id, is_primary")
+        .eq("section_id", section_id)
+        .execute(),
+    ).data or []
+
+
+@router.post("/exam-phase-sections/{section_id}/subjects")
+def add_exam_phase_section_subjects(
+    section_id: str,
+    body: WriteEnvelope,
+    admin: dict = Depends(require_permission(PERM_CMS)),
+    __: None = Depends(_flag_enabled),
+) -> dict[str, Any]:
+    """SCOPE-RBIB-1: add SECONDARY subjects to a section that has no pattern pack.
+
+    payload: ``subject_slugs`` (non-empty list) and ``dry_run`` (default true:
+    reports what would be added and writes nothing). Add-only: it never removes
+    a subject or changes the primary, and a subject already mapped is left as it
+    is, so a re-run adds nothing. A later pattern-pack commit replaces the
+    section's whole subject list, so that pack must list these subjects too.
+    """
+    supabase = get_supabase_admin()
+    _reject_unknown(body.payload, _SECTION_SUBJECT_ADD_FIELDS, "exam_phase_section_subjects")
+    slugs = body.payload.get("subject_slugs")
+    if not isinstance(slugs, list) or not slugs or not all(isinstance(s, str) and s.strip() for s in slugs):
+        raise HTTPException(status_code=422, detail="subject_slugs must be a non-empty list of subject slugs")
+    slugs = list(dict.fromkeys(s.strip() for s in slugs))
+    dry_run = body.payload.get("dry_run", True)
+    if not isinstance(dry_run, bool):
+        raise HTTPException(status_code=422, detail="dry_run must be true or false")
+
+    section = (execute_or_raise(
+        "exam_phase_sections.select",
+        lambda: supabase.table("exam_phase_sections")
+        .select("id, exam_phase_id, subject_id, section_label").eq("id", section_id).limit(1).execute(),
+    ).data or [None])[0]
+    if not section:
+        raise HTTPException(status_code=404, detail="Exam phase section not found")
+
+    found = {r["slug"]: r for r in execute_or_raise(
+        "subjects.select",
+        lambda: supabase.table("subjects").select("id, slug, is_active").in_("slug", slugs).execute(),
+    ).data or []}
+    bad = [s for s in slugs if s not in found or found[s].get("is_active") is False]
+    if bad:
+        raise HTTPException(status_code=422, detail=f"No active subject with slug: {bad}")
+
+    before = _section_subject_rows(supabase, section_id)
+    # Readers fall back to the section's own subject only while it has no mapping
+    # row at all: adding a secondary without the primary row would drop the primary.
+    if not any(r.get("is_primary") and r["subject_id"] == section["subject_id"] for r in before):
+        raise HTTPException(status_code=409, detail="Section has no primary subject mapping row; nothing was added")
+    mapped = {r["subject_id"] for r in before}
+    to_add = [s for s in slugs if found[s]["id"] not in mapped]
+    result = {
+        "ok": True, "dry_run": dry_run, "section": section,
+        "to_add": to_add, "already_mapped": [s for s in slugs if s not in to_add],
+        "subjects": before, "audit_id": None,
+    }
+    if dry_run or not to_add:
+        return result
+
+    # ignore_duplicates: a row written since the read above is kept as it is, so
+    # a concurrent primary can never be turned into a secondary.
+    execute_or_raise(
+        "exam_phase_section_subjects.upsert",
+        lambda: supabase.table("exam_phase_section_subjects").upsert(
+            [{"section_id": section_id, "subject_id": found[s]["id"], "is_primary": False} for s in to_add],
+            on_conflict="section_id,subject_id", ignore_duplicates=True,
+        ).execute(),
+    )
+    result["subjects"] = _section_subject_rows(supabase, section_id)
+    result["audit_id"] = _audit(
+        supabase, admin, "exam_intel.cms.exam_phase_section.subjects_add",
+        entity_type="exam_phase_section", entity_id=section_id,
+        new_value={"reason": body.reason, "added": to_add, "previous": before, "subjects": result["subjects"]},
+    )
+    return result
+
+
 # ════════════════════════════════════════════════════════════════════════
 #  Exam competition metrics — list (create/patch above)
 # ════════════════════════════════════════════════════════════════════════

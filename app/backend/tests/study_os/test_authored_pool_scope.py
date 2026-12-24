@@ -115,7 +115,7 @@ def test_resolver_maps_the_three_regulatory_slugs():
 
 
 def test_resolver_unknown_slug_gets_no_key():
-    for slug in ("upsc-cse", "rbi-grade-b", "sebi", "", None):
+    for slug in ("upsc-cse", "national-nabard-grade-a", "sebi", "", None):
         assert scope.topic_key_for_exam_slug(slug) is None
 
 
