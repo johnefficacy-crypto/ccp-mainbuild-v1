@@ -74,9 +74,23 @@ def _shape_course(c: dict[str, Any]) -> dict[str, Any]:
         "refund_window_days": c.get("refund_window_days"),
         "is_affiliate": c.get("is_affiliate") or False,
         "affiliate_disclosure": c.get("affiliate_disclosure"),
+        # MARKET-ADMIN-1: an external listing (a book on a store) carries its link.
+        "delivery_model": c.get("delivery_model"),
+        "external_url": _external_url(c),
+        "preview_url": _https_or_none(c.get("preview_video_url")),
         # LIST-1: "pay the seller directly" listing (migration 351).
         **listing_fields(c),
     }
+
+
+def _https_or_none(value: Any) -> str | None:
+    return value if isinstance(value, str) and value.startswith("https://") and " " not in value else None
+
+
+def _external_url(c: dict[str, Any]) -> str | None:
+    if c.get("delivery_model") != "affiliate_external":
+        return None
+    return _https_or_none(c.get("external_product_url"))
 
 
 def _course_select(with_listing: bool = True) -> str:
@@ -85,6 +99,7 @@ def _course_select(with_listing: bool = True) -> str:
         "original_price_inr, level, language, exam_tags, total_lessons, "
         "total_duration_mins, avg_rating, total_enrollments, status, "
         "refund_window_days, is_affiliate, affiliate_disclosure, "
+        "delivery_model, external_product_url, preview_video_url, "
         + (f"{LISTING_COLUMNS}, " if with_listing else "")
         + "profiles!instructor_id ( full_name )"
     )

@@ -108,6 +108,9 @@ export default function ResourceDetail() {
   const paidLocked = !isFree && !PAYMENTS_ENABLED;
   // LIST-1: a priced listing with a seller link is paid to the seller directly.
   const directPay = isDirectPay(r);
+  // MARKET-ADMIN-1: a book (or anything else sold on another site) links out.
+  const externalUrl = typeof r.external_url === "string" && r.external_url.startsWith("https://") ? r.external_url : "";
+  const previewUrl = typeof r.preview_url === "string" && r.preview_url.startsWith("https://") ? r.preview_url : "";
   const paidAction = (testId) => directPay ? (
     <DirectPayButton listingId={String(r.id || id)} sellerName={r.seller_name} sellerPaymentUrl={r.seller_payment_url} />
   ) : (
@@ -129,7 +132,11 @@ export default function ResourceDetail() {
       <div className="grid lg:grid-cols-3 gap-6">
         <div className="lg:col-span-2 space-y-5">
           <div className="soft-card rounded-3xl overflow-hidden">
-            <div className="h-40" style={{ background: r.cover || "#F1E1CD" }} />
+            {r.thumbnail ? (
+              <div className="h-40 bg-cover bg-center" style={{ backgroundColor: "#F1E1CD", backgroundImage: `url(${JSON.stringify(r.thumbnail)})` }} />
+            ) : (
+              <div className="h-40" style={{ background: r.cover || "#F1E1CD" }} />
+            )}
             <div className="p-6">
               <div className="text-[11px] uppercase tracking-widest text-muted-foreground">{r.type}</div>
               <h1 className="font-heading text-3xl font-semibold mt-1">{r.title}</h1>
@@ -148,6 +155,20 @@ export default function ResourceDetail() {
             </div>
           </div>
 
+          {r.description || r.short_description || previewUrl ? (
+            <div className="soft-card rounded-2xl p-6" data-testid="resource-about">
+              <h2 className="font-heading text-xl font-semibold">About this listing</h2>
+              <p className="mt-3 text-sm text-muted-foreground whitespace-pre-line">{r.description || r.short_description}</p>
+              {previewUrl ? (
+                <a href={previewUrl} target="_blank" rel="noopener noreferrer" className="mt-3 inline-block text-sm link-under font-semibold" data-testid="resource-preview-link">
+                  See a sample ↗<span className="sr-only"> (opens in a new tab)</span>
+                </a>
+              ) : null}
+            </div>
+          ) : null}
+
+          {/* A listing (notes, a lecture, a book) has no lessons; a course always shows its curriculum. */}
+          {(r.sections || []).length || !(r.listing_type || externalUrl) ? (
           <div className="soft-card rounded-2xl p-6">
             <h2 className="font-heading text-xl font-semibold">Curriculum</h2>
             <ul className="mt-3 space-y-2">
@@ -168,6 +189,7 @@ export default function ResourceDetail() {
               ))}
             </ul>
           </div>
+          ) : null}
 
           <div className="soft-card rounded-2xl p-6">
             <h2 className="font-heading text-xl font-semibold">Reviews</h2>
@@ -194,7 +216,22 @@ export default function ResourceDetail() {
           </div>
           {error ? <div className="mt-2 text-xs text-rose-700" data-testid="resource-purchase-error">{error}</div> : null}
 
-          {state === "enrolled" ? (
+          {externalUrl ? (
+            <div data-testid="external-block">
+              <a
+                href={externalUrl}
+                target="_blank"
+                rel={r.is_affiliate ? "noopener noreferrer sponsored" : "noopener noreferrer"}
+                className="btn btn-primary w-full mt-4 inline-flex justify-center"
+                data-testid="external-link"
+              >
+                View on the seller&rsquo;s site ↗<span className="sr-only"> (opens in a new tab)</span>
+              </a>
+              <p className="mt-2 text-xs text-muted-foreground" data-testid="external-note">
+                Sold on another site. Career Copilot does not sell, ship or refund this item. The price there may differ.
+              </p>
+            </div>
+          ) : state === "enrolled" ? (
             <Link to={`/app/marketplace/${id}/learn`} className="btn btn-primary w-full mt-4 inline-flex justify-center" data-testid="continue-btn">
               Continue learning
             </Link>
@@ -216,7 +253,7 @@ export default function ResourceDetail() {
             </button>
           )}
 
-          {directPay ? null : (
+          {directPay || externalUrl ? null : (
             <div className="mt-5 pt-5 border-t border-border text-sm text-muted-foreground space-y-2">
               <div>Lifetime access after purchase</div>
               <div>Community discussion thread included</div>

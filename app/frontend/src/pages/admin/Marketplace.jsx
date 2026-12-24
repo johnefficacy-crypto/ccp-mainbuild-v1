@@ -2,15 +2,16 @@ import React, { useCallback, useEffect, useState } from "react";
 import { AlertTriangle, Store } from "lucide-react";
 import { api, getApiErrorMessage } from "../../lib/api";
 import { EmptyState, LoadingSkeleton, StatusBadge } from "../../shared/ui/core";
-import SellerListingEditor from "../../features/marketplace/SellerListingEditor";
+import ListingForm, { kindOf } from "../../features/marketplace/ListingForm";
+import ProvidersPanel from "../../features/marketplace/ProvidersPanel";
 import { ListingTypeBadge } from "../../features/marketplace/directPay";
 
 const TABS = [
   { id: "overview", label: "Overview" },
-  { id: "courses", label: "Courses" },
+  { id: "courses", label: "Listings" },
   { id: "orders", label: "Orders" },
   { id: "refunds", label: "Refunds" },
-  { id: "providers", label: "Providers" },
+  { id: "providers", label: "Mentors & sellers" },
   { id: "flags", label: "Flags" },
 ];
 
@@ -22,8 +23,8 @@ export default function AdminMarketplace() {
       <header className="flex flex-wrap items-start justify-between gap-3">
         <div>
           <div className="text-[11px] uppercase tracking-[0.22em] text-muted-foreground font-semibold">Marketplace admin</div>
-          <h1 className="mt-1 font-heading text-3xl font-semibold tracking-tight">Courses, orders, refunds.</h1>
-          <p className="mt-1 text-sm text-muted-foreground">Manage paid course inventory and money flow. Every write here is audited.</p>
+          <h1 className="mt-1 font-heading text-3xl font-semibold tracking-tight">Listings, mentors, orders.</h1>
+          <p className="mt-1 text-sm text-muted-foreground">Create and publish notes, lectures, products and books, and choose who is a mentor or seller. Every write here is audited.</p>
         </div>
       </header>
 
@@ -48,7 +49,7 @@ export default function AdminMarketplace() {
       {tab === "courses" && <CoursesTab />}
       {tab === "orders" && <OrdersTab />}
       {tab === "refunds" && <RefundsTab />}
-      {tab === "providers" && <ProvidersTab />}
+      {tab === "providers" && <ProvidersPanel />}
       {tab === "flags" && <FlagsTab />}
     </div>
   );
@@ -89,7 +90,8 @@ function CoursesTab() {
   const [loading, setLoading] = useState(true);
   const [filter, setFilter] = useState("all");
   const [error, setError] = useState("");
-  const [editing, setEditing] = useState(null);
+  const [editing, setEditing] = useState(null); // null | "new" | listing id
+  const [notice, setNotice] = useState("");
 
   const refresh = useCallback(() => {
     setLoading(true);
@@ -117,6 +119,23 @@ function CoursesTab() {
 
   return (
     <section className="soft-card rounded-2xl p-5 space-y-3" data-testid="mkt-tab-content-courses">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <p className="text-xs text-muted-foreground">A draft is invisible to learners until you publish it.</p>
+        <button type="button" className="btn btn-primary text-xs" onClick={() => { setNotice(""); setEditing("new"); }} data-testid="new-listing-btn">
+          New listing
+        </button>
+      </div>
+      {editing === "new" ? (
+        <ListingForm
+          onCancel={() => setEditing(null)}
+          onSaved={(saved) => {
+            setEditing(null);
+            setNotice(`“${saved.title}” saved as a draft. Publish it when it is ready.`);
+            refresh();
+          }}
+        />
+      ) : null}
+      {notice ? <div role="status" className="text-xs text-emerald-800" data-testid="listing-notice">{notice}</div> : null}
       <div className="flex flex-wrap gap-2">
         {["all", "draft", "published", "archived"].map((s) => (
           <button
@@ -133,7 +152,9 @@ function CoursesTab() {
       </div>
       {error ? <div className="text-xs text-rose-700">{error}</div> : null}
       {loading ? <LoadingSkeleton variant="rows" /> : null}
-      {!loading && items.length === 0 ? <EmptyState icon={Store} title="No courses" description="Nothing matches this filter." /> : null}
+      {!loading && items.length === 0 ? (
+        <EmptyState icon={Store} title="No listings" description={filter === "all" ? "Create the first one with New listing." : "Nothing matches this filter."} />
+      ) : null}
       <div className="grid gap-2">
         {items.map((c) => (
           <article key={c.id} className="rounded-xl border border-border bg-white/60 p-3" data-testid={`admin-course-${c.id}`}>
@@ -144,21 +165,23 @@ function CoursesTab() {
                   ₹{Number(c.price_inr || 0).toLocaleString()} · {c.level} · {c.language} ·{" "}
                   <StatusBadge status={c.status === "published" ? "verified" : c.status === "archived" ? "rejected" : "pending"} label={c.status} />
                 </div>
-                {c.listing_type || c.seller_payment_url ? (
+                {c.listing_type || c.seller_payment_url || c.external_product_url ? (
                   <div className="mt-1 flex flex-wrap items-center gap-2 text-xs text-muted-foreground" data-testid={`admin-course-listing-${c.id}`}>
-                    <ListingTypeBadge type={c.listing_type} />
+                    {kindOf(c) === "book" ? <span className="font-semibold">Book</span> : <ListingTypeBadge type={c.listing_type} />}
                     {c.seller_payment_url ? <span>Pays {c.seller_name || "the seller"} directly</span> : null}
+                    {c.external_product_url ? <span>Sold on another site</span> : null}
                   </div>
                 ) : null}
               </div>
               <div className="flex gap-2">
                 <button
+                  type="button"
                   className="btn btn-ghost text-xs"
-                  data-testid={`edit-seller-${c.id}`}
+                  data-testid={`edit-listing-${c.id}`}
                   aria-expanded={editing === c.id}
-                  onClick={() => setEditing(editing === c.id ? null : c.id)}
+                  onClick={() => { setNotice(""); setEditing(editing === c.id ? null : c.id); }}
                 >
-                  Edit seller listing
+                  Edit
                 </button>
                 {c.status !== "published" && (
                   <button className="btn btn-primary text-xs" data-testid={`publish-${c.id}`} onClick={() => act(c.id, "publish")}>
@@ -173,14 +196,17 @@ function CoursesTab() {
               </div>
             </div>
             {editing === c.id ? (
-              <SellerListingEditor
-                course={c}
-                onCancel={() => setEditing(null)}
-                onSaved={(saved) => {
-                  setItems((prev) => prev.map((x) => (x.id === c.id ? { ...x, ...saved } : x)));
-                  setEditing(null);
-                }}
-              />
+              <div className="mt-3">
+                <ListingForm
+                  course={c}
+                  onCancel={() => setEditing(null)}
+                  onSaved={(saved) => {
+                    setItems((prev) => prev.map((x) => (x.id === c.id ? { ...x, ...saved } : x)));
+                    setEditing(null);
+                    setNotice(`“${saved.title}” saved.`);
+                  }}
+                />
+              </div>
             ) : null}
           </article>
         ))}
@@ -324,32 +350,6 @@ function RefundsTab() {
         ))}
         {!loading && !items.length ? <div className="text-sm text-muted-foreground">No refunds.</div> : null}
       </div>
-    </section>
-  );
-}
-
-function ProvidersTab() {
-  const [items, setItems] = useState([]);
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    api
-      .get("/api/admin/marketplace/providers")
-      .then((d) => setItems(d.items || []))
-      .catch(() => setItems([]))
-      .finally(() => setLoading(false));
-  }, []);
-
-  if (loading) return <LoadingSkeleton variant="rows" />;
-  if (!items.length) return <EmptyState icon={Store} title="No providers" description="Instructors will appear here once added." />;
-  return (
-    <section className="soft-card rounded-2xl p-5 space-y-2" data-testid="mkt-tab-content-providers">
-      {items.map((p) => (
-        <div key={p.id} className="rounded-xl border border-border bg-white/60 p-3" data-testid={`provider-${p.id}`}>
-          <div className="font-semibold">{p.full_name}</div>
-          <div className="text-xs text-muted-foreground">{p.instructor_bio?.slice(0, 200) || "—"}</div>
-        </div>
-      ))}
     </section>
   );
 }
