@@ -3,6 +3,7 @@ admin metrics routes, the purge job and the PRIV-1 registry entry."""
 from __future__ import annotations
 
 from datetime import UTC, datetime, timedelta
+from types import SimpleNamespace
 
 import pytest
 from fastapi import FastAPI
@@ -228,7 +229,10 @@ def test_bad_props_are_rejected(client, sb):
     assert sb.events == []
 
 
-def test_the_endpoint_is_rate_limited_per_caller(client, sb):
+def test_the_endpoint_is_rate_limited_per_caller(client, sb, monkeypatch):
+    # The bucket refills one token a second, so on a slow runner 60 real requests
+    # can earn a 61st. Hold the limiter's clock still while they are spent.
+    monkeypatch.setattr(rate_limit, "time", SimpleNamespace(time=lambda: 1_000.0))
     for _ in range(60):
         assert client.post("/api/events", json={"event": "otp_requested"}).status_code == 204
     assert client.post("/api/events", json={"event": "otp_requested"}).status_code == 429
