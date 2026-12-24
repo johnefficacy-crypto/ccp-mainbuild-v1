@@ -221,9 +221,9 @@
             {
               "key": "p-sg",
               "claim": "UN Secretary-General",
-              "value": "António Guterres's term ends 31 December 2026; successor not appointed as of early December 2026",
-              "as_of": "2026-12-04",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "value": "No successor agreed; Security Council recommended Catherine Pollard as caretaker for January-February 2027",
+              "as_of": "2026-12-21",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-01-31",
               "institution": "United Nations"
             },
@@ -232,7 +232,7 @@
               "claim": "Members elected to the Security Council for 2027-28",
               "value": "Austria, Kyrgyzstan, Portugal, Trinidad and Tobago, Zimbabwe",
               "as_of": "2026-06-03",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-06-01",
               "institution": "United Nations General Assembly"
             }

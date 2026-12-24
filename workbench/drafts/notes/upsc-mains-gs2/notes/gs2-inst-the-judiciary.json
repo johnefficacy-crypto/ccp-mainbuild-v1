@@ -219,7 +219,7 @@
               "claim": "Sanctioned strength of the Supreme Court, including the Chief Justice",
               "value": "38, raised from 34 in 2026",
               "as_of": "2026-10-01",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-06-01",
               "institution": "Department of Justice"
             },
@@ -228,7 +228,7 @@
               "claim": "Chief Justice of India",
               "value": "Justice Surya Kant, 53rd Chief Justice, since 24 November 2025",
               "as_of": "2025-11-24",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-02-15",
               "institution": "Supreme Court of India"
             },
@@ -237,7 +237,7 @@
               "claim": "Cases pending in all courts",
               "value": "More than 5 crore, about 85% of them in district and subordinate courts",
               "as_of": "2025-01-01",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-04-30",
               "institution": "National Judicial Data Grid"
             }

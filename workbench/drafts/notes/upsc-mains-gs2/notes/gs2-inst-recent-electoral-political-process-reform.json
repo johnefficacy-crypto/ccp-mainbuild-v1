@@ -194,7 +194,7 @@
               "claim": "Special Intensive Revision of electoral rolls",
               "value": "Begun in Bihar in June 2025; extended to 12 States and Union Territories from November 2025",
               "as_of": "2025-11-04",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Election Commission of India"
             },
@@ -203,7 +203,7 @@
               "claim": "Supreme Court on the Bihar revision",
               "value": "Interim orders: publish deleted names with reasons; accept Aadhaar as a twelfth document",
               "as_of": "2025-09-08",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Supreme Court of India"
             },
@@ -212,7 +212,7 @@
               "claim": "Constitution (129th Amendment) Bill, 2024 on simultaneous elections",
               "value": "Before a Joint Parliamentary Committee; not passed",
               "as_of": "2026-07-11",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Lok Sabha Secretariat"
             },
@@ -221,16 +221,16 @@
               "claim": "Constitution (130th Amendment) Bill, 2025 (ministers in custody for 30 days lose office)",
               "value": "Before a Joint Parliamentary Committee; not passed",
               "as_of": "2026-07-17",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Lok Sabha Secretariat"
             },
             {
               "key": "p-132",
               "claim": "Constitution (132nd Amendment) Bill, 2026 (Lok Sabha up to 850 seats; delimitation; women's reservation)",
-              "value": "Passed by both Houses in December 2026; State ratification and assent awaited",
-              "as_of": "2026-12-03",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "value": "Now the Constitution (107th Amendment) Act, 2026: ratified by 14 States; in force 12 December 2026",
+              "as_of": "2026-12-12",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of Law and Justice"
             },
@@ -239,7 +239,7 @@
               "claim": "Chief Election Commissioner",
               "value": "Gyanesh Kumar, since 19 February 2025",
               "as_of": "2025-02-19",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Election Commission of India"
             }

@@ -215,7 +215,7 @@
               "claim": "Gross enrolment ratio in higher education (AISHE 2021-22)",
               "value": "28.4%; NEP target 50% by 2035",
               "as_of": "2024-01-25",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-06-01",
               "institution": "Ministry of Education (All India Survey on Higher Education)"
             },
@@ -224,7 +224,7 @@
               "claim": "Literacy rate (Census 2011)",
               "value": "74.04%: male 82.14%, female 65.46%",
               "as_of": "2011-03-01",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-06-01",
               "institution": "Registrar General and Census Commissioner"
             }

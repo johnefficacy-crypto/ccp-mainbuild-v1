@@ -224,16 +224,16 @@
               "claim": "18th BRICS summit",
               "value": "New Delhi, 12-13 September 2026, under India's chairship; no new members announced",
               "as_of": "2026-09-13",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of External Affairs"
             },
             {
               "key": "p-g20-2026",
               "claim": "G20 presidency for 2026",
-              "value": "United States; summit scheduled at Miami, 14-15 December 2026",
-              "as_of": "2026-12-13",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "value": "United States; Miami summit, 14-15 December 2026, adopted the Doral Declaration; UK presides in 2027",
+              "as_of": "2026-12-15",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "G20; Ministry of External Affairs"
             },
@@ -242,7 +242,7 @@
               "claim": "IORA chair",
               "value": "India, 2025-27",
               "as_of": "2025-11-01",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-06-01",
               "institution": "Indian Ocean Rim Association"
             }

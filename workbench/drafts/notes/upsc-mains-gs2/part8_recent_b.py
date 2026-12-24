@@ -176,7 +176,7 @@ ucf | Urban Challenge Fund | ₹1 lakh crore announced in the 2025-26 Budget for
 p-gst | GST rate changes | Two main slabs of 5% and 18% from 22 September 2025; individual health and life insurance exempt | 2025-09-22 | {S} | GST Council
 ejagriti | e-Jagriti platform | Launched January 2025 as the single portal for filing and hearing consumer cases | 2025-01-01 | {S} | Department of Consumer Affairs
 surya | PM Surya Ghar: Muft Bijli Yojana | Target of 1 crore households; 10 lakh installations crossed in March 2025 | 2025-03-10 | {S} | Ministry of New and Renewable Energy
-legal | Jan Vishwas (Amendment of Provisions) Bill, 2025 | Introduced August 2025 to decriminalise minor offences in 16 Central Acts; referred to a Select Committee | 2025-08-18 | {S} | Ministry of Commerce and Industry
+legal | Jan Vishwas (Amendment of Provisions) Bill, 2026 | Passed 2 April 2026: 79 Central Acts, 717 provisions decriminalised; replaced the 2025 Bill | 2026-04-02 | {S} | Ministry of Commerce and Industry
 """))
 
     n.append(N("sj", "recent-health-nutrition-welfare", "Recent developments: health & nutrition welfare",
@@ -347,7 +347,7 @@ waqf | Waqf (Amendment) Act, 2025 | In force April 2025; Supreme Court interim o
 ucc | Uniform Civil Code, Uttarakhand | In force from 27 January 2025 | 2025-01-27 | {S} | Government of Uttarakhand
 dharti | Dharti Aaba Janjatiya Gram Utkarsh Abhiyan | Launched 2 October 2024; ₹79,156 crore; about 63,000 tribal-majority villages | 2024-10-02 | {S} | Ministry of Tribal Affairs
 p-vbg | Rural employment guarantee | VB-G RAM G Act, 2025 replaced MGNREGA from 1 July 2026; 125 days | 2026-07-01 | {S} | Ministry of Rural Development
-p-132 | Women's reservation | 132nd Amendment Bill (passed December 2026) links it to the first delimitation under it; ratification awaited | 2026-12-03 | {S} | Ministry of Law and Justice
+p-132 | Women's reservation | The 107th Amendment Act (in force 12 December 2026) links it to the first delimitation under that Act | 2026-12-12 | {S} | Ministry of Law and Justice
 """))
 
     n.append(N("ir", "recent-connectivity-security-new-frontier-diplomacy", "Recent developments: connectivity, security & new-frontier diplomacy",
@@ -516,10 +516,10 @@ Comment: selection of the UN Secretary-General; wants process and reform demands
 """,
         PRE=["pre-sci-ir-united-nations-system-and-principal-organs", "pre-sci-ir-global-summits-declarations-and-compacts"], ANGLE="Developments of 2025-26; static structure is in the Prelims notes and the 'Global institutions' sheet.",
         FIGS=f"""
-p-sg | UN Secretary-General | António Guterres's term ends 31 December 2026; successor not appointed as of early December 2026 | 2026-12-04 | 2027-01-31 | United Nations
+p-sg | UN Secretary-General | No successor agreed; Security Council recommended Catherine Pollard as caretaker for January-February 2027 | 2026-12-21 | 2027-01-31 | United Nations
 p-unsc | Elected to the Security Council for 2027-28 | Austria, Kyrgyzstan, Portugal, Trinidad and Tobago, Zimbabwe | 2026-06-03 | {S} | United Nations General Assembly
 p-brics | 18th BRICS summit | New Delhi, 12-13 September 2026, India in the chair; no new members announced; China chairs in 2027 | 2026-09-13 | {S} | Ministry of External Affairs
-p-g20 | G20, 2026 | United States presidency; summit scheduled at Miami, 14-15 December 2026 | 2026-12-13 | {S} | G20
+p-g20 | G20, 2026 | Miami summit, 14-15 December 2026: Doral Declaration, not endorsed by Brazil; UK presides in 2027 | 2026-12-15 | {S} | G20
 p-mc14 | WTO 14th Ministerial Conference | E-commerce customs-duty moratorium lapsed on 30 March 2026, the first lapse since 1998 | 2026-03-30 | {S} | World Trade Organization
 p-cop31 | COP31 | Antalya, November 2026, with Australia leading negotiations; ended without a cover decision | 2026-11-22 | {S} | UNFCCC
 p-who | WHO Pandemic Agreement | Adopted 20 May 2025; not open for signature until the pathogen access and benefit-sharing annex is agreed | 2026-05-31 | {S} | World Health Organization
@@ -659,7 +659,7 @@ Tariff episode: Washington linked duties to trade imbalances and Russian oil; In
 Russia balance: Cheap energy and legacy arms against sanctions exposure.
 China: Economic interdependence without strategic trust.
 Trade-pact trade-offs: Market access gains against competition for domestic agriculture, dairy and small firms, and carbon-border costs.
-Quad momentum: Summit timing slipped amid bilateral strains.
+Quad momentum: No leaders' summit between September 2024 and November 2026.
 Credibility: Partners on each side question how far India will align in a crisis.
 """,
         WF="""
@@ -692,11 +692,11 @@ Comment: cautious normalisation with China; wants steps and limits.
         PRE="pre-sci-ir-india-and-major-powers", ANGLE="Developments of 2025-26; static assessment is in 'Major powers'.",
         CONTESTED="India-US tariff dispute; purchases of Russian oil; China normalisation.",
         FIGS=f"""
-p-us | India-US trade arrangement | Interim framework announced February 2026, US tariff cut to 18% | 2026-02-20 | {S} | Ministry of Commerce and Industry
+p-us | India-US trade arrangement | Interim framework February 2026 (US tariff 18%); interim agreement concluded December 2026 (17%) | 2026-12-15 | {S} | Ministry of Commerce and Industry
 p-ru | India-Russia 23rd annual summit | New Delhi, 4-5 December 2025; trade target of USD 100 billion by 2030 | 2025-12-05 | {S} | Ministry of External Affairs
-p-eu | India-EU Free Trade Agreement | Negotiations concluded 27 January 2026; entry into force awaited | 2026-12-01 | {S} | Ministry of Commerce and Industry
+p-eu | India-EU Free Trade Agreement | Concluded 27 January 2026; signed at Brussels on 16 December 2026; entry into force awaited | 2026-12-16 | {S} | Ministry of Commerce and Industry
 p-uk | India-UK CETA | Signed 24 July 2025; in force from July 2026 | 2026-07-15 | {S} | Ministry of Commerce and Industry
-quad | Quad Leaders' Summit | Sixth summit at Wilmington, 21 September 2024; India was the next host; no summit was held in 2025 | 2025-12-31 | {S} | Ministry of External Affairs
+quad | Quad Leaders' Summit | Held at Manila on 17 November 2026, the first since Wilmington (2024); none was held in 2025 | 2026-11-17 | {S} | Ministry of External Affairs
 p-h1b | US H-1B visa | September 2025 proclamation set a USD 100,000 payment for new petitions; Indians hold about 70% of these visas | 2025-09-21 | {S} | Ministry of External Affairs
 p-partners | Largest trading partners, 2024-25 | United States about USD 132 billion; China about USD 128 billion | 2025-04-15 | {S} | Ministry of Commerce and Industry
 """))

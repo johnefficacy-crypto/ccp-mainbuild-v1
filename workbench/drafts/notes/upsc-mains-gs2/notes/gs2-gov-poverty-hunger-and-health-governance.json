@@ -214,7 +214,7 @@
               "claim": "Out-of-pocket share of total health expenditure (National Health Accounts 2021-22)",
               "value": "39.4%; government health expenditure 1.84% of GDP",
               "as_of": "2024-09-25",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-06-01",
               "institution": "National Health Systems Resource Centre, Ministry of Health and Family Welfare"
             },
@@ -223,7 +223,7 @@
               "claim": "India in the Global Hunger Index 2026",
               "value": "Rank 100 of 122; score 24.1 ('serious'); the Government disputes the method",
               "as_of": "2026-10-14",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-06-01",
               "institution": "Concern Worldwide and Welthungerhilfe (non-official)"
             }

@@ -87,7 +87,7 @@ Comment: trust in EVMs; wants VVPAT rulings and safeguards.
         FIGS="""
 turnout-2024 | Turnout in the 2024 Lok Sabha election | About 66% of roughly 97 crore electors | 2024-06-04 | 2027-06-01 | Election Commission of India
 p-129 | Constitution (129th Amendment) Bill, 2024 on simultaneous elections | Before a Joint Parliamentary Committee; not passed | 2026-07-11 | 2027-03-31 | Lok Sabha Secretariat
-p-132 | Constitution (132nd Amendment) Bill, 2026 (Lok Sabha up to 850 seats; delimitation; women's reservation) | Passed by both Houses in December 2026; State ratification and assent awaited | 2026-12-03 | 2027-03-31 | Lok Sabha Secretariat
+p-132 | Constitution (132nd Amendment) Bill, 2026 (Lok Sabha up to 850 seats; delimitation; women's reservation) | Now the Constitution (107th Amendment) Act, 2026: ratified by 14 States; in force 12 December 2026 | 2026-12-12 | 2027-03-31 | Lok Sabha Secretariat
 p-census | Next census | Population count February 2027; reference date 1 March 2027 | 2026-04-01 | 2027-04-30 | Registrar General and Census Commissioner
 """))
 

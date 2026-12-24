@@ -195,7 +195,7 @@
               "claim": "Special Reference No. 1 of 2025 (advisory opinion)",
               "value": "20 November 2025: no judicially fixed timelines and no deemed assent under Articles 200 and 201",
               "as_of": "2025-11-20",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Supreme Court of India"
             },
@@ -204,16 +204,16 @@
               "claim": "Sixteenth Finance Commission (2026-27 to 2030-31)",
               "value": "States' share kept at 41%; income distance 42.5%; new 10% weight for contribution to GDP",
               "as_of": "2026-02-01",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of Finance"
             },
             {
               "key": "p-132",
               "claim": "Constitution (132nd Amendment) Bill, 2026",
-              "value": "Passed by both Houses in December 2026: Lok Sabha up to 850 seats, each State's seats up 50%; ratification awaited",
-              "as_of": "2026-12-03",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "value": "107th Amendment Act, in force 12 December 2026: Lok Sabha up to 850 seats; each State's seats up 50%",
+              "as_of": "2026-12-12",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of Law and Justice"
             },
@@ -222,7 +222,7 @@
               "claim": "Constitution (131st Amendment) Bill, 2026",
               "value": "Defeated in the Lok Sabha on 17 April 2026 for want of a two-thirds majority",
               "as_of": "2026-04-17",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Lok Sabha Secretariat"
             },
@@ -231,7 +231,7 @@
               "claim": "Census 2027",
               "value": "Reference date 1 March 2027; digital; caste to be enumerated in the population phase",
               "as_of": "2026-01-07",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Office of the Registrar General of India"
             },
@@ -240,7 +240,7 @@
               "claim": "Jammu and Kashmir",
               "value": "Union Territory with a legislature; statehood not restored",
               "as_of": "2026-10-31",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of Home Affairs"
             },
@@ -249,7 +249,7 @@
               "claim": "President's Rule in Manipur",
               "value": "Imposed 13 February 2025; revoked 4 February 2026",
               "as_of": "2026-02-04",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of Home Affairs"
             }
@@ -333,7 +333,7 @@
           "steps": [
             "Intro: federalism as basic structure (Bommai); 'indestructible Union of destructible States'.",
             "Assent: Tamil Nadu judgment, then the Reference opinion; what remains open.",
-            "Representation: frozen seats, the 132nd Amendment Bill, concerns of slow-growing States.",
+            "Representation: frozen seats, the 107th Amendment Act (2026), concerns of slow-growing States.",
             "Finance: Sixteenth Finance Commission, GST changes, cesses.",
             "Assessment: cooperative institutions under-used; litigation fills the gap.",
             "Way forward: Punchhi, Inter-State Council, consensus formula.",

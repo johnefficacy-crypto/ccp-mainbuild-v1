@@ -209,7 +209,7 @@
               "claim": "Caste enumeration",
               "value": "To be done in the population phase of Census 2027 (reference date 1 March 2027)",
               "as_of": "2026-01-07",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Office of the Registrar General of India"
             },
@@ -218,7 +218,7 @@
               "claim": "Waqf (Amendment) Act, 2025",
               "value": "In force April 2025; Supreme Court interim order of 15 September 2025 stayed some provisions",
               "as_of": "2025-09-15",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Supreme Court of India"
             },
@@ -227,7 +227,7 @@
               "claim": "Uniform Civil Code, Uttarakhand",
               "value": "In force from 27 January 2025",
               "as_of": "2025-01-27",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Government of Uttarakhand"
             },
@@ -236,7 +236,7 @@
               "claim": "Dharti Aaba Janjatiya Gram Utkarsh Abhiyan",
               "value": "Launched 2 October 2024; ₹79,156 crore; about 63,000 tribal-majority villages",
               "as_of": "2024-10-02",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of Tribal Affairs"
             },
@@ -245,16 +245,16 @@
               "claim": "Rural employment guarantee",
               "value": "VB-G RAM G Act, 2025 replaced MGNREGA from 1 July 2026; 125 days",
               "as_of": "2026-07-01",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of Rural Development"
             },
             {
               "key": "p-132",
               "claim": "Women's reservation",
-              "value": "132nd Amendment Bill (passed December 2026) links it to the first delimitation under it; ratification awaited",
-              "as_of": "2026-12-03",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "value": "The 107th Amendment Act (in force 12 December 2026) links it to the first delimitation under that Act",
+              "as_of": "2026-12-12",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of Law and Justice"
             }

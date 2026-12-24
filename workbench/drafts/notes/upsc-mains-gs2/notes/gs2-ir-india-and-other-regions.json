@@ -222,9 +222,9 @@
             {
               "key": "p-eu-fta",
               "claim": "India-EU Free Trade Agreement",
-              "value": "Negotiations concluded 27 January 2026; entry into force awaited",
-              "as_of": "2026-12-01",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "value": "Concluded 27 January 2026; signed at Brussels on 16 December 2026; entry into force awaited",
+              "as_of": "2026-12-16",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of Commerce and Industry"
             },
@@ -233,7 +233,7 @@
               "claim": "India-UK Comprehensive Economic and Trade Agreement",
               "value": "Signed 24 July 2025; in force from July 2026",
               "as_of": "2026-07-15",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of Commerce and Industry"
             }

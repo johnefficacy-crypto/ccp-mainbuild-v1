@@ -555,7 +555,7 @@ Comment: frequent amendments weaken constitutional stability; wants count, reaso
         CONTESTED="Whether the basic structure doctrine is legitimate judicial review or overreach.",
         FIGS="""
 p-latest | Latest Constitution Amendment Act in force | 106th Amendment Act, 2023 (women's reservation) | 2023-09-28 | 2027-03-31 | Legislative Department, Ministry of Law and Justice
-p-132 | Constitution (132nd Amendment) Bill, 2026 | Passed by both Houses in December 2026; State ratification and assent awaited | 2026-12-03 | 2027-03-31 | Lok Sabha Secretariat
+p-132 | Constitution (132nd Amendment) Bill, 2026 | Now the Constitution (107th Amendment) Act, 2026: ratified by 14 States; in force 12 December 2026 | 2026-12-12 | 2027-03-31 | Lok Sabha Secretariat
 """,
         SVGB=flow("procedure", [("Introduce", "either House"), ("Each House", "special majority"), ("States", "half, if federal"), ("President", "must assent")],
                   "Four boxes in a row: introduction in either House, special majority in each House, ratification by half the States for federal provisions, compulsory assent.",

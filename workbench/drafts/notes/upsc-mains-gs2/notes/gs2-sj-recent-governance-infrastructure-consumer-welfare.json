@@ -209,7 +209,7 @@
               "claim": "Jal Jeevan Mission",
               "value": "Extended to 2028 in the 2025-26 Budget; about 81% of rural households with tap connections",
               "as_of": "2025-12-31",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of Jal Shakti"
             },
@@ -218,7 +218,7 @@
               "claim": "Urban Challenge Fund",
               "value": "₹1 lakh crore announced in the 2025-26 Budget for cities as growth hubs and redevelopment",
               "as_of": "2025-02-01",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of Housing and Urban Affairs"
             },
@@ -227,7 +227,7 @@
               "claim": "GST rate changes",
               "value": "Two main slabs of 5% and 18% from 22 September 2025; individual health and life insurance exempt",
               "as_of": "2025-09-22",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "GST Council"
             },
@@ -236,7 +236,7 @@
               "claim": "e-Jagriti platform",
               "value": "Launched January 2025 as the single portal for filing and hearing consumer cases",
               "as_of": "2025-01-01",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Department of Consumer Affairs"
             },
@@ -245,16 +245,16 @@
               "claim": "PM Surya Ghar: Muft Bijli Yojana",
               "value": "Target of 1 crore households; 10 lakh installations crossed in March 2025",
               "as_of": "2025-03-10",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of New and Renewable Energy"
             },
             {
               "key": "legal",
-              "claim": "Jan Vishwas (Amendment of Provisions) Bill, 2025",
-              "value": "Introduced August 2025 to decriminalise minor offences in 16 Central Acts; referred to a Select Committee",
-              "as_of": "2025-08-18",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "claim": "Jan Vishwas (Amendment of Provisions) Bill, 2026",
+              "value": "Passed 2 April 2026: 79 Central Acts, 717 provisions decriminalised; replaced the 2025 Bill",
+              "as_of": "2026-04-02",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of Commerce and Industry"
             }

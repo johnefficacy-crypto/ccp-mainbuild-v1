@@ -217,7 +217,7 @@
               "claim": "UPI transactions in a month",
               "value": "Above 20 billion (first crossed in August 2025)",
               "as_of": "2025-08-31",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "National Payments Corporation of India"
             },
@@ -226,7 +226,7 @@
               "claim": "Digital Personal Data Protection Rules",
               "value": "Notified in November 2025 with phased commencement",
               "as_of": "2025-11-14",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-06-01",
               "institution": "Ministry of Electronics and Information Technology"
             }

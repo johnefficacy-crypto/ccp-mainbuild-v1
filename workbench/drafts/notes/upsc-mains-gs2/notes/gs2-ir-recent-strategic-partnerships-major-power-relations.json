@@ -216,9 +216,9 @@
             {
               "key": "p-us",
               "claim": "India-US trade arrangement",
-              "value": "Interim framework announced February 2026, US tariff cut to 18%",
-              "as_of": "2026-02-20",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "value": "Interim framework February 2026 (US tariff 18%); interim agreement concluded December 2026 (17%)",
+              "as_of": "2026-12-15",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of Commerce and Industry"
             },
@@ -227,16 +227,16 @@
               "claim": "India-Russia 23rd annual summit",
               "value": "New Delhi, 4-5 December 2025; trade target of USD 100 billion by 2030",
               "as_of": "2025-12-05",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of External Affairs"
             },
             {
               "key": "p-eu",
               "claim": "India-EU Free Trade Agreement",
-              "value": "Negotiations concluded 27 January 2026; entry into force awaited",
-              "as_of": "2026-12-01",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "value": "Concluded 27 January 2026; signed at Brussels on 16 December 2026; entry into force awaited",
+              "as_of": "2026-12-16",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of Commerce and Industry"
             },
@@ -245,16 +245,16 @@
               "claim": "India-UK CETA",
               "value": "Signed 24 July 2025; in force from July 2026",
               "as_of": "2026-07-15",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of Commerce and Industry"
             },
             {
               "key": "quad",
               "claim": "Quad Leaders' Summit",
-              "value": "Sixth summit at Wilmington, 21 September 2024; India was the next host; no summit was held in 2025",
-              "as_of": "2025-12-31",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "value": "Held at Manila on 17 November 2026, the first since Wilmington (2024); none was held in 2025",
+              "as_of": "2026-11-17",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of External Affairs"
             },
@@ -263,7 +263,7 @@
               "claim": "US H-1B visa",
               "value": "September 2025 proclamation set a USD 100,000 payment for new petitions; Indians hold about 70% of these visas",
               "as_of": "2025-09-21",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of External Affairs"
             },
@@ -272,7 +272,7 @@
               "claim": "Largest trading partners, 2024-25",
               "value": "United States about USD 132 billion; China about USD 128 billion",
               "as_of": "2025-04-15",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of Commerce and Industry"
             }
@@ -305,7 +305,7 @@
             },
             {
               "label": "Quad momentum",
-              "text": "Summit timing slipped amid bilateral strains."
+              "text": "No leaders' summit between September 2024 and November 2026."
             },
             {
               "label": "Credibility",

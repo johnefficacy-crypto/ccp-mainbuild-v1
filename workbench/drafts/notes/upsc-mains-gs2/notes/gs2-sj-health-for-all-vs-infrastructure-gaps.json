@@ -215,7 +215,7 @@
               "claim": "Health financing (National Health Accounts 2021-22)",
               "value": "Government health expenditure 1.84% of GDP; out-of-pocket 39.4% of total health expenditure",
               "as_of": "2024-09-25",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-06-01",
               "institution": "National Health Systems Resource Centre"
             },
@@ -224,7 +224,7 @@
               "claim": "Maternal mortality ratio (Sample Registration System, 2018-20)",
               "value": "97 per lakh live births",
               "as_of": "2022-11-30",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-06-01",
               "institution": "Office of the Registrar General of India"
             }

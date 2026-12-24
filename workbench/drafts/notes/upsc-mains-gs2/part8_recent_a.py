@@ -86,7 +86,7 @@ sir | Special Intensive Revision of electoral rolls | Begun in Bihar in June 202
 sir-sc | Supreme Court on the Bihar revision | Interim orders: publish deleted names with reasons; accept Aadhaar as a twelfth document | 2025-09-08 | {S} | Supreme Court of India
 p-129 | Constitution (129th Amendment) Bill, 2024 on simultaneous elections | Before a Joint Parliamentary Committee; not passed | 2026-07-11 | {S} | Lok Sabha Secretariat
 p-130 | Constitution (130th Amendment) Bill, 2025 (ministers in custody for 30 days lose office) | Before a Joint Parliamentary Committee; not passed | 2026-07-17 | {S} | Lok Sabha Secretariat
-p-132 | Constitution (132nd Amendment) Bill, 2026 (Lok Sabha up to 850 seats; delimitation; women's reservation) | Passed by both Houses in December 2026; State ratification and assent awaited | 2026-12-03 | {S} | Ministry of Law and Justice
+p-132 | Constitution (132nd Amendment) Bill, 2026 (Lok Sabha up to 850 seats; delimitation; women's reservation) | Now the Constitution (107th Amendment) Act, 2026: ratified by 14 States; in force 12 December 2026 | 2026-12-12 | {S} | Ministry of Law and Justice
 p-cec | Chief Election Commissioner | Gyanesh Kumar, since 19 February 2025 | 2025-02-19 | {S} | Election Commission of India
 """))
 
@@ -145,7 +145,7 @@ Statehood: A time-bound roadmap, as the Court's 2023 direction contemplates.
         STEPS="""
 Intro: federalism as basic structure (Bommai); 'indestructible Union of destructible States'.
 Assent: Tamil Nadu judgment, then the Reference opinion; what remains open.
-Representation: frozen seats, the 132nd Amendment Bill, concerns of slow-growing States.
+Representation: frozen seats, the 107th Amendment Act (2026), concerns of slow-growing States.
 Finance: Sixteenth Finance Commission, GST changes, cesses.
 Assessment: cooperative institutions under-used; litigation fills the gap.
 Way forward: Punchhi, Inter-State Council, consensus formula.
@@ -164,7 +164,7 @@ Comment: restoration of statehood to Jammu and Kashmir; wants 2023 direction and
         FIGS=f"""
 p-ref | Special Reference No. 1 of 2025 (advisory opinion) | 20 November 2025: no judicially fixed timelines and no deemed assent under Articles 200 and 201 | 2025-11-20 | {S} | Supreme Court of India
 p-fc | Sixteenth Finance Commission (2026-27 to 2030-31) | States' share kept at 41%; income distance 42.5%; new 10% weight for contribution to GDP | 2026-02-01 | {S} | Ministry of Finance
-p-132 | Constitution (132nd Amendment) Bill, 2026 | Passed by both Houses in December 2026: Lok Sabha up to 850 seats, each State's seats up 50%; ratification awaited | 2026-12-03 | {S} | Ministry of Law and Justice
+p-132 | Constitution (132nd Amendment) Bill, 2026 | 107th Amendment Act, in force 12 December 2026: Lok Sabha up to 850 seats; each State's seats up 50% | 2026-12-12 | {S} | Ministry of Law and Justice
 p-131 | Constitution (131st Amendment) Bill, 2026 | Defeated in the Lok Sabha on 17 April 2026 for want of a two-thirds majority | 2026-04-17 | {S} | Lok Sabha Secretariat
 p-census | Census 2027 | Reference date 1 March 2027; digital; caste to be enumerated in the population phase | 2026-01-07 | {S} | Office of the Registrar General of India
 p-jk | Jammu and Kashmir | Union Territory with a legislature; statehood not restored | 2026-10-31 | {S} | Ministry of Home Affairs
@@ -248,7 +248,7 @@ Comment: pendency and access to justice; wants data and remedies.
         FIGS=f"""
 p-cji | Chief Justice of India | Justice Surya Kant, 53rd Chief Justice, since 24 November 2025 | 2025-11-24 | 2027-02-15 | Supreme Court of India
 p-strength | Sanctioned strength of the Supreme Court | 38 including the Chief Justice, raised from 34 by a 2026 amendment Act | 2026-10-01 | {S} | Ministry of Law and Justice
-p-varma | Removal proceedings against Justice Yashwant Varma | Motion admitted in the Lok Sabha and inquiry committee formed in August 2025 | 2025-08-12 | {S} | Lok Sabha Secretariat
+p-varma | Removal proceedings against Justice Yashwant Varma | Resigned April 2026; inquiry report finding all three charges proved tabled 12 August 2026 | 2026-08-12 | {S} | Lok Sabha Secretariat
 waqf | Waqf (Amendment) Act, 2025 | In force April 2025; Supreme Court interim order of 15 September 2025 stayed some provisions | 2025-09-15 | {S} | Supreme Court of India
 tribunal | Tribunals Reforms Act, 2021 | Key tenure and appointment provisions struck down in November 2025 | 2025-11-19 | {S} | Supreme Court of India
 pendency | Pending cases in all courts | More than 5 crore, of which about 4.6 crore in district courts | 2025-12-31 | {S} | National Judicial Data Grid
