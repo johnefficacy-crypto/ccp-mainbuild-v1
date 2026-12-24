@@ -8,6 +8,7 @@ A topic note is an authored revision note for one topic (optionally one microtop
 | Validator (the only implementation) | `app/backend/app/content/topic_note_validator.py` |
 | Validator CLI (thin wrapper) | `scripts/validate_topic_note.py` |
 | Loader | `scripts/load_topic_notes.py` |
+| Hold check before activation | `scripts/topic_note_holds.py` |
 | Example note | `app/backend/tests/content/fixtures/topic_note/fin-tvm-annuities.json` |
 
 The validator runs before every write. The database `CHECK` only guarantees the envelope (a JSON object under the right `body_schema`); the schema and the semantic rules are enforced in the backend.
@@ -116,6 +117,16 @@ A loaded note is **never** live:
 1. The loader inserts it with `is_active = false` and `reviewer_status = 'pending'`. `is_active` is set explicitly because the column default is `true`; a test pins this.
 2. A reviewer verifies it in Content Studio (`cms_review_content_card`).
 3. A separate activation authority activates it (`cms_activate_content_card`).
+
+**Holds.** A drafts folder may carry `hold.txt` (facts awaiting the fact check) and `hold-visuals.txt` (a requested photo or map that does not exist yet), one `card_code` per line. The loader does not read them, because a held note may be loaded, and neither does Content Studio, so run the hold check before step 3 and activate only what it calls free:
+
+```bash
+python scripts/topic_note_holds.py workbench/drafts/notes/upsc-mains-*                  # counts, and every held note with its reason
+python scripts/topic_note_holds.py workbench/drafts/notes/upsc-mains-* --codes          # only the free card_codes
+python scripts/topic_note_holds.py workbench/drafts/notes/upsc-mains-* --check CODE     # exit 1 if any code is held or unknown
+```
+
+It reads files only. To release a note, delete its line from the list. A missing list, or an entry that matches no note, stops the run.
 
 The loader never reviews or activates a card and never creates, verifies or rejects a link. Its only link change is the N1 rename described under [Links and Fix matching](#links-and-fix-matching). To revise a live note, deactivate it and reopen it for correction (`needs_correction`), then re-load it. It then goes back through review and activation.
 
