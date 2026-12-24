@@ -257,8 +257,9 @@ function GroupListItem({ g, active, onPick }) {
 }
 
 function GroupDetail({ group, hasLiveGroups, canReport, onEdit, onChanged }) {
-  const founder = COMMUNITY_USERS[group.founder];
-  const founderName = founder?.name || group.founder;
+  // SOCIAL-FIX-1 (D5): the API sends the founder's display name. The sample
+  // lookup is for demo groups only; a raw id is never shown.
+  const founderName = group.founderName || COMMUNITY_USERS[group.founder]?.name || null;
   const { run, busy } = useApiAction();
   const [requested, setRequested] = useState(!!group.youRequested);
   const [joinError, setJoinError] = useState(null);

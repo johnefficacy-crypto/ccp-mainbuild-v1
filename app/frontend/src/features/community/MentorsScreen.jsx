@@ -64,12 +64,16 @@ function MentorBadgeTag({ badge }) {
   return <FieldPill tone={tone}>{badge}</FieldPill>;
 }
 
+// SOCIAL-FIX-1: no sample earnings outside demo builds.
+const NO_EARNINGS = { total: 0, pending: 0, completed: 0, served: 0, avgRating: null, payouts: [], monthly: [] };
+const EARNINGS_BASELINE = ENABLE_DEMO_DATA ? MENTOR_EARNINGS : NO_EARNINGS;
+
 export default function MentorsScreen() {
   const [view, setView] = useState("browse");
   const [activeMentor, setActiveMentor] = useState(null);
   const [mentors, setMentors] = useState(ENABLE_DEMO_DATA ? SEED_MENTORS : []);
   const [sessions, setSessions] = useState(ENABLE_DEMO_DATA ? MENTOR_SESSIONS : []);
-  const [earnings, setEarnings] = useState(MENTOR_EARNINGS);
+  const [earnings, setEarnings] = useState(EARNINGS_BASELINE);
   const [mentorsError, setMentorsError] = useState(false);
 
   const reloadSessions = useCallback(async () => {
@@ -113,7 +117,7 @@ export default function MentorsScreen() {
     api
       .get("/api/community/mentor-earnings")
       .then((d) => {
-        if (d && typeof d === "object") setEarnings({ ...MENTOR_EARNINGS, ...d });
+        if (d && typeof d === "object") setEarnings({ ...EARNINGS_BASELINE, ...d });
       })
       .catch(() => {});
   }, [view]);
@@ -297,6 +301,24 @@ function FeaturedSessions({ sessions, mentors, onBooked }) {
 }
 
 function MentorsGrid({ mentors, onPick }) {
+  // SOCIAL-FIX-1 (D4): with no listed mentors, say so plainly.
+  if (mentors.length === 0) {
+    return (
+      <FieldCard>
+        <div data-testid="mentors-empty">
+          <FieldEmpty
+            title="Mentors are joining soon."
+            body="Reviewed mentors will be listed here. If you'd like to teach, you can apply now."
+            cta={
+              <Link to="/sell?type=mentor_lecture" className="cta btn btn-ghost" data-testid="mentors-empty-become-link">
+                Become a mentor
+              </Link>
+            }
+          />
+        </div>
+      </FieldCard>
+    );
+  }
   return (
     <FieldCard padded={false}>
       <div className="px-6 pt-5 pb-3">
@@ -459,7 +481,7 @@ function Mini({ k, v }) {
   );
 }
 
-function MentorEarningsView({ earnings = MENTOR_EARNINGS }) {
+function MentorEarningsView({ earnings = EARNINGS_BASELINE }) {
   const E = earnings;
   const completed = E.completed || 0;
   const total = E.total || 0;

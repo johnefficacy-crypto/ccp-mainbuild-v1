@@ -181,6 +181,7 @@ REGISTRY: tuple[Entry, ...] = (
     Entry("onboarding_answers", ("user_id",), DELETE, "profile", order=10),
     Entry("onboarding_session_answers", ("user_id",), DELETE, "profile", order=10),
     Entry("onboarding_sessions", ("user_id",), DELETE, "profile", order=15),
+    Entry("partner_match_preferences", ("user_id",), DELETE, "community"),  # SOCIAL-FIX-1
     Entry("partner_rematch_blocks", ("user_a", "user_b",), DELETE, "community"),
     Entry("payment_history", ("user_id",), ANONYMISE, "payments", scrub=(("raw_event", None),), note="financial record, kept for 8 years with the user link removed"),
     Entry("persona_question_answers", ("user_id",), DELETE, "profile"),
