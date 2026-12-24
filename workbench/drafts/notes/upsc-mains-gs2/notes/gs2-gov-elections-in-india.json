@@ -1,0 +1,377 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-gov-elections-in-india",
+  "title": "Elections in India: system, integrity and the reform agenda",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Governance, Government Policies and Development Processes",
+    "topic_id": "15d17127-122d-4580-9728-8e53e91438d1",
+    "microtopic_id": "fd4be87b-b725-45b9-b6f1-aef0037001f7",
+    "microtopic_name": "Elections in India"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 81, 82, 170, 324 to 329",
+    "Report of the High Level Committee on Simultaneous Elections (Ram Nath Kovind Committee, March 2024)",
+    "Law Commission of India, 170th Report (1999) and 255th Report (2015)",
+    "Association for Democratic Reforms v. Union of India (2024)"
+  ],
+  "one_line": "India runs first-past-the-post elections under an independent Commission with high turnout and accepted results; the reform agenda is about money, rolls, delimitation and the proposal for simultaneous polls.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "fptp",
+      "prompt": "Which electoral systems does India use?",
+      "answer": "First-past-the-post in single-member seats for the Lok Sabha and Assemblies; proportional representation by single transferable vote for the Rajya Sabha, Councils, President and Vice-President.",
+      "section_key": "core"
+    },
+    {
+      "key": "freeze",
+      "prompt": "What is the delimitation freeze?",
+      "answer": "Seats among States are frozen on the 1971 census (42nd Amendment), extended by the 84th Amendment, 2001 until the first census after 2026.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "kovind",
+      "prompt": "What did the Kovind Committee (2024) recommend?",
+      "answer": "Simultaneous Lok Sabha and Assembly elections first, local-body polls within 100 days after; unexpired-term elections if a House falls early.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "evm",
+      "prompt": "When were EVMs and VVPATs adopted?",
+      "answer": "EVMs tried in 1982 (Kerala), used everywhere from 2004; VVPAT ordered in 2013 and used in all seats in 2019.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "bonds",
+      "prompt": "What happened to electoral bonds?",
+      "answer": "Introduced in 2018; struck down on 15 February 2024 as violating voters' right to information under Article 19(1)(a).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "first",
+      "prompt": "When was the first general election?",
+      "answer": "October 1951 to February 1952; Sukumar Sen was the first Chief Election Commissioner.",
+      "section_key": "core"
+    },
+    {
+      "key": "women",
+      "prompt": "What does the 106th Amendment provide?",
+      "answer": "One-third of seats in the Lok Sabha and Assemblies for women, for 15 years, to begin after a delimitation.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Free and fair elections are part of the **basic structure** (Indira Gandhi v. Raj Narain, 1975). The design: universal adult suffrage (Article 326), one general roll (325), an independent Commission (324), courts kept out until the result (329)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "System",
+              "text": "First-past-the-post, chosen for simplicity and stable majorities."
+            },
+            {
+              "label": "Reserved seats",
+              "text": "For SCs and STs by population share (Articles 330, 332)."
+            },
+            {
+              "label": "Delimitation",
+              "text": "By an independent Commission whose orders cannot be challenged in court."
+            },
+            {
+              "label": "Law",
+              "text": "Representation of the People Acts, 1950 and 1951; Conduct of Elections Rules, 1961."
+            },
+            {
+              "label": "Scale",
+              "text": "The 2024 general election had about 97 crore electors."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'Elections: Part XV, Election Commission and Representation of the People Acts'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Representation",
+              "First-past-the-post gives majorities on minority vote shares",
+              "Winning parties often have under 40% of votes"
+            ],
+            [
+              "Delimitation",
+              "Population-based seats would shift weight from south to north",
+              "Freeze since 1976; next exercise after the 2027 census"
+            ],
+            [
+              "Simultaneous elections",
+              "Cost and governance continuity versus federalism and accountability",
+              "Held together until 1967; Kovind Committee 2024"
+            ],
+            [
+              "Money",
+              "Costly campaigns; opaque party funds",
+              "Electoral bonds struck down; no cap on party spending"
+            ],
+            [
+              "Technology",
+              "EVM-VVPAT speeds counting; trust depends on verifiability",
+              "Five booths per Assembly segment tallied since 2019"
+            ],
+            [
+              "Inclusion",
+              "Rising women's turnout; migrants and the homeless under-enrolled",
+              "Remote voting prototype shown in 2023"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Tarkunde Committee",
+              "1975",
+              "Early civil-society blueprint for reform"
+            ],
+            [
+              "Dinesh Goswami Committee",
+              "1990",
+              "EVMs, photo identity, Commission's independence"
+            ],
+            [
+              "Vohra Committee",
+              "1993",
+              "Nexus of crime, politics and bureaucracy"
+            ],
+            [
+              "Indrajit Gupta Committee",
+              "1998",
+              "Partial State funding in kind"
+            ],
+            [
+              "Law Commission, 170th Report",
+              "1999",
+              "Mixed system: list seats alongside first-past-the-post"
+            ],
+            [
+              "Law Commission, 255th Report",
+              "2015",
+              "Finance transparency; totaliser; paid news"
+            ],
+            [
+              "Subramanian Swamy v. Election Commission",
+              "2013",
+              "Paper trail indispensable"
+            ],
+            [
+              "ADR v. Union of India (electoral bonds)",
+              "2024",
+              "Anonymity of funding unconstitutional"
+            ],
+            [
+              "Kovind Committee",
+              "2024",
+              "Simultaneous elections road map"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "turnout-2024",
+              "claim": "Turnout in the 2024 Lok Sabha election",
+              "value": "About 66% of roughly 97 crore electors",
+              "as_of": "2024-06-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Election Commission of India"
+            },
+            {
+              "key": "p-129",
+              "claim": "Constitution (129th Amendment) Bill, 2024 on simultaneous elections",
+              "value": "Before a Joint Parliamentary Committee; not passed",
+              "as_of": "2026-07-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Lok Sabha Secretariat"
+            },
+            {
+              "key": "p-132",
+              "claim": "Constitution (132nd Amendment) Bill, 2026 (Lok Sabha up to 850 seats; delimitation; women's reservation)",
+              "value": "Passed by both Houses in December 2026; State ratification and assent awaited",
+              "as_of": "2026-12-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Lok Sabha Secretariat"
+            },
+            {
+              "key": "p-census",
+              "claim": "Next census",
+              "value": "Population count February 2027; reference date 1 March 2027",
+              "as_of": "2026-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-04-30",
+              "institution": "Registrar General and Census Commissioner"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Money power",
+              "text": "Seizures and declared spending both rising; incumbents have a funding advantage."
+            },
+            {
+              "label": "Criminal candidates",
+              "text": "Disclosure has not reduced their success rate."
+            },
+            {
+              "label": "Roll accuracy",
+              "text": "Deletions and duplicate entries; the 2025 intensive revision drew complaints on documents and deadlines, while the Commission cited the need to clean rolls."
+            },
+            {
+              "label": "Model Code enforcement",
+              "text": "Charges of uneven action; no statutory backing."
+            },
+            {
+              "label": "Simultaneous polls",
+              "text": "Opponents fear national issues will swamp State ones and that curtailing terms breaches federalism; supporters cite cost, policy paralysis and voter fatigue."
+            },
+            {
+              "label": "Delimitation",
+              "text": "States that controlled population fear a penalty."
+            },
+            {
+              "label": "Misinformation",
+              "text": "Deepfakes and targeted messaging outpace the silence-period rule."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "VVPAT in every booth; cVIGIL app; home voting for the elderly; four qualifying dates for enrolment."
+            },
+            {
+              "label": "Supreme Court (2024)",
+              "text": "Seal symbol-loading units; allow candidates to seek microcontroller checks."
+            },
+            {
+              "label": "Law Commission (2015)",
+              "text": "Regulate party finance; cap or disclose expenditure; independent Commission secretariat."
+            },
+            {
+              "label": "Kovind Committee",
+              "text": "Constitutional amendments for synchronised cycles; single roll with State Election Commissions."
+            },
+            {
+              "label": "Delimitation",
+              "text": "Options include a larger House or weights that protect States with low fertility."
+            },
+            {
+              "label": "Proposal",
+              "text": "Statutory framework for online campaigning and synthetic media."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Critically examine the proposal for simultaneous elections to the Lok Sabha and State Assemblies. (15 marks)",
+          "steps": [
+            "Intro: practice until 1967; Kovind Committee, 2024; amendment Bill before a joint committee.",
+            "Case for: cost, security deployment, fewer Model Code interruptions, turnout.",
+            "Case against: federalism, accountability through staggered polls, fate of mid-term dissolutions, logistics of machines.",
+            "Constitutional hurdles: Articles 83, 172, 356; ratification question.",
+            "Middle paths: two clusters of elections; constructive no-confidence.",
+            "Conclusion: feasible only with consensus and safeguards for State autonomy.",
+            "For 10 marks: three arguments each side and one hurdle."
+          ],
+          "answer": "Simultaneous elections trade the efficiency of one cycle against the accountability of many; the proposal's legitimacy rests on consensus among States, not on arithmetic alone."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: simultaneous elections; wants both sides and constitutional changes needed."
+            },
+            {
+              "angle": "Discuss: delimitation and federal balance; wants the freeze, 84th Amendment, southern concerns."
+            },
+            {
+              "angle": "Evaluate: first-past-the-post versus proportional representation; wants Law Commission's mixed model."
+            },
+            {
+              "angle": "Analyse: electoral funding after the bonds verdict; wants transparency versus donor privacy."
+            },
+            {
+              "angle": "Comment: trust in EVMs; wants VVPAT rulings and safeguards."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

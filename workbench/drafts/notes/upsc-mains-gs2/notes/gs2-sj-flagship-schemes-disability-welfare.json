@@ -1,0 +1,348 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-sj-flagship-schemes-disability-welfare",
+  "title": "Disability welfare: the 2016 Act, schemes and the accessibility gap",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Social Justice: Welfare, Health, Education and Poverty",
+    "topic_id": "86b1ca12-453f-4328-b55d-4f64a3cc7fc2",
+    "microtopic_id": "afea4001-492a-4401-a2a7-b11008c4df59",
+    "microtopic_name": "Flagship schemes: disability welfare"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Rights of Persons with Disabilities Act, 2016 and Rules, 2017",
+    "United Nations Convention on the Rights of Persons with Disabilities (2006), ratified by India in 2007",
+    "Vikash Kumar v. Union Public Service Commission (2021); Rajive Raturi v. Union of India (2017, 2024)",
+    "Department of Empowerment of Persons with Disabilities: Accessible India Campaign and scheme guidelines"
+  ],
+  "one_line": "The Rights of Persons with Disabilities Act, 2016 moved India from charity to rights; schemes for aids, accessibility, education and identity exist, but access to buildings, transport, jobs and data remains limited.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "act",
+      "prompt": "What are the headline provisions of the RPwD Act, 2016?",
+      "answer": "21 disabilities (7 earlier); benchmark disability at 40%; 4% reservation in government jobs; 5% in higher education; free education for ages 6 to 18.",
+      "section_key": "core"
+    },
+    {
+      "key": "models",
+      "prompt": "What is the shift from the medical to the social model?",
+      "answer": "Disability arises from barriers in society interacting with impairment, so the duty is to remove barriers, not only to treat the person.",
+      "section_key": "core"
+    },
+    {
+      "key": "census",
+      "prompt": "How many persons with disabilities did Census 2011 count?",
+      "answer": "2.68 crore, 2.21% of the population.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "aic",
+      "prompt": "What is the Accessible India Campaign?",
+      "answer": "Sugamya Bharat Abhiyan, launched 3 December 2015: accessibility of built environment, transport and information technology.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "udid",
+      "prompt": "What is the UDID project?",
+      "answer": "Unique Disability ID card and national database, so that one certificate works across States and schemes.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "vikash",
+      "prompt": "What did Vikash Kumar (2021) hold?",
+      "answer": "Reasonable accommodation is a right for every person with a disability, not only those with benchmark disability; a scribe cannot be denied.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "trust",
+      "prompt": "What does the National Trust Act, 1999 cover?",
+      "answer": "Autism, cerebral palsy, intellectual disability and multiple disabilities: legal guardianship and schemes such as Niramaya health insurance.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Disability policy rests on **Article 41** (public assistance in disablement), on equality under Articles 14 and 21, and on the UN Convention, which India ratified in 2007. The 2016 Act replaced the Persons with Disabilities Act, 1995."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Nodal department",
+              "text": "Department of Empowerment of Persons with Disabilities (2012), Ministry of Social Justice and Empowerment."
+            },
+            {
+              "label": "Principles",
+              "text": "Dignity, non-discrimination, accessibility, reasonable accommodation, full participation."
+            },
+            {
+              "label": "Institutions",
+              "text": "Chief Commissioner and State Commissioners; Central and State Advisory Boards; special courts."
+            },
+            {
+              "label": "Allied laws",
+              "text": "Mental Healthcare Act 2017; Rehabilitation Council of India Act 1992; National Trust Act 1999."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "What it provides",
+            "Fact to quote"
+          ],
+          "rows": [
+            [
+              "ADIP",
+              "Aids and appliances, including cochlear implants, free or subsidised",
+              "Running since 1981; camps through ALIMCO"
+            ],
+            [
+              "Accessible India Campaign",
+              "Audits and retrofitting of public buildings, transport, websites",
+              "Launched 2015; deadlines extended repeatedly"
+            ],
+            [
+              "SIPDA",
+              "Umbrella scheme to implement the Act: accessibility, skilling, awareness",
+              "Funds States and institutions"
+            ],
+            [
+              "Deendayal Divyangjan Rehabilitation Scheme",
+              "Grants to NGOs for special schools and rehabilitation",
+              "Voluntary-sector delivery"
+            ],
+            [
+              "UDID",
+              "Single identity and certificate",
+              "Online assessment and card"
+            ],
+            [
+              "Scholarships and skilling",
+              "Pre-matric to overseas scholarships; PM-DAKSH portal",
+              "National Action Plan for skill development"
+            ],
+            [
+              "Disability pension",
+              "Central assistance under the National Social Assistance Programme",
+              "₹300 a month for severe disability, topped up by States"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Persons with Disabilities Act",
+              "1995",
+              "Earlier law; seven disabilities, 3% reservation"
+            ],
+            [
+              "National Policy for Persons with Disabilities",
+              "2006",
+              "Prevention, rehabilitation, barrier-free environment"
+            ],
+            [
+              "UN Convention (UNCRPD)",
+              "2006",
+              "Rights model; basis of the 2016 Act"
+            ],
+            [
+              "Jeeja Ghosh v. Union of India",
+              "2016",
+              "Dignity of passengers with disabilities; compensation against an airline"
+            ],
+            [
+              "Rajive Raturi v. Union of India",
+              "2017",
+              "Time-bound accessibility of public buildings and transport"
+            ],
+            [
+              "Vikash Kumar v. UPSC",
+              "2021",
+              "Reasonable accommodation"
+            ],
+            [
+              "Rajive Raturi v. Union of India",
+              "2024",
+              "Accessibility standards must be mandatory, not guidelines"
+            ],
+            [
+              "Mental Healthcare Act",
+              "2017",
+              "Right to mental health care; decriminalised attempt to suicide"
+            ],
+            [
+              "Incheon Strategy",
+              "2012",
+              "Asia-Pacific goals to 'make the right real'"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "census-pwd",
+              "claim": "Persons with disabilities in India (Census 2011)",
+              "value": "2.68 crore; 2.21% of the population; next count in Census 2027",
+              "as_of": "2011-03-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Registrar General and Census Commissioner"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Accessibility",
+              "text": "Most public buildings, buses and websites remain non-compliant; targets missed."
+            },
+            {
+              "label": "Data",
+              "text": "Census 2011 figure is widely seen as an undercount; newer categories were not counted."
+            },
+            {
+              "label": "Employment",
+              "text": "Reserved posts unfilled; private sector has incentives, not obligations."
+            },
+            {
+              "label": "Education",
+              "text": "Shortage of special educators; inclusive schooling uneven."
+            },
+            {
+              "label": "Certification",
+              "text": "Long waits and travel for disability certificates."
+            },
+            {
+              "label": "Pension adequacy",
+              "text": "Central contribution unchanged for years."
+            },
+            {
+              "label": "Intersection",
+              "text": "Women and rural persons with disabilities face compounded exclusion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Harmonised accessibility guidelines; sign-language centre (2015); UDID; reservation rosters; higher education quota."
+            },
+            {
+              "label": "Supreme Court (2024)",
+              "text": "Frame mandatory accessibility rules with consultation."
+            },
+            {
+              "label": "Act, Section 47",
+              "text": "Human-resource development plans; train teachers and officials."
+            },
+            {
+              "label": "Parliamentary Standing Committee",
+              "text": "Fill backlog vacancies; raise pension; disaggregated data in the census."
+            },
+            {
+              "label": "Procurement",
+              "text": "Accessibility as a condition in public purchase of buses, software and buildings."
+            },
+            {
+              "label": "Private sector",
+              "text": "Equal-opportunity policies as the Act requires; incentives for hiring."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The Rights of Persons with Disabilities Act, 2016 changed the law from welfare to rights, but implementation has not kept pace.\" Discuss. (15 marks)",
+          "steps": [
+            "Intro: UNCRPD; social model; Act of 2016.",
+            "What changed: 21 categories, higher quotas, accessibility duty, reasonable accommodation, penalties.",
+            "Schemes that carry it: ADIP, Accessible India, UDID, scholarships.",
+            "Implementation gaps: accessibility deadlines, unfilled posts, data, certification, pensions.",
+            "Judicial push: Vikash Kumar (2021), Rajive Raturi (2024).",
+            "Way forward: mandatory standards, procurement, teachers, data.",
+            "Conclusion: rights need infrastructure.",
+            "For 10 marks: three changes, three gaps."
+          ],
+          "answer": "The 2016 Act recognises persons with disabilities as rights-holders; the unfinished task is to make buildings, transport, schools and workplaces comply."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: salient features of the RPwD Act, 2016; wants the rights shift, not a list."
+            },
+            {
+              "angle": "Critically examine: Accessible India Campaign; wants targets against outcomes."
+            },
+            {
+              "angle": "Analyse: reasonable accommodation as a right; wants Vikash Kumar."
+            },
+            {
+              "angle": "Evaluate: employment of persons with disabilities; wants reservation, backlog, private sector."
+            },
+            {
+              "angle": "Comment: medical versus social model of disability; wants policy implications."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

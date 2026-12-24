@@ -1,0 +1,387 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-gov-recent-delivery-mechanisms-sectoral-missions",
+  "title": "Recent developments: delivery mechanisms and sectoral missions",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Governance, Government Policies and Development Processes",
+    "topic_id": "15d17127-122d-4580-9728-8e53e91438d1",
+    "microtopic_id": "b44a1adf-7f6e-4bf6-829b-4c25b6ab9cc5",
+    "microtopic_name": "Recent developments: delivery mechanisms & sectoral missions"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Union Budget speeches 2024-25, 2025-26 and 2026-27 (Ministry of Finance)",
+    "Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025",
+    "NITI Aayog: Aspirational Districts and Aspirational Blocks Programme documents",
+    "Report of the Fifteenth Finance Commission (2020), chapter on Centrally Sponsored Schemes"
+  ],
+  "one_line": "Delivery now runs on the mission mode: fixed targets, saturation, direct transfers and dashboards. Recent changes replace or extend several flagship programmes and add new missions for farms, jobs and manufacturing.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "mission",
+      "prompt": "What marks 'mission mode' delivery?",
+      "answer": "A defined outcome, deadline, dedicated structure, pooled funds, real-time monitoring and a named lead.",
+      "section_key": "core"
+    },
+    {
+      "key": "saturation",
+      "prompt": "What is the saturation approach?",
+      "answer": "Reaching every eligible household in an area so that discretion and exclusion fall; used in the Viksit Bharat Sankalp Yatra (2023-24).",
+      "section_key": "core"
+    },
+    {
+      "key": "jam",
+      "prompt": "What is the JAM trinity?",
+      "answer": "Jan Dhan accounts, Aadhaar and mobile, the base of direct benefit transfer since 2013-14.",
+      "section_key": "core"
+    },
+    {
+      "key": "sna",
+      "prompt": "What are SNA and SNA-SPARSH?",
+      "answer": "Single Nodal Agency accounts for each scheme in each State (2021) and just-in-time release from the RBI to cut idle balances.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "abp",
+      "prompt": "What is the Aspirational Blocks Programme?",
+      "answer": "Launched January 2023 for 500 blocks, extending the 2018 districts model of ranking on health, education, agriculture and infrastructure.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "gati",
+      "prompt": "What is PM Gati Shakti?",
+      "answer": "A national master plan (2021) on a GIS platform so that ministries plan infrastructure together.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A delivery mechanism joins **design** (entitlement, target group), **finance** (sharing, release), **agency** (department, local body, mission) and **feedback** (data, audit, grievance)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Trend one",
+              "text": "From department schemes to missions with deadlines."
+            },
+            {
+              "label": "Trend two",
+              "text": "From subsidies in kind to transfers into accounts."
+            },
+            {
+              "label": "Trend three",
+              "text": "From inputs to dashboards and ranking of States and districts."
+            },
+            {
+              "label": "Trend four",
+              "text": "From Central Sector expansion to convergence of existing schemes in backward areas."
+            },
+            {
+              "label": "Standing concern",
+              "text": "Centralised design, State matching shares, and thin front-line capacity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Background",
+            "Standing position",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Rural employment",
+              "A statutory guarantee of wage work since 2005",
+              "MGNREGA, 2005"
+            ],
+            [
+              "Drinking water",
+              "Functional household tap connections",
+              "Jal Jeevan Mission, 2019"
+            ],
+            [
+              "Housing",
+              "Pucca houses with basic services",
+              "PMAY-Gramin (2016); PMAY-Urban (2015)"
+            ],
+            [
+              "Agriculture",
+              "Income support and district convergence",
+              "PM-KISAN (2019)"
+            ],
+            [
+              "Jobs and industry",
+              "Production- and employment-linked incentives",
+              "PLI schemes (2020 onward)"
+            ],
+            [
+              "Energy",
+              "Rooftop solar for households",
+              "PM Surya Ghar (February 2024)"
+            ],
+            [
+              "Backward regions",
+              "Ranking and convergence, no large new funds",
+              "Aspirational Districts (2018) and Blocks (2023)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Direct Benefit Transfer",
+              "2013",
+              "Payments into accounts"
+            ],
+            [
+              "Aspirational Districts Programme",
+              "2018",
+              "Competitive federalism in delivery"
+            ],
+            [
+              "PM Gati Shakti",
+              "2021",
+              "Integrated infrastructure planning"
+            ],
+            [
+              "Single Nodal Agency",
+              "2021",
+              "Fund-flow reform"
+            ],
+            [
+              "Aspirational Blocks Programme",
+              "2023",
+              "Block as the unit"
+            ],
+            [
+              "Viksit Bharat Sankalp Yatra",
+              "2023",
+              "Saturation campaign"
+            ],
+            [
+              "CAG performance audits",
+              "annual",
+              "Evidence on delivery gaps"
+            ],
+            [
+              "Fifteenth Finance Commission",
+              "2020",
+              "Third-party evaluation and pruning of schemes"
+            ],
+            [
+              "Second ARC, 12th Report",
+              "2009",
+              "Citizen-centric administration"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-vbg",
+              "claim": "Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025",
+              "value": "Replaced MGNREGA from 1 July 2026; 125 days a household; 60:40 cost sharing",
+              "as_of": "2026-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Rural Development"
+            },
+            {
+              "key": "jjm",
+              "claim": "Jal Jeevan Mission",
+              "value": "Extended to 2028; about 15.7 crore rural households (about 81%) with tap connections",
+              "as_of": "2025-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Jal Shakti"
+            },
+            {
+              "key": "dhan",
+              "claim": "PM Dhan-Dhaanya Krishi Yojana",
+              "value": "Approved July 2025 for 100 low-productivity districts, converging 36 schemes; ₹24,000 crore a year for six years",
+              "as_of": "2025-07-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "rozgar",
+              "claim": "PM Viksit Bharat Rozgar Yojana (employment-linked incentive)",
+              "value": "From 1 August 2025; outlay about ₹1 lakh crore; aims at 3.5 crore jobs in two years",
+              "as_of": "2025-08-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Labour and Employment"
+            },
+            {
+              "key": "p-codes",
+              "claim": "Four labour codes",
+              "value": "In force from 21 November 2025; central rules finalised 8 May 2026",
+              "as_of": "2026-05-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Labour and Employment"
+            },
+            {
+              "key": "p-gst",
+              "claim": "GST rate structure",
+              "value": "Mainly 5% and 18%, with 40% on sin and luxury goods, from 22 September 2025",
+              "as_of": "2025-09-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "GST Council"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rural employment change",
+              "text": "The Government says the 2025 Act raises guaranteed days and links work to durable assets; critics say it dilutes a demand-driven right, shifts cost to States through 60:40 sharing and lets the Union cap allocations."
+            },
+            {
+              "label": "Targets over outcomes",
+              "text": "Tap connections, houses and enrolments counted; functionality and use lag."
+            },
+            {
+              "label": "State finances",
+              "text": "Matching shares strain poorer States."
+            },
+            {
+              "label": "Front line",
+              "text": "Many missions rest on the same overstretched local staff."
+            },
+            {
+              "label": "Data quality",
+              "text": "Dashboards depend on self-reported entries."
+            },
+            {
+              "label": "Deadline extension",
+              "text": "Missions that miss targets are extended, which blunts accountability."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fifteenth Finance Commission",
+              "text": "Fewer, larger schemes with stable funding and independent evaluation."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Outcome indicators and third-party verification for every mission."
+            },
+            {
+              "label": "CAG",
+              "text": "Reconcile dashboards with field audits; act on findings."
+            },
+            {
+              "label": "States",
+              "text": "Flexi-funds and local design within national goals."
+            },
+            {
+              "label": "Local bodies",
+              "text": "Give panchayats and municipalities the funds and staff for operation and maintenance."
+            },
+            {
+              "label": "Citizens",
+              "text": "Social audit and time-bound grievance redress in every mission."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Mission-mode delivery has improved speed and coverage, but sustainability and accountability remain weak.\" Examine with reference to recent sectoral missions. (15 marks)",
+          "steps": [
+            "Intro: define mission mode; examples.",
+            "Gains: scale and speed in water, housing, sanitation, energy; JAM and fund-flow reforms.",
+            "Recent changes: new rural employment law, extended water mission, farm-district and jobs schemes.",
+            "Weaknesses: functionality, State burden, capacity, data reliability, deadline drift.",
+            "The rural employment debate, both positions.",
+            "Way forward: outcomes, evaluation, local bodies, social audit.",
+            "Conclusion: from coverage to quality.",
+            "For 10 marks: three gains, three weaknesses."
+          ],
+          "answer": "Missions get assets built quickly; keeping them working needs local institutions, verified outcomes and predictable sharing of costs between the Union and States."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: mission-mode approach to delivery; wants features, gains, limits."
+            },
+            {
+              "angle": "Critically analyse: replacement of MGNREGA by the 2025 Act; wants both positions."
+            },
+            {
+              "angle": "Discuss: saturation and direct transfers as delivery tools; wants JAM and exclusion risks."
+            },
+            {
+              "angle": "Evaluate: Aspirational Districts and Blocks model; wants method and evidence."
+            },
+            {
+              "angle": "Comment: Jal Jeevan Mission's extension; wants coverage and functionality."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

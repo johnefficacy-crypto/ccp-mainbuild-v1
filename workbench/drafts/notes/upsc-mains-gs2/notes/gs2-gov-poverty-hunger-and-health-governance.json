@@ -1,0 +1,355 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-gov-poverty-hunger-and-health-governance",
+  "title": "Governance of poverty, hunger and health: institutions and delivery",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Governance, Government Policies and Development Processes",
+    "topic_id": "15d17127-122d-4580-9728-8e53e91438d1",
+    "microtopic_id": "55b8a5a7-5842-4572-a518-ab91a3841a16",
+    "microtopic_name": "Poverty, hunger and health governance"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Food Security Act, 2013",
+    "National Health Policy, 2017",
+    "National Multidimensional Poverty Index: A Progress Review 2023 (NITI Aayog)",
+    "National Family Health Survey-5 (2019-21), Ministry of Health and Family Welfare"
+  ],
+  "one_line": "Poverty, hunger and ill-health are governed through a split system: the Union designs and funds, States deliver. Outcomes improve where entitlements are legal, delivery is digital and the front line is staffed.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "lists",
+      "prompt": "Where do health and food sit in the Seventh Schedule?",
+      "answer": "Public health and hospitals are State subjects (Entry 6, List II); food adulteration, drugs and population control are Concurrent; so Union schemes need State delivery.",
+      "section_key": "core"
+    },
+    {
+      "key": "nfsa",
+      "prompt": "Whom does the NFSA cover and with what?",
+      "answer": "Up to 75% of rural and 50% of urban population; 5 kg of grain per person a month (35 kg per Antyodaya household); maternity benefit and school meals.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "onorc",
+      "prompt": "What is One Nation One Ration Card?",
+      "answer": "Portability of ration entitlements across States through Aadhaar-seeded cards and e-POS machines; nationwide by 2022.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nhp",
+      "prompt": "What spending target does the National Health Policy 2017 set?",
+      "answer": "Public health expenditure of 2.5% of GDP by 2025, with two-thirds on primary care.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "mpi",
+      "prompt": "What did NITI Aayog's 2023 MPI review find?",
+      "answer": "Multidimensional poverty fell from 24.85% (2015-16) to 14.96% (2019-21); about 13.5 crore people moved out.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "nfhs",
+      "prompt": "What are the NFHS-5 child nutrition numbers?",
+      "answer": "Under-five stunting 35.5%, wasting 19.3%, underweight 32.1%.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "pmjay",
+      "prompt": "What does Ayushman Bharat PM-JAY provide?",
+      "answer": "Hospital cover of ₹5 lakh per family a year for the bottom 40%; extended in 2024 to all aged 70 and above.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This sheet takes the **governance angle**: who is responsible, through which law and institution, and where delivery breaks. Concepts and measurement of poverty are in the Social Justice sheet 'Poverty and hunger'."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constitutional duty",
+              "text": "Articles 21, 39(a), 41, 47."
+            },
+            {
+              "label": "Food",
+              "text": "Department of Food and Public Distribution, FCI, State civil supplies; NFSA grievance officers and State Food Commissions."
+            },
+            {
+              "label": "Nutrition",
+              "text": "ICDS through anganwadis (Ministry of Women and Child Development); PM POSHAN school meals."
+            },
+            {
+              "label": "Health",
+              "text": "National Health Mission, Ayushman Arogya Mandirs, PM-JAY through State Health Agencies; National Medical Commission (2019 Act)."
+            },
+            {
+              "label": "Poverty",
+              "text": "Rural development and urban affairs ministries; NITI Aayog for measurement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Legal entitlement",
+              "Rights framed by statute and court orders",
+              "Right to food case (2001); NFSA 2013"
+            ],
+            [
+              "Digital delivery",
+              "Aadhaar seeding and e-POS cut diversion; portability helps migrants",
+              "One Nation One Ration Card"
+            ],
+            [
+              "Convergence",
+              "Nutrition needs health, sanitation, food and care together",
+              "POSHAN Abhiyaan 2018; Mission Poshan 2.0 (2021)"
+            ],
+            [
+              "Financing",
+              "Low public health spending pushes costs onto households",
+              "National Health Accounts"
+            ],
+            [
+              "Federal",
+              "Wide inter-State variation in capacity and outcomes",
+              "Kerala and Tamil Nadu against Bihar and Uttar Pradesh"
+            ],
+            [
+              "Local",
+              "Health and nutrition funds through local bodies",
+              "Fifteenth Finance Commission health grants of about ₹70,000 crore"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "PUCL v. Union of India",
+              "2001",
+              "Right to food; court commissioners"
+            ],
+            [
+              "National Rural Health Mission",
+              "2005",
+              "ASHA workers; flexible funds to States"
+            ],
+            [
+              "Tendulkar Committee",
+              "2009",
+              "Poverty line; 21.9% poor in 2011-12"
+            ],
+            [
+              "National Food Security Act",
+              "2013",
+              "Legal entitlement"
+            ],
+            [
+              "Shanta Kumar Committee",
+              "2015",
+              "PDS leakages; FCI reform"
+            ],
+            [
+              "National Health Policy",
+              "2017",
+              "2.5% of GDP; assurance-based approach"
+            ],
+            [
+              "Ayushman Bharat",
+              "2018",
+              "Primary care centres plus insurance"
+            ],
+            [
+              "PMGKAY",
+              "2024",
+              "Free NFSA grain for five years from 1 January 2024"
+            ],
+            [
+              "NFHS-5",
+              "2019-21",
+              "Outcome data for States and districts"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "oope",
+              "claim": "Out-of-pocket share of total health expenditure (National Health Accounts 2021-22)",
+              "value": "39.4%; government health expenditure 1.84% of GDP",
+              "as_of": "2024-09-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "National Health Systems Resource Centre, Ministry of Health and Family Welfare"
+            },
+            {
+              "key": "p-ghi",
+              "claim": "India in the Global Hunger Index 2026",
+              "value": "Rank 100 of 122; score 24.1 ('serious'); the Government disputes the method",
+              "as_of": "2026-10-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Concern Worldwide and Welthungerhilfe (non-official)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Outdated coverage",
+              "text": "NFSA beneficiary numbers still rest on Census 2011, leaving out later population growth."
+            },
+            {
+              "label": "Cereal bias",
+              "text": "PDS secures calories, not dietary diversity; anaemia among women stays high (57% in NFHS-5)."
+            },
+            {
+              "label": "Front-line strain",
+              "text": "Anganwadi and ASHA workers are honorary, overloaded and under-paid."
+            },
+            {
+              "label": "Out-of-pocket costs",
+              "text": "Outpatient care and medicines are largely outside insurance."
+            },
+            {
+              "label": "Fragmentation",
+              "text": "Several ministries, each with its own data and field staff."
+            },
+            {
+              "label": "Exclusion",
+              "text": "Authentication failures and documentation gaps hit the poorest."
+            },
+            {
+              "label": "Measurement disputes",
+              "text": "Global indices versus official data; no official consumption poverty line since 2011-12."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "End-to-end computerisation of PDS; fortified rice; Poshan Tracker; Ayushman Bharat Digital Mission; health grants to local bodies."
+            },
+            {
+              "label": "National Health Policy",
+              "text": "Raise public spending; strengthen primary care."
+            },
+            {
+              "label": "Shanta Kumar Committee",
+              "text": "Decentralised procurement; cash option where markets work."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "District-level nutrition and MPI monitoring; aspirational districts and blocks."
+            },
+            {
+              "label": "Proposal",
+              "text": "Update NFSA coverage after the census; add pulses and millets."
+            },
+            {
+              "label": "Workforce",
+              "text": "Regularise and train front-line workers; public health cadre in States."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"India's record on reducing poverty is better than its record on hunger and health.\" Examine from a governance perspective. (15 marks)",
+          "steps": [
+            "Intro: MPI decline against NFHS-5 nutrition numbers.",
+            "Why poverty fell: growth, transfers, assets (housing, sanitation, accounts) captured in the MPI.",
+            "Why nutrition and health lag: cereal-centred PDS, sanitation and care practices, low public health spending, weak primary care.",
+            "Governance factors: split responsibilities, front-line capacity, data, State variation.",
+            "What works: legal entitlement, portability, convergence, local grants.",
+            "Conclusion: move from schemes to systems.",
+            "For 10 marks: two reasons each, two fixes."
+          ],
+          "answer": "Income and asset poverty respond to transfers and growth; hunger and ill-health need working systems at the front line, which is where Indian governance is thinnest."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: governance challenges in food security; wants NFSA design and delivery gaps."
+            },
+            {
+              "angle": "Discuss: role of States in health governance; wants Schedule entries and variation."
+            },
+            {
+              "angle": "Critically analyse: insurance-led versus primary-care-led health policy; wants PM-JAY and Arogya Mandirs."
+            },
+            {
+              "angle": "Evaluate: convergence in nutrition programmes; wants POSHAN design and results."
+            },
+            {
+              "angle": "Comment: reliability of poverty and hunger indices; wants official and global measures."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

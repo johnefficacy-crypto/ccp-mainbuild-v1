@@ -1,0 +1,352 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-gov-development-process-and-industry",
+  "title": "Development processes and the development industry: SHGs, donors, charities and CSR",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Governance, Government Policies and Development Processes",
+    "topic_id": "15d17127-122d-4580-9728-8e53e91438d1",
+    "microtopic_id": "bacbe426-6d8e-404e-9fe8-ebfbf658908a",
+    "microtopic_name": "Development process and industry"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013: Section 135 and Schedule VII; Companies (Corporate Social Responsibility Policy) Rules, 2014 (amended 2021)",
+    "Deendayal Antyodaya Yojana-National Rural Livelihoods Mission guidelines (Ministry of Rural Development)",
+    "Second Administrative Reforms Commission, 9th Report: Social Capital, A Shared Destiny (2008)",
+    "Foreign Contribution (Regulation) Act, 2010"
+  ],
+  "one_line": "Development is delivered not by the State alone but by a 'development industry' of NGOs, self-help groups, cooperatives, donors, charities and companies; its strength is reach and innovation, its weakness accountability and scale.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "actors",
+      "prompt": "Who makes up the 'development industry'?",
+      "answer": "NGOs, self-help groups, cooperatives, microfinance institutions, donors (bilateral, multilateral, philanthropic), charities and trusts, corporate CSR arms, social enterprises.",
+      "section_key": "core"
+    },
+    {
+      "key": "csr",
+      "prompt": "Which companies must spend on CSR and how much?",
+      "answer": "Net worth ₹500 crore, turnover ₹1,000 crore or net profit ₹5 crore: 2% of average net profit of the preceding three years (Section 135).",
+      "section_key": "core"
+    },
+    {
+      "key": "csr-2021",
+      "prompt": "What changed in CSR rules in 2021?",
+      "answer": "Unspent amounts must go to a special account or a Schedule VII fund; impact assessment for large projects; penalties for default.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "shg",
+      "prompt": "When did SHG-bank linkage begin?",
+      "answer": "1992, as a NABARD pilot; a group of 10 to 20 members saves, lends internally and borrows from a bank without collateral.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "nrlm",
+      "prompt": "What is DAY-NRLM?",
+      "answer": "The livelihoods mission launched in 2011 that federates women's SHGs into village and cluster organisations.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "malegam",
+      "prompt": "What did the Malegam Committee (2011) do?",
+      "answer": "After the Andhra Pradesh microfinance crisis of 2010, it proposed the NBFC-MFI category with margin and lending caps.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "sse",
+      "prompt": "What is the Social Stock Exchange?",
+      "answer": "A segment of existing exchanges, under SEBI's 2022 framework, where non-profits and social enterprises raise funds, including through zero-coupon zero-principal instruments.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The syllabus phrase covers 'the role of NGOs, SHGs, various groups and associations, donors, charities, institutional and other stakeholders'. They work **between State and market**: mobilising communities, delivering services and funding innovation."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Legal forms",
+              "text": "Society (1860 Act), public trust, Section 8 company, cooperative (97th Amendment, 2011)."
+            },
+            {
+              "label": "Donor shift",
+              "text": "India moved from aid recipient to development partner; bilateral aid has been limited to a few large donors since 2003."
+            },
+            {
+              "label": "Corporate role",
+              "text": "Mandatory CSR since 1 April 2014; India was among the first countries to legislate it."
+            },
+            {
+              "label": "State's role",
+              "text": "Funder, regulator and partner (convergence with missions)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Self-help groups",
+              "Social collateral; thrift before credit; women's agency",
+              "SHG-bank linkage; Kudumbashree (Kerala, 1998)"
+            ],
+            [
+              "Cooperatives",
+              "Member-owned scale in dairy, credit, sugar",
+              "Amul model; Ministry of Cooperation (2021)"
+            ],
+            [
+              "Microfinance",
+              "Reaches those banks do not; risk of over-indebtedness",
+              "Andhra Pradesh crisis 2010"
+            ],
+            [
+              "CSR",
+              "Private money for public goods; skewed to a few States and sectors",
+              "Education and health dominate"
+            ],
+            [
+              "Donors and multilaterals",
+              "Finance plus technical standards",
+              "World Bank, ADB, UN agencies"
+            ],
+            [
+              "Philanthropy and social enterprise",
+              "Risk capital for innovation",
+              "Social Stock Exchange; impact bonds"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Societies Registration Act",
+              "1860",
+              "Oldest legal form for associations"
+            ],
+            [
+              "SEWA",
+              "1972",
+              "Union and cooperative model for informal women workers"
+            ],
+            [
+              "NABARD SHG-bank linkage",
+              "1992",
+              "World's largest microfinance programme by outreach"
+            ],
+            [
+              "Kudumbashree",
+              "1998",
+              "State-backed women's network linked to local government"
+            ],
+            [
+              "Vaidyanathan Committee",
+              "2004",
+              "Revival of cooperative credit"
+            ],
+            [
+              "Second ARC, 9th Report",
+              "2008",
+              "Social capital; charities law; self-regulation"
+            ],
+            [
+              "Malegam Committee",
+              "2011",
+              "Microfinance regulation"
+            ],
+            [
+              "Section 135, Companies Act",
+              "2013",
+              "Mandatory CSR"
+            ],
+            [
+              "High Level Committee on CSR (Injeti Srinivas)",
+              "2019",
+              "CSR as obligation; carry-forward of unspent funds"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "shg-count",
+              "claim": "SHG network under DAY-NRLM",
+              "value": "About 10 crore rural women in roughly 90 lakh self-help groups",
+              "as_of": "2024-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-04-30",
+              "institution": "Ministry of Rural Development"
+            },
+            {
+              "key": "csr-spend",
+              "claim": "Annual CSR expenditure reported by companies",
+              "value": "About ₹30,000 crore in 2022-23",
+              "as_of": "2023-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-04-30",
+              "institution": "Ministry of Corporate Affairs (National CSR Portal)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Accountability",
+              "text": "Many organisations do not file accounts; weak governance invites misuse."
+            },
+            {
+              "label": "Dependence",
+              "text": "Donor priorities and project cycles crowd out community priorities."
+            },
+            {
+              "label": "Geographic skew",
+              "text": "CSR concentrates where companies operate (Maharashtra, Gujarat, Karnataka), not where need is greatest."
+            },
+            {
+              "label": "Scale and sustainability",
+              "text": "Pilots rarely scale; SHG enterprises remain small with weak market links."
+            },
+            {
+              "label": "Regulatory friction",
+              "text": "FCRA and tax compliance costs fall hardest on small groups; government cites national interest and diversion of funds."
+            },
+            {
+              "label": "Elite capture",
+              "text": "Leaders of groups and cooperatives can become gatekeepers."
+            },
+            {
+              "label": "Substitution risk",
+              "text": "Private provision may let the State withdraw from core duties."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "NGO-DARPAN registry (NITI Aayog); SHG federations as business correspondents; 'Lakhpati Didi' enterprise target; Social Stock Exchange."
+            },
+            {
+              "label": "Second ARC",
+              "text": "A modern charities law; independent accreditation; simpler tax rules."
+            },
+            {
+              "label": "CSR Committee (2019)",
+              "text": "Align CSR with aspirational districts; allow carry-forward; no tokenism."
+            },
+            {
+              "label": "Cooperatives",
+              "text": "Multi-State Cooperative Societies (Amendment) Act, 2023: election authority and ombudsman."
+            },
+            {
+              "label": "Proposal",
+              "text": "Outcome-based contracts and third-party evaluation for partner NGOs."
+            },
+            {
+              "label": "Convergence",
+              "text": "Link SHGs to panchayats, credit, skilling and markets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Self-help groups have emerged as the most effective institutional stakeholder in India's development process.\" Critically evaluate. (15 marks)",
+          "steps": [
+            "Intro: define SHG; 1992 linkage; DAY-NRLM.",
+            "Contribution: financial inclusion, women's agency, delivery partner (nutrition, sanitation, banking correspondents).",
+            "Evidence: outreach numbers; Kudumbashree and JEEViKA as State models.",
+            "Limits: small enterprise size, uneven quality, regional skew, debt stress, dependence on promoters.",
+            "Comparison: NGOs, cooperatives, CSR complement rather than compete.",
+            "Way forward: federations, market links, skilling, digital credit history.",
+            "Conclusion: effective for inclusion; enterprise scale is the next test.",
+            "For 10 marks: three contributions, three limits."
+          ],
+          "answer": "SHGs have delivered inclusion and agency at a scale no other non-State actor matches, but lasting income gains need federations, markets and finance beyond thrift and credit."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically evaluate: SHGs in rural development; wants outreach, agency and limits."
+            },
+            {
+              "angle": "Discuss: CSR as a development instrument; wants Section 135, skew and reform."
+            },
+            {
+              "angle": "Examine: role of donors and multilateral agencies; wants India's changing position."
+            },
+            {
+              "angle": "Analyse: accountability of the voluntary sector; wants legal forms, FCRA, self-regulation."
+            },
+            {
+              "angle": "Comment: cooperatives as a third way; wants 97th Amendment and governance problems."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

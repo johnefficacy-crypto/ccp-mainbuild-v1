@@ -1,0 +1,357 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-sj-poverty-and-hunger",
+  "title": "Poverty and hunger: concepts, measurement and causes",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Social Justice: Welfare, Health, Education and Poverty",
+    "topic_id": "86b1ca12-453f-4328-b55d-4f64a3cc7fc2",
+    "microtopic_id": "3162e4b3-2e3b-4032-9aae-fd72895470f2",
+    "microtopic_name": "Poverty and hunger"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Report of the Expert Group to Review the Methodology for Estimation of Poverty (Tendulkar Committee, 2009); Report of the Expert Group on Measurement of Poverty (Rangarajan Committee, 2014)",
+    "National Multidimensional Poverty Index: A Progress Review 2023 (NITI Aayog)",
+    "National Family Health Survey-5 (2019-21)",
+    "National Food Security Act, 2013"
+  ],
+  "one_line": "Poverty in India is now measured mainly as multidimensional deprivation, which has fallen fast, while hunger persists as undernutrition and anaemia; measurement choices drive much of the public debate.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "tendulkar",
+      "prompt": "What did the Tendulkar Committee (2009) change?",
+      "answer": "Moved from calorie norms to a broader consumption basket including health and education; poverty at 21.9% in 2011-12.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "rangarajan",
+      "prompt": "What was the Rangarajan estimate (2014)?",
+      "answer": "29.5% in 2011-12, using lines of ₹32 a day in rural and ₹47 in urban areas.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "mpi",
+      "prompt": "What does the national MPI measure?",
+      "answer": "Twelve indicators across health, education and standard of living; a person deprived in a third or more of the weighted indicators is poor.",
+      "section_key": "core"
+    },
+    {
+      "key": "mpi-fall",
+      "prompt": "What is the latest NITI Aayog MPI finding?",
+      "answer": "24.85% (2015-16) to 14.96% (2019-21); a 2024 discussion paper estimates 11.28% for 2022-23.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "sen",
+      "prompt": "What is Sen's entitlement approach?",
+      "answer": "Famines and hunger arise from failure of people's command over food, not only from lack of food supply ('Poverty and Famines', 1981).",
+      "section_key": "core"
+    },
+    {
+      "key": "forms",
+      "prompt": "What are the forms of undernutrition?",
+      "answer": "Stunting (low height for age), wasting (low weight for height), underweight, and micronutrient deficiency or 'hidden hunger'.",
+      "section_key": "core"
+    },
+    {
+      "key": "ghi",
+      "prompt": "What are the four Global Hunger Index indicators?",
+      "answer": "Undernourishment, child stunting, child wasting and child mortality.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Poverty** is deprivation of basic capabilities; **absolute** poverty uses a fixed line, **relative** poverty a share of the median. **Hunger** ranges from calorie shortfall to chronic undernutrition."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Lines in India",
+              "text": "Calorie-based (Alagh, 1979: 2,400 rural and 2,100 urban kilocalories), Lakdawala (1993), Tendulkar (2009), Rangarajan (2014)."
+            },
+            {
+              "label": "Present position",
+              "text": "No official consumption poverty line has been adopted since 2011-12; policy uses the MPI and deprivation lists."
+            },
+            {
+              "label": "Global",
+              "text": "SDG 1 (no poverty) and SDG 2 (zero hunger) by 2030; the World Bank's international line."
+            },
+            {
+              "label": "Rights frame",
+              "text": "Article 21 read with Articles 39(a) and 47; National Food Security Act 2013."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Income and consumption",
+              "Extreme poverty at the international line is now in single digits",
+              "World Bank estimates from the 2022-23 survey"
+            ],
+            [
+              "Multidimensional",
+              "Fastest gains in sanitation, cooking fuel, bank accounts, housing",
+              "NITI MPI"
+            ],
+            [
+              "Regional",
+              "Bihar, Jharkhand, Uttar Pradesh, Madhya Pradesh, Meghalaya have the highest headcounts",
+              "State MPI tables"
+            ],
+            [
+              "Social",
+              "Higher among STs, SCs, female-headed and landless households",
+              "NFHS-based analysis"
+            ],
+            [
+              "Nutrition",
+              "Child stunting 35.5%, wasting 19.3%; anaemia among women 57%",
+              "NFHS-5"
+            ],
+            [
+              "Paradox",
+              "Food surplus and large public stocks alongside undernutrition",
+              "Diet quality, sanitation, women's status"
+            ],
+            [
+              "Urban",
+              "Informal work, housing and migration vulnerabilities",
+              "Pandemic reverse migration, 2020"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Dadabhai Naoroji",
+              "1901",
+              "'Poverty and Un-British Rule in India': early poverty line"
+            ],
+            [
+              "Dandekar and Rath",
+              "1971",
+              "Calorie-based estimate"
+            ],
+            [
+              "Lakdawala Committee",
+              "1993",
+              "State-specific lines"
+            ],
+            [
+              "Tendulkar Committee",
+              "2009",
+              "21.9% in 2011-12"
+            ],
+            [
+              "Rangarajan Committee",
+              "2014",
+              "29.5% in 2011-12"
+            ],
+            [
+              "Amartya Sen",
+              "1981",
+              "Entitlement approach"
+            ],
+            [
+              "Alkire-Foster method",
+              "2010",
+              "Basis of the global and national MPI"
+            ],
+            [
+              "NITI Aayog MPI",
+              "2023",
+              "14.96%; 13.5 crore exits"
+            ],
+            [
+              "PUCL v. Union of India",
+              "2001",
+              "Right to food"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "wb-poverty",
+              "claim": "Extreme poverty in India at the World Bank's $3-a-day line (2021 PPP), 2022-23",
+              "value": "5.3%, down from 27.1% in 2011-12",
+              "as_of": "2025-06-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "World Bank, Poverty and Inequality Platform"
+            },
+            {
+              "key": "p-ghi",
+              "claim": "India in the Global Hunger Index 2026",
+              "value": "Rank 100 of 122; score 24.1 ('serious')",
+              "as_of": "2026-10-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Concern Worldwide and Welthungerhilfe (non-official)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Measurement dispute",
+              "text": "Old line, new surveys with changed methods, and competing estimates; comparability is contested."
+            },
+            {
+              "label": "Global indices",
+              "text": "The Government rejects the Global Hunger Index's method (small-sample undernourishment data, child indicators); its authors defend it."
+            },
+            {
+              "label": "Vulnerability",
+              "text": "Many households sit just above any line and fall back with illness or crop loss."
+            },
+            {
+              "label": "Hidden hunger",
+              "text": "Cereal-heavy diets; low protein and micronutrients."
+            },
+            {
+              "label": "Non-food causes",
+              "text": "Poor sanitation, early marriage, maternal anaemia, weak child care."
+            },
+            {
+              "label": "Jobs",
+              "text": "Poverty reduction through transfers without productive employment is fragile."
+            },
+            {
+              "label": "Climate",
+              "text": "Heat and erratic rain threaten incomes and food prices."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "NFSA with free grain to 2028; rice fortification; Poshan 2.0; rural employment guarantee; housing, water, sanitation and clean-fuel missions; direct transfers."
+            },
+            {
+              "label": "Rangarajan Committee",
+              "text": "Update the line periodically; delink entitlements from the line."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Monitor MPI at district level to target lagging areas."
+            },
+            {
+              "label": "Nutrition",
+              "text": "Diversify the food basket with pulses, millets, eggs; focus on the first 1,000 days."
+            },
+            {
+              "label": "Data",
+              "text": "Adopt an official poverty line from the new consumption surveys."
+            },
+            {
+              "label": "Livelihoods",
+              "text": "Labour-intensive growth and social security floor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Poverty has declined in India, yet hunger and malnutrition remain stubborn.\" Explain the paradox and suggest remedies. (15 marks)",
+          "steps": [
+            "Intro: MPI decline; NFHS-5 nutrition figures.",
+            "Why poverty fell: growth, transfers, basic assets and services.",
+            "Why undernutrition persists: diet quality, sanitation and disease, maternal health and women's status, care practices, inter-generational effect.",
+            "Policy mismatch: calorie security through cereals; fragmented nutrition governance.",
+            "Measurement note: indices differ; use official survey data.",
+            "Remedies: diversified PDS, first 1,000 days, sanitation, women's education, convergence.",
+            "Conclusion: nutrition needs more than income.",
+            "For 10 marks: three causes, three remedies."
+          ],
+          "answer": "Income poverty responds to growth and transfers; nutrition depends on diet, disease environment and women's status, so it improves more slowly and needs its own strategy."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: poverty-malnutrition paradox; wants causes beyond income."
+            },
+            {
+              "angle": "Discuss: evolution of poverty measurement in India; wants committees and the MPI."
+            },
+            {
+              "angle": "Critically examine: multidimensional poverty index as a policy tool; wants strengths and limits."
+            },
+            {
+              "angle": "Evaluate: India's performance on SDG 1 and 2; wants data and gaps."
+            },
+            {
+              "angle": "Comment: Global Hunger Index and India's objections; wants indicators and both positions."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

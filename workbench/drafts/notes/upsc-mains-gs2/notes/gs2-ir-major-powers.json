@@ -1,0 +1,379 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-ir-major-powers",
+  "title": "India and the major powers: United States, Russia, China, Europe and Japan",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "International Relations",
+    "topic_id": "e39578ed-7ff2-4e3b-b45e-e2a031237f40",
+    "microtopic_id": "46decb7a-a9bb-4819-b8d9-0f2ec973bd38",
+    "microtopic_name": "Major powers"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of External Affairs, Annual Report 2024-25",
+    "India-US Joint Leaders' Statements (June 2023; February 2025)",
+    "Declaration on the India-Russia Strategic Partnership (2000) and Joint Statement on Special and Privileged Strategic Partnership (2010)",
+    "India-France Horizon 2047 Roadmap (July 2023)"
+  ],
+  "one_line": "India pursues a technology and defence partnership with the United States, legacy and energy ties with Russia, managed rivalry with China and growing trade and strategic links with Europe and Japan, without joining any alliance.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "us-agreements",
+      "prompt": "Name the India-US foundational defence agreements.",
+      "answer": "GSOMIA (2002), LEMOA (2016), COMCASA (2018), BECA (2020).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "us-status",
+      "prompt": "What labels describe India-US ties?",
+      "answer": "Major Defence Partner (2016); Strategic Trade Authorisation Tier 1 (2018); Comprehensive Global Strategic Partnership (2020).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "russia",
+      "prompt": "How are India-Russia ties designated?",
+      "answer": "Strategic Partnership (2000), raised to 'Special and Privileged Strategic Partnership' (2010); annual summits.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "quad",
+      "prompt": "Who are the Quad members and when was it revived?",
+      "answer": "Australia, India, Japan, United States; begun 2007, revived 2017, leaders' summits since 2021.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "france",
+      "prompt": "What is Horizon 2047?",
+      "answer": "The 2023 roadmap for India-France ties to the centenary of independence: defence co-development, space, nuclear energy, Indo-Pacific.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "japan",
+      "prompt": "What is the India-Japan partnership called?",
+      "answer": "Special Strategic and Global Partnership (2014).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nuclear",
+      "prompt": "What ended India's nuclear isolation?",
+      "answer": "The 2008 civil nuclear agreement with the United States and the NSG waiver of September 2008.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India's approach to great powers is **multi-alignment**: maximise gains from each relationship and avoid being drawn into their rivalries. The External Affairs Minister's formulation: engage America, manage China, cultivate Europe, reassure Russia, bring Japan into play."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "United States",
+              "text": "Largest trading partner in goods and services combined; defence, technology, diaspora."
+            },
+            {
+              "label": "Russia",
+              "text": "Defence inventory, nuclear power (Kudankulam), discounted crude since 2022."
+            },
+            {
+              "label": "China",
+              "text": "Largest source of imports; unresolved border; competition in the neighbourhood and Indian Ocean."
+            },
+            {
+              "label": "Europe",
+              "text": "France as defence and space partner; Germany and the EU for trade, green technology; the UK trade pact."
+            },
+            {
+              "label": "Japan",
+              "text": "Investment, infrastructure, Quad."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'India and major powers: partnerships with the United States, Russia, China, Japan, France, the UK and the EU'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Head",
+            "Point",
+            "Date or fact"
+          ],
+          "rows": [
+            [
+              "Cooperation",
+              "US: defence co-production, critical technology, space",
+              "iCET (2023), renamed TRUST in 2025; GE engine deal"
+            ],
+            [
+              "Cooperation",
+              "Russia: S-400, BrahMos, nuclear plants, energy",
+              "Summit-level dialogue; rupee-rouble settlement efforts"
+            ],
+            [
+              "Cooperation",
+              "France and Europe: Rafale, submarines, Trade and Technology Council",
+              "26 Rafale-Marine jets contracted in 2025"
+            ],
+            [
+              "Cooperation",
+              "Japan: official development assistance, high-speed rail, supply-chain resilience",
+              "2+2 dialogue since 2019"
+            ],
+            [
+              "Friction",
+              "US: tariffs, H-1B curbs, pressure over Russian oil, Pakistan policy",
+              "Additional tariffs imposed in August 2025"
+            ],
+            [
+              "Friction",
+              "Russia: closeness to China; payment problems; delayed deliveries",
+              "Trade heavily tilted to oil imports"
+            ],
+            [
+              "Friction",
+              "China: border, trade deficit, export curbs on rare earths, stance on Pakistan",
+              "Stand-off 2020-24"
+            ],
+            [
+              "India's position",
+              "'This is not an era of war'; sovereignty in energy choices; no alliance commitments",
+              "Statement at Samarkand, 2022"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Indo-Soviet Treaty",
+              "1971",
+              "Historical base of Russia ties"
+            ],
+            [
+              "Strategic partnership with France",
+              "1998",
+              "India's first; held after the nuclear tests"
+            ],
+            [
+              "Next Steps in Strategic Partnership (US)",
+              "2004",
+              "Path to the nuclear deal"
+            ],
+            [
+              "123 Agreement",
+              "2008",
+              "Civil nuclear cooperation"
+            ],
+            [
+              "Wuhan and Mamallapuram informal summits",
+              "2018; 2019",
+              "Leader-level management of China ties"
+            ],
+            [
+              "Quad Leaders' Summit",
+              "2021",
+              "Vaccines, technology, maritime awareness"
+            ],
+            [
+              "iCET",
+              "2023",
+              "Semiconductors, AI, jet engines"
+            ],
+            [
+              "India-EU Trade and Technology Council",
+              "2023",
+              "Second such council for the EU"
+            ],
+            [
+              "Kazan meeting",
+              "2024",
+              "First formal Modi-Xi talks in five years, after the patrolling arrangement"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-us-trade",
+              "claim": "India-US trade arrangement",
+              "value": "Interim framework announced February 2026, US tariff cut to 18%",
+              "as_of": "2026-02-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Commerce and Industry"
+            },
+            {
+              "key": "p-russia",
+              "claim": "India-Russia annual summit",
+              "value": "23rd summit, New Delhi, 4-5 December 2025; trade target USD 100 billion by 2030",
+              "as_of": "2025-12-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs"
+            },
+            {
+              "key": "p-china",
+              "claim": "India-China leader-level contact in 2026",
+              "value": "President Xi Jinping attended the BRICS summit in New Delhi, September 2026",
+              "as_of": "2026-09-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Tariff and visa shocks",
+              "text": "Trade coercion from Washington tests a partnership built on strategic convergence."
+            },
+            {
+              "label": "Russia dilemma",
+              "text": "Energy and arms dependence against Western pressure and Moscow's tilt to Beijing."
+            },
+            {
+              "label": "China asymmetry",
+              "text": "Economy five times India's; deficit near $100 billion; leverage in critical inputs."
+            },
+            {
+              "label": "Two-front concern",
+              "text": "China-Pakistan military collaboration."
+            },
+            {
+              "label": "Europe's rules",
+              "text": "Carbon border measure and standards; divergent view of the Ukraine war."
+            },
+            {
+              "label": "Trust",
+              "text": "Each power asks whether India will stand with it in a crisis; India's answer is issue-based."
+            },
+            {
+              "label": "Technology denial",
+              "text": "Export controls and data rules limit transfers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Defence industrial roadmaps; trade pacts with the UK, EFTA and the EU; disengagement and resumed mechanisms with China; diversified arms and oil sources."
+            },
+            {
+              "label": "Stated policy",
+              "text": "Independent choices guided by national interest; dialogue and diplomacy on Ukraine."
+            },
+            {
+              "label": "Economic",
+              "text": "Trade agreements and supply-chain partnerships to reduce single-country dependence."
+            },
+            {
+              "label": "Defence",
+              "text": "Co-development over purchase; indigenisation to lower dependence on any supplier."
+            },
+            {
+              "label": "China",
+              "text": "Peace on the border as the basis of normal ties; 'three mutuals': respect, sensitivity, interest."
+            },
+            {
+              "label": "Capacity",
+              "text": "Faster growth and technology depth as the foundation of autonomy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"India's ties with the United States and Russia show both the value and the limits of multi-alignment.\" Critically examine. (15 marks)",
+          "steps": [
+            "Intro: multi-alignment; no alliances.",
+            "US track: foundational agreements, technology, Quad; convergence on the Indo-Pacific.",
+            "Russia track: defence legacy, energy since 2022, summit continuity.",
+            "Value: diversified options, bargaining space, autonomy on Ukraine.",
+            "Limits: tariffs and secondary-sanction pressure, Russia-China closeness, credibility questions.",
+            "Managing it: diversification, indigenisation, clear red lines, economic strength.",
+            "Conclusion: multi-alignment works while India is useful to all and dependent on none.",
+            "For 10 marks: two points per track, two limits."
+          ],
+          "answer": "Multi-alignment has let India draw technology from one power and energy from another; its limit appears when either demands exclusivity, which only greater self-reliance can withstand."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: India-US relations; wants convergence and recent friction."
+            },
+            {
+              "angle": "Discuss: relevance of Russia for India; wants defence, energy, geopolitics."
+            },
+            {
+              "angle": "Analyse: India-China relations since 2020; wants border, trade, normalisation steps."
+            },
+            {
+              "angle": "Evaluate: India-EU or India-France partnership; wants trade, defence, technology."
+            },
+            {
+              "angle": "Comment: Quad and India's strategic autonomy; wants what Quad is and is not."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

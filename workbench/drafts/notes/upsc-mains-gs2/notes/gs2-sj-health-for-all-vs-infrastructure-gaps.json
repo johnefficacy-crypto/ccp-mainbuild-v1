@@ -1,0 +1,356 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-sj-health-for-all-vs-infrastructure-gaps",
+  "title": "'Health for All' against structural gaps in health infrastructure",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Social Justice: Welfare, Health, Education and Poverty",
+    "topic_id": "86b1ca12-453f-4328-b55d-4f64a3cc7fc2",
+    "microtopic_id": "e586510e-b291-4d77-8981-c9f92a1ab815",
+    "microtopic_name": "'Health for All' target vs structural health-infrastructure gaps"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Health Policy, 2017 (Ministry of Health and Family Welfare)",
+    "National Health Accounts Estimates for India 2021-22",
+    "High Level Expert Group Report on Universal Health Coverage for India (Planning Commission, 2011)",
+    "Rural Health Statistics and Indian Public Health Standards (Ministry of Health and Family Welfare)"
+  ],
+  "one_line": "India has adopted universal health coverage as its goal, but low public spending, shortages of specialists and beds, and weak primary care keep 'Health for All' a target, not yet a guarantee.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "alma",
+      "prompt": "Where does 'Health for All' come from?",
+      "answer": "The Alma-Ata Declaration, 1978 (primary health care; 'Health for All by 2000'), reaffirmed at Astana in 2018.",
+      "section_key": "core"
+    },
+    {
+      "key": "bhore",
+      "prompt": "What did the Bhore Committee (1946) recommend?",
+      "answer": "A three-tier public health system integrating preventive and curative care, with no one denied care for inability to pay.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "norms",
+      "prompt": "What are the population norms for rural health facilities?",
+      "answer": "Sub-centre 5,000, PHC 30,000, CHC 1,20,000 in plains; 3,000, 20,000 and 80,000 in hilly and tribal areas.",
+      "section_key": "core"
+    },
+    {
+      "key": "nhp",
+      "prompt": "What are the NHP 2017 headline targets?",
+      "answer": "Public health spending 2.5% of GDP by 2025; States to spend over 8% of their budgets on health; two-thirds of resources to primary care.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "uhc",
+      "prompt": "Which SDG target covers universal health coverage?",
+      "answer": "SDG 3.8: financial risk protection, access to quality essential services, medicines and vaccines for all.",
+      "section_key": "core"
+    },
+    {
+      "key": "hleg",
+      "prompt": "What did the HLEG (2011) propose?",
+      "answer": "Tax-financed universal coverage through a National Health Package, cashless at the point of service, with public spending rising to 3% of GDP.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "abhim",
+      "prompt": "What is PM-ABHIM?",
+      "answer": "Ayushman Bharat Health Infrastructure Mission (2021): about ₹64,000 crore for critical-care blocks, labs and surveillance over five years.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'Health for All' today means **universal health coverage**: everyone gets needed services of quality without financial hardship. The Supreme Court reads the right to health into **Article 21**; Article 47 makes public health a primary duty of the State."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Division of power",
+              "text": "Public health and hospitals are a State subject; the Union funds through the National Health Mission and insurance."
+            },
+            {
+              "label": "Three-tier design",
+              "text": "Sub-centre, Primary Health Centre, Community Health Centre, then district hospital."
+            },
+            {
+              "label": "Primary-care upgrade",
+              "text": "Ayushman Arogya Mandirs (earlier Health and Wellness Centres) with twelve service packages."
+            },
+            {
+              "label": "Standards",
+              "text": "Indian Public Health Standards, revised 2022."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Financing",
+              "Public spending under 2% of GDP; households pay a large share directly",
+              "National Health Accounts"
+            ],
+            [
+              "Workforce",
+              "Specialists scarce at CHCs; doctors concentrated in cities",
+              "Rural Health Statistics: about four-fifths of specialist posts unfilled"
+            ],
+            [
+              "Infrastructure",
+              "Beds, labs and critical care thin outside metros",
+              "PM-ABHIM after the pandemic"
+            ],
+            [
+              "Primary care",
+              "Curative bias; referral chain weak",
+              "NHP 2017: two-thirds to primary care"
+            ],
+            [
+              "Regional equity",
+              "Southern and Himalayan States far ahead of the Empowered Action Group States",
+              "NITI Aayog State Health Index"
+            ],
+            [
+              "Private sector",
+              "Provides most outpatient and much inpatient care, lightly regulated",
+              "Clinical Establishments Act 2010 adopted by few States"
+            ],
+            [
+              "Disease burden",
+              "Unfinished infections plus rising non-communicable diseases",
+              "Over 60% of deaths are from NCDs"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Bhore Committee",
+              "1946",
+              "Blueprint for public health services"
+            ],
+            [
+              "Alma-Ata Declaration",
+              "1978",
+              "Primary health care"
+            ],
+            [
+              "National Rural Health Mission",
+              "2005",
+              "ASHAs; untied funds; revival of public facilities"
+            ],
+            [
+              "HLEG on Universal Health Coverage",
+              "2011",
+              "Tax-financed UHC"
+            ],
+            [
+              "Paschim Banga Khet Mazdoor Samity v. State of West Bengal",
+              "1996",
+              "Timely emergency care is part of Article 21"
+            ],
+            [
+              "National Health Policy",
+              "2017",
+              "Assurance-based approach; 2.5% of GDP"
+            ],
+            [
+              "National Medical Commission Act",
+              "2019",
+              "Replaced the Medical Council of India"
+            ],
+            [
+              "Fifteenth Finance Commission",
+              "2020",
+              "Health grants; a High Level Group suggested moving health to the Concurrent List"
+            ],
+            [
+              "PM-ABHIM",
+              "2021",
+              "Infrastructure mission"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nha",
+              "claim": "Health financing (National Health Accounts 2021-22)",
+              "value": "Government health expenditure 1.84% of GDP; out-of-pocket 39.4% of total health expenditure",
+              "as_of": "2024-09-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "National Health Systems Resource Centre"
+            },
+            {
+              "key": "mmr",
+              "claim": "Maternal mortality ratio (Sample Registration System, 2018-20)",
+              "value": "97 per lakh live births",
+              "as_of": "2022-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Office of the Registrar General of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Low priority in budgets",
+              "text": "The 2.5% target year has passed without being met."
+            },
+            {
+              "label": "Human resources",
+              "text": "Vacancies, absenteeism, contractual staff; too few public-health specialists and nurses."
+            },
+            {
+              "label": "Insurance without supply",
+              "text": "Cover is of little use where empanelled hospitals are distant."
+            },
+            {
+              "label": "Outpatient costs",
+              "text": "Medicines and diagnostics drive out-of-pocket spending and are outside PM-JAY."
+            },
+            {
+              "label": "Urban poor",
+              "text": "Primary care in cities is weaker than in villages."
+            },
+            {
+              "label": "Quality and regulation",
+              "text": "Uneven standards in both public and private facilities."
+            },
+            {
+              "label": "Federal capacity",
+              "text": "Poorer States have the greatest need and the least fiscal room."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Ayushman Arogya Mandirs; PM-JAY; more medical colleges and seats; Jan Aushadhi stores; eSanjeevani teleconsultation; digital health IDs."
+            },
+            {
+              "label": "NHP 2017",
+              "text": "Free drugs, diagnostics and emergency care in public facilities; public health management cadre in every State."
+            },
+            {
+              "label": "HLEG",
+              "text": "Strengthen public provision first; purchase from private providers under contract."
+            },
+            {
+              "label": "Fifteenth Finance Commission",
+              "text": "States to raise health spending above 8% of budgets; grants through local bodies."
+            },
+            {
+              "label": "Workforce",
+              "text": "District residency for postgraduate students; mid-level providers at sub-centres."
+            },
+            {
+              "label": "Regulation",
+              "text": "Adopt and enforce clinical establishment standards and standard treatment guidelines."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Universal health coverage in India is constrained less by intent than by structural gaps in the health system.\" Examine. (15 marks)",
+          "steps": [
+            "Intro: Alma-Ata to SDG 3.8; NHP 2017 goal.",
+            "Intent shown: NHM, Ayushman Bharat's two arms, PM-ABHIM.",
+            "Structural gaps: public spending and out-of-pocket share; specialist and nurse shortages; bed and lab density; regional inequality.",
+            "Why they persist: State subject with unequal capacity; curative and insurance tilt; weak regulation.",
+            "Way forward: primary care first, spending path, workforce measures, regulation.",
+            "Conclusion: coverage is built from the facility upward.",
+            "For 10 marks: three gaps with one figure each, three measures."
+          ],
+          "answer": "Schemes have widened entitlement faster than the system's capacity to serve it; 'Health for All' now depends on public financing, staff and primary care."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: obstacles to universal health coverage; wants finance, workforce, infrastructure."
+            },
+            {
+              "angle": "Discuss: primary health care as the foundation of 'Health for All'; wants Alma-Ata and Arogya Mandirs."
+            },
+            {
+              "angle": "Critically analyse: insurance-based approach to UHC; wants PM-JAY's reach and limits."
+            },
+            {
+              "angle": "Evaluate: National Health Policy 2017 targets; wants progress against each."
+            },
+            {
+              "angle": "Comment: health as a Concurrent subject; wants federal arguments both ways."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

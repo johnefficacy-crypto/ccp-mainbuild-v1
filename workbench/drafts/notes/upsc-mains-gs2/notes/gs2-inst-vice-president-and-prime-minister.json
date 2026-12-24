@@ -1,0 +1,360 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-inst-vice-president-and-prime-minister",
+  "title": "Vice-President and Prime Minister: presiding officer and head of government",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Union and State Executive, Legislature and Judiciary",
+    "topic_id": "1df24f52-5774-44bf-b961-c53c030176b3",
+    "microtopic_id": "892e96d5-0de0-4f4f-ab26-bea3328a84c0",
+    "microtopic_name": "Vice-President and Prime Minister"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 63 to 71, 74, 75, 77 and 78",
+    "Constitution (Ninety-first Amendment) Act, 2003",
+    "Second Administrative Reforms Commission, 13th Report: Organisational Structure of Government of India (2009)",
+    "National Commission to Review the Working of the Constitution, Report (2002)"
+  ],
+  "one_line": "The Vice-President matters mainly as Chairman of the Rajya Sabha; the Prime Minister, 'first among equals' in text, is the keystone of the Cabinet whose dominance varies with majority and coalition.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "vp-elect",
+      "prompt": "Who elects the Vice-President?",
+      "answer": "Members of both Houses of Parliament, including nominated members; proportional representation by single transferable vote (Article 66).",
+      "section_key": "core"
+    },
+    {
+      "key": "vp-remove",
+      "prompt": "How is the Vice-President removed?",
+      "answer": "A Rajya Sabha resolution passed by a majority of all its then members and agreed to by the Lok Sabha; 14 days' notice; no grounds stated (Article 67).",
+      "section_key": "core"
+    },
+    {
+      "key": "vp-act",
+      "prompt": "For how long can the Vice-President act as President?",
+      "answer": "Until a new President is elected, which must be within six months of the vacancy (Articles 62, 65).",
+      "section_key": "core"
+    },
+    {
+      "key": "art75",
+      "prompt": "How is the Prime Minister appointed?",
+      "answer": "By the President under Article 75(1); other ministers on the Prime Minister's advice.",
+      "section_key": "core"
+    },
+    {
+      "key": "art78",
+      "prompt": "What does Article 78 require of the Prime Minister?",
+      "answer": "To communicate Cabinet decisions to the President and furnish information the President calls for.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "size",
+      "prompt": "What cap did the 91st Amendment impose?",
+      "answer": "The Council of Ministers, including the Prime Minister, cannot exceed 15% of the Lok Sabha's strength (Article 75(1A)).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nonmember",
+      "prompt": "Can a non-member become Prime Minister?",
+      "answer": "Yes, for six months (Article 75(5)); upheld in S. P. Anand v. H. D. Deve Gowda (1996).",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Two offices of unequal weight. The **Vice-President** is modelled on the American office: second in precedence, ex officio Chairman of the Rajya Sabha (Article 64). The **Prime Minister** is the real executive: Article 74 places the office 'at the head' of the Council of Ministers."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Vice-President, term",
+              "text": "Five years; holds over until a successor enters office."
+            },
+            {
+              "label": "Vice-President, role in the House",
+              "text": "Rulings, admissibility of motions, reference of Bills to committees, casting vote only."
+            },
+            {
+              "label": "Prime Minister, sources of power",
+              "text": "Majority in the Lok Sabha, leadership of the party, control of the Cabinet agenda, the PMO and Cabinet Secretariat."
+            },
+            {
+              "label": "Prime Minister, link",
+              "text": "Channel between President and Cabinet (Article 78)."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims notes 'The President and the Union Executive: Articles 52 to 78' and 'Prime Minister and Council of Ministers: Articles 74, 75 and 78'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Presiding role",
+              "Chairman decides points of order; rulings are final",
+              "Rules of Procedure of the Rajya Sabha"
+            ],
+            [
+              "Impartiality",
+              "Chairman is usually a party nominee; neutrality rests on convention",
+              "First notice to remove a Chairman given in December 2024, rejected on procedure"
+            ],
+            [
+              "Cabinet government",
+              "Prime Minister selects, shuffles and can drop ministers",
+              "Resignation of the Prime Minister dissolves the Council"
+            ],
+            [
+              "Collective responsibility",
+              "The ministry stands or falls together",
+              "Article 75(3)"
+            ],
+            [
+              "Prime-ministerial dominance",
+              "Single-party majorities concentrate power in the PMO",
+              "1971-77; 1984-89; since 2014"
+            ],
+            [
+              "Coalition constraint",
+              "Allies, coordination committees and groups of ministers diluted control",
+              "1989-2014"
+            ],
+            [
+              "Federal role",
+              "Chairs NITI Aayog Governing Council, Inter-State Council, National Integration Council",
+              "Cooperative federalism"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Ivor Jennings",
+              "1936",
+              "Prime Minister as 'the sun around which planets revolve'"
+            ],
+            [
+              "R. H. S. Crossman",
+              "1963",
+              "'Prime ministerial government' thesis; applied to India after 1971"
+            ],
+            [
+              "Prime Minister's Secretariat renamed PMO",
+              "1977",
+              "Institutional base of the office"
+            ],
+            [
+              "Ninety-first Amendment",
+              "2003",
+              "15% cap on ministry size"
+            ],
+            [
+              "S. P. Anand v. H. D. Deve Gowda",
+              "1996",
+              "Non-member as Prime Minister"
+            ],
+            [
+              "Second ARC, 13th Report",
+              "2009",
+              "Fewer ministries; clearer Cabinet and PMO roles"
+            ],
+            [
+              "NCRWC",
+              "2002",
+              "Leader to be elected by the Lok Sabha when no party has a majority"
+            ],
+            [
+              "Sarkaria Commission",
+              "1988",
+              "Order of preference in a hung House"
+            ],
+            [
+              "Article 71",
+              "1950",
+              "Election disputes of President and Vice-President go only to the Supreme Court"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-vp",
+              "claim": "Vice-President of India",
+              "value": "C. P. Radhakrishnan, in office since 12 September 2025",
+              "as_of": "2025-09-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Vice-President's Secretariat"
+            },
+            {
+              "key": "p-130",
+              "claim": "Constitution (130th Amendment) Bill, 2025 (ministers in custody for 30 days on serious charges lose office)",
+              "value": "Before a Joint Parliamentary Committee; not passed",
+              "as_of": "2026-07-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Lok Sabha Secretariat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Chairman's neutrality",
+              "text": "Opposition complaints of unequal time and frequent suspensions; the Chair cites disorder."
+            },
+            {
+              "label": "Removal clause",
+              "text": "Article 67 states no grounds and has never succeeded."
+            },
+            {
+              "label": "Vacancy",
+              "text": "The Constitution has no acting Vice-President; the Deputy Chairman presides."
+            },
+            {
+              "label": "Centralisation",
+              "text": "A strong PMO can sideline Cabinet deliberation and ministries."
+            },
+            {
+              "label": "Weak collective responsibility",
+              "text": "Decisions announced before Cabinet discussion."
+            },
+            {
+              "label": "Coalition instability",
+              "text": "The opposite risk: policy paralysis and bargaining."
+            },
+            {
+              "label": "Accountability gap",
+              "text": "Low attendance in debates; no fixed Prime Minister's question time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "91st Amendment capped ministry size and barred defectors from office."
+            },
+            {
+              "label": "NCRWC (2002)",
+              "text": "Constructive vote of no-confidence; Lok Sabha to elect the leader in a hung House."
+            },
+            {
+              "label": "Second ARC",
+              "text": "PMO to coordinate, not substitute for ministries; revive Cabinet committees."
+            },
+            {
+              "label": "Rajya Sabha",
+              "text": "Committee on Rules to review suspension practice; more reference of Bills to committees."
+            },
+            {
+              "label": "Convention",
+              "text": "Presiding officers to distance themselves from party activity, as in Britain."
+            },
+            {
+              "label": "Proposal",
+              "text": "A weekly Prime Minister's question hour."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The Prime Minister's pre-eminence depends less on the Constitution than on political circumstances.\" Discuss. (15 marks)",
+          "steps": [
+            "Intro: Articles 74, 75, 78: sparse text.",
+            "Constitutional position: head of the Council; adviser to the President; collective responsibility.",
+            "Sources of dominance: majority, party, PMO, media.",
+            "Variation: Nehru era, 1971-77, coalition years 1989-2014, since 2014.",
+            "Checks: Cabinet, Parliament, courts, federal partners, coalition allies.",
+            "Conclusion: a flexible office; institutional checks matter most when majorities are large.",
+            "For 10 marks: two phases, two checks."
+          ],
+          "answer": "The Constitution gives the Prime Minister leadership, not supremacy; how far the office dominates is set by party majority and the vitality of Cabinet and Parliament."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: role of the Prime Minister in a coalition government; wants 1989-2014 practice."
+            },
+            {
+              "angle": "Critically examine: rise of the PMO; wants history from 1964 and the effect on ministries."
+            },
+            {
+              "angle": "Comment: the Vice-President as Chairman of the Rajya Sabha; wants powers and the neutrality debate."
+            },
+            {
+              "angle": "Compare: removal of President and Vice-President; wants Articles 61 and 67."
+            },
+            {
+              "angle": "Analyse: collective responsibility today; wants Article 75(3) and signs of erosion."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-sj-recent-digital-economy-platform-regulation",
+  "title": "Recent developments: digital economy and platform regulation as social justice",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Social Justice: Welfare, Health, Education and Poverty",
+    "topic_id": "86b1ca12-453f-4328-b55d-4f64a3cc7fc2",
+    "microtopic_id": "77b22ac6-87d4-4d8b-a8f9-2d35cbc80206",
+    "microtopic_name": "Recent developments: digital-economy & platform regulation"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Code on Social Security, 2020, Sections 2(35), 2(61) and 109 to 114",
+    "Promotion and Regulation of Online Gaming Act, 2025",
+    "Consumer Protection Act, 2019 and Guidelines for Prevention and Regulation of Dark Patterns, 2023",
+    "Report of the Committee on Digital Competition Law (Ministry of Corporate Affairs, March 2024)"
+  ],
+  "one_line": "Platforms now mediate work, shopping, payments and play; regulation is catching up through social security for gig workers, a ban on online money games, child data safeguards, and competition and consumer rules.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "gig",
+      "prompt": "How does the Code on Social Security define a gig worker?",
+      "answer": "A person who works and earns outside a traditional employer-employee relationship; a platform worker does so through an online platform.",
+      "section_key": "core"
+    },
+    {
+      "key": "fund",
+      "prompt": "How are gig-worker schemes to be funded under the Code?",
+      "answer": "Aggregators contribute 1% to 2% of annual turnover, capped at 5% of the amount paid to workers, into a social security fund.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "gaming",
+      "prompt": "What does the Online Gaming Act, 2025 do?",
+      "answer": "Bans online money games, their advertising and payment processing; promotes e-sports and social games; sets up an authority.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "dark",
+      "prompt": "What are dark patterns?",
+      "answer": "Deceptive interface designs such as false urgency, basket sneaking, confirm shaming and subscription traps; 13 types were listed in the 2023 guidelines.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "child",
+      "prompt": "What does the DPDP Act require for children's data?",
+      "answer": "Verifiable consent of a parent for users under 18; no tracking, behavioural monitoring or targeted advertising at children.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "exante",
+      "prompt": "What is ex-ante competition regulation?",
+      "answer": "Rules set in advance for large 'systemically significant' digital firms (no self-preferencing, no anti-steering), as proposed by the 2024 committee.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The social-justice question: who bears the risks of the platform economy? **Workers** without employee status, **consumers** facing opaque design, **children** and the indebted exposed to addictive products, and **small sellers** dependent on a few gatekeepers."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Scale",
+              "text": "NITI Aayog (2022) estimated 77 lakh gig workers in 2020-21, rising to 2.35 crore by 2029-30."
+            },
+            {
+              "label": "Legal tools",
+              "text": "Labour codes, consumer law, competition law, data protection law, IT Rules, State laws."
+            },
+            {
+              "label": "State role",
+              "text": "Labour and betting are State or Concurrent subjects, so States legislate alongside the Union."
+            },
+            {
+              "label": "Public alternatives",
+              "text": "ONDC (2022) for open commerce; UPI for payments."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Background",
+            "Standing position",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Gig and platform work",
+              "Recognised in law; schemes to be notified; no minimum wage or employee status",
+              "Code on Social Security, 2020"
+            ],
+            [
+              "State laws",
+              "Welfare boards funded by a fee on transactions",
+              "Rajasthan (2023); Karnataka (2025)"
+            ],
+            [
+              "Online gaming",
+              "Money games prohibited nationwide",
+              "2025 Act"
+            ],
+            [
+              "E-commerce and consumers",
+              "Liability of marketplaces; ban on unfair trade practices and dark patterns",
+              "Consumer Protection (E-Commerce) Rules, 2020"
+            ],
+            [
+              "Competition",
+              "Ex-post enforcement by the Competition Commission; draft ex-ante Bill",
+              "Competition Act, 2002; 2024 committee"
+            ],
+            [
+              "Children online",
+              "Parental consent and no targeted advertising",
+              "DPDP Act, Section 9"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "NITI Aayog, India's Booming Gig and Platform Economy",
+              "2022",
+              "Size and recommendations"
+            ],
+            [
+              "Code on Social Security",
+              "2020",
+              "First legal recognition of gig workers"
+            ],
+            [
+              "Rajasthan Platform Based Gig Workers Act",
+              "2023",
+              "First State law"
+            ],
+            [
+              "Karnataka Platform Based Gig Workers Act",
+              "2025",
+              "Welfare fee of 1% to 5% per transaction"
+            ],
+            [
+              "Consumer Protection Act",
+              "2019",
+              "Central Consumer Protection Authority"
+            ],
+            [
+              "Dark Patterns Guidelines",
+              "2023",
+              "Thirteen listed practices"
+            ],
+            [
+              "Committee on Digital Competition Law",
+              "2024",
+              "Draft Digital Competition Bill"
+            ],
+            [
+              "Parliamentary Standing Committee on Finance, 53rd Report",
+              "2022",
+              "Anti-competitive practices by Big Tech"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-codes",
+              "claim": "Code on Social Security, 2020",
+              "value": "In force from 21 November 2025; central rules finalised 8 May 2026",
+              "as_of": "2026-05-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Labour and Employment"
+            },
+            {
+              "key": "gig-cover",
+              "claim": "Budget 2025-26 announcement for platform workers",
+              "value": "Identity cards, e-Shram registration and PM-JAY health cover for about 1 crore gig workers",
+              "as_of": "2025-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "gaming",
+              "claim": "Promotion and Regulation of Online Gaming Act, 2025",
+              "value": "Passed August 2025; in force from 1 October 2025; challenges pending in the Supreme Court",
+              "as_of": "2025-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Electronics and Information Technology"
+            },
+            {
+              "key": "karnataka",
+              "claim": "Karnataka Platform Based Gig Workers (Social Security and Welfare) Act, 2025",
+              "value": "Enacted 2025; welfare fee of 1% to 5% on each transaction",
+              "as_of": "2025-09-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Government of Karnataka"
+            },
+            {
+              "key": "dcb",
+              "claim": "Draft Digital Competition Bill, 2024",
+              "value": "Not introduced in Parliament; Government has said it needs further study",
+              "as_of": "2025-08-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Corporate Affairs"
+            },
+            {
+              "key": "p-dpdp",
+              "claim": "DPDP Rules, 2025 (including verifiable parental consent)",
+              "value": "Notified 14 November 2025; phased over 18 months",
+              "as_of": "2025-11-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Electronics and Information Technology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Worker status",
+              "text": "Platforms call workers partners; unions seek employee rights, minimum earnings and transparency in algorithms and deactivation."
+            },
+            {
+              "label": "Gaming ban",
+              "text": "The Government cites addiction, debt and suicides; industry cites job and revenue loss and a shift to offshore sites. Challenges are before the courts."
+            },
+            {
+              "label": "Speed versus safety",
+              "text": "Very fast delivery models are criticised for pressure on riders."
+            },
+            {
+              "label": "Ex-ante rules",
+              "text": "Supporters point to gatekeeper power; industry and some start-ups fear over-regulation."
+            },
+            {
+              "label": "Enforcement",
+              "text": "Consumer and competition cases take years; penalties are small against turnover."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "NITI Aayog (2022)",
+              "text": "Paid sick leave, insurance, pensions and skilling for platform workers through a 'RAISE' framework."
+            },
+            {
+              "label": "Code on Social Security",
+              "text": "Notify schemes; collect the aggregator contribution; use e-Shram IDs."
+            },
+            {
+              "label": "Competition committee",
+              "text": "Thresholds for systemically significant enterprises with proportionate duties."
+            },
+            {
+              "label": "Consumer authority",
+              "text": "Audits for dark patterns; class actions."
+            },
+            {
+              "label": "Gaming",
+              "text": "Support e-sports and skilling of affected workers; block offshore operators."
+            },
+            {
+              "label": "Voice",
+              "text": "Recognise platform workers' unions and grievance panels."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The platform economy has created work and convenience but shifted risk onto workers and consumers.\" Examine recent regulatory responses in India. (15 marks)",
+          "steps": [
+            "Intro: scale of platform economy; Articles 38, 39 and 43.",
+            "Risks: for workers, consumers, children, small sellers.",
+            "Responses for workers: Code on Social Security in force, State laws, e-Shram and health cover.",
+            "Responses for users: gaming law, dark-pattern rules, DPDP child safeguards, competition proposals.",
+            "Assessment: recognition without enforceable minimums; contested bans; slow enforcement.",
+            "Way forward: NITI's RAISE, ex-ante regulation calibrated by size, worker voice.",
+            "Conclusion: innovation with a floor of protection.",
+            "For 10 marks: three risks, three responses, two gaps."
+          ],
+          "answer": "India has moved from ignoring platform risks to legislating on them; the next step is to turn recognition into enforceable entitlements without choking a sector that employs millions."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: social security for gig and platform workers; wants Code, State laws, gaps."
+            },
+            {
+              "angle": "Critically analyse: ban on online money games; wants rationale and objections."
+            },
+            {
+              "angle": "Discuss: dark patterns and consumer protection online; wants guidelines and enforcement."
+            },
+            {
+              "angle": "Evaluate: need for a digital competition law; wants committee proposal and critique."
+            },
+            {
+              "angle": "Comment: protecting children online; wants DPDP provisions and practical limits."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

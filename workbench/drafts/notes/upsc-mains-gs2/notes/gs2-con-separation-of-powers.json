@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-con-separation-of-powers",
+  "title": "Separation of powers: functional separation with checks and balances",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Indian Constitution",
+    "topic_id": "d9659825-4cb8-4cbc-8433-ac51db23b96c",
+    "microtopic_id": "48c3ea7e-656b-48d8-9029-300a2560c7c7",
+    "microtopic_name": "Separation of powers"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 50, 53, 121, 122, 123, 211, 212 and 361",
+    "Rai Sahib Ram Jawaya Kapur v. State of Punjab (1955); Indira Nehru Gandhi v. Raj Narain (1975)",
+    "Divisional Manager, Aravali Golf Club v. Chander Hass (2007)",
+    "NCERT Class XI, Indian Constitution at Work, chapters 4 to 6"
+  ],
+  "one_line": "India separates functions, not persons: the executive sits in the legislature, but each organ is barred from taking over another's essential function, a principle the Court treats as basic structure.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "art50",
+      "prompt": "Which Article expressly mentions separation?",
+      "answer": "Article 50, a Directive Principle: separate the judiciary from the executive in the public services of the State.",
+      "section_key": "core"
+    },
+    {
+      "key": "ramjawaya",
+      "prompt": "What did Ram Jawaya Kapur (1955) hold?",
+      "answer": "The Constitution has not recognised the doctrine in its absolute rigidity, but no organ may assume functions that essentially belong to another.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "arts",
+      "prompt": "Which Articles keep courts and legislatures out of each other's working?",
+      "answer": "Articles 121 and 211 bar legislative discussion of judges' conduct; Articles 122 and 212 bar courts from questioning legislative procedure.",
+      "section_key": "core"
+    },
+    {
+      "key": "basic",
+      "prompt": "When was separation of powers called a basic feature?",
+      "answer": "Kesavananda Bharati (1973) and Indira Gandhi v. Raj Narain (1975), where Parliament's attempt to decide an election dispute was struck down.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ordinance",
+      "prompt": "Which executive power is legislative in nature?",
+      "answer": "Ordinances under Articles 123 and 213; D. C. Wadhwa (1986) called repeated re-promulgation a fraud on the Constitution.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "montesquieu",
+      "prompt": "Who formulated the doctrine and where?",
+      "answer": "Montesquieu, in The Spirit of the Laws (1748).",
+      "section_key": "core"
+    },
+    {
+      "key": "aravali",
+      "prompt": "What caution did Aravali Golf Club (2007) give?",
+      "answer": "Judges must know their limits and must not run the government; judicial restraint is the corollary of separation.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The doctrine holds that making, executing and adjudicating law should lie with different organs so that power checks power. India follows the **parliamentary model**: fusion of executive and legislature, an independent judiciary, and **checks and balances** throughout."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Legislature over executive",
+              "text": "Collective responsibility (Article 75(3)), questions, budget, no-confidence."
+            },
+            {
+              "label": "Executive in legislation",
+              "text": "Ordinances, delegated legislation, summoning and dissolving the House."
+            },
+            {
+              "label": "Judiciary over both",
+              "text": "Judicial review (Articles 13, 32, 226); basic structure."
+            },
+            {
+              "label": "Others over judiciary",
+              "text": "Appointment by the President; removal by Parliament (Article 124(4)); power to legislate to change the basis of a judgment."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'Judicial review and the basic structure doctrine'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Constitutional text",
+              "No general vesting clause for legislative or judicial power, unlike the United States",
+              "Only executive power is vested (Articles 53, 154)"
+            ],
+            [
+              "Legislature and judiciary",
+              "Mutual non-interference",
+              "Articles 121, 122, 211, 212; privileges versus review (Raja Ram Pal, 2007)"
+            ],
+            [
+              "Executive and judiciary",
+              "Appointments are the main friction",
+              "Collegium since 1993; NJAC struck down 2015"
+            ],
+            [
+              "Executive and legislature",
+              "Fusion; the anti-defection law strengthens the executive",
+              "Tenth Schedule, 1985"
+            ],
+            [
+              "Delegated legislation",
+              "Policy must be laid down by the legislature; essential functions cannot be delegated",
+              "In re Delhi Laws Act (1951)"
+            ],
+            [
+              "Tribunalisation",
+              "Judicial functions moved to bodies under executive control",
+              "Madras Bar Association rulings, 2014 to 2021"
+            ],
+            [
+              "Judicial activism",
+              "Public interest litigation extends courts into policy",
+              "Vishaka guidelines (1997)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Montesquieu",
+              "1748",
+              "Origin of the doctrine"
+            ],
+            [
+              "In re Delhi Laws Act",
+              "1951",
+              "Limits of delegation"
+            ],
+            [
+              "Ram Jawaya Kapur v. State of Punjab",
+              "1955",
+              "Functional, not rigid, separation"
+            ],
+            [
+              "Indira Gandhi v. Raj Narain",
+              "1975",
+              "Legislature cannot adjudicate; basic structure"
+            ],
+            [
+              "Aravali Golf Club v. Chander Hass",
+              "2007",
+              "Judicial restraint"
+            ],
+            [
+              "Supreme Court Advocates-on-Record Association v. Union of India",
+              "2015",
+              "NJAC void; judicial primacy in appointments"
+            ],
+            [
+              "Tribunals Reforms Act",
+              "2021",
+              "Re-enacted provisions earlier struck down: test case of legislative override"
+            ],
+            [
+              "Law Commission, 14th Report",
+              "1958",
+              "Separation of judiciary from executive at the district level"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Judicial overreach",
+              "text": "Critics cite court-monitored investigations, policy directions and bans; defenders say courts act when the other organs default on rights."
+            },
+            {
+              "label": "Executive dominance",
+              "text": "Party discipline and the anti-defection law reduce legislative scrutiny; fewer Bills go to committees."
+            },
+            {
+              "label": "Ordinance route",
+              "text": "Re-promulgation bypasses the legislature (Krishna Kumar Singh, 2017)."
+            },
+            {
+              "label": "Appointments stand-off",
+              "text": "Delay in acting on collegium recommendations; opacity of the collegium."
+            },
+            {
+              "label": "Legislative override",
+              "text": "Laws nullifying judgments without removing their basis."
+            },
+            {
+              "label": "Post-retirement posts",
+              "text": "Appointment of judges to executive-controlled bodies raises independence concerns."
+            },
+            {
+              "label": "Governor and Speaker",
+              "text": "Constitutional umpires acting on partisan lines blur the lines further."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Supreme Court",
+              "text": "Validating laws must cure the defect found, not merely declare the judgment void."
+            },
+            {
+              "label": "Supreme Court (2017)",
+              "text": "Re-promulgation without legislative approval is impermissible; ordinances must be laid before the House."
+            },
+            {
+              "label": "Second Judges case onward",
+              "text": "A revised Memorandum of Procedure for appointments remains unsettled."
+            },
+            {
+              "label": "NCRWC (2002)",
+              "text": "A National Judicial Commission with a judicial majority."
+            },
+            {
+              "label": "Parliament",
+              "text": "Refer Bills to committees; fixed minimum sittings."
+            },
+            {
+              "label": "Judiciary",
+              "text": "Self-restraint, reasoned PIL admission standards, cooling-off for post-retirement posts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The Indian Constitution embodies separation of powers in spirit though not in form.\" Discuss, with reference to recent tensions between the organs. (15 marks)",
+          "steps": [
+            "Intro: Montesquieu; Ram Jawaya Kapur (1955).",
+            "Form: fusion of executive and legislature; Articles 50, 121, 122.",
+            "Spirit: checks and balances; basic structure (1975).",
+            "Tensions: appointments (2015), tribunals law (2021), ordinances, PIL.",
+            "Both views on judicial activism and on executive dominance.",
+            "Way forward: restraint by each organ; committee scrutiny; settled appointments procedure.",
+            "Conclusion: comity, not competition.",
+            "For 10 marks: two tensions only."
+          ],
+          "answer": "India rejects watertight compartments but protects each organ's essential function, so the working test is mutual restraint enforced by judicial review and legislative accountability."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: nature of separation of powers in India; wants articles and the 1955 ruling."
+            },
+            {
+              "angle": "Critically examine: judicial activism versus overreach; wants examples on both sides and Aravali Golf Club."
+            },
+            {
+              "angle": "Analyse: ordinance-making power and legislative supremacy; wants Wadhwa and Krishna Kumar Singh."
+            },
+            {
+              "angle": "Comment: tribunals and judicial independence; wants the Madras Bar Association line."
+            },
+            {
+              "angle": "Compare: India and the United States; wants fusion versus strict separation, and vesting clauses."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

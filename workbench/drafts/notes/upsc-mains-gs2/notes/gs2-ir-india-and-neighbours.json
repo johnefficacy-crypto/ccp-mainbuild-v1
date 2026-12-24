@@ -1,0 +1,375 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-ir-india-and-neighbours",
+  "title": "India and its neighbours: Neighbourhood First under strain",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "International Relations",
+    "topic_id": "e39578ed-7ff2-4e3b-b45e-e2a031237f40",
+    "microtopic_id": "7036549d-c1aa-4248-84c6-45ae201bba10",
+    "microtopic_name": "India and neighbours"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of External Affairs, Annual Report 2024-25",
+    "Indus Waters Treaty (1960); Simla Agreement (1972); Treaty on Sharing of the Ganga Waters at Farakka (1996)",
+    "Constitution (One Hundredth Amendment) Act, 2015: India-Bangladesh Land Boundary Agreement",
+    "India-Bhutan Friendship Treaty (2007); India-Nepal Treaty of Peace and Friendship (1950)"
+  ],
+  "one_line": "India's neighbourhood policy combines generous connectivity, credit and crisis help with firm lines on terrorism and territory; political change next door, China's presence and unresolved water and border issues keep it under strain.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "policy",
+      "prompt": "What is Neighbourhood First?",
+      "answer": "The policy, stressed since 2014, of giving priority to neighbours through connectivity, development partnership, people-to-people ties and consultative, non-reciprocal engagement.",
+      "section_key": "core"
+    },
+    {
+      "key": "iwt",
+      "prompt": "How does the Indus Waters Treaty divide the rivers?",
+      "answer": "Eastern rivers (Ravi, Beas, Sutlej) to India; western rivers (Indus, Jhelum, Chenab) to Pakistan with limited Indian use; signed 1960 with World Bank mediation.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "lba",
+      "prompt": "What did the 2015 Land Boundary Agreement do?",
+      "answer": "Exchanged enclaves and adverse possessions with Bangladesh, implemented through the 100th Constitutional Amendment.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "china-agreements",
+      "prompt": "Name the main India-China border agreements.",
+      "answer": "1993 (peace and tranquillity), 1996 (confidence-building), 2005 (political parameters), 2013 (border defence cooperation).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "galwan",
+      "prompt": "What happened in 2020 and in October 2024?",
+      "answer": "Galwan clash of June 2020 during the eastern Ladakh stand-off; in October 2024 the two sides agreed patrolling arrangements at Depsang and Demchok.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bhutan",
+      "prompt": "What changed in the 2007 India-Bhutan treaty?",
+      "answer": "It replaced the 1949 treaty; Bhutan is no longer 'guided' by India in external relations; the two cooperate closely on national interests.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "lanka",
+      "prompt": "How did India respond to Sri Lanka's 2022 crisis?",
+      "answer": "About $4 billion in credit lines, currency swaps and supplies; later support for debt restructuring at the IMF.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India shares land borders with **seven countries** (Pakistan, China, Nepal, Bhutan, Bangladesh, Myanmar, Afghanistan) and maritime boundaries with Sri Lanka and Maldives among others. Its size makes it both the natural partner and the object of suspicion."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Principles",
+              "text": "Gujral Doctrine (1996) non-reciprocity; Neighbourhood First; SAGAR."
+            },
+            {
+              "label": "Instruments",
+              "text": "Lines of credit, grants, power and rail links, capacity-building, disaster and financial rescue."
+            },
+            {
+              "label": "Regional forums",
+              "text": "SAARC (1985; no summit since 2014) and BIMSTEC (charter in force 2024)."
+            },
+            {
+              "label": "Firm lines",
+              "text": "Terrorism, territorial integrity, security of the North-East and the Indian Ocean."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'Relations with neighbouring countries: borders, treaties, rivers and current status'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Head",
+            "Point",
+            "Date or fact"
+          ],
+          "rows": [
+            [
+              "Cooperation",
+              "Bangladesh: land boundary settled, transit, power, rail links",
+              "2015 agreement; Akhaura-Agartala rail (2023)"
+            ],
+            [
+              "Cooperation",
+              "Nepal and Bhutan: open borders, hydropower, cross-border pipelines and rail",
+              "Motihari-Amlekhgunj pipeline (2019)"
+            ],
+            [
+              "Cooperation",
+              "Sri Lanka and Maldives: crisis finance, maritime security",
+              "2022 assistance; 2024 currency swap for Maldives"
+            ],
+            [
+              "Friction",
+              "Pakistan: cross-border terrorism; no structured dialogue",
+              "Pahalgam attack and Operation Sindoor, 2025"
+            ],
+            [
+              "Friction",
+              "China: undefined Line of Actual Control; trade deficit; presence in the neighbourhood",
+              "Doklam 2017; Galwan 2020"
+            ],
+            [
+              "Friction",
+              "Rivers and borders: Teesta, Kalapani, fishermen in the Palk Bay",
+              "Nepal's 2020 map; Katchatheevu agreements of 1974 and 1976"
+            ],
+            [
+              "Friction",
+              "Political transitions that reset ties",
+              "Bangladesh 2024; Maldives 2023; Nepal's frequent changes"
+            ],
+            [
+              "India's position",
+              "Talks and terror cannot go together; borders to be settled bilaterally; no third-party mediation",
+              "Simla Agreement 1972"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "India-Nepal Treaty",
+              "1950",
+              "Open border and national treatment; Nepal seeks revision"
+            ],
+            [
+              "Indus Waters Treaty",
+              "1960",
+              "River sharing with Pakistan"
+            ],
+            [
+              "Simla Agreement",
+              "1972",
+              "Bilateralism; Line of Control"
+            ],
+            [
+              "Indo-Sri Lanka Accord",
+              "1987",
+              "13th Amendment and devolution"
+            ],
+            [
+              "Ganga Water Treaty",
+              "1996",
+              "Thirty-year sharing at Farakka"
+            ],
+            [
+              "Gujral Doctrine",
+              "1996",
+              "Non-reciprocity"
+            ],
+            [
+              "India-Bhutan Friendship Treaty",
+              "2007",
+              "Updated relationship"
+            ],
+            [
+              "Land Boundary Agreement",
+              "2015",
+              "Settled the Bangladesh border"
+            ],
+            [
+              "BIMSTEC Charter",
+              "2022",
+              "Adopted at Colombo; in force May 2024"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-iwt",
+              "claim": "Indus Waters Treaty",
+              "value": "Held 'in abeyance' by India since 23 April 2025",
+              "as_of": "2026-08-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs; Ministry of Jal Shakti"
+            },
+            {
+              "key": "p-ganga",
+              "claim": "Ganga Water Treaty of 1996",
+              "value": "Thirty-year term ended 12 December 2026; no successor announced by the expiry date",
+              "as_of": "2026-12-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs"
+            },
+            {
+              "key": "p-bd",
+              "claim": "Government of Bangladesh",
+              "value": "BNP government under Prime Minister Tarique Rahman since 17 February 2026",
+              "as_of": "2026-02-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "'Big brother' perception",
+              "text": "Domestic politics in neighbours often runs on anti-India sentiment."
+            },
+            {
+              "label": "China's footprint",
+              "text": "Ports, loans and arms across South Asia; neighbours use it for leverage."
+            },
+            {
+              "label": "Delivery",
+              "text": "Indian projects are seen as slow compared with Chinese ones."
+            },
+            {
+              "label": "Security spill-overs",
+              "text": "Refugees from Myanmar, drugs and arms, radicalisation, illegal migration."
+            },
+            {
+              "label": "Water",
+              "text": "Treaties under stress from climate change, dams and politics."
+            },
+            {
+              "label": "Regionalism",
+              "text": "SAARC is stalled by India-Pakistan hostility; intra-regional trade is about 5% of the region's trade."
+            },
+            {
+              "label": "Minority safety",
+              "text": "Attacks on minorities in neighbouring States become an issue in India."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Connectivity (rail, road, inland waterways, pipelines, power grids); UPI and RuPay links; vaccine and disaster help; emergency finance."
+            },
+            {
+              "label": "Stated policy",
+              "text": "Engage whoever is in government; keep projects insulated from politics."
+            },
+            {
+              "label": "Parliamentary Standing Committee on External Affairs (2023)",
+              "text": "Faster project execution and a joint monitoring mechanism for lines of credit."
+            },
+            {
+              "label": "Regional",
+              "text": "Build BIMSTEC and sub-regional groups (BBIN) while SAARC is stalled."
+            },
+            {
+              "label": "Borders",
+              "text": "Smart fencing with humane management; early harvest on river agreements."
+            },
+            {
+              "label": "Narrative",
+              "text": "Scholarships, culture and media outreach to counter hostile perceptions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"India's Neighbourhood First policy is constrained as much by the domestic politics of its neighbours as by China's growing presence.\" Analyse. (15 marks)",
+          "steps": [
+            "Intro: Neighbourhood First; Gujral's non-reciprocity.",
+            "What India offers: connectivity, credit, crisis response; examples from Sri Lanka, Bhutan, Bangladesh.",
+            "Constraint one: domestic politics next door (Maldives 2023, Bangladesh 2024, Nepal's map of 2020).",
+            "Constraint two: China's finance, ports and arms.",
+            "Constraint three: India's own delivery and tone.",
+            "Response: insulated projects, engagement across parties, regional platforms, faster execution.",
+            "Conclusion: patience and delivery are the policy.",
+            "For 10 marks: two offers, three constraints, two responses."
+          ],
+          "answer": "Proximity guarantees India influence in South Asia but not goodwill; that has to be earned through reliable delivery and restraint, whatever government is in office next door."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Analyse: challenges to Neighbourhood First; wants country examples and China."
+            },
+            {
+              "angle": "Discuss: India-China border management; wants agreements, 2020, 2024 disengagement."
+            },
+            {
+              "angle": "Critically examine: Indus Waters Treaty today; wants provisions, disputes, current status."
+            },
+            {
+              "angle": "Evaluate: BIMSTEC as an alternative to SAARC; wants charter, projects, limits."
+            },
+            {
+              "angle": "Comment: India's role as first responder in the region; wants instances and strategic value."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

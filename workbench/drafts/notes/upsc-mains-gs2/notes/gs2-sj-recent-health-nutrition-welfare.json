@@ -1,0 +1,392 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-sj-recent-health-nutrition-welfare",
+  "title": "Recent developments: health and nutrition welfare",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Social Justice: Welfare, Health, Education and Poverty",
+    "topic_id": "86b1ca12-453f-4328-b55d-4f64a3cc7fc2",
+    "microtopic_id": "c7fe32a5-b647-47a2-bfd6-b35571412589",
+    "microtopic_name": "Recent developments: health & nutrition welfare"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Health Policy, 2017",
+    "National Food Security Act, 2013",
+    "National Family Health Survey-5 (2019-21) and NFHS-6 fact sheets (Ministry of Health and Family Welfare)",
+    "Sample Registration System bulletins (Office of the Registrar General of India)"
+  ],
+  "one_line": "Health cover has widened to all elderly citizens, new survey data show slow gains in child nutrition, and disease-elimination deadlines are arriving; the latest numbers and their limits are what an answer needs.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "vay",
+      "prompt": "What is Ayushman Vay Vandana?",
+      "answer": "PM-JAY cover of ₹5 lakh a year for every citizen aged 70 and above regardless of income, from 29 October 2024.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "targets",
+      "prompt": "State three National Health Policy 2017 targets.",
+      "answer": "Public health spending of 2.5% of GDP by 2025; under-five mortality 23 by 2025; maternal mortality ratio 100 by 2020.",
+      "section_key": "core"
+    },
+    {
+      "key": "nfsa",
+      "prompt": "What does the NFSA guarantee and until when is grain free?",
+      "answer": "5 kg per person a month for priority households, 35 kg per Antyodaya household; free under PMGKAY for five years from 1 January 2024.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "tb",
+      "prompt": "What was India's TB target?",
+      "answer": "End TB by 2025, five years ahead of the SDG date of 2030; incidence has fallen but the target was not met.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "poshan",
+      "prompt": "What is Poshan Tracker?",
+      "answer": "The app-based monitoring system of Saksham Anganwadi and Poshan 2.0 for growth measurement and take-home ration delivery.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "fort",
+      "prompt": "What is the rice fortification programme?",
+      "answer": "Rice enriched with iron, folic acid and vitamin B12 supplied through all food schemes; continued to December 2028.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Health is a State subject delivered largely through Centrally Sponsored Schemes. Nutrition rests on three statutory channels (PDS, ICDS, school meals) under the NFSA."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Health architecture",
+              "text": "National Health Mission; Ayushman Bharat's four parts (Arogya Mandirs, PM-JAY, Digital Mission, infrastructure mission)."
+            },
+            {
+              "label": "Financing trend",
+              "text": "Government share of health spending has risen and out-of-pocket share fallen over a decade, on National Health Accounts estimates."
+            },
+            {
+              "label": "Demographic turn",
+              "text": "Fertility below replacement; ageing and non-communicable diseases rising."
+            },
+            {
+              "label": "Data sources",
+              "text": "NFHS, SRS, National Health Accounts, Poshan Tracker, WHO reports."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Background",
+            "Standing position",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Insurance cover",
+              "Bottom 40% of households, plus all aged 70 and above",
+              "PM-JAY (2018; 2024 extension)"
+            ],
+            [
+              "Primary care",
+              "Over 1.7 lakh Ayushman Arogya Mandirs",
+              "Ayushman Bharat"
+            ],
+            [
+              "Maternal and child health",
+              "Sharp fall in maternal and infant mortality over two decades",
+              "SRS"
+            ],
+            [
+              "Child nutrition",
+              "Stunting and wasting falling slowly; anaemia high",
+              "NFHS"
+            ],
+            [
+              "Food security",
+              "Free grain to about 81 crore people",
+              "NFSA; PMGKAY"
+            ],
+            [
+              "Disease elimination",
+              "Polio (2014), maternal and neonatal tetanus (2015), trachoma (2024) achieved",
+              "WHO certifications"
+            ],
+            [
+              "Mental health",
+              "Rights-based law; national tele-counselling service",
+              "Mental Healthcare Act, 2017; Tele-MANAS (2022)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Bhore Committee",
+              "1946",
+              "Primary care blueprint"
+            ],
+            [
+              "National Health Policy",
+              "2017",
+              "Targets"
+            ],
+            [
+              "High Level Expert Group (K. Srinath Reddy)",
+              "2011",
+              "Universal health coverage"
+            ],
+            [
+              "NFSA",
+              "2013",
+              "Legal right to food"
+            ],
+            [
+              "Ayushman Bharat",
+              "2018",
+              "Insurance and primary care"
+            ],
+            [
+              "National Medical Commission Act",
+              "2019",
+              "Medical education regulator"
+            ],
+            [
+              "Fifteenth Finance Commission",
+              "2020",
+              "Health grants; 8% of State budgets for health"
+            ],
+            [
+              "WHO Pandemic Agreement",
+              "2025",
+              "Adopted by the World Health Assembly, 20 May 2025"
+            ],
+            [
+              "Sukdeb Saha v. State of Andhra Pradesh",
+              "2025",
+              "Supreme Court guidelines on student mental health"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-nfhs6",
+              "claim": "NFHS-6 (2023-24), children under five",
+              "value": "Stunted 29.3%; wasted 19.0%; institutional deliveries 90.6% (fact sheets, May 2026)",
+              "as_of": "2026-05-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Health and Family Welfare"
+            },
+            {
+              "key": "p-tb",
+              "claim": "TB incidence in India",
+              "value": "187 per lakh in 2024, a 21% fall from 237 in 2015; the 2026 WHO report withheld India's estimate",
+              "as_of": "2026-11-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "World Health Organization"
+            },
+            {
+              "key": "mmr",
+              "claim": "Maternal mortality ratio (SRS 2021-23)",
+              "value": "88 per lakh live births (97 in 2018-20)",
+              "as_of": "2025-09-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Office of the Registrar General of India"
+            },
+            {
+              "key": "p-oope",
+              "claim": "Out-of-pocket share of total health expenditure",
+              "value": "39.4% in 2021-22 (64.2% in 2013-14)",
+              "as_of": "2026-05-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Health and Family Welfare"
+            },
+            {
+              "key": "p-mr",
+              "claim": "Measles and rubella elimination target",
+              "value": "2026; WHO assessments in 2026 indicated it would be missed",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "World Health Organization"
+            },
+            {
+              "key": "p-ins",
+              "claim": "GST on individual health and life insurance premiums",
+              "value": "Exempt from 22 September 2025 (18% earlier)",
+              "as_of": "2025-09-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "GST Council"
+            },
+            {
+              "key": "fort",
+              "claim": "Fortified rice supply",
+              "value": "Continued to December 2028 with full Central funding of about ₹17,082 crore",
+              "as_of": "2024-10-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Food and Public Distribution"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Spending target",
+              "text": "Public health expenditure remains short of 2.5% of GDP."
+            },
+            {
+              "label": "Insurance limits",
+              "text": "Hospital cover does not pay for outpatient care and medicines, the bulk of household spending; hospital dues and audit flags persist."
+            },
+            {
+              "label": "Nutrition",
+              "text": "A fifth of children are wasted; diets are cereal-heavy."
+            },
+            {
+              "label": "Technology in delivery",
+              "text": "Face-recognition and app-based verification in anganwadis are defended as plugging leakage and criticised for excluding beneficiaries where networks fail."
+            },
+            {
+              "label": "Data disputes",
+              "text": "Survey methods and global estimates (TB, hunger) are debated between the Government and publishers."
+            },
+            {
+              "label": "Missed deadlines",
+              "text": "TB by 2025 and measles-rubella by 2026."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "National Health Policy",
+              "text": "Two-thirds of resources to primary care."
+            },
+            {
+              "label": "High Level Expert Group",
+              "text": "Free essential medicines and diagnostics."
+            },
+            {
+              "label": "Fifteenth Finance Commission",
+              "text": "States to raise health spending to 8% of their budgets."
+            },
+            {
+              "label": "NITI Aayog (2021)",
+              "text": "Cover the 'missing middle' with affordable insurance."
+            },
+            {
+              "label": "Nutrition",
+              "text": "Diversify the food basket; focus on the first 1,000 days; test and treat anaemia."
+            },
+            {
+              "label": "Elderly",
+              "text": "Geriatric care in primary centres to match the new insurance cover."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Recent health initiatives have expanded financial protection, but nutrition outcomes continue to lag.\" Discuss with recent data. (15 marks)",
+          "steps": [
+            "Intro: National Health Policy goal; two tracks of health and nutrition.",
+            "Financial protection: PM-JAY, cover for the elderly, fall in out-of-pocket share, insurance tax relief.",
+            "Service gains: mortality decline, institutional deliveries, elimination milestones.",
+            "Nutrition lag: NFHS figures on stunting, wasting, anaemia; reasons.",
+            "Delivery concerns: technology exclusions, primary-care gaps, missed disease deadlines.",
+            "Way forward: primary care, medicines, diversified food basket, convergence.",
+            "Conclusion: cover must translate into healthier lives.",
+            "For 10 marks: three gains, three lags."
+          ],
+          "answer": "Insurance and transfers have reduced the cost of illness and hunger; improving nutrition and primary care needs investment that shows up more slowly in the data."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: extension of PM-JAY to all citizens above 70; wants design and system readiness."
+            },
+            {
+              "angle": "Critically examine: India's TB elimination effort; wants target, progress, gaps."
+            },
+            {
+              "angle": "Analyse: NFHS trends in child nutrition; wants data and causes."
+            },
+            {
+              "angle": "Evaluate: free foodgrain under PMGKAY; wants coverage, cost, nutrition critique."
+            },
+            {
+              "angle": "Comment: mental health as a public-health priority; wants law and services."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

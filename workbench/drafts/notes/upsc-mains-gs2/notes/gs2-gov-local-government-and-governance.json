@@ -1,0 +1,342 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-gov-local-government-and-governance",
+  "title": "Local governance in practice: cities, villages and service delivery",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Governance, Government Policies and Development Processes",
+    "topic_id": "15d17127-122d-4580-9728-8e53e91438d1",
+    "microtopic_id": "42676e0a-cfef-4a7d-99eb-106cdc037eea",
+    "microtopic_name": "Local government and governance"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Report on Municipal Finances (Reserve Bank of India, 2022)",
+    "Report of the High Powered Expert Committee on Urban Infrastructure and Services (Isher Judge Ahluwalia, 2011)",
+    "Second Administrative Reforms Commission, 6th Report: Local Governance (2007)",
+    "Report of the Fifteenth Finance Commission (2020), chapter on local governments"
+  ],
+  "one_line": "Local bodies deliver water, sanitation, roads and records, yet control little money or staff; India's urban governance in particular is fragmented among parastatals, missions and weak municipalities.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "angle",
+      "prompt": "How does this sheet differ from the constitutional one?",
+      "answer": "That sheet covers Parts IX and IXA; this one covers how local bodies actually govern: finance, planning, missions, capacity.",
+      "section_key": "core"
+    },
+    {
+      "key": "hpec",
+      "prompt": "What did the Ahluwalia Committee (2011) estimate?",
+      "answer": "Urban infrastructure needs of ₹39.2 lakh crore over 20 years (2009-10 prices) and reform of municipal finance and governance.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "rbi",
+      "prompt": "What did the RBI's 2022 municipal finance report find?",
+      "answer": "Municipal revenue has stayed around 1% of GDP; heavy dependence on transfers; little borrowing.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "gpdp",
+      "prompt": "What is a GPDP?",
+      "answer": "Gram Panchayat Development Plan: an annual participatory plan prepared with the Gram Sabha, required for Finance Commission grants since 2015.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "svamitva",
+      "prompt": "What does SVAMITVA do?",
+      "answer": "Launched in 2020: drone survey of village inhabited areas and issue of property cards, enabling credit and property tax.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "missions",
+      "prompt": "Name the main urban missions.",
+      "answer": "Smart Cities Mission and AMRUT (2015), Swachh Bharat Mission-Urban (2014), PMAY-Urban (2015), AMRUT 2.0 (2021).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "kerala",
+      "prompt": "What was Kerala's People's Plan Campaign?",
+      "answer": "From 1996, about a third of State plan funds were devolved to local bodies for participatory planning.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Governance at the third tier is judged by **services delivered**, not by elections held. Three questions decide it: who plans, who pays, who is answerable."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rural",
+              "text": "Gram panchayats implement employment, housing, water and sanitation schemes; most funds are tied to those schemes."
+            },
+            {
+              "label": "Urban",
+              "text": "Municipalities share functions with development authorities, water boards and special purpose vehicles."
+            },
+            {
+              "label": "Finance",
+              "text": "Own revenue (property tax, user charges), State transfers, Finance Commission grants, scheme funds, borrowing."
+            },
+            {
+              "label": "Urbanisation",
+              "text": "31.2% urban in Census 2011; many 'census towns' are still governed as villages."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Planning",
+              "Master plans by State agencies, not elected councils",
+              "74th Amendment's planning committees dormant"
+            ],
+            [
+              "Finance",
+              "Low property-tax yield; few cities borrow",
+              "Municipal bonds revived from 2017 (Pune and others)"
+            ],
+            [
+              "Executive",
+              "Commissioner holds power; mayors serve short, indirect terms",
+              "Mayor-in-Council in Kolkata as an exception"
+            ],
+            [
+              "Missions",
+              "Project delivery through SPVs outside the council",
+              "Smart Cities Mission, 100 cities"
+            ],
+            [
+              "Participation",
+              "Gram Sabha works unevenly; urban ward committees rare",
+              "Area Sabha proposed in the Community Participation Law"
+            ],
+            [
+              "Digital",
+              "Accounts and plans online",
+              "e-Gram Swaraj (2020); audit online"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "JNNURM",
+              "2005",
+              "First reform-linked urban mission; model municipal and disclosure laws"
+            ],
+            [
+              "Second ARC, 6th Report",
+              "2007",
+              "Subsidiarity; unified metropolitan authority; local ombudsman"
+            ],
+            [
+              "Ahluwalia Committee",
+              "2011",
+              "Investment need; governance reform"
+            ],
+            [
+              "Fourteenth Finance Commission",
+              "2015",
+              "Basic grants direct to gram panchayats"
+            ],
+            [
+              "Smart Cities Mission",
+              "2015",
+              "Area-based development through SPVs"
+            ],
+            [
+              "Fifteenth Finance Commission",
+              "2020",
+              "Grants conditional on audited online accounts and property-tax floor rates"
+            ],
+            [
+              "RBI Report on Municipal Finances",
+              "2022",
+              "Revenue stagnation"
+            ],
+            [
+              "NITI Aayog, Reforms in Urban Planning Capacity",
+              "2021",
+              "Shortage of planners; statutory towns without master plans"
+            ],
+            [
+              "Localisation of SDGs in panchayats",
+              "2022",
+              "Nine themes; Panchayat Development Index"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "muni-revenue",
+              "claim": "Municipal revenue as a share of GDP",
+              "value": "About 1%, flat for over a decade",
+              "as_of": "2022-11-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Reserve Bank of India, Report on Municipal Finances"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fragmentation",
+              "text": "A city's water, transport, planning and housing answer to different State bodies."
+            },
+            {
+              "label": "Fiscal dependence",
+              "text": "Octroi and entry tax ended with GST with no assured replacement."
+            },
+            {
+              "label": "Staff",
+              "text": "Engineers, accountants and planners are few; vacancies high."
+            },
+            {
+              "label": "Tied funds",
+              "text": "Panchayats implement schemes designed elsewhere; little untied money."
+            },
+            {
+              "label": "Unplanned growth",
+              "text": "Peri-urban areas outside municipal limits lack services."
+            },
+            {
+              "label": "Elections and terms",
+              "text": "Postponed polls leave administrators in charge."
+            },
+            {
+              "label": "Accountability",
+              "text": "Citizens cannot tell which agency is responsible; grievance systems are split."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Finance Commission conditions; e-Gram Swaraj; SVAMITVA; municipal bond incentives; AMRUT 2.0 reforms."
+            },
+            {
+              "label": "Second ARC",
+              "text": "One metropolitan authority chaired by an elected leader; parastatals answerable to local bodies."
+            },
+            {
+              "label": "Ahluwalia Committee",
+              "text": "Municipal cadre; property-tax reform; share of GST for cities."
+            },
+            {
+              "label": "Fifteenth Finance Commission",
+              "text": "Publish audited accounts; notify property-tax floors; State Finance Commissions on time."
+            },
+            {
+              "label": "NITI Aayog (2021)",
+              "text": "Planning capacity in every city; update town-planning laws."
+            },
+            {
+              "label": "Proposal",
+              "text": "Empowered mayors with five-year terms; ward-level participatory budgeting."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Indian cities are governed by many agencies but led by none.\" Examine the problems of urban local governance and suggest reforms. (15 marks)",
+          "steps": [
+            "Intro: 74th Amendment's promise; fragmentation today.",
+            "Functional: parastatals, SPVs, planning outside councils.",
+            "Fiscal: 1% of GDP revenue, property tax, GST effect, weak borrowing.",
+            "Political: weak mayors, delayed elections, absent ward committees.",
+            "Reforms: Second ARC, Ahluwalia, Finance Commission conditions, NITI planning report.",
+            "Conclusion: empowered and accountable city governments.",
+            "For 10 marks: one fact per problem, three reforms."
+          ],
+          "answer": "Urban India needs governments, not just administrations: a single accountable elected authority with its own revenue and professional staff."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: challenges of urban local governance; wants functions, finance, leadership."
+            },
+            {
+              "angle": "Discuss: municipal finance; wants RBI findings, property tax, bonds."
+            },
+            {
+              "angle": "Evaluate: Smart Cities Mission and the role of SPVs; wants delivery against democratic accountability."
+            },
+            {
+              "angle": "Analyse: participatory planning in panchayats; wants GPDP, Gram Sabha, Kerala."
+            },
+            {
+              "angle": "Comment: impact of GST on local-body finances; wants subsumed taxes and remedies."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

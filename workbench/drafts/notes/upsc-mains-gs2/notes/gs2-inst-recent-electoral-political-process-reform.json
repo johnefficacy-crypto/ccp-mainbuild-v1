@@ -1,0 +1,359 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-inst-recent-electoral-political-process-reform",
+  "title": "Recent developments: electoral and political-process reform",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Union and State Executive, Legislature and Judiciary",
+    "topic_id": "1df24f52-5774-44bf-b961-c53c030176b3",
+    "microtopic_id": "8741ea6c-6ddd-4cf5-8ea2-931a4915b1ea",
+    "microtopic_name": "Recent developments: electoral & political-process reform"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 324 to 329, 82, 83 and 172",
+    "Representation of the People Acts, 1950 and 1951",
+    "Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023",
+    "Report of the High Level Committee on Simultaneous Elections (Ram Nath Kovind Committee, March 2024)"
+  ],
+  "one_line": "Electoral reform since 2023 turns on four questions: who appoints the Election Commission, how rolls are revised, how parties are funded, and whether elections should be held together.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "art324",
+      "prompt": "What does Article 324 vest in the Election Commission?",
+      "answer": "Superintendence, direction and control of elections to Parliament, State Legislatures and the offices of President and Vice-President, including preparation of rolls.",
+      "section_key": "core"
+    },
+    {
+      "key": "anoop",
+      "prompt": "What did Anoop Baranwal (2023) hold and how did Parliament respond?",
+      "answer": "Appointments on the advice of the Prime Minister, Leader of the Opposition and Chief Justice until a law was made; the 2023 Act replaced the Chief Justice with a Union Cabinet Minister.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bonds",
+      "prompt": "What did the Supreme Court decide on electoral bonds?",
+      "answer": "ADR v. Union of India (15 February 2024): the scheme and unlimited corporate funding violate voters' right to information under Article 19(1)(a).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "vvpat",
+      "prompt": "What is the present VVPAT rule?",
+      "answer": "Slips of five randomly chosen polling stations per Assembly segment are counted; in April 2024 the Court refused full counting and a return to ballot papers.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sir",
+      "prompt": "What is a Special Intensive Revision?",
+      "answer": "A fresh house-to-house preparation of the electoral roll under Section 21(3) of the 1950 Act, as distinct from annual summary revision.",
+      "section_key": "core"
+    },
+    {
+      "key": "onoe",
+      "prompt": "What did the Kovind Committee recommend?",
+      "answer": "Simultaneous Lok Sabha and Assembly polls as a first step, local bodies within 100 days, and a common electoral roll.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Electoral law rests on **Article 324** (plenary powers of the Commission), **Article 326** (adult suffrage) and the two Representation of the People Acts. Reform has come from three sources: committees, the Supreme Court and the Commission's own orders."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Appointment",
+              "text": "A selection committee under the 2023 Act; removal of the Chief Election Commissioner only like a Supreme Court judge."
+            },
+            {
+              "label": "Rolls",
+              "text": "Electoral Registration Officers prepare them; citizenship and ordinary residence are the tests."
+            },
+            {
+              "label": "Funding",
+              "text": "Company donations uncapped since 2017; no ceiling on party spending; candidates' limits apply."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'Elections: Part XV, Election Commission and Representation of the People Acts'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Background",
+            "Standing position",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Commission's independence",
+              "Selection by Prime Minister, a Cabinet Minister and Leader of the Opposition",
+              "2023 Act, Section 7; challenge pending in the Supreme Court"
+            ],
+            [
+              "Roll revision",
+              "Summary revision each year; intensive revision when ordered",
+              "RPA 1950, Section 21; Registration of Electors Rules, 1960"
+            ],
+            [
+              "Political finance",
+              "Bonds scheme struck down; electoral trusts and cash below ₹20,000 continue",
+              "ADR (2024)"
+            ],
+            [
+              "Voting technology",
+              "EVM with VVPAT; limited slip verification",
+              "ADR v. ECI (April 2024)"
+            ],
+            [
+              "Election cycle",
+              "Separate Union and State elections since the late 1960s",
+              "Kovind Committee (2024)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Dinesh Goswami Committee",
+              "1990",
+              "Electoral reforms blueprint"
+            ],
+            [
+              "Indrajit Gupta Committee",
+              "1998",
+              "State funding in kind"
+            ],
+            [
+              "Law Commission, 255th Report",
+              "2015",
+              "Collegium for the Commission; finance transparency"
+            ],
+            [
+              "Lily Thomas v. Union of India",
+              "2013",
+              "Immediate disqualification on conviction"
+            ],
+            [
+              "Anoop Baranwal v. Union of India",
+              "2023",
+              "Independent selection until a law is made"
+            ],
+            [
+              "ADR v. Union of India",
+              "2024",
+              "Electoral bonds unconstitutional"
+            ],
+            [
+              "ADR v. Election Commission of India",
+              "2024",
+              "EVM-VVPAT system upheld"
+            ],
+            [
+              "Kovind Committee",
+              "2024",
+              "Simultaneous elections"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "sir",
+              "claim": "Special Intensive Revision of electoral rolls",
+              "value": "Begun in Bihar in June 2025; extended to 12 States and Union Territories from November 2025",
+              "as_of": "2025-11-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Election Commission of India"
+            },
+            {
+              "key": "sir-sc",
+              "claim": "Supreme Court on the Bihar revision",
+              "value": "Interim orders: publish deleted names with reasons; accept Aadhaar as a twelfth document",
+              "as_of": "2025-09-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Supreme Court of India"
+            },
+            {
+              "key": "p-129",
+              "claim": "Constitution (129th Amendment) Bill, 2024 on simultaneous elections",
+              "value": "Before a Joint Parliamentary Committee; not passed",
+              "as_of": "2026-07-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Lok Sabha Secretariat"
+            },
+            {
+              "key": "p-130",
+              "claim": "Constitution (130th Amendment) Bill, 2025 (ministers in custody for 30 days lose office)",
+              "value": "Before a Joint Parliamentary Committee; not passed",
+              "as_of": "2026-07-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Lok Sabha Secretariat"
+            },
+            {
+              "key": "p-132",
+              "claim": "Constitution (132nd Amendment) Bill, 2026 (Lok Sabha up to 850 seats; delimitation; women's reservation)",
+              "value": "Passed by both Houses in December 2026; State ratification and assent awaited",
+              "as_of": "2026-12-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Law and Justice"
+            },
+            {
+              "key": "p-cec",
+              "claim": "Chief Election Commissioner",
+              "value": "Gyanesh Kumar, since 19 February 2025",
+              "as_of": "2025-02-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Election Commission of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Roll revision debate",
+              "text": "The Commission says intensive revision removes dead, shifted and ineligible entries; petitioners and opposition parties say document demands risk excluding the poor and migrants, and that citizenship is not for the Commission to decide."
+            },
+            {
+              "label": "Appointments",
+              "text": "Critics say an executive majority on the panel weakens independence; the Government says Parliament has legislated as the Court invited it to."
+            },
+            {
+              "label": "Simultaneous elections",
+              "text": "Savings and policy continuity against federal concerns and the fate of mid-term dissolutions."
+            },
+            {
+              "label": "Funding after bonds",
+              "text": "No transparent replacement; cash and trusts dominate."
+            },
+            {
+              "label": "Custody and office",
+              "text": "The 130th Amendment Bill is defended as probity and opposed as open to misuse."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Law Commission (255th Report)",
+              "text": "A collegium for appointments and a permanent secretariat for the Commission."
+            },
+            {
+              "label": "Supreme Court (2024)",
+              "text": "Symbol-loading units to be sealed; candidates may seek verification of machine memory."
+            },
+            {
+              "label": "Kovind Committee",
+              "text": "Constitutional amendments with an 'appointed date'; unexpired-term elections after early dissolution."
+            },
+            {
+              "label": "Finance",
+              "text": "Cap on party expenditure, digital donations, audited accounts published by the Commission."
+            },
+            {
+              "label": "Rolls",
+              "text": "Clear published procedure, appeal rights and Aadhaar-linked de-duplication with safeguards."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Recent electoral reforms have raised as many questions about the independence and inclusiveness of the process as they have answered.\" Discuss. (15 marks)",
+          "steps": [
+            "Intro: Article 324; free and fair elections as basic structure (Indira Gandhi v. Raj Narain, 1975).",
+            "Appointments: Anoop Baranwal, 2023 Act, the challenge.",
+            "Funding: bonds judgment; gap that remains.",
+            "Rolls: intensive revision; accuracy against exclusion; the Court's interim directions.",
+            "Cycle: simultaneous elections Bill; arguments both ways.",
+            "Way forward: Law Commission and committee recommendations; consensus.",
+            "For 10 marks: three reforms, one question each, two remedies."
+          ],
+          "answer": "Each recent change addresses a real defect, and each needs procedural safeguards and wider agreement if it is to raise public trust in elections."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: independence of the Election Commission after the 2023 Act; wants judgment, law, critique."
+            },
+            {
+              "angle": "Critically examine: simultaneous elections; wants committee, Bill, federal concerns."
+            },
+            {
+              "angle": "Analyse: political funding after the electoral bonds verdict; wants ruling and options."
+            },
+            {
+              "angle": "Examine: intensive revision of electoral rolls; wants legal basis and both positions."
+            },
+            {
+              "angle": "Comment: EVM-VVPAT verification; wants 2024 ruling and safeguards."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

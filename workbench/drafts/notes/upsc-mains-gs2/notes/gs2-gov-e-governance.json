@@ -1,0 +1,346 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-gov-e-governance",
+  "title": "e-Governance: models, successes, limits and the SMART test",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Governance, Government Policies and Development Processes",
+    "topic_id": "15d17127-122d-4580-9728-8e53e91438d1",
+    "microtopic_id": "5b9d10c3-2e41-4dfb-858c-87fcc8003436",
+    "microtopic_name": "e-Governance"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Second Administrative Reforms Commission, 11th Report: Promoting e-Governance, The SMART Way Forward (2008)",
+    "National e-Governance Plan (2006) and e-Kranti (2015), Ministry of Electronics and Information Technology",
+    "Information Technology Act, 2000",
+    "National e-Governance Service Delivery Assessment (Department of Administrative Reforms and Public Grievances)"
+  ],
+  "one_line": "e-Governance uses ICT to make government simple, accountable, responsive and transparent; India's experience shows that technology works when processes are re-engineered and access gaps are closed first.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "smart",
+      "prompt": "What does SMART governance stand for?",
+      "answer": "Simple, Moral, Accountable, Responsive and Transparent.",
+      "section_key": "core"
+    },
+    {
+      "key": "models",
+      "prompt": "Name the four interaction models.",
+      "answer": "G2C (citizen), G2B (business), G2G (government) and G2E (employee).",
+      "section_key": "core"
+    },
+    {
+      "key": "negp",
+      "prompt": "What was the National e-Governance Plan?",
+      "answer": "Approved in 2006: mission mode projects (27, later 31), with State Wide Area Networks, State Data Centres and Common Services Centres as core infrastructure.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "digital-india",
+      "prompt": "When was Digital India launched and what are its vision areas?",
+      "answer": "1 July 2015: infrastructure as a utility to every citizen, governance and services on demand, digital empowerment of citizens.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "it-act",
+      "prompt": "Which law gives legal recognition to electronic records and signatures?",
+      "answer": "The Information Technology Act, 2000 (Sections 4 to 10A).",
+      "section_key": "core"
+    },
+    {
+      "key": "arc11",
+      "prompt": "What is the Second ARC's central lesson on e-governance?",
+      "answer": "It is about governance reform, not computers: re-engineer processes first, then automate; build capacity and manage change.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "stages",
+      "prompt": "What are the UN stages of e-government maturity?",
+      "answer": "Emerging, enhanced, transactional and connected presence.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**e-Government** is putting existing services online; **e-governance** is redesigning the relationship between State and citizen with ICT: fewer visits, less discretion, traceable decisions."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Goals",
+              "text": "Better delivery, transparency, efficiency within government, citizen participation."
+            },
+            {
+              "label": "Pillars",
+              "text": "People, process, technology, resources (Second ARC)."
+            },
+            {
+              "label": "Infrastructure",
+              "text": "BharatNet, State Data Centres, MeghRaj cloud, Common Services Centres."
+            },
+            {
+              "label": "Platforms",
+              "text": "UMANG (2017), MyGov (2014), CPGRAMS, e-Office, GeM (2016), PFMS, DigiLocker."
+            },
+            {
+              "label": "Legal",
+              "text": "IT Act 2000; State Right to Public Services Acts make online timelines enforceable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Service delivery",
+              "Single-window, faceless services reduce rent-seeking",
+              "Passport Seva; e-District; faceless tax assessment (2020)"
+            ],
+            [
+              "Transparency",
+              "Records and procurement online",
+              "Bhoomi land records (Karnataka, 2001); GeM"
+            ],
+            [
+              "Accountability",
+              "Dashboards and time stamps expose delay",
+              "PRAGATI (2015); CPGRAMS"
+            ],
+            [
+              "Participation",
+              "Consultation and feedback at scale",
+              "MyGov; RTI online"
+            ],
+            [
+              "Inclusion",
+              "Assisted access for those without devices or literacy",
+              "Common Services Centres; Bhashini for languages"
+            ],
+            [
+              "Internal efficiency",
+              "Paperless files and integrated finance",
+              "e-Office; PFMS"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Gyandoot, Dhar (Madhya Pradesh)",
+              "2000",
+              "Early rural intranet kiosks"
+            ],
+            [
+              "Bhoomi, Karnataka",
+              "2001",
+              "Computerised land records; reduced petty corruption"
+            ],
+            [
+              "e-Seva, Andhra Pradesh",
+              "2001",
+              "One-stop bill and certificate centres"
+            ],
+            [
+              "National e-Governance Plan",
+              "2006",
+              "Mission mode projects"
+            ],
+            [
+              "Second ARC, 11th Report",
+              "2008",
+              "SMART way forward"
+            ],
+            [
+              "Digital India",
+              "2015",
+              "Nine pillars; umbrella programme"
+            ],
+            [
+              "NeSDA",
+              "2019",
+              "Benchmarking of State and central portals by DARPG"
+            ],
+            [
+              "UN E-Government Survey",
+              "2024",
+              "Biennial index; India in the 'high' development group"
+            ],
+            [
+              "National Data Governance Framework Policy (draft)",
+              "2022",
+              "Sharing of non-personal government data"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "internet-gap",
+              "claim": "Women and men aged 15 to 49 who have ever used the internet (NFHS-5, 2019-21)",
+              "value": "33.3% of women; 57.1% of men",
+              "as_of": "2021-11-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Health and Family Welfare (NFHS)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Digital divide",
+              "text": "Access and skills vary by gender, income, language and region; online-only delivery can exclude."
+            },
+            {
+              "label": "Automation without reform",
+              "text": "Old forms and approvals moved online unchanged."
+            },
+            {
+              "label": "Silos",
+              "text": "Departments build separate systems that do not talk to each other."
+            },
+            {
+              "label": "Cybersecurity and privacy",
+              "text": "Ransomware attacks on public systems; large citizen databases."
+            },
+            {
+              "label": "Sustainability",
+              "text": "Projects falter after the champion officer leaves or funding ends."
+            },
+            {
+              "label": "Capacity",
+              "text": "Shortage of in-house technical staff; vendor lock-in."
+            },
+            {
+              "label": "Accountability of algorithms",
+              "text": "Automated decisions without explanation or appeal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "e-Kranti principles ('transformation, not translation'); India Enterprise Architecture; NeSDA rankings; Digital India extension."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Business process re-engineering before automation; clear goals; public-private partnership with safeguards."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Capacity building and change management in every department."
+            },
+            {
+              "label": "Standards",
+              "text": "Interoperability and open APIs; once-only data collection."
+            },
+            {
+              "label": "Access",
+              "text": "Assisted modes and offline alternatives kept open; local-language and voice interfaces."
+            },
+            {
+              "label": "Trust",
+              "text": "Data protection compliance, security audits, human review of automated decisions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"e-Governance is not about 'e' but about governance.\" Elucidate with Indian examples, and identify what limits its impact. (15 marks)",
+          "steps": [
+            "Intro: e-government versus e-governance; SMART.",
+            "Process reform examples: Bhoomi, Passport Seva, faceless assessment.",
+            "Accountability examples: PRAGATI, CPGRAMS, GeM.",
+            "Limits: digital divide, silos, automation without re-engineering, security.",
+            "What fixes it: Second ARC's sequence; interoperability; assisted access.",
+            "Conclusion: technology amplifies whatever process it is given.",
+            "For 10 marks: two examples, three limits."
+          ],
+          "answer": "ICT improves government only where procedures are simplified and responsibility fixed first; otherwise it digitises delay and adds a new barrier for the unconnected."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Elucidate: e-governance as governance reform; wants process re-engineering examples."
+            },
+            {
+              "angle": "Discuss: role of e-governance in transparency and accountability; wants specific platforms."
+            },
+            {
+              "angle": "Critically examine: digital divide as a constraint; wants data and assisted-access remedies."
+            },
+            {
+              "angle": "Evaluate: National e-Governance Plan and Digital India; wants infrastructure, services, gaps."
+            },
+            {
+              "angle": "Suggest: measures to secure citizen data in e-governance; wants law, architecture, audit."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-con-union-and-states",
+  "title": "Union and States: the federal design and its working",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Indian Constitution",
+    "topic_id": "d9659825-4cb8-4cbc-8433-ac51db23b96c",
+    "microtopic_id": "cd0bf15a-08ab-4978-97b0-54a2c1ce5c6f",
+    "microtopic_name": "Union and states"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 1 to 4; Part XI (Articles 245 to 263); Part XII; Seventh Schedule",
+    "Commission on Centre-State Relations (Sarkaria), Report (1988); Commission on Centre-State Relations (Punchhi), Report (2010)",
+    "S. R. Bommai v. Union of India (1994)",
+    "Finance Commission reports (Fifteenth, 2020; Sixteenth, 2025)"
+  ],
+  "one_line": "India is an indestructible Union of destructible States with a federal distribution of powers and a unitary tilt; the working balance now turns on fiscal transfers, the Governor's role and cooperative institutions.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "art1",
+      "prompt": "How does Article 1 describe India?",
+      "answer": "'India, that is Bharat, shall be a Union of States': not the result of an agreement, and no State may secede.",
+      "section_key": "core"
+    },
+    {
+      "key": "lists",
+      "prompt": "How are legislative powers divided?",
+      "answer": "Three lists in the Seventh Schedule (Article 246); residuary power with Parliament (Article 248).",
+      "section_key": "core"
+    },
+    {
+      "key": "override",
+      "prompt": "When can Parliament legislate on a State subject?",
+      "answer": "Rajya Sabha resolution (249), Emergency (250), consent of two or more States (252), treaties (253), President's Rule (356).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bommai",
+      "prompt": "What did S. R. Bommai (1994) settle?",
+      "answer": "Federalism is basic structure; Article 356 proclamations are reviewable; majority is tested on the floor of the House.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "sarkaria",
+      "prompt": "What were the two Centre-State commissions?",
+      "answer": "Sarkaria (set up 1983, reported 1988) and Punchhi (set up 2007, reported 2010).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "isc",
+      "prompt": "Under which Article is the Inter-State Council set up?",
+      "answer": "Article 263; established in 1990 on the Sarkaria Commission's recommendation.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "wheare",
+      "prompt": "How did K. C. Wheare describe India?",
+      "answer": "'Quasi-federal': a unitary State with subsidiary federal features.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Constitution never uses the word 'federation'. It creates a **dual polity** with a written division of powers and an independent judiciary, but equips the Union to act for unity and uniform standards."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Federal features",
+              "text": "Two governments, written and supreme Constitution, three lists, bicameralism, independent courts."
+            },
+            {
+              "label": "Unitary tilt",
+              "text": "Article 3, single citizenship, All-India Services, Governor appointed by the President, emergency powers, integrated judiciary and audit."
+            },
+            {
+              "label": "Labels",
+              "text": "'Quasi-federal' (Wheare); 'cooperative federalism' (Granville Austin); 'bargaining federalism' (Morris-Jones)."
+            },
+            {
+              "label": "Asymmetry",
+              "text": "Articles 371 to 371J; Fifth and Sixth Schedules; Union Territories with legislatures."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims notes 'Federalism in India: federal and unitary features, and reorganisation of States' and 'Centre-State relations: legislative, administrative and financial'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Legislative",
+              "Union law prevails on Concurrent subjects",
+              "Article 254; education, forests moved to the Concurrent List in 1976"
+            ],
+            [
+              "Administrative",
+              "States must comply with Union laws and directions",
+              "Articles 256, 257, 365; All-India Services (312)"
+            ],
+            [
+              "Financial",
+              "Vertical imbalance: States spend more than they raise",
+              "Articles 270, 275, 280, 293; GST Council (279A)"
+            ],
+            [
+              "Emergency",
+              "Union can assume a State's government",
+              "Article 356, limited by Bommai (1994)"
+            ],
+            [
+              "Governor",
+              "Reservation of Bills and discretion in government formation",
+              "Articles 163, 200, 201"
+            ],
+            [
+              "Territorial",
+              "Parliament can redraw States by ordinary law after seeking the State's views",
+              "Article 3; Jammu and Kashmir reorganised 2019"
+            ],
+            [
+              "Cooperative forums",
+              "Deliberation between governments",
+              "Inter-State Council, Zonal Councils (1956 Act), NITI Aayog Governing Council"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "State of West Bengal v. Union of India",
+              "1963",
+              "States are not sovereign; Union can acquire State property"
+            ],
+            [
+              "Rajamannar Committee (Tamil Nadu)",
+              "1971",
+              "State's demand for autonomy; abolition of Article 356"
+            ],
+            [
+              "Sarkaria Commission",
+              "1988",
+              "Article 356 as last resort; Governor to be a detached figure"
+            ],
+            [
+              "S. R. Bommai v. Union of India",
+              "1994",
+              "Limits on President's Rule"
+            ],
+            [
+              "Punchhi Commission",
+              "2010",
+              "Fixed tenure and impeachment-like removal for Governors; time limit on Bills"
+            ],
+            [
+              "Government of NCT of Delhi v. Union of India",
+              "2018, 2023",
+              "Elected government's primacy outside reserved subjects"
+            ],
+            [
+              "Fourteenth Finance Commission",
+              "2015",
+              "Devolution raised from 32% to 42%"
+            ],
+            [
+              "Mineral Area Development Authority v. SAIL",
+              "2024",
+              "States' power to tax mineral rights upheld"
+            ],
+            [
+              "NITI Aayog",
+              "2015",
+              "Replaced the Planning Commission; cooperative and competitive federalism"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-devolution",
+              "claim": "States' share in the divisible pool, 2026-27 to 2030-31",
+              "value": "41% (Sixteenth Finance Commission, chaired by Arvind Panagariya)",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Finance Commission of India; Ministry of Finance"
+            },
+            {
+              "key": "p-assent",
+              "claim": "Supreme Court on timelines for assent under Articles 200 and 201",
+              "value": "No court-fixed timelines or deemed assent; prolonged inaction reviewable (Special Reference 1 of 2025)",
+              "as_of": "2025-11-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Supreme Court of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fiscal squeeze",
+              "text": "Cesses and surcharges are outside the divisible pool; GST reduced States' independent taxing power."
+            },
+            {
+              "label": "Governors",
+              "text": "Delay in assent to Bills and in inviting leaders to form governments; States went to court in 2023 to 2025."
+            },
+            {
+              "label": "Central agencies",
+              "text": "States withdrawing general consent to the CBI; disputes over jurisdiction."
+            },
+            {
+              "label": "Centrally sponsored schemes",
+              "text": "Conditional funds in State subjects limit State priorities."
+            },
+            {
+              "label": "Delimitation",
+              "text": "Southern States fear loss of relative weight if seats follow population."
+            },
+            {
+              "label": "Language and education",
+              "text": "Friction over the three-language formula and common entrance tests."
+            },
+            {
+              "label": "Counter-view",
+              "text": "The Union points to national markets, uniform standards and security as reasons for central coordination."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "GST Council as a shared decision body; States' share in the divisible pool at 41%."
+            },
+            {
+              "label": "Sarkaria Commission",
+              "text": "Use Article 356 sparingly; consult the Chief Minister on the Governor's appointment."
+            },
+            {
+              "label": "Punchhi Commission",
+              "text": "Governor to decide on Bills within six months; localised emergency under Articles 355 and 356."
+            },
+            {
+              "label": "Supreme Court (2025)",
+              "text": "Governors cannot sit on Bills indefinitely; prolonged inaction is open to limited review."
+            },
+            {
+              "label": "Inter-State Council",
+              "text": "Regular meetings and a permanent secretariat with real agenda."
+            },
+            {
+              "label": "Fiscal",
+              "text": "Cap cesses and surcharges; review the Seventh Schedule, as the Fifteenth Finance Commission chairman suggested."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Indian federalism is increasingly marked by both cooperation and confrontation.\" Analyse. (15 marks)",
+          "steps": [
+            "Intro: Article 1; federal form, unitary tilt; Bommai on basic structure.",
+            "Cooperation: GST Council, NITI Aayog, Finance Commission devolution, pandemic coordination.",
+            "Confrontation: Governors and Bills, cesses, central agencies, delimitation fears.",
+            "Why: one-party dominance versus regional governments; fiscal centralisation.",
+            "Reform: Sarkaria and Punchhi on Governors and Article 356; Inter-State Council; fiscal fixes.",
+            "Conclusion: federalism as a continuing negotiation.",
+            "For 10 marks: two examples per side and two reforms."
+          ],
+          "answer": "The constitutional design favours the Union, but its legitimacy depends on institutions of consultation; where those work federalism is cooperative, and where they are bypassed it becomes litigious."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Analyse: cooperative versus competitive federalism; wants institutions and an example of each."
+            },
+            {
+              "angle": "Critically examine: the Governor as the Union's agent; wants Articles 163 and 200 and commission views."
+            },
+            {
+              "angle": "Discuss: fiscal federalism after GST; wants cesses, compensation and Finance Commission."
+            },
+            {
+              "angle": "Comment: 'indestructible Union of destructible States'; wants Article 3 and the 2019 reorganisation."
+            },
+            {
+              "angle": "Evaluate: relevance of the Inter-State Council; wants Article 263 and frequency of meetings."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

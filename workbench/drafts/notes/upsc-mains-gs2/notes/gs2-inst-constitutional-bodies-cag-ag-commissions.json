@@ -1,0 +1,351 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-inst-constitutional-bodies-cag-ag-commissions",
+  "title": "Constitutional bodies II: CAG, law officers, National Commissions and the GST Council",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Union and State Executive, Legislature and Judiciary",
+    "topic_id": "1df24f52-5774-44bf-b961-c53c030176b3",
+    "microtopic_id": "e957f7b7-aa14-4051-898d-e2bd98925f4f",
+    "microtopic_name": "Constitutional Bodies"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 148 to 151; 76 and 165; 338, 338A, 338B; 279A",
+    "Comptroller and Auditor-General's (Duties, Powers and Conditions of Service) Act, 1971",
+    "Constitution (Eighty-ninth, One Hundred and Second and One Hundred and Fifth Amendment) Acts",
+    "Union of India v. Mohit Minerals (2022)"
+  ],
+  "one_line": "The CAG secures financial accountability, the law officers advise governments, the three National Commissions watch safeguards for SCs, STs and backward classes, and the GST Council shares tax policy; most have recommendatory, not coercive, power.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "cag-tenure",
+      "prompt": "What is the CAG's tenure and removal?",
+      "answer": "Six years or age 65, whichever is earlier; removed like a Supreme Court judge; no further office under government (Article 148).",
+      "section_key": "core"
+    },
+    {
+      "key": "cag-report",
+      "prompt": "To whom does the CAG report?",
+      "answer": "To the President or Governor, who lays the reports before the legislature (Article 151); the PAC examines them.",
+      "section_key": "core"
+    },
+    {
+      "key": "audits",
+      "prompt": "What kinds of audit does the CAG do?",
+      "answer": "Compliance, financial and performance audit; the 1976 separation removed accounts work for the Union.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ncst",
+      "prompt": "When was the separate National Commission for Scheduled Tribes created?",
+      "answer": "By the 89th Amendment, 2003 (Article 338A), effective 2004, splitting the combined Commission.",
+      "section_key": "core"
+    },
+    {
+      "key": "ncbc",
+      "prompt": "What did the 102nd and 105th Amendments do?",
+      "answer": "102nd (2018): constitutional status for the NCBC (338B) and Article 342A. 105th (2021): restored States' power to keep their own SEBC lists.",
+      "section_key": "core"
+    },
+    {
+      "key": "powers",
+      "prompt": "What powers do the three Commissions have while inquiring?",
+      "answer": "Powers of a civil court: summoning, documents, evidence on affidavit. Recommendations are not binding.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ag-ethics",
+      "prompt": "What can the Attorney General not do?",
+      "answer": "Advise or appear against the Government of India, or defend an accused in a criminal case without permission.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Second sheet on constitutional bodies (guide 9.7): the audit institution, the law officers, the safeguard commissions and the GST Council."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "CAG",
+              "text": "Ambedkar called the office 'probably the most important officer under the Constitution'; audits Union, States and bodies substantially financed by them."
+            },
+            {
+              "label": "Attorney General and Advocate-General",
+              "text": "Articles 76 and 165; legal advice, appearance in court, duties under law; hold office at pleasure."
+            },
+            {
+              "label": "National Commissions",
+              "text": "Investigate and monitor safeguards, inquire into complaints, advise on development, report annually to the President."
+            },
+            {
+              "label": "GST Council",
+              "text": "Article 279A; recommends rates and rules; treated fully in the 101st Amendment sheet."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'Constitutional bodies: who appoints, for how long, and how removed'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "CAG, reach",
+              "Audits receipts and expenditure, including public-private partnerships where public money flows",
+              "2G spectrum (2010) and coal block (2012) reports"
+            ],
+            [
+              "CAG, limits",
+              "Post-facto audit; no control over issue of money; delays in tabling",
+              "Unlike Britain's Comptroller function"
+            ],
+            [
+              "Law officers",
+              "Not full-time; part of the executive's team, yet officers of the court",
+              "Article 76(4)"
+            ],
+            [
+              "NCSC and NCST",
+              "Watchdogs with consultative role: the Union and States shall consult them on major policy",
+              "Articles 338(9), 338A(9)"
+            ],
+            [
+              "NCBC",
+              "Advises on inclusion in the Central List through Article 342A",
+              "Jaishri Patil (2021) led to the 105th Amendment"
+            ],
+            [
+              "GST Council",
+              "Federal executive body with weighted voting",
+              "Mohit Minerals (2022)"
+            ],
+            [
+              "Common weakness",
+              "Reports lie unread; action-taken notes delayed",
+              "Parliamentary time for discussion is scarce"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "CAG (DPC) Act",
+              "1971",
+              "Statutory duties and powers"
+            ],
+            [
+              "Arvind Gupta v. Union of India",
+              "2013",
+              "Performance audit is within the CAG's mandate"
+            ],
+            [
+              "Association of Unified Tele Services Providers v. Union of India",
+              "2014",
+              "CAG may audit private telecom firms' revenue-share accounts"
+            ],
+            [
+              "Eighty-ninth Amendment",
+              "2003",
+              "Separate NCST"
+            ],
+            [
+              "One Hundred and Second Amendment",
+              "2018",
+              "NCBC under Article 338B"
+            ],
+            [
+              "Jaishri Laxmanrao Patil v. Chief Minister, Maharashtra",
+              "2021",
+              "Read 342A as centralising SEBC identification; reversed by the 105th Amendment"
+            ],
+            [
+              "Shunglu Committee",
+              "2011",
+              "Proposed a multi-member audit board"
+            ],
+            [
+              "Vinod Rai's proposals as CAG",
+              "2009-13",
+              "Audit of PPPs, panchayats and societies receiving public funds"
+            ],
+            [
+              "B. P. Singhal v. Union of India",
+              "2010",
+              "Limits of the pleasure doctrine, relevant to law officers"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-cag",
+              "claim": "Comptroller and Auditor General of India",
+              "value": "K. Sanjay Murthy, in office since 21 November 2024",
+              "as_of": "2024-11-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Office of the CAG"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "CAG appointment",
+              "text": "Made by the executive alone, with no selection committee or stated criteria."
+            },
+            {
+              "label": "Audit scope",
+              "text": "Disputes over auditing policy choices and 'presumptive loss' figures; supporters say performance audit is the heart of accountability."
+            },
+            {
+              "label": "Timeliness",
+              "text": "Fewer reports tabled and long lags reduce the PAC's relevance."
+            },
+            {
+              "label": "Commissions",
+              "text": "Vacancies, thin staff, non-binding findings, annual reports laid years late."
+            },
+            {
+              "label": "Overlap",
+              "text": "NCSC, NCST, NHRC and State commissions handle the same complaints."
+            },
+            {
+              "label": "Law officers",
+              "text": "Appear for government and are expected to give independent opinions; private practice raises conflict questions."
+            },
+            {
+              "label": "GST Council",
+              "text": "No dispute-resolution body constituted."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "105th Amendment clarified State power on backward-class lists; audit reports are published online once tabled."
+            },
+            {
+              "label": "Second ARC, 14th Report (2009)",
+              "text": "Strengthen external audit; time limits for responses to audit paras."
+            },
+            {
+              "label": "Proposal",
+              "text": "A collegium (Prime Minister, Speaker, Leader of the Opposition, PAC chair) to select the CAG."
+            },
+            {
+              "label": "Proposal",
+              "text": "Amend the 1971 Act to cover PPPs, panchayats and government-funded societies explicitly."
+            },
+            {
+              "label": "Commissions",
+              "text": "Fixed timelines for laying reports with action-taken memoranda; filling vacancies; data on atrocity cases."
+            },
+            {
+              "label": "Law officers",
+              "text": "Clear conflict-of-interest rules."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The CAG is the guardian of the public purse, but its effectiveness is limited by design and practice.\" Examine. (15 marks)",
+          "steps": [
+            "Intro: Articles 148 to 151; Ambedkar's description.",
+            "Role: compliance, financial and performance audit; friend, philosopher and guide of the PAC.",
+            "Design limits: post-facto, executive appointment, no enforcement power, gaps in the 1971 Act.",
+            "Practice limits: delays, low follow-up, debate over audit of policy.",
+            "Reforms: selection collegium, amended Act, time-bound replies, stronger PAC.",
+            "Conclusion: audit works when the legislature acts on it.",
+            "For 10 marks: two limits of each kind."
+          ],
+          "answer": "The CAG's independence is well protected after appointment, but its impact depends on timely reports and a legislature willing to pursue them."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: role and limits of the CAG; wants Articles, the 1971 Act and reform."
+            },
+            {
+              "angle": "Discuss: performance audit and policy; wants the 2013 ruling and the executive's objection."
+            },
+            {
+              "angle": "Evaluate: National Commissions for SCs and STs; wants powers, consultative role, weak enforcement."
+            },
+            {
+              "angle": "Analyse: 102nd and 105th Amendments; wants Article 342A and the federal issue."
+            },
+            {
+              "angle": "Comment: role of the Attorney General; wants duties, limits, independence."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

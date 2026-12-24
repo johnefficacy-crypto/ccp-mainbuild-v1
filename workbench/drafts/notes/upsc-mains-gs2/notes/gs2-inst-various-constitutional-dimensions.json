@@ -1,0 +1,346 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-inst-various-constitutional-dimensions",
+  "title": "Constitutional dimensions across the organs: emergency, ordinances, privileges and review",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Union and State Executive, Legislature and Judiciary",
+    "topic_id": "1df24f52-5774-44bf-b961-c53c030176b3",
+    "microtopic_id": "cc3500be-2ae9-487b-a489-1987d400414f",
+    "microtopic_name": "Various constitutional dimensions"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 13, 105, 123, 194, 213, 352 to 360",
+    "Constitution (Forty-fourth Amendment) Act, 1978",
+    "S. R. Bommai v. Union of India (1994); Krishna Kumar Singh v. State of Bihar (2017)",
+    "Commission on Centre-State Relations (Sarkaria), Report (1988)"
+  ],
+  "one_line": "Emergency powers, ordinances, legislative privileges and judicial review are the points where the three organs overlap; each has been narrowed by amendment or judgment to prevent a repeat of 1975-77.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "a352",
+      "prompt": "What did the 44th Amendment change in Article 352?",
+      "answer": "'Armed rebellion' replaced 'internal disturbance'; written Cabinet advice; approval within one month by special majority; renewal every six months; Lok Sabha can disapprove.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "times",
+      "prompt": "How many national emergencies have been proclaimed?",
+      "answer": "Three: 1962 (China), 1971 (Pakistan), 1975 (internal disturbance). Financial emergency (Article 360) has never been used.",
+      "section_key": "core"
+    },
+    {
+      "key": "a356",
+      "prompt": "What are the time limits on President's Rule?",
+      "answer": "Approval by both Houses within two months; six months at a time; maximum three years, beyond one year only on stated conditions.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bommai",
+      "prompt": "Name three Bommai (1994) rules.",
+      "answer": "Proclamation is reviewable; Assembly not dissolved before parliamentary approval; majority tested on the floor; secularism can ground Article 356.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ordinance",
+      "prompt": "What are the limits on ordinances?",
+      "answer": "Only when a House is not in session; must be laid on reassembly; lapses six weeks after; satisfaction reviewable; re-promulgation is a fraud on the Constitution.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "privilege",
+      "prompt": "Are legislative privileges codified?",
+      "answer": "No. Articles 105(3) and 194(3) leave them as they stood before the 44th Amendment until defined by law; none has been enacted.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "adm",
+      "prompt": "What became of ADM Jabalpur (1976)?",
+      "answer": "Expressly overruled in Puttaswamy (2017); Articles 20 and 21 cannot be suspended since 1978.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The catalogue unit is broad; this sheet takes the **cross-cutting provisions** where executive, legislature and judiciary meet, which GS2 questions pair with the institutional units."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Emergency",
+              "text": "Part XVIII turns a federal system unitary (Articles 353, 354) and affects rights (358, 359)."
+            },
+            {
+              "label": "Ordinance",
+              "text": "Legislative power of the executive (123, 213) for urgent need."
+            },
+            {
+              "label": "Privileges",
+              "text": "Freedom of speech in the House, immunity for votes and publications (105, 194)."
+            },
+            {
+              "label": "Review",
+              "text": "Courts test executive and legislative action against the Constitution (13, 32, 226)."
+            },
+            {
+              "label": "Immunity",
+              "text": "President and Governors are not answerable to courts for official acts (361), though the acts are reviewable."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims notes 'Emergency provisions: Articles 352, 356 and 360' and 'Presiding officers, parliamentary privileges and office of profit'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "National emergency",
+              "Parliament can legislate on State subjects; life of the Lok Sabha extendable a year at a time",
+              "Articles 250, 83(2)"
+            ],
+            [
+              "President's Rule",
+              "State executive power to the President, legislative power to Parliament",
+              "Article 356; duty of the Union under 355"
+            ],
+            [
+              "Rights in emergency",
+              "Article 19 suspended only for war or external aggression; 20 and 21 never",
+              "Articles 358, 359 after 1978"
+            ],
+            [
+              "Ordinances",
+              "Executive convenience against legislative scrutiny",
+              "D. C. Wadhwa (1986); Krishna Kumar Singh (2017)"
+            ],
+            [
+              "Privileges versus rights",
+              "Contempt powers of legislatures against press freedom and Article 21",
+              "In re Keshav Singh (1965)"
+            ],
+            [
+              "Office of profit",
+              "Legislators barred from executive posts unless exempted by law",
+              "Articles 102(1)(a), 191; Jaya Bachchan (2006)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Forty-second Amendment",
+              "1976",
+              "Widened emergency and curtailed review"
+            ],
+            [
+              "Forty-fourth Amendment",
+              "1978",
+              "Safeguards on Articles 352, 356, 359"
+            ],
+            [
+              "Shah Commission",
+              "1978",
+              "Record of Emergency excesses"
+            ],
+            [
+              "Minerva Mills v. Union of India",
+              "1980",
+              "Proclamation not beyond review"
+            ],
+            [
+              "S. R. Bommai v. Union of India",
+              "1994",
+              "Article 356 limits"
+            ],
+            [
+              "D. C. Wadhwa v. State of Bihar",
+              "1986",
+              "Re-promulgation condemned"
+            ],
+            [
+              "Krishna Kumar Singh v. State of Bihar",
+              "2017",
+              "Laying is mandatory; no permanent rights from a lapsed ordinance"
+            ],
+            [
+              "Sarkaria Commission",
+              "1988",
+              "Article 356 as last resort; warning and opportunity to the State first"
+            ],
+            [
+              "Punchhi Commission",
+              "2010",
+              "'Localised emergency' in a district instead of the whole State"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-pr",
+              "claim": "Most recent President's Rule",
+              "value": "Manipur: imposed 13 February 2025, revoked 4 February 2026",
+              "as_of": "2026-02-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Home Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Article 356 misuse",
+              "text": "Used over a hundred times, often against opposition-ruled States before 1994; rarer since."
+            },
+            {
+              "label": "Subjective satisfaction",
+              "text": "Review is limited to relevance and mala fides, not sufficiency."
+            },
+            {
+              "label": "Ordinance raj",
+              "text": "Ordinances issued days before or after sessions; States re-promulgate serially."
+            },
+            {
+              "label": "Uncodified privilege",
+              "text": "Vague powers used to summon journalists and citizens; legislators resist codification fearing judicial control."
+            },
+            {
+              "label": "Emergency memory",
+              "text": "Critics argue safeguards depend on a vigilant Lok Sabha; a two-thirds majority could still approve."
+            },
+            {
+              "label": "Parliament's control",
+              "text": "Debates on proclamations and ordinances are brief."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "44th Amendment; Bommai guidelines; laying requirement enforced by courts."
+            },
+            {
+              "label": "Sarkaria Commission",
+              "text": "Exhaust alternatives, issue a warning, and publish the Governor's report before invoking Article 356."
+            },
+            {
+              "label": "Punchhi Commission",
+              "text": "Amend Articles 355 and 356 for localised, time-bound emergency."
+            },
+            {
+              "label": "NCRWC (2002)",
+              "text": "Define and delimit privileges; no ordinance when a session is weeks away."
+            },
+            {
+              "label": "Proposal",
+              "text": "Privileges committee to follow natural justice; codify by law as Article 105(3) envisages."
+            },
+            {
+              "label": "Convention",
+              "text": "Refer every ordinance-replacing Bill to a committee."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The 44th Amendment and the Bommai judgment together transformed emergency provisions from instruments of central dominance into exceptional safeguards.\" Discuss. (15 marks)",
+          "steps": [
+            "Intro: Part XVIII; experience of 1975-77 and frequent President's Rule.",
+            "44th Amendment: armed rebellion, Cabinet advice in writing, special majority, non-suspension of Articles 20 and 21.",
+            "Bommai: review, floor test, no dissolution before approval.",
+            "Effect: sharp fall in President's Rule; recent uses limited to breakdown situations.",
+            "Remaining gaps: subjective satisfaction, Governor's report, no localised option.",
+            "Conclusion: safeguards are legal and political; both must hold.",
+            "For 10 marks: three changes from each source."
+          ],
+          "answer": "Amendment and adjudication have made emergency powers reviewable and procedurally costly, so their abuse now requires the failure of Parliament and courts together."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: safeguards against misuse of Article 356; wants Bommai and commissions."
+            },
+            {
+              "angle": "Critically examine: ordinance-making as parallel legislation; wants cases and data sparingly."
+            },
+            {
+              "angle": "Analyse: need to codify parliamentary privileges; wants Articles 105 and 194 and both views."
+            },
+            {
+              "angle": "Comment: effect of a national emergency on Fundamental Rights; wants Articles 358 and 359 distinctions."
+            },
+            {
+              "angle": "Evaluate: could the 1975 Emergency recur; wants 44th Amendment safeguards and their limits."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

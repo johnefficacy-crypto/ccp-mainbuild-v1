@@ -1,0 +1,342 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-sj-flagship-schemes-sc-st-welfare",
+  "title": "Scheduled Castes and Scheduled Tribes: safeguards, schemes and reservation law",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Social Justice: Welfare, Health, Education and Poverty",
+    "topic_id": "86b1ca12-453f-4328-b55d-4f64a3cc7fc2",
+    "microtopic_id": "3e380cef-5f2b-408a-81a8-6f44e030ab6f",
+    "microtopic_name": "Flagship schemes: SC/ST welfare"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 15(4), 16(4), 16(4A), 17, 46, 330, 332, 335, 341, 342",
+    "Scheduled Castes and the Scheduled Tribes (Prevention of Atrocities) Act, 1989; Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act, 2006",
+    "State of Punjab v. Davinder Singh (2024); Jarnail Singh v. Lachhmi Narain Gupta (2018)",
+    "Ministry of Social Justice and Empowerment and Ministry of Tribal Affairs: scheme guidelines (PM-AJAY, PM-JANMAN, EMRS)"
+  ],
+  "one_line": "SC and ST welfare combines constitutional protection, reservation, earmarked budgets and targeted schemes for education, livelihoods and habitations; current debates concern sub-classification, creamy layer and delivery in tribal areas.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "lists",
+      "prompt": "Who specifies Scheduled Castes and Scheduled Tribes?",
+      "answer": "The President by order for each State (Articles 341, 342); only Parliament can add or remove entries.",
+      "section_key": "core"
+    },
+    {
+      "key": "share",
+      "prompt": "What are the SC and ST population shares?",
+      "answer": "16.6% and 8.6% in Census 2011.",
+      "section_key": "core"
+    },
+    {
+      "key": "subclass",
+      "prompt": "What did Davinder Singh (2024) hold?",
+      "answer": "By 6 to 1, States may sub-classify Scheduled Castes for reservation on the basis of data; E. V. Chinnaiah (2004) overruled.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "promotion",
+      "prompt": "What is the law on reservation in promotion?",
+      "answer": "Article 16(4A) (77th Amendment); Nagaraj (2006) and Jarnail Singh (2018) require data on inadequate representation and apply the creamy-layer test.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "pmajay",
+      "prompt": "What is PM-AJAY?",
+      "answer": "Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (2021-22): merges the Adarsh Gram scheme, special central assistance and hostels for SC-majority villages and households.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "janman",
+      "prompt": "What is PM-JANMAN?",
+      "answer": "A 2023 mission of about ₹24,000 crore for 75 Particularly Vulnerable Tribal Groups: housing, roads, water, health, education, livelihoods.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "emrs",
+      "prompt": "What are EMRS?",
+      "answer": "Eklavya Model Residential Schools for ST students in Classes 6 to 12, one in every block with over 50% ST population and at least 20,000 tribal persons.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Constitution treats caste disability and tribal isolation as **historic injustices** to be remedied by protection, representation and development (Article 46)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Protection",
+              "text": "Article 17; Protection of Civil Rights Act 1955; Atrocities Act 1989."
+            },
+            {
+              "label": "Representation",
+              "text": "Reserved seats in legislatures (330, 332); posts and promotions (16(4), 16(4A)); education (15(4), 15(5))."
+            },
+            {
+              "label": "Development",
+              "text": "Earmarked plan funds (DAPSC, DAPST); scholarships; finance corporations."
+            },
+            {
+              "label": "Tribal-specific",
+              "text": "Fifth and Sixth Schedules; PESA 1996; Forest Rights Act 2006."
+            },
+            {
+              "label": "Ministries",
+              "text": "Social Justice and Empowerment; Tribal Affairs (1999)."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'Reservation of seats: Scheduled Castes, Scheduled Tribes and women'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "What it provides",
+            "Fact to quote"
+          ],
+          "rows": [
+            [
+              "Post-matric scholarship for SCs",
+              "Tuition and maintenance through direct transfer",
+              "Funding pattern revised to 60:40 in 2020"
+            ],
+            [
+              "PM-AJAY",
+              "Infrastructure and income schemes in SC-majority villages",
+              "Converged scheme"
+            ],
+            [
+              "Stand-Up India",
+              "Bank loans of ₹10 lakh to ₹1 crore for SC, ST and women entrepreneurs",
+              "Launched 2016"
+            ],
+            [
+              "NAMASTE",
+              "Mechanised sanitation and rehabilitation of sewer and septic-tank workers",
+              "2023"
+            ],
+            [
+              "EMRS",
+              "Quality residential schooling for tribal children",
+              "Target of 740 schools"
+            ],
+            [
+              "Van Dhan and MSP for minor forest produce",
+              "Value addition and price support through TRIFED",
+              "2018; 2013"
+            ],
+            [
+              "PM-JANMAN and Dharti Aaba Abhiyan",
+              "Saturation of services in PVTG and tribal-majority villages",
+              "2023; 2024"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Poona Pact",
+              "1932",
+              "Reserved seats in place of separate electorates"
+            ],
+            [
+              "Indra Sawhney v. Union of India",
+              "1992",
+              "50% ceiling; no reservation in promotion (reversed by the 77th Amendment)"
+            ],
+            [
+              "M. Nagaraj v. Union of India",
+              "2006",
+              "Conditions for reservation in promotion"
+            ],
+            [
+              "Jarnail Singh v. Lachhmi Narain Gupta",
+              "2018",
+              "Creamy layer applies to SC and ST in promotion; no need to prove backwardness again"
+            ],
+            [
+              "State of Punjab v. Davinder Singh",
+              "2024",
+              "Sub-classification allowed"
+            ],
+            [
+              "Forest Rights Act",
+              "2006",
+              "Recognises individual and community rights"
+            ],
+            [
+              "Xaxa Committee",
+              "2014",
+              "Tribal socio-economic status; land alienation and displacement"
+            ],
+            [
+              "Atrocities Act amendment (Section 18A)",
+              "2018",
+              "Restored immediate arrest after the 2018 ruling; upheld in 2020"
+            ],
+            [
+              "Janjatiya Gaurav Divas",
+              "2021",
+              "15 November, Birsa Munda's birth anniversary"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Sub-classification",
+              "text": "Supporters say benefits are cornered by a few castes; opponents say it fragments a constitutional category and needs caste data."
+            },
+            {
+              "label": "Creamy layer for SC and ST",
+              "text": "Four judges in 2024 favoured it; the Union Government has said it will not apply it to SC and ST reservation."
+            },
+            {
+              "label": "Atrocities",
+              "text": "Rising reported cases, low conviction, pressure on victims."
+            },
+            {
+              "label": "Fund diversion",
+              "text": "Earmarked funds shown under general schemes."
+            },
+            {
+              "label": "Tribal displacement",
+              "text": "Mining and dams; slow recognition of community forest rights."
+            },
+            {
+              "label": "Education quality",
+              "text": "Hostels and residential schools short of teachers."
+            },
+            {
+              "label": "Backlog",
+              "text": "Reserved posts unfilled, especially in higher grades and faculty positions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Scholarship reforms; venture capital fund for SC entrepreneurs; tribal health and sickle-cell mission; exclusive special courts."
+            },
+            {
+              "label": "Supreme Court (2024)",
+              "text": "Sub-classification must rest on quantifiable data and cannot reserve all seats for one sub-group."
+            },
+            {
+              "label": "Xaxa Committee",
+              "text": "Gram Sabha consent for land acquisition; stop alienation; strengthen Tribes Advisory Councils."
+            },
+            {
+              "label": "Parliamentary committees",
+              "text": "Statutory backing for earmarked budgets; fill backlog posts."
+            },
+            {
+              "label": "NCSC and NCST",
+              "text": "Speedy trial and relief under the Atrocities Act."
+            },
+            {
+              "label": "Census 2027",
+              "text": "Caste enumeration to inform classification and targeting."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Discuss the implications of the Supreme Court's 2024 ruling permitting sub-classification of Scheduled Castes for reservation policy. (15 marks)",
+          "steps": [
+            "Intro: Article 341 lists; Chinnaiah (2004) to Davinder Singh (2024).",
+            "Holding: SCs are not a homogeneous class; States may sub-classify with data; limits set by the Court.",
+            "Arguments for: substantive equality within the group; evidence from State commissions.",
+            "Arguments against: unity of the category, political misuse, data gaps, Article 341's presidential list.",
+            "Creamy-layer observations and the Government's response.",
+            "Implications: State commissions, caste data from the census, litigation.",
+            "Conclusion: equality within equality, if evidence-led.",
+            "For 10 marks: holding, two arguments each side, one implication."
+          ],
+          "answer": "Sub-classification extends the logic of reservation to inequality within the beneficiary group; its legitimacy will rest on sound data and restraint in use."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: sub-classification of Scheduled Castes; wants the ruling, both views, next steps."
+            },
+            {
+              "angle": "Critically examine: reservation in promotion; wants Articles and the Nagaraj-Jarnail Singh tests."
+            },
+            {
+              "angle": "Evaluate: schemes for PVTGs; wants PM-JANMAN's design and challenges."
+            },
+            {
+              "angle": "Analyse: implementation of the Forest Rights Act; wants community rights and rejection rates."
+            },
+            {
+              "angle": "Comment: earmarked budgeting for SCs and STs; wants history and diversion problem."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

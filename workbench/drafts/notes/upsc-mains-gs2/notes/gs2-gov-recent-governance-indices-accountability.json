@@ -1,0 +1,392 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-gov-recent-governance-indices-accountability",
+  "title": "Recent developments: governance indices and accountability",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Governance, Government Policies and Development Processes",
+    "topic_id": "15d17127-122d-4580-9728-8e53e91438d1",
+    "microtopic_id": "dcd328bc-5dab-41b3-887d-74e4b6e878fa",
+    "microtopic_name": "Recent developments: governance indices & accountability"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Department of Administrative Reforms and Public Grievances: Good Governance Index 2021 and National e-Governance Service Delivery Assessment",
+    "NITI Aayog: SDG India Index 2023-24; Fiscal Health Index 2025",
+    "Transparency International: Corruption Perceptions Index 2025 (non-official)",
+    "Economic Advisory Council to the Prime Minister working paper: Why India does poorly on global perception indices (2022)"
+  ],
+  "one_line": "Indices compress governance into ranks: global ones shape perception and are often disputed on method, while domestic ones drive competition among States. Use them as evidence with their limits stated.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "ggi",
+      "prompt": "What is the Good Governance Index?",
+      "answer": "A DARPG index launched on 25 December 2019 (Good Governance Day) ranking States on ten sectors and 58 indicators; second edition 2021.",
+      "section_key": "core"
+    },
+    {
+      "key": "wgi",
+      "prompt": "What are the World Bank's six governance indicators?",
+      "answer": "Voice and accountability, political stability, government effectiveness, regulatory quality, rule of law, control of corruption.",
+      "section_key": "core"
+    },
+    {
+      "key": "sdg",
+      "prompt": "What does NITI Aayog's SDG India Index show?",
+      "answer": "A composite score of 71 in 2023-24, up from 66 in 2020-21; Kerala and Uttarakhand led.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "cpi",
+      "prompt": "How is the Corruption Perceptions Index built?",
+      "answer": "From expert and business surveys of public-sector corruption, scored 0 to 100; it measures perception, not incidence.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "eac",
+      "prompt": "What is the official critique of perception indices?",
+      "answer": "A 2022 EAC-PM paper said several rely on small expert panels and opaque methods, and urged engagement with data-based measures.",
+      "section_key": "issues"
+    },
+    {
+      "key": "ddgi",
+      "prompt": "What is the District Good Governance Index?",
+      "answer": "A DARPG index at district level, first for Jammu and Kashmir (2022), then Gujarat and others.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An index is useful if it is **transparent in method, built on reliable data, comparable over time and actionable**. Mains answers should cite rank with year and source, then say what it measures."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Global families",
+              "text": "Perception-based (CPI, press freedom, democracy indices) and data-based (HDI, SDG report, hunger index)."
+            },
+            {
+              "label": "Domestic families",
+              "text": "NITI Aayog indices (health, school education, SDG, fiscal health, export preparedness), DARPG indices, ministry rankings."
+            },
+            {
+              "label": "Purpose at home",
+              "text": "Competitive federalism and outcome monitoring."
+            },
+            {
+              "label": "Accountability chain",
+              "text": "Parliament and its committees, CAG, Lokpal and CVC, Information Commissions, courts, social audit, media."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Index",
+            "What it measures",
+            "Publisher"
+          ],
+          "rows": [
+            [
+              "Good Governance Index",
+              "Ten sectors; States in four groups",
+              "DARPG, 2019 and 2021"
+            ],
+            [
+              "SDG India Index",
+              "16 goals, State scores, front-runner categories",
+              "NITI Aayog, 2018 onward"
+            ],
+            [
+              "Fiscal Health Index",
+              "Expenditure quality, revenue, debt for 18 major States; Odisha first",
+              "NITI Aayog, January 2025"
+            ],
+            [
+              "Panchayat Devolution Index",
+              "Functions, funds, functionaries; Karnataka first",
+              "Ministry of Panchayati Raj, 2025"
+            ],
+            [
+              "NeSDA",
+              "Online service delivery of States and ministries",
+              "DARPG, biennial"
+            ],
+            [
+              "Global perception indices",
+              "Corruption, press freedom, democracy",
+              "Non-official bodies"
+            ],
+            [
+              "Global data indices",
+              "Human development, SDGs, hunger",
+              "UNDP; SDSN; non-official publishers"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "World Bank Governance Indicators",
+              "1996",
+              "Six dimensions"
+            ],
+            [
+              "Human Development Index",
+              "1990",
+              "Health, education, income"
+            ],
+            [
+              "Aspirational Districts ranking",
+              "2018",
+              "Delta ranking on outcomes"
+            ],
+            [
+              "Good Governance Index",
+              "2019",
+              "Domestic benchmark"
+            ],
+            [
+              "EAC-PM working paper",
+              "2022",
+              "Critique of perception indices"
+            ],
+            [
+              "Lokpal and Lokayuktas Act",
+              "2013",
+              "Anti-corruption ombudsman; operational 2019"
+            ],
+            [
+              "CPGRAMS",
+              "2007",
+              "Grievance portal; 21-day disposal norm since 2024"
+            ],
+            [
+              "Second ARC, 4th Report",
+              "2007",
+              "Ethics in governance"
+            ],
+            [
+              "Panchayat Advancement Index",
+              "2025",
+              "Gram panchayats scored on nine localised SDG themes"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-cpi",
+              "claim": "Corruption Perceptions Index 2025",
+              "value": "India 91 of 182, score 39",
+              "as_of": "2026-02-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Transparency International (non-official)"
+            },
+            {
+              "key": "p-press",
+              "claim": "World Press Freedom Index 2026",
+              "value": "India 157 of 180 (151 in 2025)",
+              "as_of": "2026-04-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Reporters Without Borders (non-official)"
+            },
+            {
+              "key": "p-hdi",
+              "claim": "Human Development Report 2026",
+              "value": "India 127 of 193; HDI 0.700, 'high' category for the first time",
+              "as_of": "2026-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "United Nations Development Programme"
+            },
+            {
+              "key": "p-ghi",
+              "claim": "Global Hunger Index 2026",
+              "value": "India 100 of 122, score 24.1",
+              "as_of": "2026-10-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Concern Worldwide and Welthungerhilfe (non-official)"
+            },
+            {
+              "key": "p-gii",
+              "claim": "Global Innovation Index 2025; Global Gender Gap Index 2025",
+              "value": "38 of 139; 131 of 148",
+              "as_of": "2025-09-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "WIPO; World Economic Forum (non-official)"
+            },
+            {
+              "key": "sdr",
+              "claim": "Sustainable Development Report 2025",
+              "value": "India 99 of 167, its first entry into the top 100",
+              "as_of": "2025-06-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "UN Sustainable Development Solutions Network (non-official)"
+            },
+            {
+              "key": "p-lokpal",
+              "claim": "Chairperson of the Lokpal",
+              "value": "Justice A. M. Khanwilkar, since 10 March 2024",
+              "as_of": "2024-03-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Lokpal of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Method disputes",
+              "text": "The Government has rejected the hunger, press-freedom and democracy rankings as based on small samples or opinion; publishers defend their methods. State both."
+            },
+            {
+              "label": "Perception versus measurement",
+              "text": "Expert surveys can lag reality or carry bias; administrative data can be self-reported."
+            },
+            {
+              "label": "Gaming",
+              "text": "States may chase indicators that are scored and neglect those that are not."
+            },
+            {
+              "label": "Irregular editions",
+              "text": "The Good Governance Index has not been updated since 2021."
+            },
+            {
+              "label": "Accountability deficits behind ranks",
+              "text": "Vacancies in Information Commissions, delayed CAG reports, few Lokpal prosecutions."
+            },
+            {
+              "label": "Data gaps",
+              "text": "Delayed census and surveys weaken every index."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "EAC-PM",
+              "text": "Engage publishers on method; build credible domestic data-driven indices."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Use indices to target support, not only to rank."
+            },
+            {
+              "label": "DARPG",
+              "text": "Regular editions and district-level indices in every State."
+            },
+            {
+              "label": "Statistics",
+              "text": "Timely census, surveys and open administrative data."
+            },
+            {
+              "label": "Institutions",
+              "text": "Fill vacancies; time limits for tabling audit reports; publish action taken."
+            },
+            {
+              "label": "In answers",
+              "text": "Cite two indices, one global and one domestic, with year."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Governance indices are useful mirrors but poor judges.\" Discuss the value and limits of global and domestic indices in assessing governance in India. (15 marks)",
+          "steps": [
+            "Intro: what an index does; examples with year.",
+            "Value: benchmarking, competition among States, signalling to investors, focusing reform.",
+            "Limits of global perception indices: method, samples; official objections and publishers' replies.",
+            "Limits of domestic indices: self-reported data, gaming, irregularity.",
+            "What ranks do not capture: accountability institutions' actual working.",
+            "Way forward: better data, transparent method, use for support.",
+            "Conclusion: read with other evidence.",
+            "For 10 marks: two values, three limits, two measures."
+          ],
+          "answer": "Indices help compare and prompt reform; they cannot replace audit, legislative scrutiny and citizen feedback as tests of governance."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: usefulness of governance indices; wants examples and limits."
+            },
+            {
+              "angle": "Critically examine: India's objections to global perception indices; wants both positions."
+            },
+            {
+              "angle": "Evaluate: competitive federalism through NITI Aayog indices; wants instances and effects."
+            },
+            {
+              "angle": "Analyse: working of the Lokpal; wants law, record, gaps."
+            },
+            {
+              "angle": "Comment: Good Governance Index; wants design and findings."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

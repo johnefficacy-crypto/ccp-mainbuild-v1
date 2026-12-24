@@ -1,0 +1,337 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-con-comparative-constitutionalism",
+  "title": "Comparative constitutionalism: India against other constitutional models",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Indian Constitution",
+    "topic_id": "d9659825-4cb8-4cbc-8433-ac51db23b96c",
+    "microtopic_id": "66217089-fe4d-42b9-ae4e-ae71da2b040d",
+    "microtopic_name": "Comparative constitutionalism"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 13, 21, 74, 75, 356 and 368",
+    "Constitution of the United States; Basic Law for the Federal Republic of Germany (1949); Constitution of the Republic of South Africa (1996)",
+    "Constituent Assembly Debates, 4 November 1948 (Ambedkar introducing the Draft)",
+    "NCERT Class XI, Indian Constitution at Work, chapters 1 and 10"
+  ],
+  "one_line": "India blends British parliamentary government, American judicial review and rights, and Canadian-style strong-centre federalism; comparison shows which features are borrowed, which adapted and which are India's own.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "uk",
+      "prompt": "What did India take from Britain?",
+      "answer": "Parliamentary government, cabinet responsibility, rule of law, single citizenship, writs, legislative procedure and privileges.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "us",
+      "prompt": "What did India take from the United States?",
+      "answer": "Fundamental rights, judicial review, independence of the judiciary, removal of judges, office of Vice-President, Preamble's form.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "canada",
+      "prompt": "What is Canadian in Indian federalism?",
+      "answer": "A federation with a strong Centre, residuary powers with the Centre, appointment of Governors by the Centre, advisory jurisdiction.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "due",
+      "prompt": "How does Article 21 differ from the US Fifth Amendment in text?",
+      "answer": "India wrote 'procedure established by law' (from Japan) instead of 'due process'; the Court read fairness into it in 1978.",
+      "section_key": "core"
+    },
+    {
+      "key": "sovereignty",
+      "prompt": "Where does sovereignty lie in the UK, the US and India?",
+      "answer": "UK: Parliament. US: the Constitution, with judicial supremacy. India: the Constitution, with a limited amending power.",
+      "section_key": "core"
+    },
+    {
+      "key": "germany",
+      "prompt": "Which German devices are often proposed for India?",
+      "answer": "The constructive vote of no-confidence (Article 67) and the eternity clause (Article 79(3)).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "safrica",
+      "prompt": "What is distinctive about the South African Constitution?",
+      "answer": "Justiciable socio-economic rights and a Constitutional Court; Grootboom (2000) tested 'reasonableness' of housing policy.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ambedkar's answer to the charge of borrowing: the makers **adapted** tested devices to Indian conditions. The Indian synthesis sits **between parliamentary sovereignty and judicial supremacy**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Head of State",
+              "text": "India's President is elected and nominal (Article 74); Britain's is hereditary; America's is the real executive."
+            },
+            {
+              "label": "Federalism",
+              "text": "India's is 'holding together', the American 'coming together'; States have no right to secede and unequal Rajya Sabha seats."
+            },
+            {
+              "label": "Rights",
+              "text": "India lists restrictions in the text; the US Bill of Rights is phrased absolutely."
+            },
+            {
+              "label": "Amendment",
+              "text": "Easier than the United States (three-fourths of States there), harder than Britain."
+            },
+            {
+              "label": "Emergency",
+              "text": "Suspension of rights drawn from Weimar Germany."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'Comparative government: borrowed features and other systems'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Country",
+            "Its model",
+            "Contrast or borrowing"
+          ],
+          "rows": [
+            [
+              "Britain",
+              "Unwritten, unitary, parliamentary sovereignty",
+              "India: written, federal, Parliament limited by judicial review"
+            ],
+            [
+              "United States",
+              "Presidential, strict separation, dual citizenship, equal Senate seats",
+              "India: fused executive, single citizenship, population-based upper house"
+            ],
+            [
+              "Canada",
+              "Strong Centre, residuary power",
+              "Closest model for the Union-State scheme"
+            ],
+            [
+              "Ireland",
+              "Directive Principles, nomination to the upper house, President's election method",
+              "Part IV; Article 80(3)"
+            ],
+            [
+              "Australia",
+              "Concurrent List, freedom of trade, joint sitting",
+              "Articles 301, 108"
+            ],
+            [
+              "France",
+              "Semi-presidential; republic and the ideals of 1789",
+              "India rejected a directly elected executive"
+            ],
+            [
+              "Germany and South Africa",
+              "Later models: entrenched core, constitutional court, justiciable social rights",
+              "Compare basic structure and Article 21 expansion"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Marbury v. Madison (US)",
+              "1803",
+              "Judicial review by interpretation; India wrote it into Article 13"
+            ],
+            [
+              "German Basic Law, Article 79(3)",
+              "1949",
+              "Textual 'eternity clause'; India's equivalent is judge-made"
+            ],
+            [
+              "Kesavananda Bharati",
+              "1973",
+              "Basic structure; later adopted in Bangladesh (1989) and cited elsewhere"
+            ],
+            [
+              "French Fifth Republic",
+              "1958",
+              "Dual executive; cohabitation as a caution for India"
+            ],
+            [
+              "South African Constitution",
+              "1996",
+              "Transformative constitutionalism; Chapter 9 institutions"
+            ],
+            [
+              "Government of India Act",
+              "1935",
+              "The domestic source for federal detail"
+            ],
+            [
+              "NCRWC",
+              "2002",
+              "Considered and rejected a switch to the presidential system"
+            ],
+            [
+              "Law Commission, 170th and 255th Reports",
+              "1999, 2015",
+              "Constructive no-confidence; electoral system comparisons"
+            ],
+            [
+              "UK Supreme Court",
+              "2009",
+              "Even Britain separated its top court from Parliament"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Presidential alternative",
+              "text": "Advocates cite stability and separation; opponents cite risk of authoritarianism and loss of daily accountability."
+            },
+            {
+              "label": "Electoral system",
+              "text": "First-past-the-post (Britain) versus proportional or mixed systems (Germany) for a diverse society."
+            },
+            {
+              "label": "Upper house",
+              "text": "Unequal representation weakens the Rajya Sabha as a federal chamber compared with the US Senate."
+            },
+            {
+              "label": "Judicial appointments",
+              "text": "India's collegium is unusual; the UK and South Africa use commissions."
+            },
+            {
+              "label": "Emergency powers",
+              "text": "Wider than in most federations; Article 356 has no US counterpart."
+            },
+            {
+              "label": "Transplant risk",
+              "text": "Institutions borrowed without their conventions work differently."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "44th Amendment narrowed emergency powers; anti-defection law added an Indian device with no British parallel."
+            },
+            {
+              "label": "Law Commission (1999)",
+              "text": "Constructive vote of no-confidence and a fixed term on the German pattern."
+            },
+            {
+              "label": "Law Commission, 170th Report",
+              "text": "Examine a mixed electoral system with list seats."
+            },
+            {
+              "label": "NCRWC (2002)",
+              "text": "Keep the parliamentary system; reform it from within."
+            },
+            {
+              "label": "Judicial appointments",
+              "text": "A commission model with safeguards for independence, as in the UK's Judicial Appointments Commission."
+            },
+            {
+              "label": "Learning outward",
+              "text": "India's PIL, basic structure and election commission model are themselves studied abroad."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Compare the Indian model of constitutionalism with the British and American models, bringing out what is distinctive about India's. (15 marks)",
+          "steps": [
+            "Intro: Ambedkar on borrowing; a synthesis.",
+            "Executive: parliamentary like Britain, but with a written Constitution and elected head.",
+            "Judiciary: review like the United States, but integrated courts and an amendable Constitution.",
+            "Federalism: Union with a strong Centre; contrast with US dual sovereignty.",
+            "Distinctive: basic structure, Directive Principles with rights, asymmetric federalism, independent election commission.",
+            "Conclusion: neither parliamentary sovereignty nor judicial supremacy, but constitutional supremacy.",
+            "For 10 marks: one row per organ in a table."
+          ],
+          "answer": "India combined responsible government with judicial review and a strong-centre federation, producing constitutional supremacy with a flexible text and an unamendable core."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Compare: Indian and American federalism; wants origin, Senate, residuary power, emergency."
+            },
+            {
+              "angle": "Discuss: parliamentary versus presidential system for India; wants NCRWC and both sides."
+            },
+            {
+              "angle": "Analyse: 'procedure established by law' versus 'due process'; wants Gopalan to Maneka."
+            },
+            {
+              "angle": "Comment: the Constitution as a 'bag of borrowings'; wants Ambedkar's reply and Indian innovations."
+            },
+            {
+              "angle": "Examine: lessons from Germany's constructive no-confidence vote; wants the Law Commission proposal."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

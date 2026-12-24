@@ -1,0 +1,360 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-sj-flagship-schemes-social-security",
+  "title": "Social security: pensions, insurance and the unorganised worker",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Social Justice: Welfare, Health, Education and Poverty",
+    "topic_id": "86b1ca12-453f-4328-b55d-4f64a3cc7fc2",
+    "microtopic_id": "dbf9a16f-478a-44da-b964-e0263038a356",
+    "microtopic_name": "Flagship schemes: social security"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 38, 39(e), 41, 42, 43 and 47",
+    "Code on Social Security, 2020",
+    "National Social Assistance Programme guidelines (Ministry of Rural Development)",
+    "Report on Conditions of Work and Promotion of Livelihoods in the Unorganised Sector (National Commission for Enterprises in the Unorganised Sector, 2007)"
+  ],
+  "one_line": "India's social security is strong for the organised tenth of the workforce and thin for the rest; contributory pensions, low-premium insurance, social assistance and the Code on Social Security, 2020 try to extend the floor.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "art41",
+      "prompt": "Which Directive Principle grounds social security?",
+      "answer": "Article 41: public assistance in unemployment, old age, sickness and disablement, within the State's economic capacity.",
+      "section_key": "core"
+    },
+    {
+      "key": "code",
+      "prompt": "What does the Code on Social Security, 2020 do?",
+      "answer": "Merges nine laws (EPF, ESI, maternity benefit, gratuity and others); defines gig and platform workers; provides for schemes and a social security fund for unorganised workers.",
+      "section_key": "core"
+    },
+    {
+      "key": "apy",
+      "prompt": "What does Atal Pension Yojana offer?",
+      "answer": "A guaranteed pension of ₹1,000 to ₹5,000 a month from age 60 for subscribers who join between 18 and 40; launched 2015.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "insurance",
+      "prompt": "What are PMJJBY and PMSBY?",
+      "answer": "Life cover of ₹2 lakh for ₹436 a year, and accident cover of ₹2 lakh for ₹20 a year, auto-debited from bank accounts; launched 2015.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nsap",
+      "prompt": "What does the National Social Assistance Programme (1995) include?",
+      "answer": "Old-age, widow and disability pensions, a family benefit on the breadwinner's death and Annapurna; non-contributory, for below-poverty-line households.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "eshram",
+      "prompt": "What is e-Shram?",
+      "answer": "A national database of unorganised workers launched in August 2021, giving each a universal account number.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ups",
+      "prompt": "What is the Unified Pension Scheme?",
+      "answer": "From 1 April 2025, Central employees under NPS may opt for an assured pension of 50% of average basic pay after 25 years' service, with a ₹10,000 minimum.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Social security protects against **life-cycle risks**: old age, sickness, maternity, injury, unemployment, death of the earner. The ILO groups it as **social insurance** (contributory) and **social assistance** (tax-funded)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Organised sector",
+              "text": "Provident fund and pension (EPFO), health and cash benefits (ESIC), gratuity, maternity benefit of 26 weeks."
+            },
+            {
+              "label": "Unorganised sector",
+              "text": "About nine in ten workers; covered through voluntary pensions, insurance, welfare boards and assistance."
+            },
+            {
+              "label": "Legal frame",
+              "text": "Labour is in the Concurrent List; the 2020 Code replaced the Unorganised Workers' Social Security Act, 2008."
+            },
+            {
+              "label": "Delivery base",
+              "text": "Jan Dhan accounts, Aadhaar, direct benefit transfer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "What it provides",
+            "Fact to quote"
+          ],
+          "rows": [
+            [
+              "Atal Pension Yojana",
+              "Co-contributory guaranteed pension for informal workers",
+              "Administered by PFRDA"
+            ],
+            [
+              "PM Shram Yogi Maandhan",
+              "₹3,000 monthly pension at 60 for unorganised workers earning up to ₹15,000",
+              "Launched 2019; matching Central contribution"
+            ],
+            [
+              "PMJJBY and PMSBY",
+              "Low-cost life and accident insurance",
+              "Jan Suraksha schemes of 2015"
+            ],
+            [
+              "NSAP",
+              "Pensions for elderly, widows, persons with disabilities among the poor",
+              "Central share ₹200 to ₹500 a month; States add"
+            ],
+            [
+              "PM Matru Vandana Yojana",
+              "Maternity cash benefit",
+              "₹5,000 for the first child"
+            ],
+            [
+              "e-Shram and welfare boards",
+              "Registration and portability of benefits",
+              "Building and construction workers' cess funds"
+            ],
+            [
+              "EPFO and ESIC",
+              "Mandatory contributory cover in establishments above size thresholds",
+              "Code allows extension to smaller units and gig workers"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Employees' State Insurance Act",
+              "1948",
+              "First social insurance law"
+            ],
+            [
+              "Employees' Provident Funds Act",
+              "1952",
+              "Retirement savings in the organised sector"
+            ],
+            [
+              "National Social Assistance Programme",
+              "1995",
+              "Tax-funded floor"
+            ],
+            [
+              "National Pension System",
+              "2004",
+              "Defined-contribution pensions"
+            ],
+            [
+              "NCEUS (Arjun Sengupta)",
+              "2007",
+              "Scale of informality; proposed a national minimum social security"
+            ],
+            [
+              "Unorganised Workers' Social Security Act",
+              "2008",
+              "First law for informal workers"
+            ],
+            [
+              "Code on Social Security",
+              "2020",
+              "Consolidation; gig workers"
+            ],
+            [
+              "Rajasthan Platform Based Gig Workers Act",
+              "2023",
+              "First State law with a welfare board and fee"
+            ],
+            [
+              "ILO Social Protection Floors Recommendation (No. 202)",
+              "2012",
+              "Benchmark for a basic floor"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-codes",
+              "claim": "Commencement of the four labour codes, including the Code on Social Security, 2020",
+              "value": "Brought into force in November 2025",
+              "as_of": "2025-11-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Labour and Employment"
+            },
+            {
+              "key": "eshram",
+              "claim": "Workers registered on e-Shram",
+              "value": "More than 30 crore",
+              "as_of": "2024-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-04-30",
+              "institution": "Ministry of Labour and Employment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Coverage gap",
+              "text": "Most informal workers have no pension or sickness cover; voluntary schemes see low persistence."
+            },
+            {
+              "label": "Adequacy",
+              "text": "Central old-age pension of ₹200 a month is unchanged since 2007."
+            },
+            {
+              "label": "Fragmentation",
+              "text": "Many schemes across ministries and States; no single window."
+            },
+            {
+              "label": "Portability",
+              "text": "Migrants lose benefits when they cross State lines."
+            },
+            {
+              "label": "Gig workers",
+              "text": "Classified as partners, not employees; no assured minimum."
+            },
+            {
+              "label": "Fiscal space",
+              "text": "Universal cover needs sustained funding from Union and States."
+            },
+            {
+              "label": "Awareness and claims",
+              "text": "Low claim ratios in insurance because families do not know of cover."
+            },
+            {
+              "label": "Ageing",
+              "text": "The elderly population is rising fast while family support weakens."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Labour codes brought into force; e-Shram linked to schemes; Unified Pension Scheme; health cover for the elderly and for platform workers announced."
+            },
+            {
+              "label": "NCEUS",
+              "text": "A statutory national minimum package of life, health and old-age cover."
+            },
+            {
+              "label": "Code, Sections 109 to 114",
+              "text": "Frame schemes for unorganised, gig and platform workers funded partly by aggregators."
+            },
+            {
+              "label": "ILO",
+              "text": "Build a rights-based social protection floor."
+            },
+            {
+              "label": "Proposal",
+              "text": "Raise and index the Central pension under NSAP."
+            },
+            {
+              "label": "Proposal",
+              "text": "One registry and one account so that benefits follow the worker."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Social security in India remains a privilege of the organised workforce.\" Examine, and assess recent efforts to universalise it. (15 marks)",
+          "steps": [
+            "Intro: Article 41; share of unorganised workers.",
+            "Dual structure: EPF and ESI against voluntary and assistance schemes.",
+            "Recent efforts: Jan Suraksha schemes, APY, PM-SYM, e-Shram, Code on Social Security, State gig-worker laws.",
+            "Assessment: enrolment against persistence and adequacy; NSAP amounts; fragmentation.",
+            "What universalisation needs: floor, portability, financing, single registry.",
+            "Conclusion: from schemes to a system.",
+            "For 10 marks: three efforts, three limits."
+          ],
+          "answer": "India has built the pipes for universal social security (accounts, identity, registry); what is missing is an adequate, portable minimum that every worker gets by right."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: social security for unorganised workers; wants schemes, coverage, gaps."
+            },
+            {
+              "angle": "Discuss: Code on Social Security, 2020; wants what it consolidates and adds."
+            },
+            {
+              "angle": "Critically analyse: adequacy of old-age pensions; wants NSAP amounts and ageing."
+            },
+            {
+              "angle": "Evaluate: protection for gig and platform workers; wants Code provisions and State laws."
+            },
+            {
+              "angle": "Comment: contributory versus tax-funded social security; wants trade-offs."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

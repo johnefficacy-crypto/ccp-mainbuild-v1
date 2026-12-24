@@ -1,0 +1,347 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-inst-political-dynamics",
+  "title": "Political dynamics: party systems, coalitions and defection",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Union and State Executive, Legislature and Judiciary",
+    "topic_id": "1df24f52-5774-44bf-b961-c53c030176b3",
+    "microtopic_id": "7b31789a-f9ea-4044-bb4e-d8bed7defa2f",
+    "microtopic_name": "Political dynamics"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 75, 164 and the Tenth Schedule",
+    "Constitution (Fifty-second Amendment) Act, 1985; Constitution (Ninety-first Amendment) Act, 2003",
+    "Kihoto Hollohan v. Zachillhu (1992); Subhash Desai v. Principal Secretary, Governor of Maharashtra (2023)",
+    "Law Commission of India, 170th Report (1999) and 255th Report (2015)"
+  ],
+  "one_line": "Indian politics has moved from one-party dominance to coalitions and back towards a dominant party with strong regional players; defection, government formation and federal bargaining are where politics tests constitutional offices.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "kothari",
+      "prompt": "Who described the 'Congress system' and what did it mean?",
+      "answer": "Rajni Kothari (1964): one dominant party of consensus with opposition parties acting as parties of pressure.",
+      "section_key": "core"
+    },
+    {
+      "key": "phases",
+      "prompt": "Name the phases of the party system.",
+      "answer": "One-party dominance (1952-67), challenge and restoration (1967-89), coalition era (1989-2014), a new dominant party since 2014 with coalition dependence returning in 2024.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "tenth",
+      "prompt": "What are the grounds of disqualification under the Tenth Schedule?",
+      "answer": "Voluntarily giving up membership, or voting or abstaining against the party whip without permission; independents joining a party; nominated members joining after six months.",
+      "section_key": "core"
+    },
+    {
+      "key": "merger",
+      "prompt": "What exemption survives after the 91st Amendment?",
+      "answer": "Merger: when at least two-thirds of the legislature party agree. The one-third 'split' exemption was deleted in 2003.",
+      "section_key": "core"
+    },
+    {
+      "key": "kihoto",
+      "prompt": "What did Kihoto Hollohan (1992) hold?",
+      "answer": "The Tenth Schedule is valid; the Speaker acts as a tribunal and the decision is open to judicial review; paragraph 7 struck down.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "desai",
+      "prompt": "What did the 2023 Maharashtra ruling clarify?",
+      "answer": "The political party, not the legislature party, appoints the whip; a Governor cannot call a floor test on intra-party dissent alone.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "aaya",
+      "prompt": "Where does 'Aaya Ram Gaya Ram' come from?",
+      "answer": "Haryana, 1967: legislator Gaya Lal changed parties three times in a fortnight.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'Political dynamics' is the play of parties, coalitions and leaders through constitutional offices: who forms government, how it survives, and how the Union and States bargain."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Anchor",
+              "text": "Majority in the lower House (Articles 75(3), 164(2)); Tenth Schedule since 1985."
+            },
+            {
+              "label": "Drivers",
+              "text": "Social cleavages (caste, region, language, religion), federalisation of the party system, leadership-centred parties, money and media."
+            },
+            {
+              "label": "Arenas",
+              "text": "Hung legislatures, floor tests, Speaker's decisions, Governor's discretion, Rajya Sabha arithmetic."
+            },
+            {
+              "label": "Regional parties",
+              "text": "Central to coalitions at the Union from 1989 and to State-level two-party or bipolar contests."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'Political parties and the anti-defection law'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Party system",
+              "From dominance to fragmentation to renewed dominance",
+              "1989 to 2014: no single-party majority in the Lok Sabha"
+            ],
+            [
+              "Coalitions",
+              "Common programmes and coordination committees stabilised minority governments",
+              "NDA 1999-2004; UPA 2004-14"
+            ],
+            [
+              "Defection",
+              "Wholesale 'mergers' and resignations replaced retail defection",
+              "Resignations to bring down governments, as in Karnataka 2019"
+            ],
+            [
+              "Federal politics",
+              "Different parties at Union and State sharpen disputes over Governors and funds",
+              "Double-engine versus opposition-ruled States debate"
+            ],
+            [
+              "Social base",
+              "Mandal (1990) and Dalit assertion widened representation",
+              "Rise of OBC and Dalit-led parties"
+            ],
+            [
+              "Personalisation",
+              "Campaigns centre on leaders; party organisations weaken",
+              "High-command culture across parties"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Rajni Kothari",
+              "1964",
+              "'Congress system'"
+            ],
+            [
+              "Fifty-second Amendment",
+              "1985",
+              "Anti-defection law"
+            ],
+            [
+              "Ninety-first Amendment",
+              "2003",
+              "Split provision removed; defectors barred from ministerial office"
+            ],
+            [
+              "Kihoto Hollohan v. Zachillhu",
+              "1992",
+              "Validity and reviewability"
+            ],
+            [
+              "S. R. Bommai v. Union of India",
+              "1994",
+              "Floor test as the only test of majority"
+            ],
+            [
+              "Keisham Meghachandra Singh v. Speaker, Manipur",
+              "2020",
+              "Three-month outer limit; tribunal suggested"
+            ],
+            [
+              "Subhash Desai v. Governor of Maharashtra",
+              "2023",
+              "Whip, Speaker and Governor's limits"
+            ],
+            [
+              "Dinesh Goswami Committee",
+              "1990",
+              "Disqualification to be decided on Election Commission advice"
+            ],
+            [
+              "Law Commission, 170th Report",
+              "1999",
+              "Count pre-poll alliances as one party for defection"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ls-2024",
+              "claim": "Largest party and alliance in the 18th Lok Sabha at the 2024 election",
+              "value": "BJP 240 of 543 seats; NDA 293; majority mark 272",
+              "as_of": "2024-06-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Election Commission of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Speaker as judge",
+              "text": "Party affiliation and delay in deciding petitions; decisions timed to political need."
+            },
+            {
+              "label": "Dissent suppressed",
+              "text": "The whip applies to every vote, turning legislators into numbers."
+            },
+            {
+              "label": "Loopholes",
+              "text": "Two-thirds merger legitimises bulk defection; resign-and-recontest evades the bar."
+            },
+            {
+              "label": "Resort politics",
+              "text": "Legislators moved out of State before floor tests."
+            },
+            {
+              "label": "Governor's role",
+              "text": "Timing of invitations and floor tests can decide outcomes."
+            },
+            {
+              "label": "Instability versus dominance",
+              "text": "Coalitions risk paralysis; large majorities risk weak scrutiny."
+            },
+            {
+              "label": "Money",
+              "text": "High cost of elections drives defection for office."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "91st Amendment; court-set timelines for Speakers."
+            },
+            {
+              "label": "Goswami Committee and Election Commission",
+              "text": "President or Governor to decide disqualification on the Commission's binding advice."
+            },
+            {
+              "label": "Supreme Court (2020)",
+              "text": "Consider a permanent tribunal headed by a retired judge."
+            },
+            {
+              "label": "Law Commission, 170th Report",
+              "text": "Delete the merger exemption; treat pre-poll fronts as a party."
+            },
+            {
+              "label": "Proposal",
+              "text": "Confine the whip to confidence motions and money Bills."
+            },
+            {
+              "label": "Sarkaria and Punchhi",
+              "text": "Codify the order of invitation in a hung House; floor test within a fixed time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The anti-defection law has curbed individual defection but failed to prevent the toppling of governments.\" Critically examine. (15 marks)",
+          "steps": [
+            "Intro: Tenth Schedule, 1985; purpose after 1967-85 instability.",
+            "What it achieved: retail defection reduced; ministry cap (2003).",
+            "Where it failed: mergers, resignations, Speaker's delay, resort politics; examples from States.",
+            "Side effect: loss of legislative dissent.",
+            "Judicial response: Kihoto, Meghachandra, 2023 ruling.",
+            "Reform: independent adjudicator, narrower whip, no merger exemption.",
+            "Conclusion: protect the voter's mandate without silencing the legislator.",
+            "For 10 marks: two failures, two reforms."
+          ],
+          "answer": "The law changed the form of defection rather than ending it; an independent adjudicator and a narrower whip would serve stability and deliberation together."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: working of the anti-defection law; wants loopholes, cases, reform."
+            },
+            {
+              "angle": "Discuss: impact of coalition politics on governance; wants stability, federal voice, policy delay."
+            },
+            {
+              "angle": "Analyse: role of regional parties in national politics; wants federalisation and bargaining."
+            },
+            {
+              "angle": "Comment: Speaker's neutrality in defection cases; wants the tribunal proposal."
+            },
+            {
+              "angle": "Examine: return of coalition dependence after 2024; wants implications for Cabinet and Parliament."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

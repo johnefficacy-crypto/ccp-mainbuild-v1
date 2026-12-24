@@ -1,0 +1,360 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-inst-council-of-ministers-ag-parliament",
+  "title": "Council of Ministers, Attorney General and Parliament: accountability in practice",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Union and State Executive, Legislature and Judiciary",
+    "topic_id": "1df24f52-5774-44bf-b961-c53c030176b3",
+    "microtopic_id": "6ca6382e-c307-415a-b750-3e76d7f2b32a",
+    "microtopic_name": "Council of Ministers, Attorney General of India, and Parliament"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 74 to 78, 79 to 122 and the Tenth Schedule",
+    "Rules of Procedure and Conduct of Business in Lok Sabha",
+    "National Commission to Review the Working of the Constitution, Report (2002)",
+    "Kihoto Hollohan v. Zachillhu (1992); Sita Soren v. Union of India (2024)"
+  ],
+  "one_line": "Parliament makes law, controls the purse and holds the Council of Ministers collectively responsible; fewer sittings, thin committee scrutiny and party discipline have weakened that control.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "collective",
+      "prompt": "Where is collective responsibility stated?",
+      "answer": "Article 75(3): the Council of Ministers is collectively responsible to the House of the People.",
+      "section_key": "core"
+    },
+    {
+      "key": "ag",
+      "prompt": "What are the Attorney General's rights in Parliament?",
+      "answer": "May speak and take part in either House and its committees but cannot vote (Articles 76, 88); holds office during the President's pleasure.",
+      "section_key": "core"
+    },
+    {
+      "key": "money",
+      "prompt": "Who decides whether a Bill is a Money Bill?",
+      "answer": "The Speaker, whose certificate is final (Article 110(3)); the Rajya Sabha can only recommend changes within 14 days.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "joint",
+      "prompt": "When is a joint sitting held?",
+      "answer": "On deadlock over an ordinary Bill (Article 108); not for Money Bills or constitutional amendments. Held three times: 1961, 1978, 2002.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "drsc",
+      "prompt": "When were departmentally related standing committees created?",
+      "answer": "1993; there are 24, each with members from both Houses.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "sittings",
+      "prompt": "What minimum sittings did the NCRWC recommend?",
+      "answer": "120 days a year for the Lok Sabha and 100 for the Rajya Sabha.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "sita",
+      "prompt": "What did Sita Soren (2024) decide?",
+      "answer": "Legislators have no immunity under Articles 105 and 194 for taking bribes to vote or speak; P. V. Narasimha Rao (1998) overruled.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The executive is **drawn from and answerable to** the legislature. The Council of Ministers (Cabinet, Ministers of State, Deputy Ministers) advises the President; the **Attorney General** (Article 76) is the Union's first law officer, not a minister."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Parliament",
+              "text": "President, Rajya Sabha and Lok Sabha (Article 79)."
+            },
+            {
+              "label": "Functions",
+              "text": "Legislation, financial control (Articles 112 to 117), accountability, constituent power, electoral functions, deliberation."
+            },
+            {
+              "label": "Tools of control",
+              "text": "Question Hour, Zero Hour, adjournment and no-confidence motions, cut motions, committees."
+            },
+            {
+              "label": "Rajya Sabha's special powers",
+              "text": "Articles 249 and 312; equal in amendments; no control over the ministry's survival."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims notes 'Parliament: composition, sessions and devices of procedure' and 'Parliamentary committees: financial, departmental and others'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Legislative",
+              "Government Bills dominate; private members' Bills rarely pass",
+              "Only 14 private members' Bills enacted, the last in 1970"
+            ],
+            [
+              "Financial",
+              "No tax or spending without law; demands often passed without discussion ('guillotine')",
+              "Articles 265, 266"
+            ],
+            [
+              "Accountability",
+              "Committees work across party lines away from cameras",
+              "PAC (1921), Estimates, DRSCs"
+            ],
+            [
+              "Bicameral balance",
+              "Money Bill route can bypass the Rajya Sabha",
+              "Aadhaar ruling 2018; issue referred to a larger bench in Rojer Mathew (2019)"
+            ],
+            [
+              "Party discipline",
+              "Whip plus anti-defection law removes back-bench dissent",
+              "Tenth Schedule; Kihoto Hollohan (1992)"
+            ],
+            [
+              "Presiding officers",
+              "Speaker decides disqualification, Money Bill certification, suspensions",
+              "Articles 93, 110"
+            ],
+            [
+              "Law officer",
+              "Attorney General advises government and may appear privately unless barred",
+              "Article 76; Law Officers (Conditions of Service) Rules, 1987"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Kihoto Hollohan v. Zachillhu",
+              "1992",
+              "Tenth Schedule valid; Speaker's decision reviewable"
+            ],
+            [
+              "Raja Ram Pal v. Speaker, Lok Sabha",
+              "2007",
+              "Parliament may expel members; privilege subject to review"
+            ],
+            [
+              "Sita Soren v. Union of India",
+              "2024",
+              "No immunity for bribery"
+            ],
+            [
+              "Keisham Meghachandra Singh v. Speaker, Manipur",
+              "2020",
+              "Decide defection petitions within three months"
+            ],
+            [
+              "Ninety-first Amendment",
+              "2003",
+              "Ministry capped at 15%; split provision deleted"
+            ],
+            [
+              "NCRWC",
+              "2002",
+              "Minimum sittings; stronger committees"
+            ],
+            [
+              "Second ARC, 4th Report: Ethics in Governance",
+              "2007",
+              "Code of conduct for ministers and legislators; tribunal for defection"
+            ],
+            [
+              "Law Commission, 170th Report",
+              "1999",
+              "Electoral and anti-defection reform"
+            ],
+            [
+              "106th Amendment",
+              "2023",
+              "One-third seats for women after delimitation"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-dy-speaker",
+              "claim": "Deputy Speaker of the Lok Sabha",
+              "value": "Office vacant since June 2019",
+              "as_of": "2026-06-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Lok Sabha Secretariat"
+            },
+            {
+              "key": "p-ag",
+              "claim": "Attorney General for India",
+              "value": "R. Venkataramani",
+              "as_of": "2025-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Law and Justice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fewer sittings",
+              "text": "Sessions cut short; Bills passed with little debate."
+            },
+            {
+              "label": "Committee bypass",
+              "text": "A falling share of Bills is referred to standing committees."
+            },
+            {
+              "label": "Disruption",
+              "text": "Lost hours on both sides' strategies; mass suspensions in December 2023."
+            },
+            {
+              "label": "Ordinances and delegated legislation",
+              "text": "Law made outside the House with weak scrutiny of rules."
+            },
+            {
+              "label": "Money Bill label",
+              "text": "Used for laws with non-fiscal content, limiting the Rajya Sabha."
+            },
+            {
+              "label": "Vacant office",
+              "text": "No Deputy Speaker elected in the Lok Sabha since 2019 despite Article 93."
+            },
+            {
+              "label": "Attorney General",
+              "text": "Law officer of the government of the day; critics want a more independent, full-time office."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Digital Sansad, televised proceedings, DRSC system."
+            },
+            {
+              "label": "NCRWC (2002)",
+              "text": "Fixed minimum sittings; all Bills to committees; scrutiny of treaties."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Decide defection cases on Election Commission advice through the President or Governor."
+            },
+            {
+              "label": "Supreme Court (2020)",
+              "text": "Parliament should consider an independent tribunal for disqualification."
+            },
+            {
+              "label": "Proposal",
+              "text": "Annual legislative calendar; opposition days; Prime Minister's questions."
+            },
+            {
+              "label": "Proposal",
+              "text": "Limit whips to confidence and money votes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Parliament's role as an institution of accountability has declined.\" Critically examine and suggest remedies. (15 marks)",
+          "steps": [
+            "Intro: Article 75(3); Parliament's three core functions.",
+            "Evidence of decline: sittings, committee referrals, guillotine, ordinances, disruption.",
+            "Structural causes: anti-defection law, executive control of the agenda, Speaker's partisanship debate.",
+            "Counterpoints: committees, Question Hour, RTI-aided scrutiny, live telecast.",
+            "Remedies: NCRWC sittings norm, compulsory committee stage, narrower whip, tribunal for defection.",
+            "Conclusion: procedure, not new powers, will restore oversight.",
+            "For 10 marks: three evidences, three remedies."
+          ],
+          "answer": "Parliament retains every constitutional power of control; what has eroded is the time, independence and committee work needed to use them."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: decline of Parliament; wants data-backed symptoms and causes."
+            },
+            {
+              "angle": "Discuss: role of parliamentary committees; wants DRSCs, PAC and limits."
+            },
+            {
+              "angle": "Analyse: anti-defection law and legislative dissent; wants Kihoto Hollohan and reform options."
+            },
+            {
+              "angle": "Comment: Money Bill controversy; wants Article 110, the Speaker's certificate, pending reference."
+            },
+            {
+              "angle": "Examine: relevance of the Rajya Sabha; wants federal role, revision, special powers."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

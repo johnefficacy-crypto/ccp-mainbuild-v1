@@ -1,0 +1,374 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-inst-recent-judiciary-rights-rule-of-law",
+  "title": "Recent developments: judiciary, rights and the rule of law",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Union and State Executive, Legislature and Judiciary",
+    "topic_id": "1df24f52-5774-44bf-b961-c53c030176b3",
+    "microtopic_id": "83499214-66c6-447c-81dc-24f619b81279",
+    "microtopic_name": "Recent developments: judiciary, rights & rule of law"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 14, 19, 21, 22, 124 to 147, 217 and 218",
+    "Bharatiya Nyaya Sanhita, Bharatiya Nagarik Suraksha Sanhita and Bharatiya Sakshya Adhiniyam, 2023",
+    "In Re: Directions in the matter of demolition of structures (2024)",
+    "Judges (Inquiry) Act, 1968"
+  ],
+  "one_line": "The courts have recently drawn lines on executive demolitions, arrest and bail, speech and personal law, while their own accountability, appointments and backlog are under scrutiny; new criminal codes have replaced the colonial statutes.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "codes",
+      "prompt": "When did the new criminal laws take effect and what did they replace?",
+      "answer": "1 July 2024; they replaced the Indian Penal Code 1860, Code of Criminal Procedure 1973 and Indian Evidence Act 1872.",
+      "section_key": "core"
+    },
+    {
+      "key": "demolition",
+      "prompt": "What did the November 2024 demolition ruling require?",
+      "answer": "Fifteen days' written notice, a hearing, a reasoned order and videography; officials personally liable for unlawful demolition; the executive cannot punish by razing homes.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "arrest",
+      "prompt": "What must the police supply on arrest?",
+      "answer": "Written grounds of arrest (Pankaj Bansal, 2023; Prabir Purkayastha, 2024), flowing from Article 22(1).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "removal",
+      "prompt": "How is a judge removed?",
+      "answer": "Address by each House with a majority of total membership and two-thirds present and voting, after inquiry under the 1968 Act, for proved misbehaviour or incapacity.",
+      "section_key": "core"
+    },
+    {
+      "key": "njac",
+      "prompt": "What happened to the NJAC?",
+      "answer": "The 99th Amendment and the 2014 Act were struck down in 2015; the collegium continues under the Memorandum of Procedure.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "sedition",
+      "prompt": "What is the status of sedition?",
+      "answer": "Section 124A IPC was put in abeyance in May 2022; Section 152 of the new Sanhita penalises acts endangering sovereignty, unity and integrity.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'Rule of law' in Indian doctrine means **government under law, equality before law and judicial review**, part of the basic structure. Recent developments test all three."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Judiciary's structure",
+              "text": "Supreme Court, 25 High Courts, district courts; appointments by collegium since 1993."
+            },
+            {
+              "label": "Rights expansion",
+              "text": "Article 21 now covers privacy (2017), dignity in death, protection from climate harm (M. K. Ranjitsinh, 2024) and digital access."
+            },
+            {
+              "label": "Criminal process",
+              "text": "Bail as rule; reverse burdens under special laws (PMLA, UAPA) are the exception."
+            },
+            {
+              "label": "Accountability",
+              "text": "In-house procedure (1999) for complaints against judges; removal only by Parliament."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'Supreme Court: composition, appointment and jurisdiction'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Background",
+            "Standing position",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Executive action",
+              "Demolitions need notice and hearing",
+              "2024 demolition directions under Article 142"
+            ],
+            [
+              "Personal liberty",
+              "Written grounds of arrest; bail under special laws when trials are delayed",
+              "Pankaj Bansal (2023); K. A. Najeeb (2021)"
+            ],
+            [
+              "Free speech",
+              "Poetry and satire protected; police must read speech as a reasonable person would",
+              "Imran Pratapgarhi (2025)"
+            ],
+            [
+              "Places of worship",
+              "Courts barred from registering new suits or ordering surveys pending challenge to the 1991 Act",
+              "Interim order, December 2024"
+            ],
+            [
+              "Personal and minority law",
+              "Parts of the Waqf (Amendment) Act, 2025 stayed; rest in force pending hearing",
+              "Interim order, September 2025"
+            ],
+            [
+              "Tribunals",
+              "Tenure and appointment provisions repeatedly struck down",
+              "Madras Bar Association rulings (2020, 2021, 2025)"
+            ],
+            [
+              "Judicial accountability",
+              "In-house inquiry followed by a removal motion against a High Court judge",
+              "Judges (Inquiry) Act, 1968"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Second Judges Case",
+              "1993",
+              "Collegium"
+            ],
+            [
+              "NJAC judgment",
+              "2015",
+              "Judicial primacy in appointments is basic structure"
+            ],
+            [
+              "K. S. Puttaswamy v. Union of India",
+              "2017",
+              "Privacy"
+            ],
+            [
+              "Vijay Madanlal Choudhary v. Union of India",
+              "2022",
+              "PMLA upheld; review pending"
+            ],
+            [
+              "Pankaj Bansal v. Union of India",
+              "2023",
+              "Grounds of arrest in writing"
+            ],
+            [
+              "Demolition directions",
+              "2024",
+              "Due process before razing property"
+            ],
+            [
+              "Malimath Committee",
+              "2003",
+              "Criminal justice reform"
+            ],
+            [
+              "Law Commission, 245th Report",
+              "2014",
+              "Judge strength by disposal rate"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-cji",
+              "claim": "Chief Justice of India",
+              "value": "Justice Surya Kant, 53rd Chief Justice, since 24 November 2025",
+              "as_of": "2025-11-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-15",
+              "institution": "Supreme Court of India"
+            },
+            {
+              "key": "p-strength",
+              "claim": "Sanctioned strength of the Supreme Court",
+              "value": "38 including the Chief Justice, raised from 34 by a 2026 amendment Act",
+              "as_of": "2026-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Law and Justice"
+            },
+            {
+              "key": "p-varma",
+              "claim": "Removal proceedings against Justice Yashwant Varma",
+              "value": "Motion admitted in the Lok Sabha and inquiry committee formed in August 2025",
+              "as_of": "2025-08-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Lok Sabha Secretariat"
+            },
+            {
+              "key": "waqf",
+              "claim": "Waqf (Amendment) Act, 2025",
+              "value": "In force April 2025; Supreme Court interim order of 15 September 2025 stayed some provisions",
+              "as_of": "2025-09-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Supreme Court of India"
+            },
+            {
+              "key": "tribunal",
+              "claim": "Tribunals Reforms Act, 2021",
+              "value": "Key tenure and appointment provisions struck down in November 2025",
+              "as_of": "2025-11-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Supreme Court of India"
+            },
+            {
+              "key": "pendency",
+              "claim": "Pending cases in all courts",
+              "value": "More than 5 crore, of which about 4.6 crore in district courts",
+              "as_of": "2025-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "National Judicial Data Grid"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "New codes",
+              "text": "The Government presents them as decolonised and victim-centred with timelines and forensics; critics point to wider police custody, vague offences and the cost of transition."
+            },
+            {
+              "label": "Pendency",
+              "text": "More than five crore cases; vacancies in High Courts; undertrials are about three-fourths of prisoners."
+            },
+            {
+              "label": "Appointments",
+              "text": "Opacity of the collegium against fear of executive control; delays in clearing names."
+            },
+            {
+              "label": "Judicial conduct",
+              "text": "The removal motion has revived calls for a statutory accountability mechanism."
+            },
+            {
+              "label": "Reach and restraint",
+              "text": "Article 142 use, governance by court order, and the Reference on assent raise separation-of-powers questions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Supreme Court (2024)",
+              "text": "Uniform procedure for demolitions; accountability of officers."
+            },
+            {
+              "label": "Law Commission (245th Report)",
+              "text": "More judges, filled vacancies, case management."
+            },
+            {
+              "label": "Proposal",
+              "text": "A Judicial Standards and Accountability law, lapsed in 2014, to be revisited."
+            },
+            {
+              "label": "Appointments",
+              "text": "A transparent, time-bound Memorandum of Procedure; diversity on the Bench."
+            },
+            {
+              "label": "Criminal justice",
+              "text": "Forensic capacity, training, and review of the new codes after data is available."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The judiciary has lately been both a check on executive excess and itself a subject of demands for accountability.\" Discuss with recent examples. (15 marks)",
+          "steps": [
+            "Intro: rule of law and judicial review as basic structure.",
+            "Check on the executive: demolitions, arrest safeguards, speech, tribunal independence.",
+            "Deference and limits: PMLA, the 2025 Reference opinion.",
+            "Accountability within: collegium debate, removal proceedings, pendency.",
+            "Legislative change: new criminal codes and their critique.",
+            "Way forward: appointments procedure, standards law, capacity.",
+            "Conclusion: authority rests on consistency and transparency.",
+            "For 10 marks: two examples each side, two reforms."
+          ],
+          "answer": "The courts' recent record on liberty is strongest where they insist on procedure, and their own legitimacy needs the same insistence in appointments, conduct and delay."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: judicial accountability; wants removal process, in-house procedure, reform."
+            },
+            {
+              "angle": "Critically examine: new criminal laws; wants changes and concerns."
+            },
+            {
+              "angle": "Analyse: 'bulldozer justice' and due process; wants the 2024 directions."
+            },
+            {
+              "angle": "Evaluate: collegium system; wants NJAC ruling and alternatives."
+            },
+            {
+              "angle": "Comment: pendency and access to justice; wants data and remedies."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
