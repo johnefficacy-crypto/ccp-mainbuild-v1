@@ -451,3 +451,121 @@ def test_help_needs_no_network(capsys):
         ltn.main(["--help"])
     assert exc.value.code == 0
     assert "Dry run by default" in capsys.readouterr().out
+
+
+# ── NOTES-IMG-1: a note never loads pointing at a missing image ──────────────
+IMG_KEY = "rbi-building"
+
+
+class _FakeStorage:
+    """``storage.from_(bucket).list(folder)`` over ``{bucket: {path: size}}``."""
+
+    def __init__(self, objects=None, fail=False):
+        self.objects, self.fail, self.calls = objects or {}, fail, []
+
+    def from_(self, bucket):
+        storage = self
+
+        class _Bucket:
+            def list(self, path=None, options=None):
+                storage.calls.append((bucket, path))
+                if storage.fail:
+                    raise RuntimeError("storage down")
+                prefix = f"{path}/"
+                return [
+                    {"name": p[len(prefix):], "metadata": {"size": size, "mimetype": "image/webp"}}
+                    for p, size in storage.objects.get(bucket, {}).items()
+                    if p.startswith(prefix) and "/" not in p[len(prefix):]
+                ]
+
+            def __getattr__(self, name):  # upload / remove / move / sign: never
+                raise AssertionError(f"loader must not call storage.{name}")
+
+        return _Bucket()
+
+
+def _with_image(note):
+    code = note["card_code"]
+    note["sections"][0]["blocks"].append({
+        "type": "image", "key": IMG_KEY, "asset": f"notes/{code}/{IMG_KEY}.webp",
+        "alt": "Front of the Reserve Bank of India central office",
+        "caption": "The central office in Mumbai, where the policy rate is announced.",
+        "credit": "Reserve Bank of India", "width": 1280, "height": 853, "kind": "photo",
+    })
+    return f"notes/{code}/{IMG_KEY}.webp", f"notes/{code}/{IMG_KEY}.thumb.webp"
+
+
+def _sb_with_storage(objects=None, fail=False):
+    sb = RecordingSB(_db())
+    sb.storage = _FakeStorage({"topic-note-media": objects or {}}, fail=fail)
+    return sb
+
+
+def test_img_note_without_images_never_touches_storage(tmp_path, note):
+    sb = _sb_with_storage()
+    assert _run(sb, _write(tmp_path, note), live=True) == 0
+    assert sb.storage.calls == []
+
+
+@pytest.mark.parametrize("present", ["none", "full_only", "thumb_only"])
+def test_img_missing_asset_blocks_dry_run_and_live_and_writes_nothing(tmp_path, note, capsys, present):
+    full, thumb = _with_image(note)
+    objects = {"none": {}, "full_only": {full: 1000}, "thumb_only": {thumb: 1000}}[present]
+    for live in (False, True):
+        sb = _sb_with_storage(objects)
+        assert _run(sb, _write(tmp_path, note), live=live) == 1
+        assert sb.writes == [] and sb.rpcs == []
+        assert sb.db["content_cards"] == []
+        out = capsys.readouterr().out
+        assert "blocked" in out and "not found in bucket 'topic-note-media'" in out
+        assert "Nothing was written." in out
+        missing = thumb if present == "full_only" else full
+        assert missing in out
+
+
+def test_img_one_missing_image_blocks_every_note_in_the_run(tmp_path, note):
+    other = copy.deepcopy(note)
+    other["card_code"] = "fin-tvm-other"
+    _with_image(note)
+    sb = _sb_with_storage()
+    assert _run(sb, _write(tmp_path, note, "a.json"), _write(tmp_path, other, "b.json"), live=True) == 1
+    assert sb.writes == [] and sb.db["content_cards"] == []
+
+
+def test_img_present_assets_load_and_the_stored_body_keeps_the_block(tmp_path, note):
+    full, thumb = _with_image(note)
+    sb = _sb_with_storage({full: 250_000, thumb: 40_000})
+    assert _run(sb, _write(tmp_path, note)) == 0          # dry run: clean plan
+    assert sb.writes == []
+    assert len(sb.storage.calls) == 1  # one listing per folder, both renditions
+    assert _run(sb, _write(tmp_path, note), live=True) == 0
+    [card] = sb.db["content_cards"]
+    assert card["is_active"] is False and card["reviewer_status"] == "pending"   # D7 unchanged
+    stored = [b for s in card["body"]["sections"] for b in s["blocks"] if b["type"] == "image"]
+    assert [b["asset"] for b in stored] == [full]
+    assert set(sb.storage.calls) == {("topic-note-media", f"notes/{note['card_code']}")}
+
+
+@pytest.mark.parametrize("sizes", [(300 * 1024 + 1, 1000), (1000, 60 * 1024 + 1)])
+def test_img_oversized_rendition_blocks(tmp_path, note, capsys, sizes):
+    full, thumb = _with_image(note)
+    sb = _sb_with_storage({full: sizes[0], thumb: sizes[1]})
+    assert _run(sb, _write(tmp_path, note), live=True) == 1
+    assert sb.writes == []
+    assert "bytes; limit" in capsys.readouterr().out
+
+
+def test_img_unreadable_storage_blocks_rather_than_assuming_present(tmp_path, note, capsys):
+    _with_image(note)
+    sb = _sb_with_storage(fail=True)
+    assert _run(sb, _write(tmp_path, note), live=True) == 1
+    assert sb.writes == []
+    assert "storage could not be read" in capsys.readouterr().out
+
+
+def test_img_another_cards_file_does_not_satisfy_the_check(tmp_path, note):
+    _with_image(note)
+    sb = _sb_with_storage({f"notes/some-other-card/{IMG_KEY}.webp": 10,
+                           f"notes/some-other-card/{IMG_KEY}.thumb.webp": 10})
+    assert _run(sb, _write(tmp_path, note), live=True) == 1
+    assert sb.writes == []

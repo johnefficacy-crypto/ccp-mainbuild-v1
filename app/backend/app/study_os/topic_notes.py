@@ -59,6 +59,10 @@ BLOCK_FIELDS: dict[str, tuple[tuple[str, ...], dict[str, tuple[str, ...] | None]
     "flow": (("caption",), {"steps": ("label", "detail")}),
     "faq": ((), {"items": ("q", "a")}),
     "svg_figure": (("key", "svg", "alt", "caption"), {}),
+    # NOTES-IMG-1: ``asset`` (the storage path), ``source_url`` and nothing else
+    # about the file leave this module; the bytes are read through
+    # ``topic_note_media`` with a short-lived signed URL.
+    "image": (("key", "alt", "caption", "credit", "licence", "width", "height", "kind"), {}),
     "subsection": (("title",), {}),
 }
 _TERM_DEF = ("term", "definition")
@@ -90,6 +94,16 @@ def _eligible_cards(supabase: Any, topic_ids: list[str]) -> list[dict]:
                 if row.get("id"):
                     found.setdefault(str(row["id"]), row)
     return list(found.values())
+
+
+def eligible_note(supabase: Any, topic_ids: Iterable[str], card_code: str) -> dict | None:
+    """The verified, active note ``card_code`` on any of ``topic_ids`` (the same
+    D7 gate as :func:`notes_for_topic`), with its stored body; else ``None``."""
+    ids = sorted({str(t) for t in topic_ids if t})
+    for card in _eligible_cards(supabase, ids) if ids else []:
+        if card.get("card_code") == card_code:
+            return card
+    return None
 
 
 def _pick(src: dict, keys: Iterable[str]) -> dict:

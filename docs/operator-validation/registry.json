@@ -1234,6 +1234,39 @@
           "depends_on": [
             "notes-1"
           ]
+        },
+        {
+          "id": "notes-img-1",
+          "title": "NOTES-IMG-1 photo and map block in topic notes (migration 365)",
+          "status": "validation_pending",
+          "summary": "NOTES-IMG-1 adds the additive image block to ccp.topic_note/v1 (asset fixed to notes/<card_code>/<key>.webp, thumbnail beside it), migration 365 (private storage bucket topic-note-media, WebP only, 300 KB limit, no storage.objects policy: service role only), GET /api/study/topics/{topic_id}/note/media/{card_code}/{key} (short-lived signed URLs behind the topic page's gate; the MEDIA-1 pattern), the loader check that refuses a note whose image is not in storage, the Learn-view image block (thumbnail, larger view, caption and credit, load-failure fallback) and the notes kit (IMG helper, offline preview, prepare_media.py). Code-side only: the migration is not applied, nothing is uploaded and no image has been read on the deployed app.",
+          "updated_at": "2026-12-24",
+          "review_by": "2026-12-31T12:00:00Z",
+          "next_action": "After merge and deploy, run docs/runbooks/notes-img-1.md (OPS-NOTES-IMG-1): apply migration 365 and record the bucket row and the storage.objects policy list; upload one prepared image with the service role and record the loader dry run before and after; once a note with an image is verified and active, record the learner read, the 404 guards and URL expiry; attach one evidence record.",
+          "implementation_refs": [
+            "app/supabase/migrations/365_notes_img_1_note_media_bucket.sql",
+            "app/backend/app/content/schemas/topic_note.v1.json",
+            "app/backend/app/content/topic_note_validator.py",
+            "app/backend/app/study_os/topic_note_media.py",
+            "app/backend/app/study_os/topic_notes.py",
+            "app/backend/app/api/study_os.py",
+            "scripts/load_topic_notes.py",
+            "app/frontend/src/features/study/topic-note/NoteImage.jsx",
+            "app/frontend/src/features/study/topic-note/useNoteImage.js",
+            "app/frontend/src/features/study/topic-note/NoteBlocks.jsx",
+            "workbench/notes-gen/prepare_media.py"
+          ],
+          "runbook": "docs/runbooks/notes-img-1.md",
+          "evidence": [],
+          "defects_found": [],
+          "defects_fixed": [],
+          "blockers": [
+            "Not yet merged and deployed.",
+            "Migration 365 not applied."
+          ],
+          "depends_on": [
+            "notes-3"
+          ]
         }
       ]
     }

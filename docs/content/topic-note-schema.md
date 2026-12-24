@@ -45,6 +45,26 @@ A `figures` block holds dated facts such as policy rates or limits. Each item ca
 - Once `stale_by` is in the past, the validator warns and the figure shows "re-check" until it is revised. Revising means updating `value`, `as_of`, `revised_at` and a new `stale_by`, then re-loading the note, which returns it to review.
 - `--today YYYY-MM-DD` fixes "today" for reproducible checks.
 
+### Images (NOTES-IMG-1)
+
+An `image` block is a small photo or map that supports the text. It was added to `ccp.topic_note/v1` without a version change: it is a new optional block type, and every note written before it is still valid.
+
+| Field | Required | Meaning |
+| --- | --- | --- |
+| `key` | yes | Unique among the note's figure, `svg_figure` and image keys. |
+| `asset` | yes | Storage path of the full image. Always `notes/<card_code>/<key>.webp`; a URL is rejected. The thumbnail is the sibling `notes/<card_code>/<key>.thumb.webp`. |
+| `alt` | yes | Describes the image for a reader who cannot see it. |
+| `caption` | yes | What to notice. |
+| `credit` | yes | The body the image comes from. |
+| `width`, `height` | yes | Pixels of the full image (width at most 1,280). The page reserves this space before the image loads. |
+| `kind` | yes | `photo` or `map`. |
+| `source_url`, `licence` | no | Where it was taken from (`https://` only) and under what terms. `source_url` is kept for reviewers and never sent to learners. |
+
+- Files live in the private storage bucket `topic-note-media` (migration 365), written only by the service role. Learners never get a public URL: the topic page asks `GET /api/study/topics/{topic_id}/note/media/{card_code}/{key}`, which checks the same things the page does (the topic is in the learner's plan, the note is verified and active) and returns signed URLs that expire within ten minutes.
+- Two WebP files per image: a thumbnail (at most 480 px wide and 60 KB) and a full image (at most 1,280 px wide and 300 KB). `workbench/notes-gen/prepare_media.py` produces both from a folder's `credits.csv` and adds the block to the note.
+- Images are part of the note and follow its review: the loader stores them with the body as `pending`, and editing them means re-loading the note.
+- UPSC Mains notes count `image` blocks towards the visual allowance (`workbench/notes-gen/check_mains.py`).
+
 ### Other limits
 
 - `one_line` is at most 35 words. In a confusion pair, each definition is at most 25 words and the difference at most 20.
@@ -81,6 +101,7 @@ python scripts/load_topic_notes.py path/to/notes/ --live     # write
    - `microtopic_name` or `microtopic_id`, and each `sections[].topic_ref`, must resolve to a child of that topic.
    - No match, or more than one match, is an error.
    - The resolved ids are written into the stored copy of the body. Source files are never modified.
+   - Each `image` block's file and its thumbnail must already be in the `topic-note-media` bucket, within the size limits. If one is missing, too large, or storage cannot be read, the row is blocked and nothing is written. Upload the files first.
 3. **Plan.** Each card is `insert`, `update`, `unchanged` or `blocked`. An update is blocked if the card:
    - belongs to another `content_type`;
    - is active;

@@ -881,6 +881,32 @@ exports[`fetches the topic note endpoint and renders the full fixture note 1`] =
             </figure>
           </div>
           <div
+            data-block-type="image"
+          >
+            <figure
+              data-testid="note-image-rbi-building"
+            >
+              <figcaption
+                class="mt-1 text-[12px] text-clay-700"
+              >
+                <span
+                  class="block text-[13px] text-clay-800"
+                >
+                  The central office in Mumbai, where the policy rate is announced.
+                </span>
+                <span
+                  class="block"
+                  data-testid="note-image-credit-rbi-building"
+                >
+                  Photo
+                  : 
+                  Reserve Bank of India
+                   · GODL-India
+                </span>
+              </figcaption>
+            </figure>
+          </div>
+          <div
             data-block-type="subsection"
           >
             <div>

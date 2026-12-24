@@ -160,6 +160,7 @@ export function TopicPageView({ data }) {
       {hasLearn ? (
         <LearnView
           notes={notes}
+          topicId={topic.id}
           footer={
             <div className="border-t border-[#E7DECB] pt-4">
               <PracticeButton

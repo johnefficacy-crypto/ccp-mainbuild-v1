@@ -7,11 +7,13 @@
  * markdown + lazy KaTeX path). The only other raw HTML is an svg_figure, after
  * sanitizeSvg (its own allowlist; the markdown allowlist is untouched).
  * `mcq_angles.question_refs` are never rendered (the server strips them too).
+ * An `image` block (NOTES-IMG-1) is NoteImage.jsx; it needs a NoteMediaContext.
  */
 import React from "react";
 import PropTypes from "prop-types";
 import MathRenderer from "../../../pages/study/mocks/components/questions/shared/MathRenderer";
 import { sanitizeSvg } from "./svgSanitize";
+import { ImageBlock } from "./NoteImage";
 
 const T = PropTypes.string;
 const Md = ({ text, inline = false, className }) =>
@@ -309,6 +311,7 @@ export const BLOCK_COMPONENTS = Object.freeze({
   faq: FaqBlock,
   subsection: SubsectionBlock,
   svg_figure: SvgFigureBlock,
+  image: ImageBlock,
 });
 
 export function NoteBlock({ block }) {

@@ -60,9 +60,12 @@ test("fetches the topic note endpoint and renders the full fixture note", async 
   expect(screen.getByTestId("note-remember").textContent).toContain("Multiply by (1 + r).");
   const types = new Set([...container.querySelectorAll("[data-block-type]")].map((n) => n.dataset.blockType));
   expect([...types].sort()).toEqual([
-    "bullets", "confusion_pair", "faq", "figures", "flow", "formula", "key_terms",
+    "bullets", "confusion_pair", "faq", "figures", "flow", "formula", "image", "key_terms",
     "mcq_angles", "paragraph", "subsection", "svg_figure", "table", "worked_example",
   ]);
+  // The image block settles (no signed URL in this mock: caption and credit only).
+  await waitFor(() => expect(screen.queryByTestId("note-image-space-rbi-building")).toBeNull());
+  expect(mockGet).toHaveBeenCalledWith(`/api/study/topics/${TOPIC}/note/media/fin-tvm-annuities/rbi-building`);
   expect(container.querySelector('[data-testid="topic-page"]')).toMatchSnapshot();
 });
 
