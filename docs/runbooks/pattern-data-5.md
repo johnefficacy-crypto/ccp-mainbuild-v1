@@ -34,7 +34,7 @@ quarter penalty is accepted as normalised (D3).
 
 | exam | file | held until |
 |---|---|---|
-| SSC JE 2026 | `national-ssc-junior-engineer-je/2026-{paper-i,paper-ii}.json` | PACK-SEL-1 (D2): the Civil, Electrical and Mechanical branches are three plain sections, so a full mock would serve all three together. PACK-SEL-1 adds section `selection_kind` (elective / qualifying) to the format, and also covers the CGL Tier II Statistics / Paper-III gap. JE coverage loads after |
+| — | — | Nothing is held. SSC JE 2026 (`national-ssc-junior-engineer-je/2026-{paper-i,paper-ii}.json`) was held by D2 and moved back to `workbench/pattern/packs/` in PACK-SEL-1, with the three General Engineering sections as electives (group `branch`). Stage it with `docs/runbooks/pack-sel-1.md` |
 
 ### Section-to-subject convention
 

@@ -1520,19 +1520,22 @@ def _finalize_submission(
         neg = float(snap.get("negative_marks") or 0)
 
         bucket, is_correct = _grade_response(snap, r)
+        # PACK-SEL-1 (E3): a qualifying section's questions are graded and keep
+        # their marks_awarded, but stay out of the attempt's total and counts.
+        counted = 0 if _is_qualifying(r) else 1
         if bucket == "correct":
-            total_correct += 1
+            total_correct += counted
             awarded = marks
-            score_raw += marks
+            score_raw += marks * counted
         elif bucket == "wrong":
-            total_wrong += 1
+            total_wrong += counted
             if neg_marking:
                 awarded = -neg
-                score_raw -= neg
+                score_raw -= neg * counted
             else:
                 awarded = 0.0
         else:  # unattempted (incl. fail-closed for ungradeable/unsupported types)
-            total_unattempted += 1
+            total_unattempted += counted
             awarded = 0.0
 
         updates.append({
@@ -1561,10 +1564,11 @@ def _finalize_submission(
                 f"response score write failed: attempt={attempt_id} response={upd['id']}"
             )
 
-    total_q = len(responses)
+    scored = [r for r in responses if not _is_qualifying(r)]
+    total_q = len(scored)
     max_score = sum(
         (_to_decimal_marks((r.get("question_snapshot") or {}).get("marks") or 1)
-         for r in responses),
+         for r in scored),
         Decimal("0"),
     )
     max_score_float = float(max_score)
@@ -1864,6 +1868,35 @@ def _serialise_question_for_attempt(q: dict, *, marks_per_correct: float, marks_
     }
 
 
+def _is_qualifying(response: dict) -> bool:
+    """PACK-SEL-1 (E3): the response's question was frozen from a qualifying
+    section (``question_snapshot.qualifying``, set by the generated start)."""
+    return (response.get("question_snapshot") or {}).get("qualifying") is True
+
+
+def _qualifying_sections(snapshot: dict, responses: list[dict], upd_by_id: dict) -> list[dict]:
+    """Per qualifying section: its own score, apart from the attempt's total."""
+    out = []
+    for sec in snapshot.get("sections") or []:
+        if sec.get("selection_kind") != "qualifying":
+            continue
+        idx = sec.get("section_index")
+        row = {"section_index": idx, "section_label": sec.get("section_label"),
+               "correct": 0, "wrong": 0, "unattempted": 0, "marks": 0.0, "max_marks": 0.0}
+        for r in responses:
+            snap = r.get("question_snapshot") or {}
+            if snap.get("section_index") != idx or snap.get("qualifying") is not True:
+                continue
+            upd = upd_by_id.get(r["id"], {})
+            is_correct = upd.get("is_correct", r.get("is_correct"))
+            row["correct" if is_correct is True else "wrong" if is_correct is False else "unattempted"] += 1
+            row["marks"] += float(upd.get("marks_awarded", r.get("marks_awarded")) or 0)
+            row["max_marks"] += float(snap.get("marks") or 0)
+        row["marks"] = round(row["marks"], 2)
+        out.append(row)
+    return out
+
+
 def _build_result(
     supabase: Any,
     attempt: dict,
@@ -1944,8 +1977,11 @@ def _build_result(
     duration_sec = int(snap.get("duration_sec") or 0)
     time_remaining_sec = max(0, duration_sec - time_used_sec) if duration_sec else None
     avg_time_per_q_sec = round(time_used_sec / question_count, 1) if question_count else 0
+    qualifying = _qualifying_sections(snap, responses, upd_by_id)
 
     return {
+        # PACK-SEL-1 (E3): qualifying sections, scored apart from the total.
+        **({"qualifying_sections": qualifying} if qualifying else {}),
         "attempt_id": attempt["id"],
         "status": attempt.get("status"),
         "submitted_at": attempt.get("submitted_at"),
@@ -2852,7 +2888,7 @@ def _retry_emit_mock_tests_row(supabase: Any, attempt_id: str) -> None:
     responses = getattr(resp_rows, "data", None) or []
     max_score = sum(
         (_to_decimal_marks((r.get("question_snapshot") or {}).get("marks") or 1)
-         for r in responses),
+         for r in responses if not _is_qualifying(r)),
         Decimal("0"),
     )
 

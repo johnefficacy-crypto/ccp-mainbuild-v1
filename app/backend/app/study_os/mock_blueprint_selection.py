@@ -685,6 +685,7 @@ def build_blueprint_with_selection(
     seen=None,
     seed: str | None = None,
     adaptive=None,
+    elective_for=None,
     fixed_test: dict | None = None,
 ) -> dict:
     """A-PR1 envelope + A-PR2 section-wise selection, non-mutating.
@@ -739,6 +740,9 @@ def build_blueprint_with_selection(
         verified_status=verified_status,
         min_per_section=min_per_section,
         min_locked_coverage=min_locked_coverage,
+        # PACK-SEL-1 (E2): the one elective section this mock serves; the
+        # envelope and the verdict come back without the others.
+        elective_for=elective_for,
     )
 
     sections = payload.get("section_snapshot") or []

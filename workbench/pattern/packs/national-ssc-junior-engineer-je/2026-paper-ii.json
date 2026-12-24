@@ -32,6 +32,8 @@
             "form": "absolute",
             "value": "1"
           },
+          "selection_kind": "elective",
+          "elective_group": "branch",
           "subjects": [
             {
               "subject_slug": "civil-engineering"
@@ -49,6 +51,8 @@
             "form": "absolute",
             "value": "1"
           },
+          "selection_kind": "elective",
+          "elective_group": "branch",
           "subjects": [
             {
               "subject_slug": "electrical-engineering"
@@ -66,6 +70,8 @@
             "form": "absolute",
             "value": "1"
           },
+          "selection_kind": "elective",
+          "elective_group": "branch",
           "subjects": [
             {
               "subject_slug": "mechanical-engineering"
