@@ -421,7 +421,7 @@ def build():
               ("Work", "Aspirational Districts Programme (2018, 112 districts); Aspirational Blocks Programme (2023, 500 blocks); Atal Innovation Mission; Development Monitoring and Evaluation Office."),
               ("Indices", "SDG India Index, State Health Index, Composite Water Management Index, Export Preparedness Index, India Innovation Index, Fiscal Health Index."),
               ("Documents", "Three Year Action Agenda (2017-20); Strategy for New India @75; work on a Viksit Bharat @2047 vision.")),
-            FIG(F("niti-vc", "Vice-Chairperson of NITI Aayog", "Suman Bery (since 1 May 2022); confirm the current holder", "2022-05-01", "NITI Aayog", stale_by=HALF))),
+            FIG({**F("niti-vc", "Vice-Chairperson of NITI Aayog", "Ashok Kumar Lahiri, appointed 24 April 2026 (succeeded Suman Bery)", "2026-04-24", "NITI Aayog", stale_by=HALF), "revised_at": "2026-12-24T10:00:00+05:30"})),
          S("apply", "Applying it",
             WE("Consider the following about NITI Aayog: (1) It was established by an Act of Parliament. (2) It allocates funds to States for development schemes. (3) Its Governing Council includes Chief Ministers of all States. How many are correct?",
                ["Statement 1: it was created by a Cabinet resolution, like the Planning Commission. Incorrect.",

@@ -275,9 +275,9 @@
             {
               "key": "niti-vc",
               "claim": "Vice-Chairperson of NITI Aayog",
-              "value": "Suman Bery (since 1 May 2022); confirm the current holder",
-              "as_of": "2022-05-01",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "value": "Ashok Kumar Lahiri, appointed 24 April 2026 (succeeded Suman Bery)",
+              "as_of": "2026-04-24",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "NITI Aayog"
             }

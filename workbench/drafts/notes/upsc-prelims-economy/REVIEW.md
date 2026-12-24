@@ -77,7 +77,7 @@ Build layout: the brief asks for one part per topic. This group is a single topi
 | `commercial-banking-asset-classification` | Gross NPA ratio of scheduled commercial banks | About 2.2% in September 2025, a multi-decade low; check the December 2026 Financial Stability Report | 2025-12-31 | 2027-06-15 | Reserve Bank of India |
 | `credit-rating-agencies` | Moody's rating of India | Baa3, stable outlook (unchanged since June 2020) | 2026-08-31 | 2027-06-15 | Moody's Ratings |
 | `credit-rating-agencies` | Fitch rating of India | BBB-, stable outlook (affirmed 11 August 2026) | 2026-08-11 | 2027-06-15 | Fitch Ratings |
-| `digital-payments-and-payment-systems` | UPI volume, 2025-26 | About 218.6 billion transactions in the year; monthly volumes above 24 billion by August 2026 | 2026-03-31 | 2027-06-15 | NPCI |
+| `digital-payments-and-payment-systems` | UPI volume, 2025-26 | About 241.6 billion transactions worth about ₹314 lakh crore; monthly volumes above 24 billion by August 2026 | 2026-03-31 | 2027-06-15 | NPCI |
 | `economic-growth-and-development-indicators` | India in the Human Development Report 2026 | Rank 127 of 193; HDI 0.700, entering the 'high' category for the first time (2025 report: rank 130, 0.685) | 2026-12-01 | 2027-06-15 | UNDP |
 | `economic-growth-and-development-indicators` | India in the Global Hunger Index 2026 | Rank 100 of 122; score 24.1, 'serious' category. The Government of India disputes the method | 2026-10-15 | 2027-06-15 | Concern Worldwide and Welthungerhilfe |
 | `economic-growth-and-development-indicators` | India in the Global Innovation Index 2026 | Rank 38 of 139 economies; first among lower-middle-income economies | 2026-09-30 | 2027-06-15 | WIPO |
@@ -119,7 +119,7 @@ Build layout: the brief asks for one part per topic. This group is a single topi
 | `international-economic-institutions` | India's IMF quota share | About 2.75%, the eighth largest; a 50% general quota increase approved in 2023 awaits effectiveness | 2026-03-31 | 2027-06-15 | International Monetary Fund |
 | `international-economic-institutions` | President of the AIIB | Zou Jiayi, from January 2026, succeeding Jin Liqun | 2026-01-16 | 2027-06-15 | Asian Infrastructure Investment Bank |
 | `international-trade-and-wto` | MC14 outcome on e-commerce | Moratorium on customs duties on electronic transmissions lapsed on 30 March 2026, the first lapse since 1998 | 2026-03-30 | 2027-06-15 | World Trade Organization |
-| `international-trade-and-wto` | Recent trade agreements | EU FTA talks concluded January 2026 (signature pending); New Zealand FTA signed 27 April 2026; US talks continuing | 2026-09-11 | 2027-03-31 | Department of Commerce |
+| `international-trade-and-wto` | Recent trade agreements | NZ FTA signed 27 April 2026; EU FTA signed 16 December 2026; US interim deal agreed 14 December 2026, not yet in force | 2026-12-16 | 2027-03-31 | Department of Commerce |
 | `liquidity-instruments-and-omo` | LAF corridor after the December 2026 policy | SDF 5.75%; repo 6.00%; MSF 6.25% | 2026-12-04 | 2027-02-05 | Reserve Bank of India |
 | `money-market-instruments` | Minimum investment in Treasury bills | ₹10,000 and multiples of ₹10,000 | 2026-03-31 | 2027-12-15 | Reserve Bank of India |
 | `money-supply-and-the-multiplier` | Money multiplier (M3 ÷ M0) in India | Between 5 and 6 in recent years; see the latest RBI Weekly Statistical Supplement for the current ratio | 2026-03-31 | 2027-06-15 | Reserve Bank of India |

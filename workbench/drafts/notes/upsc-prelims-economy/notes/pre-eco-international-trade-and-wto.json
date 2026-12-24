@@ -325,9 +325,9 @@
             {
               "key": "fta-watch",
               "claim": "Recent trade agreements",
-              "value": "EU FTA talks concluded January 2026 (signature pending); New Zealand FTA signed 27 April 2026; US talks continuing",
-              "as_of": "2026-09-11",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "value": "NZ FTA signed 27 April 2026; EU FTA signed 16 December 2026; US interim deal agreed 14 December 2026, not yet in force",
+              "as_of": "2026-12-16",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Department of Commerce"
             }
