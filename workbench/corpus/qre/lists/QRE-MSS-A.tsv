@@ -1,0 +1,67 @@
+slug	exams	name	topic
+mss-sets-operations-on-sets-and-venn-diagrams-f73349db		Sets, operations on sets and Venn diagrams	Algebra
+mss-de-morgan-laws-cartesian-product-and-relations-ee9b6a0e		De Morgan laws, Cartesian product and relations	Algebra
+mss-representation-of-real-numbers-on-a-line-22d62952		Representation of real numbers on a line	Algebra
+mss-complex-numbers-and-cube-roots-of-unity-bc6f92a2		Complex numbers and cube roots of unity	Algebra
+mss-binary-system-of-numbers-42d379a0		Binary system of numbers	Algebra
+mss-arithmetic-geometric-and-harmonic-progressions-2102f5e7		Arithmetic, Geometric and Harmonic progressions	Algebra
+mss-quadratic-equations-with-real-coefficients-f7ae6681		Quadratic equations with real coefficients	Algebra
+mss-linear-inequations-of-two-variables-by-graphs-9e30a52b		Linear inequations of two variables by graphs	Algebra
+mss-permutation-and-combination-cf7086df		Permutation and Combination	Algebra
+mss-binomial-theorem-and-its-applications-d4beb67e		Binomial theorem and its applications	Algebra
+mss-logarithms-and-their-applications-cbb8ee70		Logarithms and their applications	Algebra
+mss-types-of-matrices-and-operations-on-matrices-9e914459		Types of matrices and operations on matrices	Matrices and Determinants
+mss-determinants-and-their-basic-properties-e8717267		Determinants and their basic properties	Matrices and Determinants
+mss-adjoint-and-inverse-of-a-square-matrix-cc36822d		Adjoint and inverse of a square matrix	Matrices and Determinants
+mss-solution-of-linear-equations-by-cramer-s-rule-and-matrix-met-896d2336		Solution of linear equations by Cramer's rule and matrix method	Matrices and Determinants
+mss-angles-in-degrees-and-radians-e09c9f87		Angles in degrees and radians	Trigonometry
+mss-trigonometrical-ratios-and-identities-97a9923f		Trigonometrical ratios and identities	Trigonometry
+mss-sum-and-difference-formulae-e69d7fa0		Sum and difference formulae	Trigonometry
+mss-multiple-and-sub-multiple-angles-9fc3f191		Multiple and sub-multiple angles	Trigonometry
+mss-inverse-trigonometric-functions-6902f1b5		Inverse trigonometric functions	Trigonometry
+mss-height-and-distance-ea1c30ed		Height and distance	Trigonometry
+mss-properties-of-triangles-37a767fc		Properties of triangles	Trigonometry
+mss-rectangular-cartesian-coordinate-system-and-distance-formula-b7c4ccb6		Rectangular Cartesian coordinate system and distance formula	Analytical Geometry of Two and Three Dimensions
+mss-equation-of-a-line-and-angle-between-two-lines-bdc1afa2		Equation of a line and angle between two lines	Analytical Geometry of Two and Three Dimensions
+mss-distance-of-a-point-from-a-line-715483c5		Distance of a point from a line	Analytical Geometry of Two and Three Dimensions
+mss-equation-of-a-circle-a2e7defa		Equation of a circle	Analytical Geometry of Two and Three Dimensions
+mss-parabola-ellipse-and-hyperbola-c78e4e39		Parabola, ellipse and hyperbola	Analytical Geometry of Two and Three Dimensions
+mss-eccentricity-and-axis-of-a-conic-d8cd97c2		Eccentricity and axis of a conic	Analytical Geometry of Two and Three Dimensions
+mss-points-and-distance-in-three-dimensional-space-16577dac		Points and distance in three-dimensional space	Analytical Geometry of Two and Three Dimensions
+mss-direction-cosines-and-direction-ratios-93e06ec5		Direction cosines and direction ratios	Analytical Geometry of Two and Three Dimensions
+mss-equation-of-a-plane-and-a-line-angle-between-planes-c2c520f7		Equation of a plane and a line; angle between planes	Analytical Geometry of Two and Three Dimensions
+mss-equation-of-a-sphere-90b8784f		Equation of a sphere	Analytical Geometry of Two and Three Dimensions
+mss-real-valued-functions-domain-range-and-graph-a729ad6d		Real valued functions: domain, range and graph	Differential Calculus
+mss-composite-one-one-onto-and-inverse-functions-dc9b9c05		Composite, one-one, onto and inverse functions	Differential Calculus
+mss-limits-and-standard-limits-3ff561e9		Limits and standard limits	Differential Calculus
+mss-continuity-of-functions-df6aff0c		Continuity of functions	Differential Calculus
+mss-derivative-at-a-point-and-its-interpretation-1cb495e3		Derivative at a point and its interpretation	Differential Calculus
+mss-derivatives-of-sum-product-quotient-and-composite-functions-3276ec2e		Derivatives of sum, product, quotient and composite functions	Differential Calculus
+mss-second-order-derivatives-ca338a25		Second order derivatives	Differential Calculus
+mss-increasing-and-decreasing-functions-f71d53fd		Increasing and decreasing functions	Differential Calculus
+mss-maxima-and-minima-3a336fe5		Maxima and minima	Differential Calculus
+mss-integration-as-inverse-of-differentiation-a890e776		Integration as inverse of differentiation	Integral Calculus and Differential Equations
+mss-integration-by-substitution-and-by-parts-d0b20e10		Integration by substitution and by parts	Integral Calculus and Differential Equations
+mss-standard-integrals-cb483035		Standard integrals	Integral Calculus and Differential Equations
+mss-definite-integrals-and-areas-bounded-by-curves-4c8a6da1		Definite integrals and areas bounded by curves	Integral Calculus and Differential Equations
+mss-order-and-degree-of-a-differential-equation-a3c297b8		Order and degree of a differential equation	Integral Calculus and Differential Equations
+mss-formation-of-a-differential-equation-0db2549a		Formation of a differential equation	Integral Calculus and Differential Equations
+mss-general-and-particular-solutions-3a67475f		General and particular solutions	Integral Calculus and Differential Equations
+mss-first-order-and-first-degree-differential-equations-a8ff4da4		First order and first degree differential equations	Integral Calculus and Differential Equations
+mss-growth-and-decay-problems-e6cd8d3f		Growth and decay problems	Integral Calculus and Differential Equations
+mss-vectors-in-two-and-three-dimensions-magnitude-and-direction-8609a150		Vectors in two and three dimensions; magnitude and direction	Vector Algebra
+mss-unit-and-null-vectors-d08d9f53		Unit and null vectors	Vector Algebra
+mss-addition-of-vectors-and-scalar-multiplication-07836749		Addition of vectors and scalar multiplication	Vector Algebra
+mss-scalar-dot-product-256c8f01		Scalar (dot) product	Vector Algebra
+mss-vector-cross-product-ae840ef7		Vector (cross) product	Vector Algebra
+mss-applications-work-done-and-moment-of-a-force-4170ab9e		Applications: work done and moment of a force	Vector Algebra
+mss-classification-of-data-and-frequency-distribution-8c176b14		Classification of data and frequency distribution	Statistics and Probability
+mss-histogram-pie-chart-and-frequency-polygon-fee75939		Histogram, pie chart and frequency polygon	Statistics and Probability
+mss-measures-of-central-tendency-bf804cf7		Measures of central tendency	Statistics and Probability
+mss-variance-and-standard-deviation-fb24aa11		Variance and standard deviation	Statistics and Probability
+mss-correlation-and-regression-d3c439fc		Correlation and regression	Statistics and Probability
+mss-sample-space-and-events-e94f727b		Sample space and events	Statistics and Probability
+mss-classical-and-statistical-definitions-of-probability-70eff250		Classical and statistical definitions of probability	Statistics and Probability
+mss-conditional-probability-and-bayes-theorem-7612f083		Conditional probability and Bayes' theorem	Statistics and Probability
+mss-random-variable-a0970a36		Random variable	Statistics and Probability
+mss-binomial-distribution-7a805b6f		Binomial distribution	Statistics and Probability

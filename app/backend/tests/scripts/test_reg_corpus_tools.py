@@ -90,8 +90,9 @@ def test_whole_corpus_converts_with_no_errors(corpus, catalogue, factcheck):
     # + 200 EWP-SW-2 Sentence Workshop items in QRE-ENG-SW (120 Precise word + 80 Combine)
     # + 1,560 EN-REF-1 items in 8 QRE-ENG-REF-* batches (39 microtopics x 40)
     # + 2,680 QR-REF-1 items in 13 QRE-GIR-REF-* batches (67 microtopics x 40)
-    assert sum(len(r) for r in rows.values()) == 6233 + 2560 + 200 + 1560 + 2680
-    assert len(rows) == 29 + 10 + 1 + 8 + 13
+    # + 430 CNT-NET-NDA-1 items (QRE-MSS-A 230, QRE-TRA-A 200) in 2 batches
+    assert sum(len(r) for r in rows.values()) == 6233 + 2560 + 200 + 1560 + 2680 + 430
+    assert len(rows) == 29 + 10 + 1 + 8 + 13 + 2
     # every factcheck row (REG-FACTCHECK-1 + QRE-FACTCHECK-GK) reaches its row's metadata
     verdicts = [r["metadata"]["factcheck_verdict"] for rs in rows.values() for r in rs]
     assert verdicts.count("confirmed") == 931 + 820
