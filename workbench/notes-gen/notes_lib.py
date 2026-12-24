@@ -51,6 +51,21 @@ def MCQ(*angles): return {"type": "mcq_angles", "items": [{"angle": a} for a in 
 def FIG(*items): return {"type": "figures", "items": list(items)}
 def FORMULA(label, latex): return {"type": "formula", "label": label, "latex": latex}
 def S(key, title, *blocks): return {"key": key, "title": title, "blocks": list(blocks)}
+def SVG(key, svg, alt, caption):
+    """A small drawn figure (guide 9.8). svg: one <svg viewBox=...> element using only the allowed tags and attributes."""
+    return {"type": "svg_figure", "key": key, "svg": svg, "alt": alt, "caption": caption}
+
+VISUALS = []
+def visual(card_code, section_key, kind, shows, source, caption):
+    """Request a photo or map the agent cannot draw (guide 9.8). kind: 'photo' or 'map'."""
+    assert kind in ('photo', 'map'), kind
+    VISUALS.append({"card_code": card_code, "section_key": section_key, "kind": kind, "shows": shows, "suggested_source": source, "caption": caption})
+
+def write_visuals(folder):
+    """Write <folder>/visuals.csv from the visual() requests made while building."""
+    with open(pathlib.Path(folder)/'visuals.csv', 'w', encoding='utf-8', newline='') as fh:
+        w = csv.DictWriter(fh, fieldnames=["card_code", "section_key", "kind", "shows", "suggested_source", "caption"], lineterminator='\n')
+        w.writeheader(); w.writerows(VISUALS)
 
 VAL = REPO/'scripts'/'validate_topic_note.py'
 
