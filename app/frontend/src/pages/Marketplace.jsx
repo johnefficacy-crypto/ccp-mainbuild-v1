@@ -18,18 +18,21 @@ export default function Marketplace() {
   const [affiliates, setAffiliates] = useState([]);
   const [filter, setFilter] = useState("all");
   const [loadError, setLoadError] = useState(false);
+  const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
     Promise.all([
       api.get("/api/marketplace/resources").then((d) => setResources(Array.isArray(d?.items) ? d.items : [])),
       api.get("/api/marketplace/providers").then((d) => setProviders(Array.isArray(d?.items) ? d.items : [])),
       api.get("/api/marketplace/affiliates").then((d) => setAffiliates(Array.isArray(d?.items) ? d.items : [])),
-    ]).catch(() => setLoadError(true));
+    ]).catch(() => setLoadError(true)).finally(() => setLoaded(true));
   }, []);
 
   // LIST-1: filter by listing type (notes, mentor lectures, marketplace products).
   const filtered = filter === "all" ? resources : resources.filter((r) => r.listing_type === filter);
   const types = ["all", ...LISTING_TYPES];
+  // MARKET-ADMIN-1: nothing is published yet. Say so; never show sample products.
+  const noListings = loaded && !loadError && resources.length === 0;
 
   return (
     <div className="space-y-6" data-testid="marketplace-page">
@@ -67,7 +70,9 @@ export default function Marketplace() {
           <div>
             <Eyebrow>All resources</Eyebrow>
             <h2 className="font-heading text-[22px] mt-1">
-              {filtered.length} matching · {filter === "all" ? "all categories" : LISTING_TYPE_FILTER_LABELS[filter]}
+              {noListings
+                ? "Nothing listed yet"
+                : `${filtered.length} matching · ${filter === "all" ? "all categories" : LISTING_TYPE_FILTER_LABELS[filter]}`}
             </h2>
           </div>
         </div>
@@ -80,7 +85,10 @@ export default function Marketplace() {
               data-testid={`mkt-${r.id}`}
               className="rounded-xl border border-[#E7DECB] bg-white/70 hover:bg-white hover:border-[#A68057] transition overflow-hidden flex flex-col"
             >
-              <div className="h-24 relative" style={{ background: r.cover || "#F1E1CD" }}>
+              <div
+                className={r.thumbnail ? "h-24 relative bg-cover bg-center" : "h-24 relative"}
+                style={r.thumbnail ? { backgroundColor: "#F1E1CD", backgroundImage: `url(${JSON.stringify(r.thumbnail)})` } : { background: r.cover || "#F1E1CD" }}
+              >
                 <div className="absolute inset-0 grain" />
                 <div className="absolute top-3 left-3 num-mono text-[10px] tracking-[0.16em] uppercase text-[#F3EADB] opacity-90">
                   {r.type}
@@ -96,7 +104,10 @@ export default function Marketplace() {
                 {isDirectPay(r) ? (
                   <div className="num-mono text-[10px] text-clay-600 mt-1" data-testid={`mkt-direct-${r.id}`}>Paid to the seller directly</div>
                 ) : null}
-                {Number(r.refund_window_days || 0) > 0 && !isDirectPay(r) ? (
+                {r.external_url ? (
+                  <div className="num-mono text-[10px] text-clay-600 mt-1" data-testid={`mkt-external-${r.id}`}>Sold on another site</div>
+                ) : null}
+                {Number(r.refund_window_days || 0) > 0 && !isDirectPay(r) && !r.external_url ? (
                   <div className="num-mono text-[10px] text-clay-600 mt-1">{r.refund_window_days}-day refund window</div>
                 ) : null}
                 <div className="mt-auto pt-3 flex items-center justify-between border-t border-[#E7DECB] mt-3">
@@ -111,7 +122,13 @@ export default function Marketplace() {
               </div>
             </Link>
           ))}
-          {!filtered.length ? (
+          {noListings ? (
+            <div className="rounded-xl border border-dashed border-[#D6C9AC] bg-[#FBF8F2] p-8 text-center md:col-span-2 lg:col-span-3" data-testid="mkt-empty">
+              <div className="font-heading text-[18px] text-clay-900">Listings are being added — check back soon</div>
+              <div className="text-[12.5px] text-clay-700 mt-1.5">Notes, lectures, courses and books will appear here as they are approved.</div>
+            </div>
+          ) : null}
+          {loaded && !noListings && !filtered.length ? (
             <div className="rounded-xl border border-dashed border-[#D6C9AC] bg-[#FBF8F2] p-8 text-center md:col-span-2 lg:col-span-3">
               <div className="text-[28px] mb-2">◌</div>
               <div className="font-heading text-[18px] text-clay-900">No resources match this filter.</div>
@@ -124,7 +141,7 @@ export default function Marketplace() {
         <div className="px-7 py-4 flex flex-wrap items-center justify-between gap-3 text-[13px] text-clay-800" data-testid="mkt-sell-banner">
           <span>Have notes or a course? List it here.</span>
           <Link to="/sell" className="cta cta-link link-under font-semibold" data-testid="mkt-sell-link">
-            List your notes or course
+            {noListings ? "Sell on Career Copilot" : "List your notes or course"}
           </Link>
         </div>
       </Card>
@@ -138,6 +155,9 @@ export default function Marketplace() {
               <div className="num-mono text-[10.5px] text-clay-700 mt-1">
                 {p.type} · {p.courses} resources
               </div>
+              {(p.topics || []).length ? (
+                <div className="mt-2 text-[12px] text-clay-800" data-testid={`provider-topics-${p.id}`}>{p.topics.join(" · ")}</div>
+              ) : null}
               <div className="mt-3 num-mono text-[11px] text-clay-700 inline-flex items-center gap-1">
                 <Star className="h-3.5 w-3.5 text-amber-500" fill="currentColor" aria-hidden="true" />
                 {p.rating}

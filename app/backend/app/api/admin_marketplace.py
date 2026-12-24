@@ -71,6 +71,25 @@ def _fetch_partner(sb, partner_id: str) -> dict | None:
     return rows[0] if rows else None
 
 
+TOPICS_MAX = 12
+TOPIC_MAX_LEN = 40
+_HTTPS_URL_RE = re.compile(r"^https://\S+$")
+_URL_MAX = 2048
+# Web links an admin can put on a listing. Each must be a plain https:// URL,
+# so a javascript: or data: link can never reach a learner's page.
+_URL_FIELDS = ("thumbnail_url", "preview_video_url", "external_product_url")
+
+
+def _check_https(field: str, value: Any) -> None:
+    if value in (None, ""):
+        return
+    if not isinstance(value, str) or len(value) > _URL_MAX or not _HTTPS_URL_RE.match(value):
+        raise HTTPException(
+            status_code=422,
+            detail={"code": "invalid_url", "field": field, "message": f"{field} must start with https://"},
+        )
+
+
 def _validate_delivery(sb, *, delivery_model: str, is_affiliate: bool | None,
                        affiliate_disclosure: str | None, affiliate_partner_id: str | None,
                        external_product_url: str | None) -> None:
@@ -78,26 +97,28 @@ def _validate_delivery(sb, *, delivery_model: str, is_affiliate: bool | None,
         raise HTTPException(status_code=400, detail=f"Invalid delivery_model: {delivery_model}")
 
     if delivery_model == "affiliate_external":
-        if not is_affiliate:
-            raise HTTPException(status_code=400, detail="affiliate_external requires is_affiliate=true")
-        if not (affiliate_disclosure or "").strip():
-            raise HTTPException(status_code=400, detail="affiliate_external requires affiliate_disclosure")
-        if not affiliate_partner_id:
-            raise HTTPException(status_code=400, detail="affiliate_external requires affiliate_partner_id")
+        # MARKET-ADMIN-1: an external listing (a book on a store, say) only
+        # needs its link. It is an affiliate listing only when is_affiliate is
+        # set, and then the disclosure is mandatory. A partner is optional; when
+        # one is named, it must be active and the link must be on its domains.
         if not external_product_url:
             raise HTTPException(status_code=400, detail="affiliate_external requires external_product_url")
-        partner = _fetch_partner(sb, affiliate_partner_id)
-        if not partner:
-            raise HTTPException(status_code=400, detail="Unknown affiliate_partner_id")
-        if partner.get("status") != "active":
-            raise HTTPException(status_code=400, detail="Affiliate partner is not active")
-        allowed = {_normalise_domain(d) for d in (partner.get("allowed_domains") or []) if _normalise_domain(d)}
-        host = _host(external_product_url)
-        if not host or host not in allowed:
-            raise HTTPException(
-                status_code=400,
-                detail=f"external_product_url host '{host}' not in partner allowed_domains",
-            )
+        _check_https("external_product_url", external_product_url)
+        if is_affiliate and not (affiliate_disclosure or "").strip():
+            raise HTTPException(status_code=400, detail="affiliate_external requires affiliate_disclosure")
+        if affiliate_partner_id:
+            partner = _fetch_partner(sb, affiliate_partner_id)
+            if not partner:
+                raise HTTPException(status_code=400, detail="Unknown affiliate_partner_id")
+            if partner.get("status") != "active":
+                raise HTTPException(status_code=400, detail="Affiliate partner is not active")
+            allowed = {_normalise_domain(d) for d in (partner.get("allowed_domains") or []) if _normalise_domain(d)}
+            host = _host(external_product_url)
+            if not host or host not in allowed:
+                raise HTTPException(
+                    status_code=400,
+                    detail=f"external_product_url host '{host}' not in partner allowed_domains",
+                )
     else:
         if external_product_url:
             raise HTTPException(
@@ -109,6 +130,20 @@ def _validate_delivery(sb, *, delivery_model: str, is_affiliate: bool | None,
                 status_code=400,
                 detail=f"affiliate_partner_id must be null when delivery_model={delivery_model}",
             )
+
+
+def _require_provider(sb, instructor_id: str | None) -> None:
+    """A listing's instructor must be someone an admin made a mentor / seller."""
+    if not instructor_id:
+        return
+    rows = (
+        sb.table("profiles").select("id, is_instructor").eq("id", instructor_id).limit(1).execute().data or []
+    )
+    if not rows or not rows[0].get("is_instructor"):
+        raise HTTPException(
+            status_code=422,
+            detail={"code": "instructor_not_provider", "message": "Instructor must be an existing mentor or seller"},
+        )
 
 
 def _audit(sb, *, actor: dict, action: str, entity_type: str, entity_id: str | None, new_value: Any = None, old_value: Any = None, notes: str = "admin_marketplace") -> None:
@@ -187,6 +222,10 @@ class CoursePatch(BaseModel):
 
 
 _LISTING_KEYS = ("listing_type", "seller_name", "seller_payment_url")
+_CLEARABLE = (
+    "short_description", "description", "thumbnail_url", "preview_video_url",
+    "instructor_id", "affiliate_disclosure", "affiliate_partner_id", "external_product_url",
+)
 
 
 def _take_listing_fields(record: dict[str, Any], *, confirmed: bool) -> dict[str, Any]:
@@ -248,8 +287,19 @@ def create_course(payload: CourseIn, admin: dict = Depends(require_admin)):
         external_product_url=payload.external_product_url,
     )
     record = payload.model_dump(exclude_none=True)
+    record = {k: v for k, v in record.items() if v != "" or k in _LISTING_KEYS}
+    for field in _URL_FIELDS:
+        _check_https(field, record.get(field))
+    _require_provider(sb, record.get("instructor_id"))
     confirmed = bool(record.pop("seller_rights_confirmed", False))
     listing = _take_listing_fields(record, confirmed=confirmed)
+    # MARKET-ADMIN-1: a typed listing that is sold here by a seller (anything
+    # but an external link) cannot be created without the rights confirmation.
+    if listing.get("listing_type") and payload.delivery_model != "affiliate_external" and not confirmed:
+        raise HTTPException(
+            status_code=422,
+            detail={"code": "seller_rights_unconfirmed", "message": SELLER_RIGHTS_CONFIRMATION},
+        )
     record.update({k: v for k, v in listing.items() if v is not None})
     record["status"] = "draft"
     if not record.get("slug"):
@@ -274,6 +324,15 @@ def update_course(course_id: str, patch: CoursePatch, admin: dict = Depends(requ
     update.update(listing)
     if not update:
         raise HTTPException(status_code=400, detail="No fields to update")
+    # MARKET-ADMIN-1: "" clears an optional field; 0 clears the original price.
+    for key in _CLEARABLE:
+        if update.get(key) == "":
+            update[key] = None
+    if update.get("original_price_inr") == 0:
+        update["original_price_inr"] = None
+    for field in _URL_FIELDS:
+        _check_https(field, update.get(field))
+    _require_provider(sb, update.get("instructor_id"))
     if update.get("is_affiliate") is True and update.get("affiliate_disclosure") in (None, ""):
         existing = sb.table("courses").select("affiliate_disclosure").eq("id", course_id).limit(1).execute().data or []
         if not existing or not (existing[0].get("affiliate_disclosure") or "").strip():
@@ -499,35 +558,139 @@ def deny_refund(refund_id: str, body: RefundDecision | None = None, admin: dict 
 
 class ProviderIn(BaseModel):
     full_name: str = Field(..., min_length=2, max_length=200)
-    instructor_bio: str | None = None
-    avatar_url: str | None = None
+    instructor_bio: str | None = Field(default=None, max_length=4000)
+    avatar_url: str | None = Field(default=None, max_length=_URL_MAX)
     is_instructor: bool = True
+    # Migration 367. Omitted = leave as is; [] = clear.
+    instructor_topics: list[str] | None = Field(default=None, max_length=TOPICS_MAX)
+
+
+_PROVIDER_COLUMNS = "id, full_name, email, instructor_bio, avatar_url, is_instructor"
+_PROVIDER_FIELDS = ("id", "full_name", "email", "instructor_bio", "avatar_url", "is_instructor")
+
+
+def _provider_rows(build) -> list[dict[str, Any]]:
+    """Run ``build(columns)``; retry without instructor_topics.
+
+    Until the operator applies migration 367 the column does not exist and
+    PostgREST rejects the select; the mentor list must keep working.
+    """
+    try:
+        return build(f"{_PROVIDER_COLUMNS}, instructor_topics").execute().data or []
+    except Exception:  # noqa: BLE001 - column missing before migration 367
+        return build(_PROVIDER_COLUMNS).execute().data or []
+
+
+def _clean_topics(raw: list[str]) -> list[str]:
+    out: list[str] = []
+    for item in raw:
+        topic = " ".join(str(item).split())
+        if not topic:
+            continue
+        if len(topic) > TOPIC_MAX_LEN:
+            raise HTTPException(
+                status_code=422,
+                detail={"code": "invalid_topic", "message": f"A topic must be {TOPIC_MAX_LEN} characters or fewer"},
+            )
+        if topic.lower() not in {t.lower() for t in out}:
+            out.append(topic)
+    return out
+
+
+def _provider_view(row: dict[str, Any]) -> dict[str, Any]:
+    return {**{k: row.get(k) for k in _PROVIDER_FIELDS}, "instructor_topics": list(row.get("instructor_topics") or [])}
+
+
+_PHONE_RE = re.compile(r"^\+?[0-9]{7,15}$")
 
 
 @router.get("/providers")
 def list_providers(_admin: dict = Depends(require_admin), limit: int = Query(default=100, ge=1, le=500)):
     sb = get_supabase_admin()
-    rows = (
-        sb.table("profiles")
-        .select("id, full_name, instructor_bio, avatar_url, is_instructor")
-        .eq("is_instructor", True)
-        .limit(limit)
-        .execute()
-        .data
-        or []
-    )
-    return {"items": rows}
+    rows = _provider_rows(lambda cols: sb.table("profiles").select(cols).eq("is_instructor", True).limit(limit))
+    return {"items": [_provider_view(r) for r in rows]}
+
+
+@router.get("/providers/lookup")
+def lookup_provider_candidate(
+    email: str | None = Query(default=None, max_length=320),
+    phone: str | None = Query(default=None, max_length=20),
+    _admin: dict = Depends(require_admin),
+):
+    """Find one existing user by exact email or phone, to make them a mentor.
+
+    Exact match only and at most one row: this is never a way to list users.
+    """
+    email = (email or "").strip().lower()
+    phone = re.sub(r"[\s-]", "", phone or "")
+    if bool(email) == bool(phone):
+        raise HTTPException(status_code=422, detail={"code": "lookup_needs_one", "message": "Give an email or a phone number"})
+    if email and ("@" not in email or "%" in email or "*" in email):
+        raise HTTPException(status_code=422, detail={"code": "invalid_email", "message": "Enter the full email address"})
+    if phone and not _PHONE_RE.match(phone):
+        raise HTTPException(status_code=422, detail={"code": "invalid_phone", "message": "Enter the full phone number"})
+    sb = get_supabase_admin()
+    def build(cols: str):
+        query = sb.table("profiles").select(cols)
+        query = query.eq("email", email) if email else query.eq("phone", phone)
+        return query.limit(2)
+
+    rows = _provider_rows(build)
+    if not rows:
+        raise HTTPException(status_code=404, detail={"code": "user_not_found", "message": "No user has that email or phone"})
+    if len(rows) > 1:
+        raise HTTPException(status_code=409, detail={"code": "lookup_ambiguous", "message": "More than one user matches; use their email"})
+    return {"user": _provider_view(rows[0])}
 
 
 @router.put("/providers/{provider_id}")
 def update_provider(provider_id: str, payload: ProviderIn, admin: dict = Depends(require_admin)):
     sb = get_supabase_admin()
+    _check_https("avatar_url", payload.avatar_url)
     update = payload.model_dump(exclude_none=True)
-    rows = sb.table("profiles").update(update).eq("id", provider_id).execute().data or []
+    update["full_name"] = update["full_name"].strip()
+    for key in ("instructor_bio", "avatar_url"):
+        if update.get(key) == "":
+            update[key] = None
+    if "instructor_topics" in update:
+        update["instructor_topics"] = _clean_topics(update["instructor_topics"])
+    try:
+        rows = sb.table("profiles").update(update).eq("id", provider_id).execute().data or []
+    except Exception as exc:  # noqa: BLE001
+        if "instructor_topics" not in update:
+            raise
+        logger.warning("marketplace.provider.update: topics write failed (migration 367 applied?): %s", exc)
+        raise HTTPException(
+            status_code=503,
+            detail={"code": "topics_unavailable", "message": "Topics cannot be saved yet. Apply migration 367, or save without topics."},
+        ) from exc
     if not rows:
         raise HTTPException(status_code=404, detail="Provider not found")
     _audit(sb, actor=admin, action="marketplace.provider.update", entity_type="profile", entity_id=provider_id, new_value=update)
-    return {"provider": rows[0]}
+    return {"provider": _provider_view(rows[0])}
+
+
+@router.post("/providers/{provider_id}/remove")
+def remove_provider(provider_id: str, admin: dict = Depends(require_admin)):
+    """Soft removal: the person stops being a mentor / seller.
+
+    Their listings stay as they are but lose the instructor link. Nothing is
+    deleted, and adding them again restores the profile fields.
+    """
+    sb = get_supabase_admin()
+    rows = sb.table("profiles").update({"is_instructor": False}).eq("id", provider_id).execute().data or []
+    if not rows:
+        raise HTTPException(status_code=404, detail="Provider not found")
+    unlinked = (
+        sb.table("courses").update({"instructor_id": None, "updated_at": _now_iso()})
+        .eq("instructor_id", provider_id).execute().data
+        or []
+    )
+    _audit(
+        sb, actor=admin, action="marketplace.provider.remove", entity_type="profile", entity_id=provider_id,
+        new_value={"is_instructor": False, "listings_unlinked": [c.get("id") for c in unlinked]},
+    )
+    return {"provider_id": provider_id, "is_instructor": False, "listings_unlinked": len(unlinked)}
 
 
 # ─── KPIs ─────────────────────────────────────────────────────────────────────
