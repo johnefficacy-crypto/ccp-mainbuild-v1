@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-gov-ngos",
+  "title": "NGOs: roles, regulation and the accountability debate",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Governance, Government Policies and Development Processes",
+    "topic_id": "15d17127-122d-4580-9728-8e53e91438d1",
+    "microtopic_id": "193d656c-b542-4f7d-a950-96bd80b389be",
+    "microtopic_name": "NGOs"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Foreign Contribution (Regulation) Act, 2010 and the Foreign Contribution (Regulation) Amendment Act, 2020",
+    "Noel Harper v. Union of India (2022)",
+    "National Policy on the Voluntary Sector (Planning Commission, 2007)",
+    "Second Administrative Reforms Commission, 9th Report: Social Capital, A Shared Destiny (2008)"
+  ],
+  "one_line": "NGOs extend the State's reach, innovate and hold it to account; India regulates them through registration, tax and foreign-contribution laws, and the balance between oversight and autonomy is contested.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "define",
+      "prompt": "What is an NGO?",
+      "answer": "A voluntary, non-profit, non-governmental organisation working for a public purpose; registered as a society, trust or Section 8 company.",
+      "section_key": "core"
+    },
+    {
+      "key": "fcra2020",
+      "prompt": "What did the 2020 FCRA amendment change?",
+      "answer": "No transfer of foreign funds to other organisations; administrative expenses capped at 20% (from 50%); receipt only through a designated SBI branch in New Delhi; Aadhaar for office-bearers.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "harper",
+      "prompt": "What did Noel Harper (2022) hold?",
+      "answer": "The 2020 amendments are valid; receiving foreign donations is not an absolute right and may be regulated for sovereignty and public order.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "darpan",
+      "prompt": "What is NGO-DARPAN?",
+      "answer": "NITI Aayog's portal giving NGOs a unique ID, needed to receive government grants.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "lokpal",
+      "prompt": "Are NGOs under the Lokpal?",
+      "answer": "Yes, if they receive government funds above ₹1 crore or foreign contributions above ₹10 lakh a year.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "policy",
+      "prompt": "What did the 2007 National Policy aim at?",
+      "answer": "An enabling environment, partnership with government, mobilising resources and encouraging self-regulation.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "roles",
+      "prompt": "List five roles of NGOs.",
+      "answer": "Service delivery, advocacy, watchdog, capacity building, innovation and research.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "NGOs are the organised part of civil society. Their legitimacy rests on **Article 19(1)(c)** (right to form associations) and on results: reach in places and among groups the State serves poorly."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Legal forms",
+              "text": "Societies Registration Act 1860; Indian Trusts Act 1882 and State public trust laws; Section 8, Companies Act 2013."
+            },
+            {
+              "label": "Tax",
+              "text": "Registration under Sections 12A and 80G of the Income-tax Act."
+            },
+            {
+              "label": "Foreign funds",
+              "text": "FCRA registration from the Ministry of Home Affairs, renewed every five years."
+            },
+            {
+              "label": "Typology",
+              "text": "Operational (deliver services) and advocacy (change policy); many do both."
+            },
+            {
+              "label": "Partnership",
+              "text": "Implementing agencies for health, education, livelihoods and disaster relief."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Service delivery",
+              "Fill gaps and pilot models the State later scales",
+              "Akshaya Patra in school meals; Aravind Eye Care"
+            ],
+            [
+              "Evidence",
+              "Independent data on outcomes",
+              "Pratham's ASER surveys since 2005"
+            ],
+            [
+              "Rights advocacy",
+              "Push laws and litigation",
+              "RTI, right to food, forest rights"
+            ],
+            [
+              "Disaster response",
+              "Speed and local knowledge",
+              "Gujarat 2001; Kerala 2018; pandemic relief"
+            ],
+            [
+              "Regulation",
+              "State's interest in transparency and security",
+              "FCRA; income-tax scrutiny"
+            ],
+            [
+              "Accountability",
+              "To donors more than to communities",
+              "Self-regulation bodies such as Credibility Alliance"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Societies Registration Act",
+              "1860",
+              "Oldest legal basis"
+            ],
+            [
+              "CAPART",
+              "1986",
+              "Government funding channel for rural voluntary agencies"
+            ],
+            [
+              "Foreign Contribution (Regulation) Act",
+              "2010",
+              "Replaced the 1976 Act; bars organisations 'of a political nature' from foreign funds"
+            ],
+            [
+              "National Policy on the Voluntary Sector",
+              "2007",
+              "Partnership framework"
+            ],
+            [
+              "Second ARC, 9th Report",
+              "2008",
+              "Independent accreditation; national council"
+            ],
+            [
+              "CBI's submission to the Supreme Court",
+              "2015",
+              "About 31 lakh registered NGOs; under a tenth filed accounts"
+            ],
+            [
+              "FCRA Amendment Act",
+              "2020",
+              "Tighter flow and use of foreign funds"
+            ],
+            [
+              "Noel Harper v. Union of India",
+              "2022",
+              "Amendments upheld"
+            ],
+            [
+              "Lokpal and Lokayuktas Act",
+              "2013",
+              "NGOs with large public or foreign funding come within corruption inquiry"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Opacity",
+              "text": "Many NGOs do not file returns; some are fronts for diverting funds."
+            },
+            {
+              "label": "Regulatory squeeze",
+              "text": "Cancellations and non-renewal of FCRA licences; small grassroots groups that relied on sub-grants were hit by the 2020 bar. The Government's position is that the changes stop misuse and protect national interest."
+            },
+            {
+              "label": "Dependence",
+              "text": "Donor or government funding shapes agenda and mutes criticism."
+            },
+            {
+              "label": "Capacity",
+              "text": "Short project cycles; poor pay; weak monitoring."
+            },
+            {
+              "label": "Legitimacy",
+              "text": "Advocacy against projects is seen by some as anti-development; NGOs cite constitutional rights and affected communities."
+            },
+            {
+              "label": "Concentration",
+              "text": "Few large NGOs get most funds; uneven regional presence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "NGO-DARPAN; online FCRA filings; CSR funds as a domestic source since 2014."
+            },
+            {
+              "label": "Second ARC",
+              "text": "A National Accreditation Council; single-window registration; decentralise FCRA processing."
+            },
+            {
+              "label": "National Policy 2007",
+              "text": "Joint consultative groups; simplified tax and registration rules."
+            },
+            {
+              "label": "Supreme Court (2017)",
+              "text": "Directed a regulatory mechanism for NGOs receiving public funds."
+            },
+            {
+              "label": "Self-regulation",
+              "text": "Published accounts, governance norms, social audit of NGO projects."
+            },
+            {
+              "label": "Balance",
+              "text": "Clear, appealable grounds for licence cancellation; proportionate penalties."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"NGOs are indispensable partners in development, yet their regulation has become a source of friction with the State.\" Discuss. (15 marks)",
+          "steps": [
+            "Intro: define; Article 19(1)(c); scale of the sector.",
+            "Indispensable: delivery, innovation, evidence, advocacy with one example each.",
+            "Why regulate: opacity, diversion, security concerns; CBI's 2015 figures.",
+            "Friction: FCRA 2020 changes, cancellations; Noel Harper (2022); effect on small groups.",
+            "Reconciling: accreditation, transparent and appealable regulation, domestic philanthropy.",
+            "Conclusion: oversight should discipline the sector without shrinking civic space.",
+            "For 10 marks: two roles, two concerns, two reforms."
+          ],
+          "answer": "The State is right to demand transparency and NGOs are right to demand room; proportionate, rule-based regulation and self-disclosure serve both."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: role of NGOs in development; wants typology and examples."
+            },
+            {
+              "angle": "Critically examine: FCRA amendments of 2020; wants provisions, court ruling, both views."
+            },
+            {
+              "angle": "Analyse: accountability of NGOs; wants upward and downward accountability."
+            },
+            {
+              "angle": "Evaluate: government-NGO partnership in welfare delivery; wants successes and dependency risk."
+            },
+            {
+              "angle": "Suggest: a regulatory framework for the voluntary sector; wants Second ARC proposals."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

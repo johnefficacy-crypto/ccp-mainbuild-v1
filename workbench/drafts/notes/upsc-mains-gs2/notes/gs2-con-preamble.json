@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-con-preamble",
+  "title": "Preamble: status, values and its use in interpretation",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Indian Constitution",
+    "topic_id": "d9659825-4cb8-4cbc-8433-ac51db23b96c",
+    "microtopic_id": "e1d18882-c0d3-499d-b15a-eac4db9951c0",
+    "microtopic_name": "Preamble"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Preamble (as amended by the Forty-second Amendment Act, 1976)",
+    "Kesavananda Bharati v. State of Kerala (1973); S. R. Bommai v. Union of India (1994)",
+    "Constituent Assembly Debates: Objectives Resolution, 13 December 1946",
+    "NCERT Class XI, Indian Constitution at Work, chapter 10"
+  ],
+  "one_line": "The Preamble is part of the Constitution, amendable short of its basic features, not a source of power or enforceable rights, but the key courts use to read every other provision.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "source",
+      "prompt": "What is the Preamble based on?",
+      "answer": "The Objectives Resolution moved by Nehru on 13 December 1946 and adopted on 22 January 1947.",
+      "section_key": "core"
+    },
+    {
+      "key": "date",
+      "prompt": "Which date does the Preamble carry?",
+      "answer": "26 November 1949, the date of adoption, not 26 January 1950.",
+      "section_key": "core"
+    },
+    {
+      "key": "amended",
+      "prompt": "How often has the Preamble been amended, and what was added?",
+      "answer": "Once, by the 42nd Amendment, 1976: 'socialist', 'secular' and 'integrity'.",
+      "section_key": "core"
+    },
+    {
+      "key": "berubari",
+      "prompt": "What did the Berubari opinion (1960) hold?",
+      "answer": "The Preamble is a key to the makers' minds but not a part of the Constitution.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "kesavananda",
+      "prompt": "How did Kesavananda Bharati (1973) change that?",
+      "answer": "The Preamble is part of the Constitution and can be amended, but not its basic features.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "enforce",
+      "prompt": "Is the Preamble enforceable in court?",
+      "answer": "No. It confers no power and no right; it guides interpretation where the text is ambiguous.",
+      "section_key": "core"
+    },
+    {
+      "key": "order",
+      "prompt": "In what order does the Preamble list its aims?",
+      "answer": "Justice (social, economic, political), Liberty, Equality, Fraternity.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Preamble states the **source of authority** (the people), the **nature of the State** (sovereign, socialist, secular, democratic, republic), its **objectives** (justice, liberty, equality, fraternity) and the **date of adoption**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Status",
+              "text": "Part of the Constitution (Kesavananda, 1973; LIC of India, 1995)."
+            },
+            {
+              "label": "Amendability",
+              "text": "Under Article 368, subject to the basic structure; amended once, in 1976."
+            },
+            {
+              "label": "Legal force",
+              "text": "Neither a source of power nor a limit on it; non-justiciable."
+            },
+            {
+              "label": "Use",
+              "text": "Aid to interpretation; the values it names recur in the list of basic features."
+            },
+            {
+              "label": "Borrowed language",
+              "text": "Form from the United States; liberty, equality, fraternity from France; justice (social, economic, political) from the Russian Revolution."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'Philosophy of the Constitution: Preamble and salient features'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Meaning accepted by courts",
+            "Anchor"
+          ],
+          "rows": [
+            [
+              "Sovereign",
+              "No external authority; free to cede or acquire territory",
+              "Membership of the Commonwealth (1949) does not qualify it"
+            ],
+            [
+              "Socialist",
+              "Democratic socialism: mixed economy, reduction of inequality",
+              "Articles 38, 39(b) and (c)"
+            ],
+            [
+              "Secular",
+              "No State religion; equal respect and equal distance",
+              "Articles 25 to 28; Bommai (1994)"
+            ],
+            [
+              "Democratic republic",
+              "Elected head of State; political equality",
+              "Articles 54, 326"
+            ],
+            [
+              "Justice",
+              "Social, economic, political: the order signals priority",
+              "Parts III and IV together"
+            ],
+            [
+              "Fraternity",
+              "Dignity of the individual; unity and integrity of the Nation",
+              "Article 51A(e); Ambedkar's 'social democracy'"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Objectives Resolution",
+              "1946",
+              "Origin of the text"
+            ],
+            [
+              "In re Berubari Union",
+              "1960",
+              "Preamble not part of the Constitution; cannot override clear provisions"
+            ],
+            [
+              "Kesavananda Bharati v. State of Kerala",
+              "1973",
+              "Part of the Constitution; basic structure drawn from it"
+            ],
+            [
+              "Forty-second Amendment",
+              "1976",
+              "Added socialist, secular, integrity"
+            ],
+            [
+              "S. R. Bommai v. Union of India",
+              "1994",
+              "Secularism is a basic feature"
+            ],
+            [
+              "LIC of India v. Consumer Education and Research Centre",
+              "1995",
+              "Reaffirmed: integral part of the Constitution"
+            ],
+            [
+              "Balram Singh v. Union of India",
+              "2024",
+              "Challenge to the 1976 insertions dismissed"
+            ],
+            [
+              "Ambedkar, 25 November 1949",
+              "1949",
+              "Liberty, equality and fraternity as a 'union of trinity'"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Insertion during the Emergency",
+              "text": "'Socialist' and 'secular' were added in 1976 when the opposition was in detention; critics question the process, defenders say the values were always implicit."
+            },
+            {
+              "label": "Meaning of socialist",
+              "text": "Liberalisation since 1991 raises the question of what the word now requires; the Court reads it as welfare and equality of opportunity, not State ownership."
+            },
+            {
+              "label": "Meaning of secular",
+              "text": "Equal respect for all religions versus strict separation; both readings appear in judgments."
+            },
+            {
+              "label": "Retrospective date",
+              "text": "The amended text still carries the 1949 date, which some call an anomaly."
+            },
+            {
+              "label": "Non-enforceability",
+              "text": "Aspirations such as economic justice depend on Part IV and legislation."
+            },
+            {
+              "label": "Fraternity neglected",
+              "text": "The least litigated value, though social division is the commonest threat to the others."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Supreme Court (2024)",
+              "text": "Declined to reopen the 1976 insertions; Parliament's amending power extends to the Preamble."
+            },
+            {
+              "label": "Supreme Court (1994)",
+              "text": "States acting against secularism may face action under Article 356."
+            },
+            {
+              "label": "NCRWC (2002)",
+              "text": "No change to the Preamble recommended."
+            },
+            {
+              "label": "Constitutional morality",
+              "text": "Use the Preamble's values as the test in rights cases, as in recent equality and privacy rulings."
+            },
+            {
+              "label": "Civic education",
+              "text": "Reading of the Preamble in schools and on Constitution Day (26 November, observed since 2015)."
+            },
+            {
+              "label": "Legislative practice",
+              "text": "Statements of objects of welfare laws can cite the Preamble's aims to guide interpretation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The Preamble is the identity card of the Constitution.\" Discuss its significance and legal status. (15 marks)",
+          "steps": [
+            "Intro: quote the phrase (N. A. Palkhivala); source in the Objectives Resolution.",
+            "What it contains: authority, nature of State, objectives, date.",
+            "Legal status: Berubari (1960) to Kesavananda (1973) to LIC (1995).",
+            "Significance: interpretive key; source of basic features such as secularism (Bommai).",
+            "Limits: no power, no enforceable right; depends on Parts III and IV.",
+            "Debate: the 1976 insertions and the 2024 ruling.",
+            "Conclusion: a statement of purpose that disciplines interpretation.",
+            "For 10 marks: drop the debate head."
+          ],
+          "answer": "The Preamble binds no one directly, yet it shapes everything, because courts treat its values as the purpose against which laws and amendments are measured."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: significance of the Preamble; wants content, status and use, each with a case."
+            },
+            {
+              "angle": "Examine: whether the Preamble can be amended; wants Kesavananda and the 42nd Amendment."
+            },
+            {
+              "angle": "Critically analyse: relevance of 'socialist' after 1991; wants the judicial reading and both views."
+            },
+            {
+              "angle": "Explain: fraternity as a constitutional value; wants Ambedkar and dignity jurisprudence."
+            },
+            {
+              "angle": "Comment: 'secular' was implicit before 1976; wants Articles 25 to 28 and Bommai."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

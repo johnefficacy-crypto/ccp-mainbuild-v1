@@ -289,12 +289,14 @@ def test_apply_refuses_unverified_questions(tmp_path):
     assert rep["refused"] == [("q-1", "question_not_verified")]
 
 
-# ── the script and the drills page agree on which topics are parajumbles ──
+# ── the script and the English mapping agree on which topics are parajumbles ──
 
-def test_script_topics_match_the_drills_mapping():
-    js = (_REPO / "app/frontend/src/features/study/english-drills/drillModules.js").read_text()
-    pj_block = js[js.index('id: "pj"'):js.index('id: "err"')]
-    ids = re.findall(r'id: "([0-9a-f-]{36})"', pj_block)
+def test_script_topics_match_the_english_mapping():
+    # ENG-HUB-1: the parajumble alias set in englishTopicGroups.js succeeded
+    # the drills page's `pj` module.
+    js = (_REPO / "app/frontend/src/features/study/practice-hub/englishTopicGroups.js").read_text()
+    pj_block = js[js.index("PARAJUMBLE_ALIAS = "):js.index("ALIAS_SETS = ")]
+    ids = re.findall(r'"([0-9a-f-]{36})"', pj_block)
     assert tuple(ids) == bso.PARAJUMBLE_TOPIC_IDS
 
 

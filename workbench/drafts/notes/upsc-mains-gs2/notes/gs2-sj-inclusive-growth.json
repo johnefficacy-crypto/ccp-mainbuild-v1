@@ -1,0 +1,338 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-sj-inclusive-growth",
+  "title": "Inclusive growth: meaning, record and the social-justice test",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Social Justice: Welfare, Health, Education and Poverty",
+    "topic_id": "86b1ca12-453f-4328-b55d-4f64a3cc7fc2",
+    "microtopic_id": "b23fb7b4-e3ee-46bd-be5e-6973dc95f363",
+    "microtopic_name": "Inclusive growth"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Eleventh Five Year Plan (2007-12): Inclusive Growth, Volume I (Planning Commission)",
+    "Twelfth Five Year Plan (2012-17): Faster, More Inclusive and Sustainable Growth",
+    "Household Consumption Expenditure Survey 2022-23 (Ministry of Statistics and Programme Implementation)",
+    "National Multidimensional Poverty Index: A Progress Review 2023 (NITI Aayog)"
+  ],
+  "one_line": "Inclusive growth is growth that creates opportunity broadly and shares its gains; India has cut poverty sharply while facing unequal access to quality jobs, health, education and regional opportunity.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "define",
+      "prompt": "How did the Eleventh Plan define inclusive growth?",
+      "answer": "Growth that reduces poverty, creates employment, gives access to health, education and skills, and equalises opportunity, with good governance.",
+      "section_key": "core"
+    },
+    {
+      "key": "plans",
+      "prompt": "Which Plans made inclusion their theme?",
+      "answer": "Eleventh (2007-12): 'faster and more inclusive growth'; Twelfth (2012-17): 'faster, more inclusive and sustainable growth'.",
+      "section_key": "core"
+    },
+    {
+      "key": "elements",
+      "prompt": "Name the elements of inclusion.",
+      "answer": "Poverty reduction, employment, social and financial inclusion, regional balance, gender equity, environmental sustainability, participation.",
+      "section_key": "core"
+    },
+    {
+      "key": "kuznets",
+      "prompt": "What is the Kuznets hypothesis?",
+      "answer": "Inequality first rises and then falls as an economy develops: an inverted U.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "jdy",
+      "prompt": "What is PM Jan Dhan Yojana?",
+      "answer": "The 2014 financial-inclusion mission: basic accounts with RuPay card, insurance and overdraft; the base of direct benefit transfer.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sdg",
+      "prompt": "Which SDGs speak to inclusion?",
+      "answer": "SDG 8 (decent work and growth) and SDG 10 (reduced inequalities); the pledge to 'leave no one behind'.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "mpi",
+      "prompt": "How far has multidimensional poverty fallen?",
+      "answer": "From 24.85% in 2015-16 to 14.96% in 2019-21 (NITI Aayog, 2023).",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Inclusion has two sides: **participation** in growth (jobs, credit, skills, markets) and **sharing** of its results (services, transfers, security). In GS2 it is a social-justice idea; GS3 treats its economics."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constitutional root",
+              "text": "Articles 38 and 39: minimise inequalities; prevent concentration of wealth."
+            },
+            {
+              "label": "Approaches",
+              "text": "'Trickle-down' (growth first) versus direct attack on poverty; current policy mixes growth with targeted delivery."
+            },
+            {
+              "label": "Process and outcome",
+              "text": "Equal opportunity matters as well as reduced poverty."
+            },
+            {
+              "label": "Measures",
+              "text": "Poverty ratios, Gini coefficient, employment quality, access indicators, regional gaps."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Poverty",
+              "Sharp decline on consumption and multidimensional measures",
+              "NITI MPI; consumption surveys"
+            ],
+            [
+              "Inequality",
+              "Consumption inequality modest and falling in surveys; income and wealth concentration high in other studies",
+              "Different data give different pictures"
+            ],
+            [
+              "Employment",
+              "Growth has created fewer quality jobs than needed; informality persists",
+              "PLFS"
+            ],
+            [
+              "Financial inclusion",
+              "Near-universal bank accounts; credit and insurance lag",
+              "Jan Dhan; UPI"
+            ],
+            [
+              "Social groups",
+              "SC, ST, minorities and women trail on most indicators",
+              "NFHS; PLFS"
+            ],
+            [
+              "Regions",
+              "Southern and western States far ahead of the central and eastern belt",
+              "Aspirational Districts Programme"
+            ],
+            [
+              "Gender",
+              "Rising participation, large wage and asset gaps",
+              "Time Use Survey"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Eleventh Five Year Plan",
+              "2007",
+              "Adopted the term"
+            ],
+            [
+              "Rangarajan Committee on Financial Inclusion",
+              "2008",
+              "Definition and road map"
+            ],
+            [
+              "Socio-Economic and Caste Census",
+              "2011",
+              "Deprivation-based targeting"
+            ],
+            [
+              "Jan Dhan Yojana",
+              "2014",
+              "Financial inclusion at scale"
+            ],
+            [
+              "Aspirational Districts Programme",
+              "2018",
+              "Regional inclusion"
+            ],
+            [
+              "Household Consumption Expenditure Survey",
+              "2022-23",
+              "Rural-urban consumption gap narrowed to about 71%"
+            ],
+            [
+              "NITI Aayog MPI",
+              "2023",
+              "13.5 crore exited multidimensional poverty in five years"
+            ],
+            [
+              "Amartya Sen and Jean Dreze",
+              "2013",
+              "'An Uncertain Glory': growth without social investment"
+            ],
+            [
+              "Economic Survey 2023-24",
+              "2024",
+              "Jobs, skills and care economy as priorities"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Jobless or low-quality job growth",
+              "text": "Self-employment and unpaid family work have risen."
+            },
+            {
+              "label": "Inequality debate",
+              "text": "Some studies report record top-income shares; official consumption data and the Government point to falling inequality. Data sources and methods differ."
+            },
+            {
+              "label": "Regional divergence",
+              "text": "Richer States grow faster; migration is the adjustment."
+            },
+            {
+              "label": "Human capital",
+              "text": "Poor learning and health limit who can use opportunities."
+            },
+            {
+              "label": "Informality",
+              "text": "Little social security or bargaining power."
+            },
+            {
+              "label": "Digital divide",
+              "text": "Technology-led delivery can exclude those without access."
+            },
+            {
+              "label": "Fiscal trade-off",
+              "text": "Transfers versus investment in public goods."
+            },
+            {
+              "label": "Urban poor and migrants",
+              "text": "Fall between rural schemes and city services."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "JAM and direct transfers; housing, water, sanitation and energy access; food security; health insurance; credit for micro-enterprise."
+            },
+            {
+              "label": "Twelfth Plan",
+              "text": "Inclusion needs sustainable growth plus better delivery."
+            },
+            {
+              "label": "Economic Survey",
+              "text": "Labour-intensive manufacturing, skilling, women's participation."
+            },
+            {
+              "label": "Finance Commissions",
+              "text": "Equalising transfers to poorer States."
+            },
+            {
+              "label": "Proposal",
+              "text": "Universal basic services (health, education, social security floor)."
+            },
+            {
+              "label": "Data",
+              "text": "Regular income and consumption surveys to settle the inequality question."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Inclusive growth requires not only that the poor benefit from growth but that they participate in it.\" Examine India's record in this light. (15 marks)",
+          "steps": [
+            "Intro: Eleventh Plan definition; two sides of inclusion.",
+            "Benefit side: poverty decline, asset and service access, transfers.",
+            "Participation side: jobs, skills, credit, women's work, regional spread.",
+            "Where India lags: quality employment, human capital, regional and group gaps.",
+            "The inequality debate, stated with both data views.",
+            "Way forward: jobs strategy, human capital, social security floor, regional equalisation.",
+            "Conclusion: from entitlement to opportunity.",
+            "For 10 marks: two points per side, three measures."
+          ],
+          "answer": "India has made the poor beneficiaries of growth through transfers and basic assets; making them participants needs productive jobs and stronger human capital."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: inclusiveness of India's growth; wants benefit and participation evidence."
+            },
+            {
+              "angle": "Discuss: financial inclusion as a pillar; wants JAM and what remains."
+            },
+            {
+              "angle": "Critically analyse: has inequality risen; wants both data sets and their limits."
+            },
+            {
+              "angle": "Evaluate: regional imbalance and policy response; wants Finance Commission and aspirational districts."
+            },
+            {
+              "angle": "Comment: social justice and economic growth are complementary; wants Articles 38 and 39 and examples."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

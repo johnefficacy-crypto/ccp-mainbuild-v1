@@ -1,0 +1,351 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-inst-the-president",
+  "title": "The President: nominal head, real discretion and the limits of both",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Union and State Executive, Legislature and Judiciary",
+    "topic_id": "1df24f52-5774-44bf-b961-c53c030176b3",
+    "microtopic_id": "2ad0a29e-043e-4c11-b5e2-6ea63cd67426",
+    "microtopic_name": "The President"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 52 to 62, 72, 74, 111, 123 and 143",
+    "Shamsher Singh v. State of Punjab (1974); S. R. Bommai v. Union of India (1994)",
+    "Constitution (Forty-second and Forty-fourth Amendment) Acts, 1976 and 1978",
+    "Commission on Centre-State Relations (Sarkaria), Report (1988)"
+  ],
+  "one_line": "The President acts on ministerial advice under Article 74, but retains a narrow, situational discretion in hung Parliaments, in returning advice or Bills once, and as a constitutional conscience-keeper.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "art74",
+      "prompt": "What do the 42nd and 44th Amendments say on ministerial advice?",
+      "answer": "42nd (1976): the President 'shall' act on advice. 44th (1978): may ask for reconsideration once, then must act.",
+      "section_key": "core"
+    },
+    {
+      "key": "college",
+      "prompt": "Who elects the President?",
+      "answer": "Elected members of both Houses and of State Assemblies, including Delhi and Puducherry (70th Amendment, 1992); proportional representation by single transferable vote.",
+      "section_key": "core"
+    },
+    {
+      "key": "impeach",
+      "prompt": "How is the President removed?",
+      "answer": "Impeachment under Article 61 for 'violation of the Constitution': two-thirds of total membership of each House; 14 days' notice by one-fourth of members.",
+      "section_key": "core"
+    },
+    {
+      "key": "veto",
+      "prompt": "What are the President's vetoes over ordinary Bills?",
+      "answer": "Absolute, suspensive (return once) and pocket; no veto over constitutional amendments; Money Bills cannot be returned.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "pocket",
+      "prompt": "Which is the classic pocket veto?",
+      "answer": "Zail Singh kept the Indian Post Office (Amendment) Bill, 1986 pending; it was withdrawn in 1989.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "shamsher",
+      "prompt": "What did Shamsher Singh (1974) hold?",
+      "answer": "The President and Governors are formal heads who act on ministerial advice, save in well-known exceptional situations.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "pardon",
+      "prompt": "Is the pardoning power reviewable?",
+      "answer": "Yes, on limited grounds: non-application of mind, mala fides, irrelevant considerations (Kehar Singh, 1989; Epuru Sudhakar, 2006).",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Constituent Assembly chose a President who is the **head of State, not of the executive**: Ambedkar compared the office to the British Crown. Executive power vests in the President (Article 53) and is exercised **on the advice of the Council of Ministers**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Anchor",
+              "text": "Part V, Chapter I; oath to 'preserve, protect and defend the Constitution' (Article 60)."
+            },
+            {
+              "label": "Indirect election",
+              "text": "Keeps the office above party and reflects both Union and States."
+            },
+            {
+              "label": "Powers",
+              "text": "Executive, legislative (Articles 85, 111, 123), financial, judicial (72), diplomatic, military, emergency (352, 356, 360)."
+            },
+            {
+              "label": "Situational discretion",
+              "text": "Choosing a Prime Minister when no party has a majority; dissolving the Lok Sabha on a defeated ministry's advice; seeking reconsideration."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'The President and the Union Executive: Articles 52 to 78'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Constitutional head",
+              "Bound by advice; personal satisfaction is not required",
+              "Shamsher Singh (1974)"
+            ],
+            [
+              "Discretion",
+              "Arises where advice is absent or the ministry's majority is in doubt",
+              "1979, 1989, 1996, 1998 hung Houses"
+            ],
+            [
+              "Legislative",
+              "Ordinances are executive law-making subject to legislative approval",
+              "Article 123; Krishna Kumar Singh (2017)"
+            ],
+            [
+              "Veto",
+              "A delaying, not blocking, power",
+              "Article 111; Post Office Bill 1986"
+            ],
+            [
+              "Clemency",
+              "Exercised on advice; delay can itself be ground for commutation",
+              "Article 72; Shatrughan Chauhan (2014)"
+            ],
+            [
+              "Federal",
+              "Acts on State Bills reserved by Governors; President's Rule",
+              "Articles 201, 356; Bommai (1994)"
+            ],
+            [
+              "Moral authority",
+              "Can caution, advise and return",
+              "K. R. Narayanan returned Article 356 advice in 1997 and 1998"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Ambedkar in the Constituent Assembly",
+              "1948",
+              "President 'represents the nation but does not rule'"
+            ],
+            [
+              "Shamsher Singh v. State of Punjab",
+              "1974",
+              "Formal head"
+            ],
+            [
+              "Maru Ram v. Union of India",
+              "1980",
+              "Pardon is exercised on ministerial advice"
+            ],
+            [
+              "S. R. Bommai v. Union of India",
+              "1994",
+              "Article 356 proclamation reviewable"
+            ],
+            [
+              "Rameshwar Prasad v. Union of India",
+              "2006",
+              "Dissolution of the Bihar Assembly held unconstitutional"
+            ],
+            [
+              "Kehar Singh v. Union of India",
+              "1989",
+              "Scope and limited review of clemency"
+            ],
+            [
+              "Forty-fourth Amendment",
+              "1978",
+              "Right to return advice; written Cabinet advice for Article 352"
+            ],
+            [
+              "Sarkaria Commission",
+              "1988",
+              "Conventions for inviting a leader to form government"
+            ],
+            [
+              "Seventieth Amendment",
+              "1992",
+              "Delhi and Puducherry in the electoral college"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-president",
+              "claim": "President of India",
+              "value": "Droupadi Murmu, 15th President, in office since 25 July 2022; term ends July 2027",
+              "as_of": "2022-07-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "President's Secretariat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rubber stamp or guardian",
+              "text": "One view sees the office as ceremonial; another expects the President to check unconstitutional advice. The text supports only a limited check."
+            },
+            {
+              "label": "Ordinances",
+              "text": "Signing ordinances close to sessions invites the charge of bypassing Parliament."
+            },
+            {
+              "label": "Hung Parliament",
+              "text": "No codified order of preference; choices in 1979 and 1996 were criticised."
+            },
+            {
+              "label": "Mercy petitions",
+              "text": "No time limit; long pendency."
+            },
+            {
+              "label": "Reserved State Bills",
+              "text": "Article 201 sets no time limit for the President either."
+            },
+            {
+              "label": "Article 356",
+              "text": "Proclamations signed at night or on thin reports damaged the office's standing."
+            },
+            {
+              "label": "Election value",
+              "text": "Vote values still use the 1971 census (84th Amendment), until after 2026."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "44th Amendment safeguards; Bommai guidelines on Article 356."
+            },
+            {
+              "label": "Sarkaria Commission",
+              "text": "Invite, in order, a pre-poll alliance, the largest party, a post-poll coalition, then others."
+            },
+            {
+              "label": "Punchhi Commission",
+              "text": "Codify these conventions; time limits for decisions on reserved Bills."
+            },
+            {
+              "label": "Supreme Court (2014)",
+              "text": "Decide mercy petitions within a reasonable time; undue delay is ground for commutation."
+            },
+            {
+              "label": "Convention",
+              "text": "Use the power to return advice sparingly but visibly, with reasons."
+            },
+            {
+              "label": "NCRWC (2002)",
+              "text": "No change to the method of election or to Article 74."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The President of India is neither a rubber stamp nor a rival centre of power.\" Examine. (15 marks)",
+          "steps": [
+            "Intro: Articles 53 and 74; Ambedkar's description.",
+            "Bound by advice: 42nd and 44th Amendments; Shamsher Singh.",
+            "Real discretion: hung House, dissolution, return of advice and Bills, pocket veto.",
+            "Illustrations: 1986 Post Office Bill; 1997 and 1998 returns of Article 356 advice.",
+            "Limits and checks: impeachment, judicial review (Bommai, Rameshwar Prasad).",
+            "Conclusion: influence through advice and delay, not command.",
+            "For 10 marks: one illustration per head."
+          ],
+          "answer": "The office is nominal in routine government and consequential in constitutional doubt, where the power to ask, delay and return gives the President influence without rule."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: discretionary powers of the President; wants situations, not a list of all powers."
+            },
+            {
+              "angle": "Discuss: ordinance-making power and its misuse; wants Article 123 safeguards and cases."
+            },
+            {
+              "angle": "Critically analyse: pardoning power and judicial review; wants Maru Ram, Kehar Singh, delay."
+            },
+            {
+              "angle": "Compare: President of India and of the United States; wants election, tenure, executive role, veto."
+            },
+            {
+              "angle": "Comment: role in a hung Parliament; wants Sarkaria order of preference."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

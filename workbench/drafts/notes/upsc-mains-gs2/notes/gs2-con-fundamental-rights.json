@@ -1,0 +1,341 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-con-fundamental-rights",
+  "title": "Fundamental Rights: scope, restrictions and expanding interpretation",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Indian Constitution",
+    "topic_id": "d9659825-4cb8-4cbc-8433-ac51db23b96c",
+    "microtopic_id": "0d381e5b-0f91-43a4-9cca-890a9d42de16",
+    "microtopic_name": "Fundamental Rights"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Part III, Articles 12 to 35",
+    "Maneka Gandhi v. Union of India (1978); K. S. Puttaswamy v. Union of India (2017)",
+    "NCERT Class XI, Indian Constitution at Work, chapter 2",
+    "National Commission to Review the Working of the Constitution, Report (2002), chapter 3"
+  ],
+  "one_line": "Part III limits State power through six groups of justiciable rights; since 1978 the Court has read Articles 14, 19 and 21 together, widening rights while Parliament keeps power to restrict them reasonably.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "groups",
+      "prompt": "Name the six groups of Fundamental Rights.",
+      "answer": "Equality (14-18), freedom (19-22), against exploitation (23-24), religion (25-28), cultural and educational (29-30), constitutional remedies (32).",
+      "section_key": "core"
+    },
+    {
+      "key": "state",
+      "prompt": "Against whom do Fundamental Rights run?",
+      "answer": "Mainly the 'State' under Article 12; Articles 15(2), 17, 23 and 24 also bind private persons.",
+      "section_key": "core"
+    },
+    {
+      "key": "art13",
+      "prompt": "What does Article 13 do?",
+      "answer": "Makes laws inconsistent with Part III void to that extent: the textual basis of judicial review.",
+      "section_key": "core"
+    },
+    {
+      "key": "golden",
+      "prompt": "What is the 'golden triangle'?",
+      "answer": "Articles 14, 19 and 21 read together: a law restricting liberty must be just, fair and reasonable (Maneka Gandhi, 1978).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "suspend",
+      "prompt": "Which rights cannot be suspended during an Emergency?",
+      "answer": "Articles 20 and 21, after the 44th Amendment, 1978 (Article 359).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "privacy",
+      "prompt": "Which case made privacy a fundamental right?",
+      "answer": "K. S. Puttaswamy (2017), nine judges, unanimous; tests of legality, legitimate aim and proportionality.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "citizens",
+      "prompt": "Which rights are for citizens only?",
+      "answer": "Articles 15, 16, 19, 29 and 30.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Fundamental Rights are **justiciable limits on the State**, enforceable directly in the Supreme Court under **Article 32**, which Ambedkar called the 'heart and soul' of the Constitution."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Anchor",
+              "text": "Part III, Articles 12 to 35; inspired by the US Bill of Rights."
+            },
+            {
+              "label": "Not absolute",
+              "text": "Each freedom in Article 19(1) has listed grounds of reasonable restriction in 19(2) to (6)."
+            },
+            {
+              "label": "Amendable",
+              "text": "Under Article 368, but not so as to damage the basic structure (1973)."
+            },
+            {
+              "label": "Property",
+              "text": "Removed from Part III by the 44th Amendment, 1978; now Article 300A."
+            },
+            {
+              "label": "Added",
+              "text": "Article 21A, education for ages 6 to 14 (86th Amendment, 2002)."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims notes 'Fundamental Rights: Articles 12 to 35 at a glance' and 'Right to life and personal liberty: Articles 20, 21, 21A and 22'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Equality",
+              "Article 14 forbids arbitrariness, not only discrimination",
+              "E. P. Royappa (1974); reservation within Articles 15 and 16"
+            ],
+            [
+              "Liberty",
+              "'Procedure established by law' now means fair procedure",
+              "Maneka Gandhi (1978)"
+            ],
+            [
+              "Dignity",
+              "Article 21 covers livelihood, health, shelter, privacy, environment",
+              "Puttaswamy (2017)"
+            ],
+            [
+              "Expression",
+              "Vague or overbroad curbs on speech are void",
+              "Shreya Singhal (2015), Section 66A struck down"
+            ],
+            [
+              "Religion",
+              "Individual freedom subject to public order, morality, health and other rights",
+              "Articles 25 and 26"
+            ],
+            [
+              "Emergency",
+              "Article 19 suspended automatically in war emergencies; 20 and 21 never",
+              "Articles 358, 359"
+            ],
+            [
+              "Horizontal reach",
+              "Some rights bind private actors",
+              "Articles 15(2), 17, 23, 24"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "A. K. Gopalan v. State of Madras",
+              "1950",
+              "Early view: each right a separate code; later overruled"
+            ],
+            [
+              "Maneka Gandhi v. Union of India",
+              "1978",
+              "Golden triangle; due process read into Article 21"
+            ],
+            [
+              "Kesavananda Bharati v. State of Kerala",
+              "1973",
+              "Rights amendable, basic structure not"
+            ],
+            [
+              "K. S. Puttaswamy v. Union of India",
+              "2017",
+              "Privacy; proportionality test"
+            ],
+            [
+              "Navtej Singh Johar v. Union of India",
+              "2018",
+              "Constitutional morality over social morality; Section 377 read down"
+            ],
+            [
+              "Forty-fourth Amendment",
+              "1978",
+              "Property out of Part III; Articles 20 and 21 made non-suspendable"
+            ],
+            [
+              "Eighty-sixth Amendment",
+              "2002",
+              "Article 21A; RTE Act 2009"
+            ],
+            [
+              "103rd Amendment",
+              "2019",
+              "10% reservation for economically weaker sections; upheld in 2022"
+            ],
+            [
+              "Digital Personal Data Protection Act",
+              "2023",
+              "Statutory follow-up to the privacy ruling"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Preventive detention",
+              "text": "Article 22 permits detention without trial; a peacetime power rare in democracies."
+            },
+            {
+              "label": "Broad restrictions",
+              "text": "Grounds such as 'public order' and 'sovereignty and integrity' support sedition-type and internet-shutdown laws."
+            },
+            {
+              "label": "Undertrials",
+              "text": "Long pre-trial custody under special statutes tests Article 21's promise of speedy trial."
+            },
+            {
+              "label": "Rights in conflict",
+              "text": "Free speech versus reputation, religion versus gender equality, privacy versus transparency."
+            },
+            {
+              "label": "Access",
+              "text": "Enforcement depends on reaching a constitutional court; pendency blunts the remedy."
+            },
+            {
+              "label": "Non-State power",
+              "text": "Platforms and employers affect speech and privacy but are mostly outside Article 12."
+            },
+            {
+              "label": "Socio-economic gap",
+              "text": "Formal equality coexists with caste and gender disadvantage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Supreme Court (2020)",
+              "text": "Indefinite internet suspension is impermissible; orders must be published and proportionate (Anuradha Bhasin)."
+            },
+            {
+              "label": "Supreme Court (2022)",
+              "text": "Sedition proceedings under Section 124A kept in abeyance pending review."
+            },
+            {
+              "label": "Law Commission, 267th Report (2017)",
+              "text": "Define and penalise hate speech narrowly."
+            },
+            {
+              "label": "NCRWC (2002)",
+              "text": "Add explicit rights against torture and to privacy, and narrow preventive detention."
+            },
+            {
+              "label": "Legislature",
+              "text": "Rights-giving statutes (RTE 2009, Rights of Persons with Disabilities Act 2016, Transgender Persons Act 2019)."
+            },
+            {
+              "label": "Proportionality",
+              "text": "Apply the four-part test consistently to every restriction."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The scope of Article 21 has been widened to make it a reservoir of rights.\" Examine, and assess the limits of this approach. (15 marks)",
+          "steps": [
+            "Intro: text of Article 21; Gopalan's narrow reading.",
+            "Turn: Maneka Gandhi (1978), fair procedure, link with Articles 14 and 19.",
+            "Expansion: livelihood, health, education (now 21A), environment, privacy (2017), dignity (2018).",
+            "Effect: Directive Principles made enforceable through Article 21.",
+            "Limits: unenforced declarations, judicial policy-making, resource constraints, continuing preventive detention.",
+            "Conclusion: expansion needs legislation and budgets to become real.",
+            "For 10 marks: give three expansions and two limits."
+          ],
+          "answer": "Reading liberty with equality and dignity turned Article 21 into the main vehicle for unenumerated rights, but declarations bite only where statutes and budgets follow."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: expansion of Article 21; wants the cases in sequence and a limit."
+            },
+            {
+              "angle": "Discuss: reasonable restrictions on free speech; wants Article 19(2) grounds and the proportionality test."
+            },
+            {
+              "angle": "Critically analyse: preventive detention in a democracy; wants Article 22 safeguards and misuse data sparingly."
+            },
+            {
+              "angle": "Comment: constitutional morality; wants Navtej Johar and the objection that it is undefined."
+            },
+            {
+              "angle": "Analyse: privacy after Puttaswamy; wants the three tests and the 2023 data law."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-ir-evolution-and-principles-of-foreign-policy",
+  "title": "Indian foreign policy: evolution and guiding principles",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "International Relations",
+    "topic_id": "e39578ed-7ff2-4e3b-b45e-e2a031237f40",
+    "microtopic_id": "c5596c08-4ed2-4fc7-9809-3749d1d42e1d",
+    "microtopic_name": "Evolution and key principles of Indian foreign policy"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Article 51",
+    "Agreement on Trade and Intercourse between the Tibet Region of China and India (29 April 1954): Panchsheel",
+    "Treaty of Peace, Friendship and Cooperation between India and the USSR (9 August 1971)",
+    "Ministry of External Affairs, Annual Report 2024-25"
+  ],
+  "one_line": "India's foreign policy has moved from non-alignment to multi-alignment while keeping one constant, strategic autonomy: the freedom to decide each issue on national interest.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "art51",
+      "prompt": "What does Article 51 direct?",
+      "answer": "Promote international peace and security, just and honourable relations, respect for international law and treaty obligations, and settlement of disputes by arbitration.",
+      "section_key": "core"
+    },
+    {
+      "key": "panchsheel",
+      "prompt": "What are the five principles of Panchsheel (1954)?",
+      "answer": "Mutual respect for territorial integrity and sovereignty, non-aggression, non-interference, equality and mutual benefit, peaceful coexistence.",
+      "section_key": "core"
+    },
+    {
+      "key": "nam",
+      "prompt": "When and where was the Non-Aligned Movement founded?",
+      "answer": "Belgrade, 1961, after the Bandung Conference of 1955; Nehru, Nasser, Tito, Sukarno and Nkrumah were its founders.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "gujral",
+      "prompt": "What is the Gujral Doctrine (1996)?",
+      "answer": "Five principles for the neighbourhood, chiefly non-reciprocity towards smaller neighbours and non-interference.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nuclear",
+      "prompt": "What are the pillars of India's nuclear doctrine (2003)?",
+      "answer": "Credible minimum deterrence, no first use, massive retaliation to a nuclear attack, civilian political control.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "acteast",
+      "prompt": "When did Look East become Act East?",
+      "answer": "Look East began in 1992; it was upgraded to Act East in November 2014.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "autonomy",
+      "prompt": "What is strategic autonomy?",
+      "answer": "Independent decision-making on foreign and security policy without binding alliance commitments; today practised as multi-alignment.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Determinants: **geography** (Himalayan frontier, Indian Ocean), **history** (anti-colonialism), **economy** (energy, trade, technology needs), **domestic politics** and the **international system**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Principles",
+              "text": "Panchsheel, non-alignment, anti-colonialism and anti-racism, peaceful settlement of disputes, support for the UN, disarmament."
+            },
+            {
+              "label": "Constants",
+              "text": "Strategic autonomy; primacy of the neighbourhood; development as the purpose of diplomacy."
+            },
+            {
+              "label": "Change",
+              "text": "From idealism to pragmatism after 1962 and 1991; from 'balancing' to 'leading' power in official usage since 2015."
+            },
+            {
+              "label": "Recent official vocabulary",
+              "text": "Neighbourhood First, Act East, Link West, SAGAR and MAHASAGAR, Vishwa Bandhu, Global South."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Features",
+            "Marker"
+          ],
+          "rows": [
+            [
+              "1947-62: idealist non-alignment",
+              "Panchsheel, Asian solidarity, UN activism",
+              "Ended by the 1962 war with China"
+            ],
+            [
+              "1962-71: realism and recovery",
+              "Defence build-up; 1965 war; tilt towards the USSR",
+              "Indo-Soviet Treaty, 9 August 1971"
+            ],
+            [
+              "1971-91: regional assertion",
+              "Bangladesh 1971; Pokhran-I 1974; IPKF in Sri Lanka 1987",
+              "Simla Agreement 1972"
+            ],
+            [
+              "1991-98: economic turn",
+              "Liberalisation; Look East; relations with Israel (1992)",
+              "Gujral Doctrine 1996"
+            ],
+            [
+              "1998-2014: nuclear and strategic partnerships",
+              "Pokhran-II; Indo-US civil nuclear deal",
+              "NSG waiver, September 2008"
+            ],
+            [
+              "2014 onward: multi-alignment",
+              "Quad and BRICS together; neighbourhood and Indo-Pacific focus",
+              "G20 presidency 2023"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Nehru's broadcast",
+              "7 September 1946",
+              "First statement of non-alignment: keep away from power blocs"
+            ],
+            [
+              "Panchsheel Agreement",
+              "1954",
+              "Five principles"
+            ],
+            [
+              "Bandung Conference",
+              "1955",
+              "Afro-Asian solidarity"
+            ],
+            [
+              "Indo-Soviet Treaty",
+              "1971",
+              "Security hedge without alliance"
+            ],
+            [
+              "Gujral Doctrine",
+              "1996",
+              "Neighbourhood generosity"
+            ],
+            [
+              "Draft Nuclear Doctrine; Cabinet note",
+              "1999; 2003",
+              "No first use"
+            ],
+            [
+              "Indo-US 123 Agreement",
+              "2008",
+              "End of nuclear isolation"
+            ],
+            [
+              "SAGAR",
+              "2015",
+              "Security and Growth for All in the Region"
+            ],
+            [
+              "S. Jaishankar, 'The India Way'",
+              "2020",
+              "Six phases; 'engage America, manage China, cultivate Europe, reassure Russia'"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-mahasagar",
+              "claim": "MAHASAGAR vision",
+              "value": "Announced at Port Louis, March 2025: Mutual and Holistic Advancement for Security and Growth Across Regions",
+              "as_of": "2025-03-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of External Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Autonomy under pressure",
+              "text": "Sanctions regimes and tariff coercion test the Russia and Iran relationships."
+            },
+            {
+              "label": "China",
+              "text": "Border stand-off since 2020 and a large trade deficit limit options."
+            },
+            {
+              "label": "Neighbourhood",
+              "text": "Political change in Bangladesh, Nepal, Sri Lanka and Maldives requires constant recalibration."
+            },
+            {
+              "label": "Capacity",
+              "text": "A small diplomatic corps for a rising power's agenda."
+            },
+            {
+              "label": "Values versus interests",
+              "text": "Positions on Ukraine, Myanmar and West Asia draw criticism from both directions; India's stated line is dialogue and diplomacy."
+            },
+            {
+              "label": "Economic statecraft",
+              "text": "Trade openness lags strategic ambition (exit from RCEP, 2019)."
+            },
+            {
+              "label": "Terrorism",
+              "text": "Cross-border attacks force crisis responses that interrupt diplomacy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Network of strategic partnerships; free-trade agreements since 2021; Voice of Global South summits; first-responder role in disasters and evacuations."
+            },
+            {
+              "label": "Stated policy",
+              "text": "Multi-alignment: issue-based coalitions without alliance."
+            },
+            {
+              "label": "Stated policy",
+              "text": "Zero tolerance for terrorism; talks and terror cannot go together."
+            },
+            {
+              "label": "Parliamentary Standing Committee on External Affairs",
+              "text": "Enlarge the foreign service and development-partnership budget."
+            },
+            {
+              "label": "Economic",
+              "text": "Use trade pacts, connectivity and technology partnerships as tools."
+            },
+            {
+              "label": "Neighbourhood",
+              "text": "Deliver projects on time; keep non-reciprocity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"From non-alignment to multi-alignment, the means of Indian foreign policy have changed but its end, strategic autonomy, has not.\" Discuss. (15 marks)",
+          "steps": [
+            "Intro: Article 51; define strategic autonomy.",
+            "Non-alignment: context of the Cold War; Panchsheel, NAM; limits shown in 1962 and 1971.",
+            "Transition: 1991 reforms, 1998 tests, 2008 nuclear deal.",
+            "Multi-alignment: Quad with BRICS and SCO; Russia ties alongside the US partnership.",
+            "Continuity: no alliances, independent positions (Ukraine), development focus.",
+            "Tests: China, sanctions, tariffs, neighbourhood.",
+            "Conclusion: autonomy now rests on capability more than on distance.",
+            "For 10 marks: three phases, two tests."
+          ],
+          "answer": "Non-alignment kept India out of others' quarrels; multi-alignment brings India into many partnerships at once, and both serve the same aim of deciding independently."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: continuity and change in Indian foreign policy; wants phases and constants."
+            },
+            {
+              "angle": "Examine: relevance of non-alignment today; wants NAM's decline and autonomy's survival."
+            },
+            {
+              "angle": "Critically analyse: multi-alignment; wants benefits and the risk of being trusted by none."
+            },
+            {
+              "angle": "Evaluate: Neighbourhood First; wants intent, record, constraints."
+            },
+            {
+              "angle": "Comment: India as a 'leading power' and voice of the Global South; wants initiatives and limits."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

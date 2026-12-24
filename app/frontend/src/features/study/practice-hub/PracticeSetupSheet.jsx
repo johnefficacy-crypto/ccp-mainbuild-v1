@@ -170,9 +170,10 @@ export default function PracticeSetupSheet({ target, onClose, onStart, busy = fa
 
 PracticeSetupSheet.propTypes = {
   target: PropTypes.shape({
-    scope: PropTypes.oneOf(["topic", "subject"]).isRequired,
+    scope: PropTypes.oneOf(["topic", "subject", "topics"]).isRequired,
     subjectName: PropTypes.string,
     topicId: PropTypes.string,
+    topicIds: PropTypes.arrayOf(PropTypes.string),
     topicName: PropTypes.string,
     bands: PropTypes.arrayOf(PropTypes.string),
   }),

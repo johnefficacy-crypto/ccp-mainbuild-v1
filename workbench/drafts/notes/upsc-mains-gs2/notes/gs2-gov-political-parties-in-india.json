@@ -1,0 +1,347 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-gov-political-parties-in-india",
+  "title": "Political parties: regulation, finance and inner-party democracy",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Governance, Government Policies and Development Processes",
+    "topic_id": "15d17127-122d-4580-9728-8e53e91438d1",
+    "microtopic_id": "4f0aa90b-bb3e-4e5c-abfa-70a39be2cca7",
+    "microtopic_name": "Political parties in India"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Representation of the People Act, 1951: Sections 29A, 29B, 29C and 77",
+    "Election Symbols (Reservation and Allotment) Order, 1968",
+    "Law Commission of India, 170th Report (1999) and 255th Report (2015)",
+    "Association for Democratic Reforms v. Union of India (2024)"
+  ],
+  "one_line": "Parties are the working machinery of representative democracy but are almost unregulated internally: the law registers them and gives symbols, yet says little on how they choose leaders, candidates or raise money.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "text",
+      "prompt": "Where does the Constitution mention political parties?",
+      "answer": "Only in the Tenth Schedule (1985); the original text was silent.",
+      "section_key": "core"
+    },
+    {
+      "key": "s29a",
+      "prompt": "What does Section 29A require?",
+      "answer": "Registration with the Election Commission, with a pledge of allegiance to the Constitution, socialism, secularism, democracy and India's integrity.",
+      "section_key": "core"
+    },
+    {
+      "key": "national",
+      "prompt": "How does a party become a national party?",
+      "answer": "Under the 1968 Symbols Order: for example 6% of votes in four States plus four Lok Sabha seats, or 2% of Lok Sabha seats from three States, or State-party status in four States.",
+      "section_key": "core"
+    },
+    {
+      "key": "s29c",
+      "prompt": "What must parties disclose under Section 29C?",
+      "answer": "Donations above ₹20,000 in an annual report to the Election Commission, to keep their tax exemption.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "cash",
+      "prompt": "What is the cash donation limit?",
+      "answer": "₹2,000 from one person, since the Finance Act, 2017.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "cic",
+      "prompt": "What did the CIC rule in 2013?",
+      "answer": "Six national parties are 'public authorities' under the RTI Act; the parties have not complied and the issue is before the Supreme Court.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "bonds",
+      "prompt": "Why were electoral bonds struck down?",
+      "answer": "Anonymous, unlimited corporate funding violated the voter's right to information; proportionality test failed (2024).",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A political party aggregates interests, selects candidates, forms government or opposition and educates voters. India has a **multi-party system** with national, State and registered unrecognised parties."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Legal anchor",
+              "text": "Section 29A, RPA 1951; Symbols Order 1968; Tenth Schedule."
+            },
+            {
+              "label": "Privileges of recognition",
+              "text": "Reserved symbol, free broadcast time, copies of rolls, more star campaigners."
+            },
+            {
+              "label": "Funding sources",
+              "text": "Membership, donations, electoral trusts (2013 scheme), corporate contributions (Section 182, Companies Act)."
+            },
+            {
+              "label": "Tax",
+              "text": "Income exempt under Section 13A of the Income-tax Act if accounts are audited and reports filed."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'Political parties and the anti-defection law'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Internal democracy",
+              "No law requires elections for party posts or open candidate selection",
+              "Leadership often dynastic or nominated"
+            ],
+            [
+              "Finance",
+              "Large share of income from undisclosed sources",
+              "Donations below ₹20,000 need no donor name"
+            ],
+            [
+              "Regulation",
+              "Commission can register but not deregister or audit",
+              "Section 29A gap"
+            ],
+            [
+              "Ideology and identity",
+              "Caste, region and religion organise many parties",
+              "Regional parties govern many States"
+            ],
+            [
+              "Federalisation",
+              "State parties shape national coalitions",
+              "1989 to 2014; again after 2024"
+            ],
+            [
+              "Technology",
+              "Data-driven campaigns and social media",
+              "Spending outside candidate limits"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Election Symbols Order",
+              "1968",
+              "Recognition and symbols; paragraph 15 on splits"
+            ],
+            [
+              "Law Commission, 170th Report",
+              "1999",
+              "A law on internal democracy, accounts and audits"
+            ],
+            [
+              "NCRWC",
+              "2002",
+              "Comprehensive law regulating parties"
+            ],
+            [
+              "Second ARC, 4th Report",
+              "2007",
+              "Partial State funding; audit of party accounts"
+            ],
+            [
+              "Central Information Commission order",
+              "2013",
+              "Parties as public authorities"
+            ],
+            [
+              "Law Commission, 255th Report",
+              "2015",
+              "Disclosure, penalties, cap on anonymous income"
+            ],
+            [
+              "ADR v. Union of India",
+              "2024",
+              "Electoral bonds void; unlimited corporate donations provision struck down"
+            ],
+            [
+              "Sadiq Ali v. Election Commission",
+              "1971",
+              "Test of majority in organisation and legislature wings in a split"
+            ],
+            [
+              "German Political Parties Act",
+              "1967",
+              "Comparative model for mandated internal democracy"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-national",
+              "claim": "Recognised national parties",
+              "value": "Six: BJP, Indian National Congress, CPI(M), Bahujan Samaj Party, National People's Party, Aam Aadmi Party",
+              "as_of": "2023-04-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Election Commission of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Opacity of funds",
+              "text": "Even after the bonds verdict, most donations can remain below disclosure thresholds or come through trusts."
+            },
+            {
+              "label": "Corporate influence",
+              "text": "Removal of the 7.5% cap in 2017 was reversed by the Court; the quid pro quo risk remains."
+            },
+            {
+              "label": "Dynasty and high command",
+              "text": "Ticket distribution and leadership are centralised across parties."
+            },
+            {
+              "label": "Criminalisation",
+              "text": "Parties field candidates with serious cases, citing winnability."
+            },
+            {
+              "label": "RTI resistance",
+              "text": "Parties argue disclosure would expose strategy; transparency advocates cite public funding through tax exemption and land."
+            },
+            {
+              "label": "Proliferation",
+              "text": "Thousands of registered unrecognised parties, some used for tax evasion."
+            },
+            {
+              "label": "Manifesto accountability",
+              "text": "No mechanism to hold parties to promises."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Disclosure affidavits; cash limit of ₹2,000; delisting drives against inactive parties."
+            },
+            {
+              "label": "Law Commission (1999, 2015)",
+              "text": "Statute on party constitution, internal elections, audited accounts by CAG-empanelled auditors."
+            },
+            {
+              "label": "Second ARC and Indrajit Gupta Committee",
+              "text": "Partial State funding in kind for recognised parties."
+            },
+            {
+              "label": "Election Commission",
+              "text": "Power to deregister; lower disclosure threshold; cap on anonymous receipts at 20% of income or ₹20 crore."
+            },
+            {
+              "label": "Proposal",
+              "text": "Bring parties under RTI for finances and candidate selection."
+            },
+            {
+              "label": "Convention",
+              "text": "Primaries or member ballots for candidate selection."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Democracy within political parties is essential for democracy in the country.\" In this light, examine the need for a law regulating political parties in India. (15 marks)",
+          "steps": [
+            "Intro: parties as the link between citizen and State; legal silence beyond Section 29A.",
+            "Deficits: internal elections, candidate selection, finance, criminal candidates.",
+            "Consequences: dynasty, weak accountability, policy capture.",
+            "Existing checks: Commission, disclosure, courts (2024 ruling).",
+            "Case for a law: Law Commission 170th and 255th; German model.",
+            "Cautions: State control of parties; autonomy of association under Article 19(1)(c).",
+            "Conclusion: minimal statutory standards with an independent regulator.",
+            "For 10 marks: three deficits, two proposals, one caution."
+          ],
+          "answer": "Parties wield public power while governed as private clubs; a light statute on internal elections and audited finance would align them with the democracy they operate."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: need for inner-party democracy; wants deficits and Law Commission proposals."
+            },
+            {
+              "angle": "Critically analyse: political funding after the 2024 verdict; wants what changed and what did not."
+            },
+            {
+              "angle": "Discuss: should parties be under the RTI Act; wants CIC order and both positions."
+            },
+            {
+              "angle": "Evaluate: State funding of elections; wants Indrajit Gupta and Second ARC, with objections."
+            },
+            {
+              "angle": "Comment: role of regional parties in a federal polity; wants representation and bargaining."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

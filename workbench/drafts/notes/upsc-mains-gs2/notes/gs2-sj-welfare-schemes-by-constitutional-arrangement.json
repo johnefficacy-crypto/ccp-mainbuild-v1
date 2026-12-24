@@ -1,0 +1,338 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-sj-welfare-schemes-by-constitutional-arrangement",
+  "title": "Welfare schemes and the Constitution: who may do what, and under which provision",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Social Justice: Welfare, Health, Education and Poverty",
+    "topic_id": "86b1ca12-453f-4328-b55d-4f64a3cc7fc2",
+    "microtopic_id": "486d9558-b45c-4b18-bd76-313104277b4a",
+    "microtopic_name": "Welfare schemes by constitutional arrangement"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 38 to 47, 245 to 246, 275, 282 and the Seventh Schedule",
+    "Report of the Sub-Group of Chief Ministers on Rationalisation of Centrally Sponsored Schemes (NITI Aayog, 2015)",
+    "Bhim Singh v. Union of India (2010)",
+    "Report of the Fifteenth Finance Commission (2020), chapter on Union transfers"
+  ],
+  "one_line": "Welfare flows from the Directive Principles, but which government designs, funds and delivers it depends on the Seventh Schedule, Article 282 grants and scheme type; this arrangement explains most Centre-State disputes over welfare.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "types",
+      "prompt": "Distinguish Central Sector and Centrally Sponsored Schemes.",
+      "answer": "Central Sector: fully funded and run by the Union on Union List subjects or by choice (PM-KISAN). Centrally Sponsored: cost shared, implemented by States, mostly on State or Concurrent subjects.",
+      "section_key": "core"
+    },
+    {
+      "key": "art282",
+      "prompt": "What is Article 282?",
+      "answer": "The Union or a State may make grants for any public purpose even if outside its legislative competence: the legal base of most scheme transfers.",
+      "section_key": "core"
+    },
+    {
+      "key": "core",
+      "prompt": "What are 'core of the core' schemes?",
+      "answer": "Six umbrella schemes with protected funding: rural employment guarantee, NSAP, and umbrella schemes for SCs, STs, minorities and other vulnerable groups.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ratios",
+      "prompt": "What are the usual sharing ratios?",
+      "answer": "Core schemes: 60:40; 90:10 for north-eastern and Himalayan States; 100% for Union Territories without legislatures.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bhim",
+      "prompt": "What did Bhim Singh (2010) decide?",
+      "answer": "MPLADS is valid; Article 282 can support Union spending on a public purpose, and separation of powers is not breached.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "lists",
+      "prompt": "Which welfare subjects are in which List?",
+      "answer": "State: public health, agriculture, land, water. Concurrent: education, social security, labour welfare, economic and social planning. Union: none of the main welfare heads.",
+      "section_key": "core"
+    },
+    {
+      "key": "rights",
+      "prompt": "Name four welfare entitlements made statutory.",
+      "answer": "Work (2005), education (2009), food (2013), forest rights (2006).",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The unit asks how welfare maps onto the **constitutional scheme**. Three layers decide it."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Mandate",
+              "text": "Directive Principles tell 'the State' (Union and States alike, Article 36) what to pursue; Fundamental Rights (21, 21A) make part of it enforceable."
+            },
+            {
+              "label": "Competence",
+              "text": "The Seventh Schedule places most welfare subjects with States or both."
+            },
+            {
+              "label": "Money",
+              "text": "The Union has the buoyant taxes; it funds welfare in State subjects through Finance Commission transfers (Articles 270, 275) and scheme grants (Article 282)."
+            },
+            {
+              "label": "Result",
+              "text": "A system where the Union designs and co-funds, and States and local bodies deliver."
+            },
+            {
+              "label": "Special provisions",
+              "text": "Articles 15(3), 15(4), 46, 243G and 243W tie welfare to particular groups and tiers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Provision",
+            "Directive",
+            "Scheme or law giving effect"
+          ],
+          "rows": [
+            [
+              "Article 39(a), 41",
+              "Livelihood and right to work",
+              "Rural employment guarantee; livelihoods missions"
+            ],
+            [
+              "Article 39(e), (f), 45",
+              "Children's health, early care and education",
+              "ICDS and Poshan 2.0; RTE under Article 21A"
+            ],
+            [
+              "Article 42",
+              "Maternity relief; humane work conditions",
+              "Maternity Benefit Act; PMMVY"
+            ],
+            [
+              "Article 43, 43B",
+              "Living wage; cooperatives",
+              "Code on Wages; cooperative schemes"
+            ],
+            [
+              "Article 46",
+              "Educational and economic interests of SCs, STs, weaker sections",
+              "Scholarships; earmarked budgets"
+            ],
+            [
+              "Article 47",
+              "Nutrition and public health",
+              "NFSA; National Health Mission"
+            ],
+            [
+              "Article 39A, 40",
+              "Legal aid; panchayats",
+              "Legal Services Authorities Act; 73rd Amendment"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Article 282",
+              "1950",
+              "Discretionary grants; meant as residual, now the main channel"
+            ],
+            [
+              "B. K. Chaturvedi Committee",
+              "2011",
+              "Restructuring Centrally Sponsored Schemes"
+            ],
+            [
+              "Fourteenth Finance Commission",
+              "2015",
+              "Higher untied devolution; fewer tied grants intended"
+            ],
+            [
+              "Sub-Group of Chief Ministers",
+              "2015",
+              "Core of the core, core, optional"
+            ],
+            [
+              "Bhim Singh v. Union of India",
+              "2010",
+              "Scope of Article 282"
+            ],
+            [
+              "Sarkaria Commission",
+              "1988",
+              "Keep Centrally Sponsored Schemes to a minimum; consult States"
+            ],
+            [
+              "Punchhi Commission",
+              "2010",
+              "Flexibility and State-specific design"
+            ],
+            [
+              "Fifteenth Finance Commission",
+              "2020",
+              "Threshold funding; evaluate and prune schemes"
+            ],
+            [
+              "Single Nodal Agency system",
+              "2021",
+              "Just-in-time release of scheme funds to States"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Design by the tier that does not deliver",
+              "text": "Union norms for State subjects reduce flexibility."
+            },
+            {
+              "label": "Matching burden",
+              "text": "Poorer States struggle to put up their share and lose central funds."
+            },
+            {
+              "label": "Article 282 as main road",
+              "text": "A discretionary provision carries large transfers outside Finance Commission formulae."
+            },
+            {
+              "label": "Branding and conditions",
+              "text": "Disputes over naming, logos and compliance have delayed releases."
+            },
+            {
+              "label": "Cesses and surcharges",
+              "text": "Fund Union schemes but are not shared with States."
+            },
+            {
+              "label": "Local bodies bypassed",
+              "text": "Functions in the Eleventh and Twelfth Schedules are run by line departments."
+            },
+            {
+              "label": "Rights without resources",
+              "text": "Statutory entitlements impose costs on States that did not legislate them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Rationalisation of schemes with each Finance Commission cycle; flexi-funds within schemes; Single Nodal Agency."
+            },
+            {
+              "label": "Sarkaria and Punchhi Commissions",
+              "text": "Fewer schemes, more consultation, State-specific flexibility."
+            },
+            {
+              "label": "Sub-Group of Chief Ministers",
+              "text": "At least a quarter of scheme funds as flexi-fund."
+            },
+            {
+              "label": "Fifteenth Finance Commission",
+              "text": "Stable financing and independent evaluation."
+            },
+            {
+              "label": "Inter-State Council and NITI Governing Council",
+              "text": "Decide scheme architecture jointly."
+            },
+            {
+              "label": "Proposal",
+              "text": "Route more welfare money as untied transfers with outcome reporting."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Welfare in India is constitutionally a shared responsibility, but fiscally and administratively it is Union-led.\" Examine the implications for federalism. (15 marks)",
+          "steps": [
+            "Intro: Directive Principles bind both levels; Seventh Schedule placement.",
+            "How the Union leads: taxes, Article 282 grants, Centrally Sponsored Schemes, statutory entitlements.",
+            "Benefits: national minimum standards, equalisation, scale.",
+            "Costs: reduced State flexibility, matching burden, disputes over conditions, local bodies bypassed.",
+            "Commission views: Sarkaria, Punchhi, Chief Ministers' sub-group, Finance Commissions.",
+            "Way forward: fewer schemes, flexi-funds, untied transfers, joint design.",
+            "Conclusion: national floor, State-level choice above it.",
+            "For 10 marks: two benefits, three costs, two reforms."
+          ],
+          "answer": "The Constitution lets both levels pursue welfare; cooperative design with a national floor and State flexibility fits that scheme better than uniform central templates."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: Centrally Sponsored Schemes and federalism; wants Article 282, sharing ratios, critique."
+            },
+            {
+              "angle": "Discuss: Directive Principles as the basis of welfare legislation; wants article-to-law mapping."
+            },
+            {
+              "angle": "Analyse: rights-based welfare laws and State finances; wants cost-sharing issues."
+            },
+            {
+              "angle": "Evaluate: rationalisation of schemes since 2015; wants classification and effect."
+            },
+            {
+              "angle": "Comment: role of local bodies in welfare delivery; wants Schedules XI and XII and practice."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

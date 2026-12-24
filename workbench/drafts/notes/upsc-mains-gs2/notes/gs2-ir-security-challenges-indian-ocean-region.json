@@ -1,0 +1,361 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-ir-security-challenges-indian-ocean-region",
+  "title": "Indian Ocean Region: security challenges and India's response",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "International Relations",
+    "topic_id": "e39578ed-7ff2-4e3b-b45e-e2a031237f40",
+    "microtopic_id": "7f4f03e7-1290-42be-b31f-075d0dcfef49",
+    "microtopic_name": "Security challenges in the Indian Ocean Region"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "United Nations Convention on the Law of the Sea (1982)",
+    "Ensuring Secure Seas: Indian Maritime Security Strategy (Integrated Headquarters, Ministry of Defence (Navy), 2015)",
+    "Maritime Anti-Piracy Act, 2022",
+    "Ministry of External Affairs, Annual Report 2024-25"
+  ],
+  "one_line": "The Indian Ocean carries most of India's trade and energy; threats range from great-power naval competition and chokepoint disruption to piracy, trafficking and climate. India's answer is SAGAR: capacity, partnerships and presence.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "trade",
+      "prompt": "How dependent is India on the sea?",
+      "answer": "About 95% of trade by volume and nearly 70% by value moves by sea; most crude oil imports arrive through the Indian Ocean.",
+      "section_key": "core"
+    },
+    {
+      "key": "choke",
+      "prompt": "Name the main chokepoints of the Indian Ocean.",
+      "answer": "Strait of Hormuz, Bab-el-Mandeb, Strait of Malacca, Mozambique Channel, and the Sunda and Lombok Straits.",
+      "section_key": "core"
+    },
+    {
+      "key": "sagar",
+      "prompt": "What is SAGAR?",
+      "answer": "'Security and Growth for All in the Region', set out in Mauritius in March 2015; extended as MAHASAGAR in 2025.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ifc",
+      "prompt": "What is IFC-IOR?",
+      "answer": "Information Fusion Centre-Indian Ocean Region at Gurugram (2018): shares white-shipping and maritime-security information with partner countries.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "china",
+      "prompt": "What are China's key footholds in the region?",
+      "answer": "Military base at Djibouti (2017), 99-year lease of Hambantota (2017), Gwadar port in Pakistan, frequent research-vessel and submarine visits.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "piracy-law",
+      "prompt": "Which Indian law covers piracy on the high seas?",
+      "answer": "The Maritime Anti-Piracy Act, 2022, giving effect to UNCLOS.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ions",
+      "prompt": "What are IONS and the Colombo Security Conclave?",
+      "answer": "Indian Ocean Naval Symposium (2008): navies' forum. Colombo Security Conclave: India, Sri Lanka, Maldives, Mauritius, Bangladesh on maritime and security cooperation.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Indian Ocean is the only ocean named after a country and is ringed by developing littorals. India's central position gives it reach and exposure: a 7,500-kilometre coastline, island territories astride sea lanes and an exclusive economic zone of about two million square kilometres."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Traditional threats",
+              "text": "Naval build-up and basing by extra-regional powers; State-backed attacks on shipping."
+            },
+            {
+              "label": "Non-traditional threats",
+              "text": "Piracy, terrorism from the sea (Mumbai, 2008), drug and arms trafficking, illegal fishing, cable sabotage, disasters, sea-level rise."
+            },
+            {
+              "label": "India's self-description",
+              "text": "Preferred security partner and first responder."
+            },
+            {
+              "label": "Legal base",
+              "text": "UNCLOS zones; freedom of navigation."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'International maritime and polar governance: UNCLOS zones, seabed, the Antarctic Treaty and the Arctic Council'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Head",
+            "Point",
+            "Date or fact"
+          ],
+          "rows": [
+            [
+              "Cooperation",
+              "Mission-based deployments; coordinated patrols; white-shipping agreements",
+              "Continuous naval presence at chokepoints since 2017"
+            ],
+            [
+              "Cooperation",
+              "Capacity-building for island States: patrol vessels, radars, hydrography",
+              "Coastal radar chain in Mauritius, Seychelles, Sri Lanka, Maldives"
+            ],
+            [
+              "Cooperation",
+              "Regional architecture: IORA, IONS, Colombo Security Conclave, Quad's maritime awareness initiative",
+              "IPMDA (2022)"
+            ],
+            [
+              "Cooperation",
+              "Anti-piracy and humanitarian relief",
+              "Rescue of MV Ruen's crew, March 2024; 2004 tsunami response"
+            ],
+            [
+              "Friction",
+              "China's dual-use ports and research vessels; submarine sales to neighbours",
+              "Hambantota dockings disputed"
+            ],
+            [
+              "Friction",
+              "Red Sea and Hormuz crises raise freight and insurance costs",
+              "Attacks on shipping since late 2023"
+            ],
+            [
+              "Friction",
+              "Basing and island projects face local politics",
+              "Assumption Island (Seychelles) stalled; Agalega airstrip opened 2024"
+            ],
+            [
+              "India's position",
+              "Free, open, inclusive Indo-Pacific; respect for UNCLOS; ASEAN centrality",
+              "Shangri-La Dialogue speech, 2018"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Andaman and Nicobar Command",
+              "2001",
+              "India's first tri-service command, near Malacca"
+            ],
+            [
+              "Indian Ocean Naval Symposium",
+              "2008",
+              "Naval cooperation forum"
+            ],
+            [
+              "Coastal security overhaul",
+              "2009",
+              "After 26/11: Navy made responsible for overall maritime security"
+            ],
+            [
+              "SAGAR",
+              "2015",
+              "Policy doctrine"
+            ],
+            [
+              "Indian Maritime Security Strategy",
+              "2015",
+              "'Ensuring Secure Seas'"
+            ],
+            [
+              "IFC-IOR",
+              "2018",
+              "Information sharing hub"
+            ],
+            [
+              "Indo-Pacific Oceans Initiative",
+              "2019",
+              "Seven pillars, open to partners"
+            ],
+            [
+              "Maritime Anti-Piracy Act",
+              "2022",
+              "Domestic law for high-seas piracy"
+            ],
+            [
+              "INS Jatayu, Minicoy",
+              "2024",
+              "New naval base in Lakshadweep"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-chagos",
+              "claim": "UK-Mauritius treaty on the Chagos Archipelago",
+              "value": "Signed 22 May 2025 with a 99-year lease of Diego Garcia; ratification stalled in 2026",
+              "as_of": "2026-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Capability gap",
+              "text": "Fleet size and submarine numbers lag stated goals; China's navy is the world's largest by ships."
+            },
+            {
+              "label": "Island States' hedging",
+              "text": "Sri Lanka and Maldives balance India and China."
+            },
+            {
+              "label": "Chokepoint exposure",
+              "text": "Energy and container trade depend on Hormuz, Bab-el-Mandeb and Malacca."
+            },
+            {
+              "label": "Grey-zone activity",
+              "text": "Survey ships, fishing militias and seabed mapping below the threshold of conflict."
+            },
+            {
+              "label": "Coordination",
+              "text": "Many agencies share coastal security; fishermen's identification still patchy."
+            },
+            {
+              "label": "Undersea infrastructure",
+              "text": "Data cables and pipelines are vulnerable."
+            },
+            {
+              "label": "Climate",
+              "text": "Cyclones, erosion and sea-level rise threaten island partners and India's own coast."
+            },
+            {
+              "label": "Diego Garcia and Chagos",
+              "text": "Sovereignty change and the base's future affect the balance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Mission-based deployments; logistics agreements with the US, France, Australia, Japan and others; access to Duqm and Sabang; island development in the Andamans and Lakshadweep."
+            },
+            {
+              "label": "Maritime Security Strategy",
+              "text": "Shape a favourable environment; build maritime domain awareness."
+            },
+            {
+              "label": "Naval plan",
+              "text": "Indigenous carriers, submarines and patrol aircraft; target of a larger fleet by 2035."
+            },
+            {
+              "label": "Regional",
+              "text": "Strengthen IORA and the Colombo Security Conclave secretariat; HADR readiness."
+            },
+            {
+              "label": "Blue economy",
+              "text": "Deep Ocean Mission; fisheries and port-led development with partners."
+            },
+            {
+              "label": "Law",
+              "text": "Uphold UNCLOS; support capacity of small States to police their zones."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The Indian Ocean is central to India's security and prosperity, yet it is increasingly contested.\" Examine the challenges and India's response. (15 marks)",
+          "steps": [
+            "Intro: trade and energy dependence; geography.",
+            "Traditional challenges: China's bases and presence, militarisation, chokepoint coercion.",
+            "Non-traditional challenges: piracy, trafficking, illegal fishing, climate, cables.",
+            "India's response: SAGAR and MAHASAGAR, mission-based deployments, IFC-IOR, capacity-building, regional forums, partnerships.",
+            "Gaps: fleet strength, delivery to island States, coordination.",
+            "Way forward: capability, information sharing, blue-economy partnerships.",
+            "Conclusion: security through presence and partnership.",
+            "For 10 marks: two challenges of each kind, three responses."
+          ],
+          "answer": "India cannot secure the Indian Ocean alone or leave it to others; its strategy is to be the partner of first choice for littoral States while building the navy that role requires."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: security challenges in the Indian Ocean; wants traditional and non-traditional."
+            },
+            {
+              "angle": "Discuss: SAGAR as a maritime doctrine; wants elements and implementation."
+            },
+            {
+              "angle": "Critically analyse: China's presence in the Indian Ocean; wants facilities and India's counter-measures."
+            },
+            {
+              "angle": "Evaluate: India as net security provider; wants instances and capacity limits."
+            },
+            {
+              "angle": "Comment: importance of the Andaman and Nicobar Islands; wants geography and development plans."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

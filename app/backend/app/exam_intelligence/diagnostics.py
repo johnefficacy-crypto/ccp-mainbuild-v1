@@ -39,6 +39,7 @@ from app.common.pagination import IN_CHUNK, in_chunks
 from app.db.utils import execute_or_raise
 from app.exam_intelligence.topic_tree import parent_map, read_active_topics, with_ancestors
 from app.exam_intelligence.authored_scope import (
+    shared_pool_source,
     apply_authored_filters,
     authored_rows_for_exam,
     is_other_tier_row,
@@ -207,6 +208,35 @@ def usable_pool(same_tier: int, other_tier: int, count) -> int:
     except (TypeError, ValueError):
         target = 0
     return same_tier + min(other_tier, max(0, target - same_tier))
+
+
+def base_pool_rows(sb, *, exam_id: str, statuses, select: str) -> list[dict]:
+    """The exam's own bank rows (``exam_id`` = exam), plus — for an exam in
+    ``authored_scope.SHARED_POOL_SOURCES`` (SCOPE-UPSC-1: IFoS and CAPF AC) —
+    the source exam's rows on the shared subjects, under the same filters.
+    Shared by ``selectable_mcq_depth`` and ``mock_blueprint_selection._exam_base_pool``
+    so selection ≡ readiness. Every other exam reads exactly its own rows.
+    Strict: a failed source read raises, like the authored pool."""
+    def own(eid: str, subject_ids: list[str] | None = None) -> list[dict]:
+        def make():
+            q = (
+                sb.table("mock_question_bank")
+                .select(select)
+                .eq("exam_id", eid)
+                .in_("reviewer_status", statuses)
+                .in_("question_type", list(_SELECTABLE_QUESTION_TYPES))
+                .or_(f"source_type.is.null,source_type.neq.{_E2E_FIXTURE_SOURCE_TYPE}")
+            )
+            return q.in_("subject_id", subject_ids) if subject_ids is not None else q
+        return _fetch_all(make)
+
+    rows = own(exam_id)
+    source = shared_pool_source(sb, exam_id, strict=True)
+    if source:
+        source_exam_id, subject_ids = source
+        seen = {r.get("id") for r in rows}
+        rows = rows + [r for r in own(source_exam_id, subject_ids) if r.get("id") not in seen]
+    return rows
 
 
 def authored_pool_rows(sb, *, exam_id: str, statuses, include_other_tier: bool = False) -> list[dict]:
@@ -578,17 +608,13 @@ def selectable_mcq_depth(
     if not statuses:
         return base
 
-    rows = _fetch_all(
-        lambda: sb.table("mock_question_bank")
-        .select(
+    rows = base_pool_rows(
+        sb, exam_id=exam_id, statuses=statuses,
+        select=(
             "id, exam_id, subject_id, topic_id, microtopic_id, difficulty, "
             "question_type, reviewer_status, is_current, is_current_based, "
             "valid_until, pyq_question_id"
-        )
-        .eq("exam_id", exam_id)
-        .in_("reviewer_status", statuses)
-        .in_("question_type", list(_SELECTABLE_QUESTION_TYPES))
-        .or_(f"source_type.is.null,source_type.neq.{_E2E_FIXTURE_SOURCE_TYPE}")
+        ),
     )
     rows = rows + authored_pool_rows(sb, exam_id=exam_id, statuses=statuses, include_other_tier=True)
 

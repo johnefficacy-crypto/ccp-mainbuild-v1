@@ -483,8 +483,11 @@ def test_options_query_count_does_not_grow_with_phases_or_sections():
     svc.build_mode_options(three, exam_id=EXAM)
     assert one.reads == three.reads
     # Shared helpers re-read exam_phases / exam_phase_sections once each; every
-    # other table is read once.
-    assert max(three.reads.values()) <= 2
+    # other table is read once, except ``exams``: the options read, the authored
+    # scope's slug read and SCOPE-UPSC-1's shared-pool slug read (constant).
+    reads = dict(three.reads)
+    assert reads.pop("exams") <= 3
+    assert max(reads.values()) <= 2
 
 
 # ── Retire ≠ Archive ─────────────────────────────────────────────────────────

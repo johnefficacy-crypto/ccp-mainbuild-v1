@@ -1,0 +1,383 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-sj-recent-governance-infrastructure-consumer-welfare",
+  "title": "Recent developments: basic infrastructure and consumer welfare",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Social Justice: Welfare, Health, Education and Poverty",
+    "topic_id": "86b1ca12-453f-4328-b55d-4f64a3cc7fc2",
+    "microtopic_id": "2872c823-a067-4f07-98a6-2cafca7bc16c",
+    "microtopic_name": "Recent developments: governance, infrastructure & consumer welfare"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Consumer Protection Act, 2019",
+    "Jal Jeevan Mission: Operational Guidelines (Ministry of Jal Shakti, 2019)",
+    "Pradhan Mantri Awas Yojana-Urban 2.0 guidelines (Ministry of Housing and Urban Affairs, 2024)",
+    "Union Budget speech 2025-26 (Ministry of Finance)"
+  ],
+  "one_line": "Welfare is increasingly delivered as household infrastructure (water, housing, power, transport) and as consumer protection in markets; recent steps extend the big missions and strengthen the consumer regime, while quality and redress still lag.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "rights",
+      "prompt": "Which consumer rights does the 2019 Act list?",
+      "answer": "Protection from hazardous goods, information, access to competitive prices, to be heard, redress, and consumer awareness: six rights in Section 2(9).",
+      "section_key": "core"
+    },
+    {
+      "key": "ccpa",
+      "prompt": "What is the CCPA?",
+      "answer": "Central Consumer Protection Authority (2020): a regulator that can investigate, recall products, penalise misleading advertisements and file class actions.",
+      "section_key": "core"
+    },
+    {
+      "key": "tiers",
+      "prompt": "What are the pecuniary limits of consumer commissions?",
+      "answer": "District up to ₹50 lakh, State up to ₹2 crore, National above ₹2 crore, by value of consideration paid (2021 Rules).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "liability",
+      "prompt": "What is product liability under the Act?",
+      "answer": "Manufacturers, service providers and sellers are liable for harm from defective products or deficient services (Chapter VI).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "jjm",
+      "prompt": "What does Jal Jeevan Mission promise?",
+      "answer": "A functional tap delivering 55 litres per person a day of prescribed quality to every rural household.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "smart",
+      "prompt": "When did the Smart Cities Mission close?",
+      "answer": "Launched June 2015 for 100 cities; it ended on 31 March 2025.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Two meanings of welfare meet here. **Infrastructure as entitlement**: Article 21 has been read to include shelter, water and a clean environment. **Consumer welfare**: the citizen as buyer of goods and public services needs information, choice and redress."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Consumer regime",
+              "text": "Three-tier commissions, CCPA, mediation cells, e-filing, product liability."
+            },
+            {
+              "label": "Sector regulators",
+              "text": "TRAI, electricity commissions, RERA (2016), FSSAI, DGCA."
+            },
+            {
+              "label": "Urban missions",
+              "text": "AMRUT 2.0 (water and sewerage), Swachh Bharat-Urban 2.0, PMAY-Urban 2.0."
+            },
+            {
+              "label": "Rural missions",
+              "text": "Jal Jeevan, PMAY-Gramin, PMGSY, Saubhagya (household electrification)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Background",
+            "Standing position",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Drinking water",
+              "Tap connections for all rural households",
+              "Jal Jeevan Mission (2019)"
+            ],
+            [
+              "Housing",
+              "Pucca houses with basic amenities; 3 crore more houses approved in 2024",
+              "PMAY-Gramin and PMAY-Urban 2.0"
+            ],
+            [
+              "Urban services",
+              "Water, sewerage, mobility; city projects under special purpose vehicles",
+              "AMRUT 2.0 (2021); Smart Cities (2015-2025)"
+            ],
+            [
+              "Household energy",
+              "Rooftop solar with up to 300 free units a month",
+              "PM Surya Ghar (2024)"
+            ],
+            [
+              "Home buyers",
+              "Project registration, escrow of 70% of funds, tribunals",
+              "RERA, 2016"
+            ],
+            [
+              "Consumer redress",
+              "Commissions, CCPA, National Consumer Helpline 1915",
+              "2019 Act"
+            ],
+            [
+              "Online markets",
+              "Rules for marketplaces; dark-pattern and greenwashing guidelines",
+              "2020 Rules; 2023 and 2024 guidelines"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "UN Guidelines for Consumer Protection",
+              "1985",
+              "Basis of the 1986 Act"
+            ],
+            [
+              "Consumer Protection Act",
+              "1986",
+              "First law; replaced in 2019"
+            ],
+            [
+              "Indian Medical Association v. V. P. Shantha",
+              "1995",
+              "Medical services under consumer law"
+            ],
+            [
+              "Real Estate (Regulation and Development) Act",
+              "2016",
+              "Home-buyer protection"
+            ],
+            [
+              "Consumer Protection Act",
+              "2019",
+              "CCPA, product liability, e-commerce"
+            ],
+            [
+              "Electricity (Rights of Consumers) Rules",
+              "2020",
+              "Service standards and compensation"
+            ],
+            [
+              "Guidelines on coaching-sector advertisements",
+              "2024",
+              "Curbs on misleading claims"
+            ],
+            [
+              "Right to Repair portal",
+              "2022",
+              "Repair information for consumers"
+            ],
+            [
+              "National Consumer Day",
+              "24 December",
+              "Marks the 1986 Act"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "jjm",
+              "claim": "Jal Jeevan Mission",
+              "value": "Extended to 2028 in the 2025-26 Budget; about 81% of rural households with tap connections",
+              "as_of": "2025-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Jal Shakti"
+            },
+            {
+              "key": "ucf",
+              "claim": "Urban Challenge Fund",
+              "value": "₹1 lakh crore announced in the 2025-26 Budget for cities as growth hubs and redevelopment",
+              "as_of": "2025-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Housing and Urban Affairs"
+            },
+            {
+              "key": "p-gst",
+              "claim": "GST rate changes",
+              "value": "Two main slabs of 5% and 18% from 22 September 2025; individual health and life insurance exempt",
+              "as_of": "2025-09-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "GST Council"
+            },
+            {
+              "key": "ejagriti",
+              "claim": "e-Jagriti platform",
+              "value": "Launched January 2025 as the single portal for filing and hearing consumer cases",
+              "as_of": "2025-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Consumer Affairs"
+            },
+            {
+              "key": "surya",
+              "claim": "PM Surya Ghar: Muft Bijli Yojana",
+              "value": "Target of 1 crore households; 10 lakh installations crossed in March 2025",
+              "as_of": "2025-03-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of New and Renewable Energy"
+            },
+            {
+              "key": "legal",
+              "claim": "Jan Vishwas (Amendment of Provisions) Bill, 2025",
+              "value": "Introduced August 2025 to decriminalise minor offences in 16 Central Acts; referred to a Select Committee",
+              "as_of": "2025-08-18",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Commerce and Industry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Functionality",
+              "text": "Connections and houses are counted; regular supply, water quality and maintenance are weaker."
+            },
+            {
+              "label": "Pendency",
+              "text": "Several lakh consumer cases pending; vacancies in State and district commissions."
+            },
+            {
+              "label": "Urban finance",
+              "text": "Municipal bodies lack own revenue to maintain assets created by missions."
+            },
+            {
+              "label": "Information asymmetry",
+              "text": "Misleading advertising, hidden charges and health claims online."
+            },
+            {
+              "label": "Service failures",
+              "text": "Large disruptions in aviation, telecom or banking show weak compensation norms."
+            },
+            {
+              "label": "Tax pass-through",
+              "text": "Consumers gain from indirect-tax cuts only if firms pass them on."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Jal Jeevan (extended phase)",
+              "text": "Focus on source sustainability, quality testing and operation by village water committees."
+            },
+            {
+              "label": "Fifteenth Finance Commission",
+              "text": "Tied grants to local bodies for water and sanitation."
+            },
+            {
+              "label": "Consumer commissions",
+              "text": "Fill vacancies; e-hearings; mediation first."
+            },
+            {
+              "label": "CCPA",
+              "text": "Faster penalties and recalls; class actions for mass harm."
+            },
+            {
+              "label": "Regulators",
+              "text": "Automatic compensation for service failures, as in the electricity rules."
+            },
+            {
+              "label": "Cities",
+              "text": "Property-tax reform and municipal bonds to sustain assets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Creating infrastructure is not the same as assuring service.\" Examine with reference to household infrastructure missions and consumer redress in India. (15 marks)",
+          "steps": [
+            "Intro: Article 21 and basic amenities; citizen as rights-holder and consumer.",
+            "Infrastructure push: water, housing, energy, urban missions and their coverage.",
+            "Service gap: functionality, quality, maintenance, municipal capacity.",
+            "Consumer regime: 2019 Act, CCPA, sector regulators.",
+            "Redress gap: pendency, vacancies, weak compensation.",
+            "Way forward: local operation and finance, service standards, faster redress.",
+            "Conclusion: entitlement is complete when service is reliable.",
+            "For 10 marks: two missions, two gaps, two reforms."
+          ],
+          "answer": "The state has built assets at speed; welfare now depends on service standards that households can enforce, whether against a utility or a seller."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: Consumer Protection Act, 2019; wants new features and working."
+            },
+            {
+              "angle": "Discuss: Jal Jeevan Mission's progress and challenges; wants coverage and functionality."
+            },
+            {
+              "angle": "Evaluate: Smart Cities Mission; wants design, outcomes, lessons."
+            },
+            {
+              "angle": "Analyse: housing for all; wants PMAY phases and gaps."
+            },
+            {
+              "angle": "Comment: role of the CCPA; wants powers and recent guidelines."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

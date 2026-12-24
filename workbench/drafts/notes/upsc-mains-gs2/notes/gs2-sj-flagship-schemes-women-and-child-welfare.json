@@ -1,0 +1,352 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-sj-flagship-schemes-women-and-child-welfare",
+  "title": "Women and child welfare: Mission Shakti, Poshan 2.0 and Mission Vatsalya",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Social Justice: Welfare, Health, Education and Poverty",
+    "topic_id": "86b1ca12-453f-4328-b55d-4f64a3cc7fc2",
+    "microtopic_id": "0c96b38b-4e87-4438-ac6f-2ec755dcdf36",
+    "microtopic_name": "Flagship schemes: women-and-child welfare"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 15(3), 21A, 24, 39(e) and (f), 42, 45, 47, 243D",
+    "Ministry of Women and Child Development: Mission Shakti, Saksham Anganwadi and Poshan 2.0, and Mission Vatsalya guidelines (2021-22)",
+    "National Family Health Survey-5 (2019-21)",
+    "Report of the Committee on Amendments to Criminal Law (Justice J. S. Verma Committee, 2013)"
+  ],
+  "one_line": "Women and child schemes are now grouped into three missions for safety and empowerment, nutrition, and child protection; laws are strong on paper, while workforce participation, anaemia and violence show the distance still to cover.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "missions",
+      "prompt": "What are the three umbrella missions?",
+      "answer": "Mission Shakti (safety and empowerment), Saksham Anganwadi and Poshan 2.0 (nutrition and early care), Mission Vatsalya (child protection).",
+      "section_key": "core"
+    },
+    {
+      "key": "shakti",
+      "prompt": "What are Mission Shakti's two parts?",
+      "answer": "Sambal (safety: One Stop Centres, helpline 181, Beti Bachao Beti Padhao, Nari Adalat) and Samarthya (empowerment: PMMVY, hostels, creches, shelter homes).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "icds",
+      "prompt": "What are the six ICDS services?",
+      "answer": "Supplementary nutrition, pre-school education, nutrition and health education, immunisation, health check-up, referral; begun 2 October 1975.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "pmmvy",
+      "prompt": "What does PMMVY pay?",
+      "answer": "₹5,000 for the first child and ₹6,000 for a second child if a girl, under Section 4 of the National Food Security Act.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bbbp",
+      "prompt": "What is Beti Bachao Beti Padhao?",
+      "answer": "A 2015 campaign against sex-selective elimination and for girls' education, launched at Panipat, Haryana.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nfhs",
+      "prompt": "Quote three NFHS-5 gender indicators.",
+      "answer": "Sex ratio at birth 929; women aged 15 to 49 with anaemia 57.0%; women aged 20 to 24 married before 18, 23.3%.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "amend106",
+      "prompt": "What does the 106th Amendment (2023) promise?",
+      "answer": "One-third of seats for women in the Lok Sabha and State Assemblies after a delimitation.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Article 15(3) permits special provision for women and children. Policy has moved from **welfare** to **empowerment** to 'women-led development', and for children from needs to **rights** (UN Convention on the Rights of the Child, ratified 1992)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Laws for women",
+              "text": "Domestic Violence Act 2005; Sexual Harassment at Workplace Act 2013; Maternity Benefit (Amendment) Act 2017; Dowry Prohibition Act 1961."
+            },
+            {
+              "label": "Laws for children",
+              "text": "Juvenile Justice Act 2015; POCSO Act 2012; Prohibition of Child Marriage Act 2006; RTE Act 2009."
+            },
+            {
+              "label": "Front line",
+              "text": "About 14 lakh anganwadi centres."
+            },
+            {
+              "label": "Budgeting",
+              "text": "Gender budget statement since 2005-06."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "What it provides",
+            "Fact to quote"
+          ],
+          "rows": [
+            [
+              "Poshan 2.0",
+              "Supplementary nutrition, early childhood care, Poshan Tracker",
+              "Merged ICDS and POSHAN Abhiyaan in 2021"
+            ],
+            [
+              "PM Matru Vandana Yojana",
+              "Maternity cash transfer",
+              "Since 2017"
+            ],
+            [
+              "One Stop Centres and helplines",
+              "Integrated support for women facing violence",
+              "Funded from the Nirbhaya Fund (2013)"
+            ],
+            [
+              "Beti Bachao Beti Padhao",
+              "Sex ratio at birth and girls' schooling",
+              "Multi-ministry campaign"
+            ],
+            [
+              "Ujjwala and Sukanya Samriddhi",
+              "Clean cooking fuel; savings for the girl child",
+              "2016; 2015"
+            ],
+            [
+              "Mission Vatsalya",
+              "Child-care institutions, sponsorship, foster care, child helpline",
+              "Implements the JJ Act"
+            ],
+            [
+              "SHG-based livelihoods",
+              "Credit and enterprise through women's collectives",
+              "'Lakhpati Didi' target"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Towards Equality report",
+              "1974",
+              "First national status-of-women report"
+            ],
+            [
+              "Vishaka v. State of Rajasthan",
+              "1997",
+              "Workplace harassment guidelines; law in 2013"
+            ],
+            [
+              "National Policy for Empowerment of Women",
+              "2001",
+              "Policy frame; draft revision 2016"
+            ],
+            [
+              "Justice Verma Committee",
+              "2013",
+              "Basis of the Criminal Law (Amendment) Act, 2013"
+            ],
+            [
+              "Shayara Bano v. Union of India",
+              "2017",
+              "Instant triple talaq invalid"
+            ],
+            [
+              "Independent Thought v. Union of India",
+              "2017",
+              "Marital exception read down for wives under 18"
+            ],
+            [
+              "Joseph Shine v. Union of India",
+              "2018",
+              "Adultery law struck down; autonomy"
+            ],
+            [
+              "NFHS-5",
+              "2019-21",
+              "Outcome data"
+            ],
+            [
+              "PLFS",
+              "2023-24",
+              "Female labour force participation 41.7% (age 15 and above)"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "flfpr",
+              "claim": "Female labour force participation rate, age 15 and above (PLFS 2023-24, usual status)",
+              "value": "41.7%, up from 23.3% in 2017-18",
+              "as_of": "2024-09-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Statistics and Programme Implementation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Nutrition",
+              "text": "Anaemia and child stunting remain high despite decades of ICDS."
+            },
+            {
+              "label": "Violence",
+              "text": "About three in ten ever-married women report spousal violence (NFHS-5); low reporting and conviction."
+            },
+            {
+              "label": "Work",
+              "text": "Participation has risen but mostly as unpaid helpers and self-employed; unpaid care burden."
+            },
+            {
+              "label": "Front-line workers",
+              "text": "Anganwadi workers and helpers are honorary workers with low pay."
+            },
+            {
+              "label": "Fund use",
+              "text": "Nirbhaya Fund and Beti Bachao spending skewed to publicity in early years, as a parliamentary committee noted."
+            },
+            {
+              "label": "Child protection",
+              "text": "Child marriage, trafficking and online abuse; overburdened Child Welfare Committees."
+            },
+            {
+              "label": "Son preference",
+              "text": "Sex ratio at birth improved but uneven across States."
+            },
+            {
+              "label": "Marital rape",
+              "text": "The exception for adult wives remains; the question is before the Supreme Court."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Three-mission structure; Poshan Tracker; maternity leave of 26 weeks; women's reservation amendment; new criminal laws with a chapter on offences against women and children."
+            },
+            {
+              "label": "Verma Committee",
+              "text": "Police reform, gender-sensitive trials, review of the marital exception."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Care economy investment; creches at worksites to raise participation."
+            },
+            {
+              "label": "Parliamentary committee",
+              "text": "Spend scheme funds on services, not advertising."
+            },
+            {
+              "label": "Proposal",
+              "text": "Regular pay and social security for anganwadi workers."
+            },
+            {
+              "label": "Local",
+              "text": "Mahila Sabhas and gender budgeting in panchayats."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Schemes for women have multiplied, but empowerment requires changes in work, safety and voice.\" Discuss with reference to recent initiatives. (15 marks)",
+          "steps": [
+            "Intro: Article 15(3); shift to women-led development.",
+            "Schemes: Mission Shakti, Poshan 2.0, PMMVY, Ujjwala, SHGs.",
+            "Work: PLFS trend, nature of jobs, care burden; creches and maternity law.",
+            "Safety: laws of 2005, 2012, 2013; One Stop Centres; conviction gap.",
+            "Voice: panchayat quotas, 106th Amendment.",
+            "Gaps and reforms: front-line workers, fund use, norms change.",
+            "Conclusion: agency, not only assistance.",
+            "For 10 marks: one initiative and one gap under each of work, safety, voice."
+          ],
+          "answer": "Transfers and services have improved women's survival and schooling; equal standing now depends on paid work, freedom from violence and a share in decisions."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: Mission Shakti; wants its two components and gaps."
+            },
+            {
+              "angle": "Critically examine: ICDS and Poshan 2.0; wants design, outcomes, workforce."
+            },
+            {
+              "angle": "Analyse: low but rising female labour force participation; wants data and causes."
+            },
+            {
+              "angle": "Evaluate: laws on violence against women; wants enforcement record."
+            },
+            {
+              "angle": "Comment: child protection architecture; wants JJ Act, POCSO, Mission Vatsalya."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-gov-government-intervention",
+  "title": "Government interventions for development: rationale, instruments and design issues",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Governance, Government Policies and Development Processes",
+    "topic_id": "15d17127-122d-4580-9728-8e53e91438d1",
+    "microtopic_id": "0cb65f4f-7b06-49f0-9101-dd6aee6fa9ff",
+    "microtopic_name": "Government intervention"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 38, 39, 41, 43, 47 and the Seventh Schedule",
+    "Economic Survey 2019-20, Volume 1 (chapters on markets and government intervention)",
+    "Jan Vishwas (Amendment of Provisions) Act, 2023",
+    "NITI Aayog: Strategy for New India @75 (2018)"
+  ],
+  "one_line": "The State intervenes to correct market failure and secure equity through provision, subsidy, regulation and transfers; the debate is no longer whether to intervene but which instrument does the job with least distortion.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "why",
+      "prompt": "What are the standard reasons for State intervention?",
+      "answer": "Public goods, externalities, information asymmetry, natural monopoly (market failures), and equity or merit goods.",
+      "section_key": "core"
+    },
+    {
+      "key": "tools",
+      "prompt": "Name the main instruments of intervention.",
+      "answer": "Direct provision, subsidies and transfers, regulation and licensing, taxation, public enterprise, procurement, information and nudges.",
+      "section_key": "core"
+    },
+    {
+      "key": "survey",
+      "prompt": "What did the Economic Survey 2019-20 argue?",
+      "answer": "Interventions that outlive their purpose (essential commodities controls, price caps, debt waivers) can undermine markets; be 'pro-business', not 'pro-crony'.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "pli",
+      "prompt": "What is the Production Linked Incentive scheme?",
+      "answer": "Launched in 2020: incentives on incremental sales for firms in notified sectors (fourteen in all) to build manufacturing scale.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "pmkisan",
+      "prompt": "What does PM-KISAN provide?",
+      "answer": "₹6,000 a year in three instalments to landholding farmer families, by direct transfer, since 2019.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "janvishwas",
+      "prompt": "What did the Jan Vishwas Act, 2023 do?",
+      "answer": "Decriminalised 183 provisions across 42 Central Acts to reduce the compliance burden.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "nudge",
+      "prompt": "Which Economic Survey introduced behavioural 'nudges' as policy?",
+      "answer": "2018-19, citing Swachh Bharat and Beti Bachao Beti Padhao.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Directive Principles commit India to a **welfare State**; the 1991 reforms changed the State's role from owner and controller to **facilitator, regulator and provider of public goods**. GS2 asks for interventions 'in various sectors and issues arising out of their design and implementation'."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Forms",
+              "text": "Central Sector schemes (fully Union-funded), Centrally Sponsored Schemes (shared), State schemes, regulation, public enterprise."
+            },
+            {
+              "label": "Constitutional frame",
+              "text": "Subject must fall in the right List; Article 282 allows grants for any public purpose."
+            },
+            {
+              "label": "Test of a good intervention",
+              "text": "Clear objective, right instrument, least distortion, measurable outcome, exit rule."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Agriculture",
+              "Price support, input subsidy, income transfer",
+              "MSP on recommendation of CACP; PM-KISAN; crop insurance (2016)"
+            ],
+            [
+              "Industry",
+              "From licensing to incentives and ease of doing business",
+              "New Industrial Policy 1991; PLI 2020"
+            ],
+            [
+              "Health and education",
+              "Public provision plus purchase from private providers",
+              "Ayushman Bharat 2018; Samagra Shiksha 2018"
+            ],
+            [
+              "Infrastructure",
+              "Public capital expenditure and coordination",
+              "PM Gati Shakti 2021; National Infrastructure Pipeline"
+            ],
+            [
+              "Social protection",
+              "Rights-based entitlements",
+              "NFSA 2013; rural employment guarantee"
+            ],
+            [
+              "Regulation",
+              "Independent regulators for natural monopolies and finance",
+              "TRAI, CERC, SEBI"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Industrial Policy Resolution",
+              "1956",
+              "High point of State-led development"
+            ],
+            [
+              "New Industrial Policy",
+              "1991",
+              "Delicensing; start of the regulatory State"
+            ],
+            [
+              "Shanta Kumar Committee",
+              "2015",
+              "Restructure FCI; move to cash transfers; MSP reaches few farmers"
+            ],
+            [
+              "Economic Survey 2016-17",
+              "2017",
+              "Universal basic income discussed as an alternative to many subsidies"
+            ],
+            [
+              "Economic Survey 2018-19",
+              "2019",
+              "Behavioural economics"
+            ],
+            [
+              "Economic Survey 2019-20",
+              "2020",
+              "'Undermining markets: when government intervention hurts more than it helps'"
+            ],
+            [
+              "Fifteenth Finance Commission",
+              "2020",
+              "Rationalise schemes; evaluate before renewal"
+            ],
+            [
+              "Jan Vishwas Act",
+              "2023",
+              "Decriminalisation of minor offences"
+            ],
+            [
+              "Direct Benefit Transfer",
+              "2013",
+              "Changing the delivery instrument without changing the entitlement"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Instrument choice",
+              "text": "Price controls and input subsidies distort; cash transfers need banking reach and can erode with inflation."
+            },
+            {
+              "label": "Targeting",
+              "text": "Exclusion and inclusion errors; outdated beneficiary lists."
+            },
+            {
+              "label": "Fiscal cost",
+              "text": "Food, fertiliser and fuel subsidies crowd out capital spending; 'freebies' debate between welfare and fiscal prudence."
+            },
+            {
+              "label": "Federal overlap",
+              "text": "Union schemes in State subjects; branding and cost-sharing disputes."
+            },
+            {
+              "label": "Regulatory burden",
+              "text": "Multiple inspections and licences; criminal penalties for minor lapses."
+            },
+            {
+              "label": "Crowding out and capture",
+              "text": "Public enterprise and incentives may favour incumbents."
+            },
+            {
+              "label": "No sunset",
+              "text": "Schemes continue without evaluation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "DBT; scheme rationalisation with each Finance Commission cycle; Jan Vishwas; National Single Window System."
+            },
+            {
+              "label": "Economic Survey 2019-20",
+              "text": "Review interventions periodically; remove those where markets now work."
+            },
+            {
+              "label": "Shanta Kumar Committee",
+              "text": "Shift subsidy from price to income support."
+            },
+            {
+              "label": "Fifteenth Finance Commission",
+              "text": "Third-party evaluation; threshold funding below which schemes close."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Cooperative design with States; outcome-based transfers."
+            },
+            {
+              "label": "Proposal",
+              "text": "Regulatory impact assessment before new rules; sunset clauses."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Government intervention is necessary for development, but its design determines whether it helps or hurts.\" Discuss with examples. (15 marks)",
+          "steps": [
+            "Intro: welfare State (Articles 38, 39); post-1991 role.",
+            "Why intervene: market failure and equity, with one example each.",
+            "Design that helped: DBT, MGNREGA self-targeting, UPI as public infrastructure.",
+            "Design that hurt: blanket price controls, untargeted subsidies, licence-era controls.",
+            "Design principles: right instrument, evaluation, sunset, federal consultation.",
+            "Conclusion: a capable, restrained State.",
+            "For 10 marks: two examples each side."
+          ],
+          "answer": "The case for intervention is settled by market failure and equity; its success is settled by instrument choice, targeting and willingness to withdraw when the purpose is served."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: rationale for government intervention in social sectors; wants merit goods and constitutional basis."
+            },
+            {
+              "angle": "Critically examine: subsidies versus direct transfers; wants evidence and limits of each."
+            },
+            {
+              "angle": "Analyse: issues in design of Centrally Sponsored Schemes; wants federal and fiscal angles."
+            },
+            {
+              "angle": "Evaluate: industrial incentives such as PLI; wants aims, early results, risks."
+            },
+            {
+              "angle": "Comment: welfare schemes versus 'freebies'; wants criteria to distinguish, both views."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

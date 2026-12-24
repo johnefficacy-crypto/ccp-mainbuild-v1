@@ -1,0 +1,373 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-inst-the-judiciary",
+  "title": "The Judiciary: independence, appointments, pendency and reform",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Union and State Executive, Legislature and Judiciary",
+    "topic_id": "1df24f52-5774-44bf-b961-c53c030176b3",
+    "microtopic_id": "bb4b38f9-3dfb-4208-b972-df2bdcf4ec67",
+    "microtopic_name": "The Judiciary"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 32, 124 to 147, 214 to 237",
+    "Supreme Court Advocates-on-Record Association v. Union of India (1993 and 2015)",
+    "Law Commission of India: 120th Report (1987), 229th Report (2009), 245th Report (2014)",
+    "National Judicial Data Grid (e-Committee, Supreme Court of India)"
+  ],
+  "one_line": "An integrated, independent judiciary guards the Constitution through review under Articles 32 and 226; its authority is strained by pendency, vacancies and an appointments process contested between collegium and executive.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "collegium",
+      "prompt": "What is the collegium?",
+      "answer": "The Chief Justice of India and four senior-most Supreme Court judges, whose recommendation on appointments binds the executive after reiteration (1993, 1998 rulings).",
+      "section_key": "core"
+    },
+    {
+      "key": "njac",
+      "prompt": "What happened to the NJAC?",
+      "answer": "The 99th Amendment and NJAC Act, 2014 were struck down in 2015 (4 to 1) for damaging judicial independence, a basic feature.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "removal",
+      "prompt": "How is a Supreme Court judge removed?",
+      "answer": "Presidential order after each House passes an address by special majority for proved misbehaviour or incapacity (Article 124(4)); Judges (Inquiry) Act, 1968.",
+      "section_key": "core"
+    },
+    {
+      "key": "art142",
+      "prompt": "What does Article 142 allow?",
+      "answer": "The Supreme Court may pass any order necessary for 'complete justice' in a matter before it.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ratio",
+      "prompt": "What judge strength did the Law Commission's 120th Report recommend?",
+      "answer": "50 judges per million population, against about 10 then.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "aijs",
+      "prompt": "Which Article provides for an All India Judicial Service?",
+      "answer": "Article 312, as amended in 1976; not yet created.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "pil",
+      "prompt": "Which cases opened public interest litigation?",
+      "answer": "Hussainara Khatoon (1979) on undertrials and S. P. Gupta (1981) relaxing locus standi.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India has a **single hierarchy**: Supreme Court, High Courts, district courts, applying both Union and State law. Independence is secured by fixed tenure, charged salaries, a difficult removal process and a bar on discussing judges' conduct in legislatures."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Jurisdiction of the Supreme Court",
+              "text": "Original (131), writ (32), appellate (132 to 136), advisory (143), review (137)."
+            },
+            {
+              "label": "Law declared",
+              "text": "Binding on all courts (Article 141)."
+            },
+            {
+              "label": "High Courts",
+              "text": "Wider writ power under Article 226; superintendence under Article 227."
+            },
+            {
+              "label": "Subordinate courts",
+              "text": "Appointment and control with the High Court (Articles 233 to 235)."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims notes 'Supreme Court: composition, appointment and jurisdiction' and 'High Courts and the subordinate judiciary'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Independence",
+              "Insulation from executive influence in appointment, transfer, tenure",
+              "Second Judges case (1993)"
+            ],
+            [
+              "Accountability",
+              "Only impeachment and an in-house procedure; no statutory complaints body",
+              "In-house procedure adopted 1999"
+            ],
+            [
+              "Judicial review",
+              "Extends to amendments and to tribunals' decisions",
+              "L. Chandra Kumar (1997)"
+            ],
+            [
+              "Access",
+              "PIL widened standing; legal aid under Article 39A",
+              "Legal Services Authorities Act 1987"
+            ],
+            [
+              "Capacity",
+              "Pendency concentrated in district courts; government is the largest litigant",
+              "National Judicial Data Grid"
+            ],
+            [
+              "Technology",
+              "e-filing, virtual hearings, live-streaming of Constitution Bench hearings",
+              "e-Courts Phase III, 2023-27"
+            ],
+            [
+              "Diversity",
+              "Few women and members of disadvantaged groups on the higher bench",
+              "No woman has yet been Chief Justice of India"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "S. P. Gupta v. Union of India",
+              "1981",
+              "First Judges case: executive primacy; PIL standing"
+            ],
+            [
+              "SCAORA v. Union of India",
+              "1993",
+              "Second Judges case: collegium, judicial primacy"
+            ],
+            [
+              "In re Special Reference 1 of 1998",
+              "1998",
+              "Collegium of the CJI plus four"
+            ],
+            [
+              "L. Chandra Kumar v. Union of India",
+              "1997",
+              "Judicial review by High Courts is basic structure"
+            ],
+            [
+              "SCAORA v. Union of India (NJAC)",
+              "2015",
+              "99th Amendment void"
+            ],
+            [
+              "Law Commission, 120th Report",
+              "1987",
+              "50 judges per million"
+            ],
+            [
+              "Law Commission, 229th Report",
+              "2009",
+              "Constitution Bench at Delhi and four regional cassation benches"
+            ],
+            [
+              "Law Commission, 245th Report",
+              "2014",
+              "Rate-of-disposal method to compute judge strength"
+            ],
+            [
+              "Malimath Committee",
+              "2003",
+              "Criminal justice reform; arrears"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-sc-strength",
+              "claim": "Sanctioned strength of the Supreme Court, including the Chief Justice",
+              "value": "38, raised from 34 in 2026",
+              "as_of": "2026-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Department of Justice"
+            },
+            {
+              "key": "p-cji",
+              "claim": "Chief Justice of India",
+              "value": "Justice Surya Kant, 53rd Chief Justice, since 24 November 2025",
+              "as_of": "2025-11-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-15",
+              "institution": "Supreme Court of India"
+            },
+            {
+              "key": "pendency",
+              "claim": "Cases pending in all courts",
+              "value": "More than 5 crore, about 85% of them in district and subordinate courts",
+              "as_of": "2025-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-04-30",
+              "institution": "National Judicial Data Grid"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Pendency",
+              "text": "Over five crore cases across all courts; long trials defeat Article 21."
+            },
+            {
+              "label": "Vacancies",
+              "text": "A large share of sanctioned High Court posts stays unfilled; delays on both collegium and government sides."
+            },
+            {
+              "label": "Collegium opacity",
+              "text": "No published criteria or reasons; critics call it 'judges appointing judges'; defenders say it shields courts from the executive."
+            },
+            {
+              "label": "Overreach charge",
+              "text": "Policy directions through PIL and Article 142."
+            },
+            {
+              "label": "Post-retirement jobs",
+              "text": "Tribunal and commission posts in the executive's gift."
+            },
+            {
+              "label": "Infrastructure",
+              "text": "Courtrooms, staff and digital access uneven across States."
+            },
+            {
+              "label": "Undertrials",
+              "text": "About three-quarters of prisoners are awaiting trial."
+            },
+            {
+              "label": "Master of the roster",
+              "text": "Allocation of benches by the Chief Justice questioned in 2018."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "e-Courts project; National Judicial Infrastructure proposals; Mediation Act, 2023; commercial courts; Supreme Court strength raised."
+            },
+            {
+              "label": "Supreme Court (2015)",
+              "text": "Improve the collegium through a revised Memorandum of Procedure; still not finalised."
+            },
+            {
+              "label": "Law Commission",
+              "text": "More judges by disposal-rate method; regional benches of the Supreme Court."
+            },
+            {
+              "label": "Article 312",
+              "text": "All India Judicial Service to draw talent and widen diversity; several States and High Courts object."
+            },
+            {
+              "label": "National Litigation Policy",
+              "text": "Government to cut its own appeals."
+            },
+            {
+              "label": "Proposal",
+              "text": "A judicial standards and accountability law; cooling-off period after retirement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Judicial independence and judicial accountability are complementary, not contradictory.\" Discuss in the context of appointments to the higher judiciary. (15 marks)",
+          "steps": [
+            "Intro: independence as basic structure; Articles 124, 217.",
+            "Evolution: three Judges cases; NJAC verdict (2015).",
+            "Case for the collegium: insulation from the executive.",
+            "Case against: opacity, nepotism charge, no diversity mandate, delay.",
+            "Accountability tools: reasons for selection, secretariat, in-house procedure, standards law.",
+            "Conclusion: a transparent, judge-led process with outside voice but no veto.",
+            "For 10 marks: skip evolution detail."
+          ],
+          "answer": "Independence protects judges from the executive and accountability protects citizens from judges; a transparent, criteria-based appointment process can serve both."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: collegium versus NJAC; wants both views and the 2015 reasoning."
+            },
+            {
+              "angle": "Examine: causes of judicial pendency; wants supply and demand side with data."
+            },
+            {
+              "angle": "Critically analyse: judicial activism under Article 142; wants examples and limits."
+            },
+            {
+              "angle": "Evaluate: All India Judicial Service; wants Article 312 and federal objections."
+            },
+            {
+              "angle": "Comment: regional benches of the Supreme Court; wants Article 130 and the 229th Report."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

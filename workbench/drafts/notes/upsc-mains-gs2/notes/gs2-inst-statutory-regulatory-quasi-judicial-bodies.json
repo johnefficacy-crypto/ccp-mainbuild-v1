@@ -1,0 +1,361 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-inst-statutory-regulatory-quasi-judicial-bodies",
+  "title": "Statutory, regulatory and quasi-judicial bodies: the fourth branch and its accountability",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Union and State Executive, Legislature and Judiciary",
+    "topic_id": "1df24f52-5774-44bf-b961-c53c030176b3",
+    "microtopic_id": "5a10e711-45ba-4b01-85f7-14fe8c8704ea",
+    "microtopic_name": "Statutory/regulatory/quasi-judicial bodies"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Protection of Human Rights Act, 1993; Right to Information Act, 2005; Lokpal and Lokayuktas Act, 2013; Central Vigilance Commission Act, 2003",
+    "Constitution of India: Articles 323A and 323B",
+    "L. Chandra Kumar v. Union of India (1997); Madras Bar Association v. Union of India (2021)",
+    "Second Administrative Reforms Commission, 13th Report (2009)"
+  ],
+  "one_line": "Parliament has created watchdogs, sectoral regulators and tribunals to bring expertise and speed; their value depends on independence in appointment and funding, and on accountability to Parliament and courts.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "types",
+      "prompt": "Distinguish statutory, regulatory and quasi-judicial bodies.",
+      "answer": "Statutory: created by an Act. Regulatory: makes and enforces rules for a sector. Quasi-judicial: decides disputes with court-like powers. One body can be all three.",
+      "section_key": "core"
+    },
+    {
+      "key": "nhrc",
+      "prompt": "Who heads the NHRC after the 2019 amendment?",
+      "answer": "A former Chief Justice of India or a former judge of the Supreme Court.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "tribunals",
+      "prompt": "Which Articles provide for tribunals?",
+      "answer": "Articles 323A (administrative) and 323B (other matters), added by the 42nd Amendment, 1976.",
+      "section_key": "core"
+    },
+    {
+      "key": "chandra",
+      "prompt": "What did L. Chandra Kumar (1997) hold?",
+      "answer": "Tribunal decisions are subject to High Court review under Articles 226 and 227; judicial review is basic structure.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "cvc",
+      "prompt": "What gave the CVC statutory status?",
+      "answer": "Vineet Narain (1997) directions, followed by the Central Vigilance Commission Act, 2003; first set up in 1964 on the Santhanam Committee's advice.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "lokpal",
+      "prompt": "When was the Lokpal law passed and the first Lokpal appointed?",
+      "answer": "Lokpal and Lokayuktas Act, 2013; first Lokpal in March 2019.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "rti2019",
+      "prompt": "What did the RTI (Amendment) Act, 2019 change?",
+      "answer": "Tenure and salary of Information Commissioners are now prescribed by the Central Government instead of fixed in the Act.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "As the State moved from owner to regulator after 1991, **arm's-length bodies** multiplied. They combine rule-making, licensing, enforcement and adjudication, which is why they are called a **fourth branch**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Watchdogs",
+              "text": "NHRC, CIC, CVC, Lokpal, NCW (1990 Act), NCPCR (2005 Act), National Commission for Minorities (1992 Act)."
+            },
+            {
+              "label": "Economic regulators",
+              "text": "SEBI (1992), TRAI (1997), IRDAI (1999), CCI (2002), CERC (1998 law, now Electricity Act 2003), PFRDA (2013), FSSAI (2006)."
+            },
+            {
+              "label": "Tribunals",
+              "text": "CAT (1985), NGT (2010), NCLT and NCLAT (2016), TDSAT, Armed Forces Tribunal."
+            },
+            {
+              "label": "Not constitutional",
+              "text": "They can be altered or abolished by ordinary law."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'Statutory, regulatory and quasi-judicial bodies'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Independence",
+              "Selection committees dominated by the executive; rules on tenure changed by amendment",
+              "RTI Amendment 2019; Tribunals Reforms Act 2021"
+            ],
+            [
+              "Powers",
+              "Watchdogs recommend; regulators can penalise",
+              "NHRC cannot enforce; SEBI and CCI can"
+            ],
+            [
+              "Fusion of powers",
+              "Regulator as legislator, prosecutor and judge",
+              "Separate appellate tribunals (SAT, TDSAT) as the check"
+            ],
+            [
+              "Accountability",
+              "Annual reports to Parliament; appeals to tribunals and courts",
+              "Committee scrutiny is occasional"
+            ],
+            [
+              "Federal",
+              "Parallel State bodies (SHRC, SIC, Lokayukta, SERC) vary in strength",
+              "Lokayuktas predate the Lokpal in many States"
+            ],
+            [
+              "Capacity",
+              "Vacancies and pendency",
+              "Information Commissions' backlog of appeals"
+            ],
+            [
+              "Coordination",
+              "Overlapping mandates",
+              "CCI and sector regulators; SEBI and IRDAI over ULIPs (2010)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Santhanam Committee",
+              "1964",
+              "Origin of the CVC"
+            ],
+            [
+              "Vineet Narain v. Union of India",
+              "1997",
+              "Insulating the CBI and CVC"
+            ],
+            [
+              "L. Chandra Kumar v. Union of India",
+              "1997",
+              "Tribunals supplement, not supplant, High Courts"
+            ],
+            [
+              "Madras Bar Association v. Union of India",
+              "2021",
+              "Tenure and selection norms for tribunal members"
+            ],
+            [
+              "Rojer Mathew v. South Indian Bank",
+              "2019",
+              "Struck down 2017 tribunal rules; judicial impact assessment"
+            ],
+            [
+              "Paris Principles",
+              "1993",
+              "UN standard for national human rights institutions"
+            ],
+            [
+              "Second ARC, 13th Report",
+              "2009",
+              "Uniform framework for regulators; parliamentary oversight"
+            ],
+            [
+              "Financial Sector Legislative Reforms Commission",
+              "2013",
+              "Regulatory governance: reasons, consultation, appeals"
+            ],
+            [
+              "Law Commission, 272nd Report",
+              "2017",
+              "Assessment of statutory tribunal framework"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-lokpal",
+              "claim": "Chairperson of the Lokpal",
+              "value": "Justice A. M. Khanwilkar, in office since 10 March 2024",
+              "as_of": "2024-03-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Lokpal of India"
+            },
+            {
+              "key": "p-nhrc",
+              "claim": "Chairperson of the NHRC",
+              "value": "Justice V. Ramasubramanian, appointed December 2024",
+              "as_of": "2024-12-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "National Human Rights Commission"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Appointments",
+              "text": "Retired civil servants and judges dominate; the 'post-retirement parking' charge."
+            },
+            {
+              "label": "Toothless watchdogs",
+              "text": "NHRC recommendations are not binding and it cannot inquire into armed forces directly or into matters over a year old."
+            },
+            {
+              "label": "Executive override",
+              "text": "Tenure and service conditions moved from statute to rules."
+            },
+            {
+              "label": "Tribunalisation",
+              "text": "Critics see dilution of High Court jurisdiction; supporters see speed and expertise."
+            },
+            {
+              "label": "Regulatory capture and over-regulation",
+              "text": "Both risks exist; consultation is uneven."
+            },
+            {
+              "label": "Vacancies",
+              "text": "Benches non-functional for want of members."
+            },
+            {
+              "label": "Proliferation",
+              "text": "Many bodies, thin budgets, overlapping complaints."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Supreme Court (2020, 2021)",
+              "text": "A National Tribunals Commission for appointments and administration."
+            },
+            {
+              "label": "Supreme Court (1997)",
+              "text": "Tribunal administration under the Law Ministry, not the parent ministry."
+            },
+            {
+              "label": "Second ARC",
+              "text": "A regulators' statute with common norms on appointment, removal and reporting; departmental committees to review them."
+            },
+            {
+              "label": "NHRC",
+              "text": "A duty on governments to respond to recommendations within a fixed time; the 2019 amendment widened membership."
+            },
+            {
+              "label": "FSLRC",
+              "text": "Publish draft regulations with cost-benefit analysis."
+            },
+            {
+              "label": "Rationalise",
+              "text": "Merge overlapping tribunals, as the Finance Act 2017 and the 2021 Act started."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The proliferation of regulatory and quasi-judicial bodies has not been matched by their independence and accountability.\" Analyse. (15 marks)",
+          "steps": [
+            "Intro: fourth branch; reasons for growth after 1991.",
+            "Value: expertise, speed, arm's length from politics.",
+            "Independence deficits: selection, tenure by rules, funding, vacancies.",
+            "Accountability deficits: fused powers, thin parliamentary review, opaque rule-making.",
+            "Judicial response: L. Chandra Kumar, Madras Bar Association.",
+            "Reforms: tribunals commission, regulators' framework law, FSLRC process norms.",
+            "Conclusion: independence from the executive, answerability to Parliament.",
+            "For 10 marks: one example per deficit."
+          ],
+          "answer": "These bodies add expertise and reach to governance, but without insulated appointments and regular legislative scrutiny they become either extensions of the executive or unaccountable islands."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Analyse: independence of regulators; wants appointment, tenure, finance."
+            },
+            {
+              "angle": "Critically examine: tribunalisation of justice; wants Articles 323A and 323B and the case line."
+            },
+            {
+              "angle": "Evaluate: NHRC's effectiveness; wants powers, limits, Paris Principles."
+            },
+            {
+              "angle": "Discuss: Lokpal's working since 2019; wants structure and reasons for low impact."
+            },
+            {
+              "angle": "Comment: RTI amendment 2019 and Information Commissions; wants the autonomy argument on both sides."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

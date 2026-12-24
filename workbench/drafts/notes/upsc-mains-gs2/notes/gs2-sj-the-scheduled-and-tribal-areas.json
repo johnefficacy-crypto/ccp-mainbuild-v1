@@ -1,0 +1,361 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-sj-the-scheduled-and-tribal-areas",
+  "title": "Scheduled and Tribal Areas: Fifth and Sixth Schedules and PESA",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Social Justice: Welfare, Health, Education and Poverty",
+    "topic_id": "86b1ca12-453f-4328-b55d-4f64a3cc7fc2",
+    "microtopic_id": "f02bd5b5-6727-4646-a808-52706b98c296",
+    "microtopic_name": "The Scheduled and Tribal Areas"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Article 244; Fifth and Sixth Schedules; Article 275(1); Article 339",
+    "Panchayats (Extension to Scheduled Areas) Act, 1996",
+    "Samatha v. State of Andhra Pradesh (1997); Orissa Mining Corporation v. Ministry of Environment and Forests (2013)",
+    "Report of the High Level Committee on Socio-Economic, Health and Educational Status of Tribal Communities (Xaxa Committee, 2014)"
+  ],
+  "one_line": "The Fifth Schedule protects tribal areas in ten States through the Governor and advisory councils; the Sixth gives four north-eastern States autonomous councils with law-making power. Under-use and weak PESA implementation blunt both.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "art244",
+      "prompt": "What does Article 244 provide?",
+      "answer": "244(1): Fifth Schedule for Scheduled Areas and Scheduled Tribes in States other than Assam, Meghalaya, Tripura and Mizoram. 244(2): Sixth Schedule for tribal areas in those four.",
+      "section_key": "core"
+    },
+    {
+      "key": "ten",
+      "prompt": "Which States have Fifth Schedule areas?",
+      "answer": "Andhra Pradesh, Telangana, Chhattisgarh, Gujarat, Himachal Pradesh, Jharkhand, Madhya Pradesh, Maharashtra, Odisha, Rajasthan.",
+      "section_key": "core"
+    },
+    {
+      "key": "tac",
+      "prompt": "What is a Tribes Advisory Council?",
+      "answer": "Up to 20 members, three-fourths of them ST legislators of the State; advises on welfare and advancement of Scheduled Tribes.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "governor",
+      "prompt": "What special powers does the Governor have in Scheduled Areas?",
+      "answer": "Direct that a law shall not apply or apply with changes; make regulations on land transfer, allotment and money-lending; report annually to the President.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "adc",
+      "prompt": "What powers do Autonomous District Councils have?",
+      "answer": "Make laws on land, forests (other than reserved), shifting cultivation, village administration, inheritance, marriage and customs; set up village courts; levy certain taxes.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "pesa",
+      "prompt": "What does PESA (1996) give the Gram Sabha?",
+      "answer": "Consultation before land acquisition; ownership of minor forest produce; control over money-lending, local markets, liquor, and minor minerals; power to prevent land alienation.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "samatha",
+      "prompt": "What did Samatha (1997) hold?",
+      "answer": "Government land in Scheduled Areas cannot be leased to non-tribals or private companies for mining; a share of profits should go to tribal welfare.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Constitution treats tribal regions differently to protect **land, custom and self-rule** while integrating them. The Fifth Schedule is **protective and executive-led**; the Sixth is **self-governing and legislative**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Declaration",
+              "text": "The President notifies Scheduled Areas; criteria (tribal preponderance, compactness, backwardness) come from the Dhebar Commission (1961), not the text."
+            },
+            {
+              "label": "Union's role",
+              "text": "Executive directions to States (Fifth Schedule, paragraph 3); grants under Article 275(1)."
+            },
+            {
+              "label": "Amendment",
+              "text": "Parliament can amend both Schedules by ordinary law."
+            },
+            {
+              "label": "Excluded heritage",
+              "text": "Successor to the 'excluded' and 'partially excluded' areas of the 1935 Act."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'Special provisions: Articles 371 to 371J and the Fifth and Sixth Schedules'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Fifth Schedule",
+              "Governor's regulation-making and Tribes Advisory Council",
+              "Ten States"
+            ],
+            [
+              "Sixth Schedule",
+              "Autonomous District and Regional Councils with legislative, judicial and fiscal powers",
+              "Assam, Meghalaya, Tripura, Mizoram"
+            ],
+            [
+              "PESA",
+              "Extends Part IX to Fifth Schedule areas with Gram Sabha primacy",
+              "State rules delayed or diluted"
+            ],
+            [
+              "Forest rights",
+              "Individual and community rights; Gram Sabha consent for diversion",
+              "Forest Rights Act 2006; Niyamgiri (2013)"
+            ],
+            [
+              "Land",
+              "Bar on transfer of tribal land to non-tribals",
+              "State land-transfer regulations; Samatha (1997)"
+            ],
+            [
+              "Finance",
+              "Councils depend on State grants; no direct Finance Commission route",
+              "Demand for Article 280 coverage"
+            ],
+            [
+              "Demands",
+              "Extension of Sixth Schedule or similar autonomy",
+              "Ladakh; parts of Arunachal Pradesh and Manipur"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Bordoloi Sub-Committee",
+              "1947",
+              "Designed the Sixth Schedule"
+            ],
+            [
+              "Dhebar Commission",
+              "1961",
+              "Criteria for Scheduled Areas"
+            ],
+            [
+              "Bhuria Committee",
+              "1995",
+              "Recommended PESA"
+            ],
+            [
+              "Samatha v. State of Andhra Pradesh",
+              "1997",
+              "Mining leases in Scheduled Areas"
+            ],
+            [
+              "Orissa Mining Corporation v. MoEF",
+              "2013",
+              "Gram Sabhas decide on religious and cultural rights over Niyamgiri"
+            ],
+            [
+              "Chebrolu Leela Prasad Rao v. State of Andhra Pradesh",
+              "2020",
+              "100% reservation for ST teachers in Scheduled Areas struck down"
+            ],
+            [
+              "Xaxa Committee",
+              "2014",
+              "Land alienation, displacement, weak Governors' reports"
+            ],
+            [
+              "Constitution (125th Amendment) Bill",
+              "2019",
+              "More powers and funds for Sixth Schedule councils; pending"
+            ],
+            [
+              "Second ARC, 7th Report",
+              "2008",
+              "Conflict resolution in the North-East; council reform"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-adc",
+              "claim": "Autonomous councils under the Sixth Schedule",
+              "value": "Ten: three each in Assam, Meghalaya and Mizoram, one in Tripura",
+              "as_of": "2003-02-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Home Affairs"
+            },
+            {
+              "key": "p-ladakh",
+              "claim": "Ladakh's demand for Sixth Schedule status or statehood",
+              "value": "Not granted; talks with the Union continuing",
+              "as_of": "2026-10-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Home Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Dormant Governors",
+              "text": "Regulation-making and annual reports are routine; powers used on ministerial advice."
+            },
+            {
+              "label": "Advisory councils",
+              "text": "Tribes Advisory Councils meet rarely and are chaired by Chief Ministers."
+            },
+            {
+              "label": "PESA dilution",
+              "text": "State rules give final say to officials; 'consultation' treated as formality."
+            },
+            {
+              "label": "Displacement",
+              "text": "Mining, dams and industry concentrated in Scheduled Areas; rehabilitation poor."
+            },
+            {
+              "label": "Council weaknesses",
+              "text": "Fund dependence, delayed elections, overlap with State departments, minority tribes within council areas."
+            },
+            {
+              "label": "Unscheduled tribal areas",
+              "text": "Many tribal habitations lie outside notified areas."
+            },
+            {
+              "label": "Autonomy demands",
+              "text": "Statehood and council demands test the framework; the Union weighs security and administrative concerns."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "PESA rules notified in most States; community forest rights titles; PM-JANMAN; Dharti Aaba village saturation."
+            },
+            {
+              "label": "Xaxa Committee",
+              "text": "Gram Sabha consent, not consultation; independent Governor's cell; stop land alienation and return alienated land."
+            },
+            {
+              "label": "125th Amendment Bill",
+              "text": "Finance Commission devolution to councils; village and municipal councils; more seats."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Harmonise councils with State administration; capacity building."
+            },
+            {
+              "label": "Supreme Court (1997)",
+              "text": "Use part of mining profits for tribal development; District Mineral Foundations (2015) follow this logic."
+            },
+            {
+              "label": "Notify",
+              "text": "Review and extend Scheduled Area boundaries."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Compare the Fifth and Sixth Schedules of the Constitution and examine how far they have protected tribal interests. (15 marks)",
+          "steps": [
+            "Intro: Article 244; rationale of special treatment.",
+            "Comparison: coverage, institutions, powers, role of Governor, finances (use a table).",
+            "Protection achieved: land-transfer bars, customary law, councils, PESA and FRA rights.",
+            "Shortfalls: dormant Fifth Schedule powers, weak PESA, displacement, council finance.",
+            "Judicial support: Samatha, Niyamgiri.",
+            "Reforms: Xaxa, 125th Amendment Bill, Gram Sabha consent.",
+            "Conclusion: autonomy on paper must become control over land and resources.",
+            "For 10 marks: four comparison rows, two shortfalls, two reforms."
+          ],
+          "answer": "The Sixth Schedule gives self-rule and the Fifth only protection; in both, tribal interests are secure where Gram Sabhas and councils control land and funds."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Compare: Fifth and Sixth Schedules; wants institutions and powers side by side."
+            },
+            {
+              "angle": "Critically examine: implementation of PESA; wants Gram Sabha powers and State rules."
+            },
+            {
+              "angle": "Discuss: role of the Governor in Scheduled Areas; wants powers and their disuse."
+            },
+            {
+              "angle": "Analyse: demand for Sixth Schedule status in Ladakh; wants grounds and concerns."
+            },
+            {
+              "angle": "Evaluate: Autonomous District Councils; wants powers, finances, reform Bill."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

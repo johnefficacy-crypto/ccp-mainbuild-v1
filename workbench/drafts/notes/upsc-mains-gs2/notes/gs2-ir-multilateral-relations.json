@@ -1,0 +1,375 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-ir-multilateral-relations",
+  "title": "India in multilateral and plurilateral groupings",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "International Relations",
+    "topic_id": "e39578ed-7ff2-4e3b-b45e-e2a031237f40",
+    "microtopic_id": "e32b2fcf-7fb1-46d1-acaa-c7c7ef6cfc5b",
+    "microtopic_name": "Multilateral relations"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of External Affairs, Annual Report 2024-25",
+    "G20 New Delhi Leaders' Declaration (September 2023)",
+    "Kazan Declaration of the XVI BRICS Summit (October 2024)",
+    "Framework Agreement on the establishment of the International Solar Alliance (2015)"
+  ],
+  "one_line": "India sits in overlapping groups with different purposes: G20 for economic governance, BRICS and SCO for a multipolar voice, Quad for the Indo-Pacific, BIMSTEC and IORA for the region, plus coalitions it founded.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "g20",
+      "prompt": "What were the main outcomes of India's G20 presidency?",
+      "answer": "A consensus New Delhi Declaration, African Union membership, the DPI framework, Global Biofuels Alliance and the IMEC announcement (September 2023).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "brics",
+      "prompt": "How has BRICS expanded?",
+      "answer": "Brazil, Russia, India, China (2009), South Africa (2010); Egypt, Ethiopia, Iran, the UAE and Saudi Arabia were added from 2024 and Indonesia in 2025; a 'partner country' tier was created at Kazan.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sco",
+      "prompt": "When did India join the SCO?",
+      "answer": "Full member in 2017 with Pakistan; India chaired it in 2023.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "india-led",
+      "prompt": "Name India-initiated global coalitions.",
+      "answer": "International Solar Alliance (2015), Coalition for Disaster Resilient Infrastructure (2019), Global Biofuels Alliance (2023), International Big Cat Alliance (2023).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ipef",
+      "prompt": "What is India's position in IPEF?",
+      "answer": "Joined the supply-chain, clean-economy and fair-economy pillars; observer in the trade pillar.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "voice",
+      "prompt": "What are the Voice of Global South Summits?",
+      "answer": "Virtual summits hosted by India (January and November 2023, August 2024) to gather developing countries' priorities.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "saarc",
+      "prompt": "Why is SAARC dormant?",
+      "answer": "The 2016 Islamabad summit was cancelled after the Uri attack; no summit since Kathmandu, 2014.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Multilateral** bodies are universal or near-universal and rule-based (UN, WTO). **Plurilateral or minilateral** groups are smaller, issue-based and flexible (Quad, I2U2). India uses both, and membership in rival-seeming groups is deliberate."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why groups matter",
+              "text": "Agenda-setting, coalition for reform, finance (New Development Bank), technology and standards, crisis coordination."
+            },
+            {
+              "label": "India's method",
+              "text": "Consensus-builder between North and South, East and West, as in the 2023 G20 text on Ukraine."
+            },
+            {
+              "label": "Regional layer",
+              "text": "SAARC, BIMSTEC, IORA, Mekong-Ganga Cooperation."
+            },
+            {
+              "label": "Not a member",
+              "text": "RCEP, CPTPP, APEC, NSG (application pending since 2016)."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims notes 'Plurilateral and strategic groupings: Quad, BRICS, G20, G7, I2U2 and India-led alliances' and 'Regional groupings and economic blocs: SAARC, BIMSTEC, ASEAN, EU, SCO and trade pacts'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Head",
+            "Point",
+            "Date or fact"
+          ],
+          "rows": [
+            [
+              "Cooperation",
+              "G20: debt, development banks, digital public infrastructure, climate finance",
+              "Presidency 1 December 2022 to 30 November 2023"
+            ],
+            [
+              "Cooperation",
+              "BRICS: New Development Bank, local-currency trade, Global South voice",
+              "NDB set up 2015, headquartered in Shanghai"
+            ],
+            [
+              "Cooperation",
+              "Quad: maritime domain awareness, critical technology, health, infrastructure",
+              "IPMDA launched 2022"
+            ],
+            [
+              "Cooperation",
+              "SCO: counter-terrorism structure, Central Asia access",
+              "RATS at Tashkent"
+            ],
+            [
+              "Friction",
+              "BRICS expansion and de-dollarisation talk; China's weight",
+              "India: no policy to replace the dollar"
+            ],
+            [
+              "Friction",
+              "SCO: Belt and Road endorsement, Pakistan's presence",
+              "India declines to endorse BRI"
+            ],
+            [
+              "Friction",
+              "Quad: differing views on Russia; summit scheduling affected by India-US trade tension",
+              "No security treaty"
+            ],
+            [
+              "India's position",
+              "Reformed multilateralism; issue-based coalitions; Global South priorities",
+              "Stated at each summit"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Non-Aligned Movement; G77",
+              "1961; 1964",
+              "Older Global South platforms"
+            ],
+            [
+              "SAARC",
+              "1985",
+              "South Asian regionalism"
+            ],
+            [
+              "BIMSTEC",
+              "1997",
+              "Bay of Bengal bridge between South and South-East Asia"
+            ],
+            [
+              "IBSA",
+              "2003",
+              "Democracies of three continents"
+            ],
+            [
+              "BRICS",
+              "2009",
+              "First summit at Yekaterinburg"
+            ],
+            [
+              "East Asia Summit",
+              "2005",
+              "India a founding member"
+            ],
+            [
+              "International Solar Alliance",
+              "2015",
+              "First treaty-based body headquartered in India"
+            ],
+            [
+              "G20 New Delhi Declaration",
+              "2023",
+              "Consensus under strain"
+            ],
+            [
+              "I2U2",
+              "2022",
+              "India, Israel, UAE, United States: food and energy projects"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-brics-2026",
+              "claim": "18th BRICS summit",
+              "value": "New Delhi, 12-13 September 2026, under India's chairship; no new members announced",
+              "as_of": "2026-09-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs"
+            },
+            {
+              "key": "p-g20-2026",
+              "claim": "G20 presidency for 2026",
+              "value": "United States; summit scheduled at Miami, 14-15 December 2026",
+              "as_of": "2026-12-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "G20; Ministry of External Affairs"
+            },
+            {
+              "key": "p-iora",
+              "claim": "IORA chair",
+              "value": "India, 2025-27",
+              "as_of": "2025-11-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Indian Ocean Rim Association"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Balancing act",
+              "text": "Membership of Quad and of BRICS and SCO invites questions from each side."
+            },
+            {
+              "label": "China factor",
+              "text": "Largest economy in BRICS and SCO; shapes agendas."
+            },
+            {
+              "label": "Regional paralysis",
+              "text": "SAARC stalled; BIMSTEC slow; low intra-regional trade."
+            },
+            {
+              "label": "Trade outsider",
+              "text": "Staying out of mega-regional pacts limits integration with Asian supply chains."
+            },
+            {
+              "label": "Delivery",
+              "text": "India-led coalitions need finance and secretariat strength to last."
+            },
+            {
+              "label": "Great-power retreat",
+              "text": "US scepticism of multilateral bodies and tariff unilateralism weaken the G20 and WTO."
+            },
+            {
+              "label": "Proliferation",
+              "text": "Too many summits with overlapping agendas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "G20 presidency outcomes; BIMSTEC charter; ISA and CDRI membership growth; IORA chairmanship."
+            },
+            {
+              "label": "Stated policy",
+              "text": "No bloc politics; BRICS is non-Western, not anti-Western."
+            },
+            {
+              "label": "Regional",
+              "text": "Invest in BIMSTEC projects (connectivity master plan, coastal shipping) and BBIN."
+            },
+            {
+              "label": "Trade",
+              "text": "Selective pacts with high-standard partners in place of RCEP."
+            },
+            {
+              "label": "Institutions",
+              "text": "Fund secretariats and project pipelines of India-led alliances."
+            },
+            {
+              "label": "Global South",
+              "text": "Turn summit inputs into G20 and UN proposals on debt and development finance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"India's simultaneous membership of the Quad and BRICS is not a contradiction but a strategy.\" Examine. (15 marks)",
+          "steps": [
+            "Intro: multi-alignment; nature of each group.",
+            "Quad: purpose, deliverables, what it is not (an alliance).",
+            "BRICS: purpose, expansion, New Development Bank; India's stance on currency and membership criteria.",
+            "Why both: hedge, voice in both conversations, China management inside and outside.",
+            "Tensions: Russia, de-dollarisation, China's dominance, partners' expectations.",
+            "Test of strategy: ability to shape agendas (G20 2023 as proof).",
+            "Conclusion: bridge role is sustainable while India adds value to each.",
+            "For 10 marks: one line on each group, two reasons, two tensions."
+          ],
+          "answer": "India joins different groups for different purposes and resists turning any of them into a bloc, which keeps its options open and makes it a bridge between divided camps."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: Quad and BRICS in India's strategy; wants purposes and tensions."
+            },
+            {
+              "angle": "Evaluate: India's G20 presidency; wants outcomes and their follow-through."
+            },
+            {
+              "angle": "Discuss: BIMSTEC versus SAARC; wants reasons for the shift and limits."
+            },
+            {
+              "angle": "Critically analyse: SCO's utility for India; wants gains against China-Pakistan presence."
+            },
+            {
+              "angle": "Comment: India-led coalitions such as ISA and CDRI; wants purpose and effectiveness."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

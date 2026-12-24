@@ -1,0 +1,365 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-ir-india-and-other-regions",
+  "title": "India and other regions: Africa, Europe, Latin America and the Pacific",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "International Relations",
+    "topic_id": "e39578ed-7ff2-4e3b-b45e-e2a031237f40",
+    "microtopic_id": "d292c4db-02c2-4fe3-a392-d9ff1f83d612",
+    "microtopic_name": "India and other regions"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of External Affairs, Annual Report 2024-25",
+    "Delhi Declaration and India-Africa Framework for Strategic Cooperation (Third India-Africa Forum Summit, October 2015)",
+    "G20 New Delhi Leaders' Declaration (September 2023)",
+    "India's Arctic Policy: Building a Partnership for Sustainable Development (Ministry of Earth Sciences, 2022)"
+  ],
+  "one_line": "Beyond Asia, India works with Africa as a development partner, Europe on trade and technology, Latin America on resources and Pacific islands on climate, presenting itself as a voice of the Global South.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "iafs",
+      "prompt": "When were the India-Africa Forum Summits held?",
+      "answer": "2008 (New Delhi), 2011 (Addis Ababa), 2015 (New Delhi, all 54 States invited); the fourth is pending.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "kampala",
+      "prompt": "What are the Kampala Principles (2018)?",
+      "answer": "Ten guiding principles for India's Africa engagement: African priorities first, open markets, digital and agricultural support, peacekeeping, cooperation not competition.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "au-g20",
+      "prompt": "What did India's G20 presidency secure for Africa?",
+      "answer": "Permanent membership of the African Union in the G20, September 2023.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "eu",
+      "prompt": "What frames India-EU ties?",
+      "answer": "Strategic partnership (2004), Roadmap to 2025, Trade and Technology Council (2023); free-trade talks relaunched in 2022.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "fipic",
+      "prompt": "What is FIPIC?",
+      "answer": "Forum for India-Pacific Islands Cooperation with 14 island States: summits at Suva (2014), Jaipur (2015) and Port Moresby (2023).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "mercosur",
+      "prompt": "What trade arrangement exists with Latin America?",
+      "answer": "Preferential trade agreements with MERCOSUR (in force 2009) and Chile; limited coverage.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "arctic",
+      "prompt": "What is India's Arctic status?",
+      "answer": "Observer at the Arctic Council since 2013; Himadri station (2008) at Svalbard; Arctic Policy (2022) with six pillars.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "These regions matter for **votes in multilateral bodies, critical minerals and energy, markets, diaspora and solidarity**. India's offer is 'development partnership': demand-driven, without conditionalities."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Tools",
+              "text": "Lines of credit through EXIM Bank, grants, ITEC training (since 1964), scholarships, e-VidyaBharati and e-ArogyaBharati tele-links, capacity-building."
+            },
+            {
+              "label": "Africa",
+              "text": "Historical anti-colonial bond; over three million people of Indian origin; peacekeeping."
+            },
+            {
+              "label": "Europe",
+              "text": "Trade, investment, technology, mobility; France as closest strategic partner there."
+            },
+            {
+              "label": "Latin America and Caribbean",
+              "text": "Energy, lithium and copper, pharmaceuticals; CARICOM summits."
+            },
+            {
+              "label": "Pacific and polar",
+              "text": "Climate vulnerability; research stations; observer roles."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Head",
+            "Point",
+            "Date or fact"
+          ],
+          "rows": [
+            [
+              "Cooperation",
+              "Africa: credit, training, health, digital",
+              "Duty-free tariff preference scheme for least developed countries (2008)"
+            ],
+            [
+              "Cooperation",
+              "Europe: trade and technology councils; Nordic summits; mobility pacts",
+              "India-Nordic Summits 2018, 2022"
+            ],
+            [
+              "Cooperation",
+              "Latin America: minerals and energy",
+              "Lithium exploration agreement in Argentina (2024)"
+            ],
+            [
+              "Cooperation",
+              "Pacific: climate, health, solar",
+              "FIPIC 12-point plan (2023)"
+            ],
+            [
+              "Friction",
+              "Africa: project delays; attacks on African students in India; competition with China's scale",
+              "China's trade with Africa is several times India's"
+            ],
+            [
+              "Friction",
+              "Europe: carbon border tax, data and labour standards, positions on Russia",
+              "EU CBAM transition from 2023"
+            ],
+            [
+              "Friction",
+              "Distance and thin diplomatic presence in Latin America and the Pacific",
+              "New missions being opened"
+            ],
+            [
+              "India's position",
+              "South-South cooperation is a partnership, not aid; reform of global governance with Africa's voice",
+              "Kampala Principles"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "ITEC programme",
+              "1964",
+              "Oldest capacity-building instrument"
+            ],
+            [
+              "Pan-African e-Network",
+              "2009",
+              "Tele-education and tele-medicine; successor e-VBAB (2019)"
+            ],
+            [
+              "India-Africa Forum Summit III",
+              "2015",
+              "$10 billion concessional credit pledged"
+            ],
+            [
+              "Asia-Africa Growth Corridor",
+              "2017",
+              "India-Japan vision document"
+            ],
+            [
+              "Kampala Principles",
+              "2018",
+              "Policy statement to Uganda's Parliament"
+            ],
+            [
+              "International Solar Alliance",
+              "2015",
+              "India-France initiative; many African and island members"
+            ],
+            [
+              "African Union in the G20",
+              "2023",
+              "Global South credential"
+            ],
+            [
+              "India-CARICOM Summit",
+              "2024",
+              "Second summit, Georgetown"
+            ],
+            [
+              "India-EFTA TEPA",
+              "2024",
+              "Signed March 2024; investment commitment of $100 billion"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-eu-fta",
+              "claim": "India-EU Free Trade Agreement",
+              "value": "Negotiations concluded 27 January 2026; entry into force awaited",
+              "as_of": "2026-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Commerce and Industry"
+            },
+            {
+              "key": "p-uk",
+              "claim": "India-UK Comprehensive Economic and Trade Agreement",
+              "value": "Signed 24 July 2025; in force from July 2026",
+              "as_of": "2026-07-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Commerce and Industry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Scale gap",
+              "text": "India cannot match China's lending or speed; it competes on training, health and trust."
+            },
+            {
+              "label": "Implementation",
+              "text": "Lines of credit under-used or delayed by procedures on both sides."
+            },
+            {
+              "label": "Debt and coups",
+              "text": "Instability in the Sahel and debt distress affect projects and Indian companies."
+            },
+            {
+              "label": "Trade concentration",
+              "text": "Energy and minerals dominate imports; value-added exports are limited."
+            },
+            {
+              "label": "European regulation",
+              "text": "Standards and carbon measures act as trade barriers for Indian exporters."
+            },
+            {
+              "label": "Attention deficit",
+              "text": "Summits with Africa lapsed after 2015."
+            },
+            {
+              "label": "Security",
+              "text": "Piracy and terrorism off East and West Africa affect Indian seafarers and trade."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Eighteen new missions in Africa approved from 2018; AU in G20; vaccine and medicine supplies; defence dialogue with African States (2020, 2022)."
+            },
+            {
+              "label": "Kampala Principles",
+              "text": "Keep African priorities at the centre; build local capacity."
+            },
+            {
+              "label": "Trade",
+              "text": "Conclude and implement pacts with the EU and others; use AfCFTA for regional value chains."
+            },
+            {
+              "label": "Minerals",
+              "text": "Government-to-government deals through KABIL for lithium, cobalt, copper."
+            },
+            {
+              "label": "Triangular cooperation",
+              "text": "Work with Japan, France, the UAE and others on third-country projects."
+            },
+            {
+              "label": "Regularity",
+              "text": "Hold the fourth Africa summit; institutionalise FIPIC and CARICOM follow-up."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"India's engagement with Africa is a partnership of equals, but it needs to move from goodwill to delivery.\" Discuss. (15 marks)",
+          "steps": [
+            "Intro: historical solidarity; Kampala Principles.",
+            "Pillars: development partnership (credit, ITEC), trade and investment, health and digital, security and peacekeeping, multilateral voice (AU in G20).",
+            "Strengths of the Indian model: demand-driven, capacity-building, private sector, diaspora.",
+            "Shortfalls: project execution, summit gap, scale against China, trade composition.",
+            "Way forward: fourth summit, faster credit, minerals and manufacturing partnerships, AfCFTA linkages.",
+            "Conclusion: reliability is India's comparative advantage if it delivers.",
+            "For 10 marks: three pillars, three shortfalls."
+          ],
+          "answer": "India's Africa policy rests on shared history and a non-prescriptive model; converting that goodwill into finished projects and broader trade is the test."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: India-Africa relations; wants pillars, model, gaps."
+            },
+            {
+              "angle": "Evaluate: India-EU relations; wants trade talks, technology, friction."
+            },
+            {
+              "angle": "Analyse: importance of Latin America for India's resource security; wants minerals and energy."
+            },
+            {
+              "angle": "Comment: India's outreach to Pacific island States; wants FIPIC and strategic logic."
+            },
+            {
+              "angle": "Examine: India's Arctic policy; wants interests and pillars."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

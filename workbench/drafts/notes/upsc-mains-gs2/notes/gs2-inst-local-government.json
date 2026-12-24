@@ -1,0 +1,347 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-inst-local-government",
+  "title": "Local government: the 73rd and 74th Amendments and the unfinished devolution",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Union and State Executive, Legislature and Judiciary",
+    "topic_id": "1df24f52-5774-44bf-b961-c53c030176b3",
+    "microtopic_id": "aed2b8f0-5d07-43b8-8d16-9d72b34efc31",
+    "microtopic_name": "Local government"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Parts IX and IXA, Articles 243 to 243ZG; Eleventh and Twelfth Schedules",
+    "Constitution (Seventy-third and Seventy-fourth Amendment) Acts, 1992; Panchayats (Extension to Scheduled Areas) Act, 1996",
+    "Second Administrative Reforms Commission, 6th Report: Local Governance (2007)",
+    "Report of the Fifteenth Finance Commission (2020), chapter on local governments"
+  ],
+  "one_line": "The 73rd and 74th Amendments made elected local bodies mandatory but left their powers to State law; regular elections and reservation have succeeded, while functions, funds and functionaries remain largely undevolved.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "dates",
+      "prompt": "When did the 73rd and 74th Amendments come into force?",
+      "answer": "24 April 1993 (panchayats) and 1 June 1993 (municipalities).",
+      "section_key": "core"
+    },
+    {
+      "key": "schedules",
+      "prompt": "How many subjects are in the Eleventh and Twelfth Schedules?",
+      "answer": "29 for panchayats and 18 for municipalities; devolution is at the State legislature's discretion ('may').",
+      "section_key": "core"
+    },
+    {
+      "key": "mandatory",
+      "prompt": "Name four mandatory provisions.",
+      "answer": "Five-year term with elections within six months of dissolution, State Election Commission (243K), State Finance Commission (243I), reservation for SCs, STs and one-third for women.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "committees",
+      "prompt": "Which committees shaped Panchayati Raj?",
+      "answer": "Balwantrai Mehta (1957, three tiers), Ashok Mehta (1977, two tiers), G. V. K. Rao (1985), L. M. Singhvi (1986, constitutional status).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "first",
+      "prompt": "Where was Panchayati Raj first inaugurated?",
+      "answer": "Nagaur, Rajasthan, on 2 October 1959.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "triple",
+      "prompt": "What is the 'triple test' for OBC reservation in local bodies?",
+      "answer": "A dedicated commission, empirical data on backwardness for each body, and total reservation within 50% (K. Krishna Murthy, 2010; Vikas Kishanrao Gawali, 2021).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "dpc",
+      "prompt": "Which Articles provide for planning committees?",
+      "answer": "243ZD (District Planning Committee) and 243ZE (Metropolitan Planning Committee).",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Local self-government is a **State subject** (Entry 5, List II) and a Directive Principle (Article 40). The 1992 Amendments created a **third tier** with constitutional status but not constitutionally guaranteed powers."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rural",
+              "text": "Three tiers (village, intermediate, district); Gram Sabha (243A); intermediate tier optional below 20 lakh population."
+            },
+            {
+              "label": "Urban",
+              "text": "Nagar Panchayat, Municipal Council, Municipal Corporation; ward committees above 3 lakh population."
+            },
+            {
+              "label": "Excluded areas",
+              "text": "Scheduled and tribal areas; PESA 1996 extended Part IX to Fifth Schedule areas with Gram Sabha powers."
+            },
+            {
+              "label": "The '3 Fs'",
+              "text": "Functions, funds, functionaries."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'Local governments: the 73rd and 74th Amendments'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Political",
+              "Regular elections; over a million women representatives",
+              "Many States have raised women's quota to 50%, Bihar first in 2006"
+            ],
+            [
+              "Functional",
+              "Parallel bodies and line departments keep the subjects",
+              "Development authorities, parastatals, MPLADS"
+            ],
+            [
+              "Fiscal",
+              "Low own revenue; dependence on tied grants",
+              "Municipal own revenue is under 1% of GDP"
+            ],
+            [
+              "Administrative",
+              "Staff belong to State cadres, answer upward",
+              "No local cadre in most States"
+            ],
+            [
+              "Planning",
+              "Bottom-up plans required by Articles 243G and 243ZD",
+              "DPCs weak; MPCs absent in most cities"
+            ],
+            [
+              "Electoral",
+              "State Election Commissions depend on State law for delimitation and timing",
+              "Elections delayed pending ward delimitation or quota data"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Balwantrai Mehta Committee",
+              "1957",
+              "'Democratic decentralisation'; three tiers"
+            ],
+            [
+              "Ashok Mehta Committee",
+              "1977",
+              "Two tiers; party-based elections"
+            ],
+            [
+              "L. M. Singhvi Committee",
+              "1986",
+              "Constitutional status; Gram Sabha as base"
+            ],
+            [
+              "Sixty-fourth Amendment Bill",
+              "1989",
+              "Earlier attempt; failed in the Rajya Sabha"
+            ],
+            [
+              "PESA",
+              "1996",
+              "Gram Sabha control over minor forest produce, land alienation, minor minerals"
+            ],
+            [
+              "K. Krishna Murthy v. Union of India",
+              "2010",
+              "Reservation in local bodies upheld; triple test"
+            ],
+            [
+              "Rajbala v. State of Haryana",
+              "2015",
+              "Educational qualifications for panchayat candidates upheld"
+            ],
+            [
+              "Second ARC, 6th Report",
+              "2007",
+              "Subsidiarity; activity mapping; directly elected mayor"
+            ],
+            [
+              "Fifteenth Finance Commission",
+              "2020",
+              "About ₹4.36 lakh crore for local bodies, 2021-26, with conditions on accounts and property tax"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pri-count",
+              "claim": "Elected panchayat representatives",
+              "value": "About 31 lakh in roughly 2.6 lakh panchayats; about 14 lakh (46%) are women",
+              "as_of": "2024-04-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-04-30",
+              "institution": "Ministry of Panchayati Raj"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Discretionary devolution",
+              "text": "Article 243G and 243W say 'may'; few States have transferred all listed subjects."
+            },
+            {
+              "label": "Finance",
+              "text": "State Finance Commissions are delayed and their reports ignored; property tax is under-used."
+            },
+            {
+              "label": "Parallel structures",
+              "text": "Smart City SPVs, development authorities and district bureaucracy bypass elected bodies."
+            },
+            {
+              "label": "Proxy representation",
+              "text": "'Sarpanch pati' practice undermines women's reservation."
+            },
+            {
+              "label": "Urban governance",
+              "text": "Weak mayors with short terms; commissioner-led administration; no metropolitan government."
+            },
+            {
+              "label": "Election delays",
+              "text": "Administrators appointed when polls are postponed."
+            },
+            {
+              "label": "Capacity",
+              "text": "Few trained staff for accounts, planning and engineering."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "e-Gram Swaraj and audit online; Gram Panchayat Development Plans; SVAMITVA property cards; Rashtriya Gram Swaraj Abhiyan."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Apply subsidiarity; clear activity mapping; a local body ombudsman; merge parallel bodies."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Directly elected mayor with a five-year term and a cabinet."
+            },
+            {
+              "label": "Finance Commissions",
+              "text": "Timely State Finance Commissions; audited accounts online; property-tax floor rates."
+            },
+            {
+              "label": "Proposal",
+              "text": "A local-government list or mandatory core functions by constitutional amendment."
+            },
+            {
+              "label": "Gram Sabha",
+              "text": "Social audit and beneficiary selection to deepen accountability."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The 73rd and 74th Amendments created institutions of self-government but not self-governing institutions.\" Critically examine. (15 marks)",
+          "steps": [
+            "Intro: Article 40; 1992 Amendments; what became mandatory.",
+            "Achievements: regular elections, reservation, SECs, SFCs, deepening of representation.",
+            "Gaps in functions: discretionary schedules, parallel bodies.",
+            "Gaps in funds and functionaries: own revenue, tied grants, State cadres.",
+            "Urban specifics: mayors, parastatals, MPCs.",
+            "Reforms: Second ARC, Finance Commission conditions, activity mapping.",
+            "Conclusion: political decentralisation needs fiscal and administrative decentralisation.",
+            "For 10 marks: merge the two gap heads."
+          ],
+          "answer": "India decentralised representation without decentralising power; the next step is assured functions, predictable finance and staff answerable to elected local bodies."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: working of Panchayati Raj after three decades; wants 3 Fs with evidence."
+            },
+            {
+              "angle": "Discuss: fiscal health of urban local bodies; wants own revenue, SFCs, Finance Commission grants."
+            },
+            {
+              "angle": "Analyse: women's reservation in panchayats; wants gains and the proxy problem."
+            },
+            {
+              "angle": "Evaluate: PESA's implementation; wants Gram Sabha powers and State rules."
+            },
+            {
+              "angle": "Comment: directly elected mayors; wants Second ARC and the counter-argument on deadlock."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

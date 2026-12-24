@@ -1,0 +1,383 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-sj-recent-marginalised-community-rights-based-welfare",
+  "title": "Recent developments: marginalised communities and rights-based welfare",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Social Justice: Welfare, Health, Education and Poverty",
+    "topic_id": "86b1ca12-453f-4328-b55d-4f64a3cc7fc2",
+    "microtopic_id": "ef75955e-b8c2-4243-929e-22d91c8568f7",
+    "microtopic_name": "Recent developments: marginalised-community & rights-based welfare"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 14, 15, 16, 17, 21, 25 to 30, 46, 338 to 342A",
+    "State of Punjab v. Davinder Singh (2024); Rajive Raturi v. Union of India (2024); Dr. Balram Singh v. Union of India (2023)",
+    "Rights of Persons with Disabilities Act, 2016; Transgender Persons (Protection of Rights) Act, 2019; Prohibition of Employment as Manual Scavengers and their Rehabilitation Act, 2013",
+    "PM-JANMAN and Dharti Aaba Janjatiya Gram Utkarsh Abhiyan guidelines (Ministry of Tribal Affairs)"
+  ],
+  "one_line": "Recent years have seen sub-classification of Scheduled Castes allowed, caste enumeration ordered, tribal saturation schemes launched, court directions on disability access and manual scavenging, and contested changes to waqf law and rural employment.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "davinder",
+      "prompt": "What did Davinder Singh (2024) allow?",
+      "answer": "Sub-classification of Scheduled Castes by States on quantifiable data, 6:1; four judges also favoured a creamy-layer test for SCs and STs.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "raturi",
+      "prompt": "What did Rajive Raturi (2024) direct?",
+      "answer": "Accessibility standards must be mandatory, not guidelines; Rule 15 of the 2017 Rules was held inconsistent with the Act.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "balram",
+      "prompt": "What did Balram Singh (2023) order?",
+      "answer": "Complete eradication of manual scavenging; compensation of ₹30 lakh for sewer deaths; rehabilitation of families.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "janman",
+      "prompt": "What is PM-JANMAN?",
+      "answer": "A November 2023 mission of ₹24,104 crore for 75 Particularly Vulnerable Tribal Groups: housing, roads, water, health, education, livelihoods.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nalsa",
+      "prompt": "What did NALSA (2014) recognise?",
+      "answer": "Transgender persons as a third gender with rights to self-identification and affirmative action.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "rights",
+      "prompt": "What is a rights-based welfare law?",
+      "answer": "One that gives a justiciable entitlement with a duty-holder and redress: RTI 2005, MGNREGA 2005, Forest Rights Act 2006, RTE 2009, NFSA 2013.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'Marginalised' covers groups disadvantaged by **caste, tribe, religion, gender, disability, age or occupation**. The Constitution answers with equality (Articles 14 to 17), special provisions (15(4), 16(4), 46) and watchdog bodies (Articles 338 to 338B)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Two approaches",
+              "text": "Rights-based laws of 2005-13 and the more recent saturation-and-transfer approach."
+            },
+            {
+              "label": "Data base",
+              "text": "Census 2011 and SECC 2011 are dated; a new census with caste enumeration is under way."
+            },
+            {
+              "label": "Courts",
+              "text": "Directions under Articles 32 and 142 often set the pace on disability, sanitation workers and queer rights."
+            },
+            {
+              "label": "Federal role",
+              "text": "States implement reservation, sub-classification and most welfare laws."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Background",
+            "Standing position",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Scheduled Castes",
+              "Sub-classification now permissible; States appointing commissions and legislating",
+              "Davinder Singh (2024)"
+            ],
+            [
+              "Scheduled Tribes",
+              "Saturation of basic services in tribal villages",
+              "PM-JANMAN (2023); Dharti Aaba Abhiyan (2024)"
+            ],
+            [
+              "Persons with disabilities",
+              "Mandatory accessibility; digital access part of Article 21",
+              "Rajive Raturi (2024); Amar Jain (2025)"
+            ],
+            [
+              "Sanitation workers",
+              "Mechanisation; ban on hazardous cleaning",
+              "2013 Act; NAMASTE scheme (2023)"
+            ],
+            [
+              "Minorities",
+              "Waqf administration changed by amendment",
+              "Waqf Act, 1995"
+            ],
+            [
+              "Queer persons",
+              "No right to marry; State to remove discrimination",
+              "Supriyo v. Union of India (2023)"
+            ],
+            [
+              "Elderly",
+              "Health cover and maintenance law",
+              "Maintenance and Welfare of Parents and Senior Citizens Act, 2007"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Indra Sawhney v. Union of India",
+              "1992",
+              "50% ceiling; creamy layer for OBCs"
+            ],
+            [
+              "NALSA v. Union of India",
+              "2014",
+              "Transgender rights"
+            ],
+            [
+              "Navtej Singh Johar v. Union of India",
+              "2018",
+              "Decriminalised same-sex relations"
+            ],
+            [
+              "Dr. Balram Singh v. Union of India",
+              "2023",
+              "Manual scavenging"
+            ],
+            [
+              "State of Punjab v. Davinder Singh",
+              "2024",
+              "Sub-classification"
+            ],
+            [
+              "Rajive Raturi v. Union of India",
+              "2024",
+              "Accessibility"
+            ],
+            [
+              "Sachar Committee",
+              "2006",
+              "Status of Muslims"
+            ],
+            [
+              "Xaxa Committee",
+              "2014",
+              "Status of tribal communities"
+            ],
+            [
+              "Uniform Civil Code of Uttarakhand Act",
+              "2024",
+              "First State code after independence; Scheduled Tribes exempt"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-census",
+              "claim": "Caste enumeration",
+              "value": "To be done in the population phase of Census 2027 (reference date 1 March 2027)",
+              "as_of": "2026-01-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Office of the Registrar General of India"
+            },
+            {
+              "key": "waqf",
+              "claim": "Waqf (Amendment) Act, 2025",
+              "value": "In force April 2025; Supreme Court interim order of 15 September 2025 stayed some provisions",
+              "as_of": "2025-09-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Supreme Court of India"
+            },
+            {
+              "key": "ucc",
+              "claim": "Uniform Civil Code, Uttarakhand",
+              "value": "In force from 27 January 2025",
+              "as_of": "2025-01-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Government of Uttarakhand"
+            },
+            {
+              "key": "dharti",
+              "claim": "Dharti Aaba Janjatiya Gram Utkarsh Abhiyan",
+              "value": "Launched 2 October 2024; ₹79,156 crore; about 63,000 tribal-majority villages",
+              "as_of": "2024-10-02",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Tribal Affairs"
+            },
+            {
+              "key": "p-vbg",
+              "claim": "Rural employment guarantee",
+              "value": "VB-G RAM G Act, 2025 replaced MGNREGA from 1 July 2026; 125 days",
+              "as_of": "2026-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Rural Development"
+            },
+            {
+              "key": "p-132",
+              "claim": "Women's reservation",
+              "value": "132nd Amendment Bill (passed December 2026) links it to the first delimitation under it; ratification awaited",
+              "as_of": "2026-12-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Law and Justice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Sub-classification",
+              "text": "Supporters say benefits have clustered in a few castes; opponents say it fragments a constitutionally single class and that a creamy layer has no place where untouchability is the basis."
+            },
+            {
+              "label": "Caste enumeration",
+              "text": "Evidence for policy against the risk of sharper identity politics."
+            },
+            {
+              "label": "Waqf amendments",
+              "text": "The Government says they bring transparency and gender inclusion; Muslim bodies and opposition parties say they intrude on Article 26 autonomy. The matter is before the Supreme Court."
+            },
+            {
+              "label": "Rights to schemes",
+              "text": "Replacing the rural employment law is seen by critics as a retreat from justiciable entitlements; the Government points to more days and assets."
+            },
+            {
+              "label": "Implementation",
+              "text": "Sewer deaths continue; accessibility deadlines missed; forest-rights claims rejected in bulk."
+            },
+            {
+              "label": "Uniform civil codes",
+              "text": "Gender equality argument against minority and tribal autonomy concerns."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Supreme Court (2024)",
+              "text": "Sub-classification only on empirical data, open to judicial review."
+            },
+            {
+              "label": "Supreme Court (2023)",
+              "text": "Mechanise sewer cleaning; fix responsibility on employers and local bodies."
+            },
+            {
+              "label": "Xaxa Committee",
+              "text": "Protect land and Gram Sabha consent in tribal areas."
+            },
+            {
+              "label": "Disability",
+              "text": "Notify mandatory accessibility rules; budget for retrofitting."
+            },
+            {
+              "label": "Data",
+              "text": "Use the census to update beneficiary lists and budgets."
+            },
+            {
+              "label": "Dialogue",
+              "text": "Consult affected communities before personal-law or religious-endowment reform."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Recent judicial and policy developments have shifted the focus from who is marginalised to who among the marginalised is left behind.\" Discuss. (15 marks)",
+          "steps": [
+            "Intro: constitutional promise of substantive equality.",
+            "Within-group equity: Davinder Singh; PVTG focus; creamy-layer debate.",
+            "Data turn: caste enumeration; need for evidence.",
+            "Court-led inclusion: disability access, sanitation workers, transgender persons.",
+            "Contested measures: waqf law, civil codes, rural employment change; both positions.",
+            "Gaps: implementation and dated data.",
+            "Conclusion: targeting the last person needs data, consultation and enforcement.",
+            "For 10 marks: two developments on within-group equity, two contested issues, two gaps."
+          ],
+          "answer": "Policy is moving toward finer targeting within disadvantaged groups; that is consistent with substantive equality if it rests on data and on consultation with those affected."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: sub-classification among Scheduled Castes; wants judgment and arguments."
+            },
+            {
+              "angle": "Critically examine: caste census; wants case for and against."
+            },
+            {
+              "angle": "Evaluate: PM-JANMAN and tribal saturation schemes; wants design and limits."
+            },
+            {
+              "angle": "Analyse: persistence of manual scavenging; wants law, judgment, gaps."
+            },
+            {
+              "angle": "Comment: rights-based versus scheme-based welfare; wants examples and trade-offs."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

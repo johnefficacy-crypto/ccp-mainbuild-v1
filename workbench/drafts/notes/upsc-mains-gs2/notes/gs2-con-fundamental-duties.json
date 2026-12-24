@@ -1,0 +1,334 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-con-fundamental-duties",
+  "title": "Fundamental Duties: Article 51A, enforceability and relevance",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Indian Constitution",
+    "topic_id": "d9659825-4cb8-4cbc-8433-ac51db23b96c",
+    "microtopic_id": "8582d87f-3fa9-40c8-af8e-8564660168bb",
+    "microtopic_name": "Fundamental Duties"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Part IVA, Article 51A (Forty-second and Eighty-sixth Amendment Acts)",
+    "Report of the Sardar Swaran Singh Committee (1976)",
+    "Report of the Justice J. S. Verma Committee on Operationalisation of Fundamental Duties (1999)",
+    "AIIMS Students' Union v. AIIMS (2001)"
+  ],
+  "one_line": "The eleven duties in Article 51A are non-justiciable reminders to citizens; courts use them to interpret laws and uphold restrictions, and Parliament may enforce them only through ordinary legislation.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "added",
+      "prompt": "When and how were the Fundamental Duties added?",
+      "answer": "By the 42nd Amendment, 1976, inserting Part IVA and Article 51A, on the Swaran Singh Committee's recommendation.",
+      "section_key": "core"
+    },
+    {
+      "key": "count",
+      "prompt": "How many duties are there?",
+      "answer": "Eleven: ten from 1976 and one, 51A(k), added by the 86th Amendment, 2002.",
+      "section_key": "core"
+    },
+    {
+      "key": "eleventh",
+      "prompt": "What is the eleventh duty?",
+      "answer": "A parent or guardian must provide opportunities for education to a child between six and fourteen years.",
+      "section_key": "core"
+    },
+    {
+      "key": "source",
+      "prompt": "Which constitution inspired them?",
+      "answer": "That of the former USSR.",
+      "section_key": "core"
+    },
+    {
+      "key": "who",
+      "prompt": "To whom do the duties apply?",
+      "answer": "Citizens only; they do not extend to foreigners.",
+      "section_key": "core"
+    },
+    {
+      "key": "verma",
+      "prompt": "What did the Verma Committee (1999) find?",
+      "answer": "Laws already exist to enforce several duties; the need is awareness and operationalisation, not new law.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "dropped",
+      "prompt": "Which Swaran Singh proposals were rejected?",
+      "answer": "Penalty for non-observance, a bar on challenging such penalty, and a duty to pay taxes.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Fundamental Duties are **moral and civic obligations of citizens** placed in the Constitution during the Emergency to balance the emphasis on rights. The original Constitution had none."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Anchor",
+              "text": "Part IVA, Article 51A (a) to (k)."
+            },
+            {
+              "label": "Nature",
+              "text": "Non-justiciable; no direct sanction; some are also legal duties under statutes."
+            },
+            {
+              "label": "Content",
+              "text": "Respect the Constitution, flag and anthem; cherish the freedom struggle; uphold sovereignty and unity; defend the country; promote harmony and renounce practices derogatory to women; value composite culture; protect the environment; develop scientific temper; safeguard public property; strive for excellence; educate children."
+            },
+            {
+              "label": "Enforcement route",
+              "text": "Parliament may legislate; a law giving effect to a duty is likely to pass the reasonableness test."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'Directive Principles (Part IV) and Fundamental Duties (Part IVA)'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Constitutional",
+              "Complement to Part III: rights and duties are correlative",
+              "Gandhi's view that rights flow from duties well performed"
+            ],
+            [
+              "Legal",
+              "Used as an interpretive aid and to uphold restrictions",
+              "AIIMS Students' Union (2001)"
+            ],
+            [
+              "Environmental",
+              "Article 51A(g) read with 48A and 21",
+              "Basis of much environmental jurisprudence"
+            ],
+            [
+              "Civic",
+              "Scientific temper and spirit of inquiry",
+              "Article 51A(h); unique among constitutions"
+            ],
+            [
+              "Social",
+              "Harmony beyond religious, linguistic, regional diversities; dignity of women",
+              "Article 51A(e)"
+            ],
+            [
+              "Educational",
+              "Parental duty mirrors Article 21A",
+              "86th Amendment 2002"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Swaran Singh Committee",
+              "1976",
+              "Recommended eight duties; ten enacted"
+            ],
+            [
+              "Forty-second Amendment",
+              "1976",
+              "Part IVA inserted"
+            ],
+            [
+              "Bijoe Emmanuel v. State of Kerala",
+              "1986",
+              "Standing respectfully without singing the anthem does not violate the duty"
+            ],
+            [
+              "AIIMS Students' Union v. AIIMS",
+              "2001",
+              "Duties are as important as rights; guide interpretation"
+            ],
+            [
+              "Verma Committee",
+              "1999",
+              "Listed existing laws; urged school curricula and public campaigns"
+            ],
+            [
+              "Ranganath Mishra v. Union of India",
+              "2003",
+              "Court asked the Centre to act on the Verma report"
+            ],
+            [
+              "Eighty-sixth Amendment",
+              "2002",
+              "Added 51A(k)"
+            ],
+            [
+              "Prevention of Insults to National Honour Act",
+              "1971",
+              "Statutory enforcement of 51A(a)"
+            ],
+            [
+              "Prevention of Damage to Public Property Act",
+              "1984",
+              "Statutory enforcement of 51A(i)"
+            ],
+            [
+              "NCRWC",
+              "2002",
+              "Proposed duties to vote, pay taxes and foster a spirit of family values"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Vagueness",
+              "text": "'Noble ideals', 'composite culture' and 'scientific temper' resist legal definition."
+            },
+            {
+              "label": "Incomplete list",
+              "text": "No duty to vote, pay taxes or practise family planning, though the committee considered some."
+            },
+            {
+              "label": "Origin",
+              "text": "Inserted during the Emergency without wide debate; critics saw a move to discipline citizens."
+            },
+            {
+              "label": "Placement",
+              "text": "Appended after Part IV, which some argue reduced their stature compared with rights."
+            },
+            {
+              "label": "Risk of misuse",
+              "text": "Enforcement by vigilantes or through coercive rules can cut into Articles 19 and 21."
+            },
+            {
+              "label": "Low awareness",
+              "text": "Few citizens can name the duties; curricular coverage is thin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Statutes on national honour, public property, wildlife (1972), forests (1980) and civil rights (1955) enforce particular duties."
+            },
+            {
+              "label": "Done",
+              "text": "Constitution Day (26 November) and citizens' duties campaigns since 2015 and 2019."
+            },
+            {
+              "label": "Verma Committee",
+              "text": "Teach duties in schools and teacher training; sensitise public servants."
+            },
+            {
+              "label": "NCRWC (2002)",
+              "text": "Add duties to vote and pay taxes; create a watchdog for implementation."
+            },
+            {
+              "label": "Courts",
+              "text": "Continue to use duties as a guide, not as a ground to curtail rights without a law."
+            },
+            {
+              "label": "Principle",
+              "text": "Persuasion and example before compulsion; the State must itself observe the duties."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Rights and duties are two sides of the same coin.\" In this light, examine the significance of Fundamental Duties and the case for making them enforceable. (15 marks)",
+          "steps": [
+            "Intro: Article 51A, 1976; eleven duties; Soviet inspiration.",
+            "Significance: balance to rights, interpretive aid (AIIMS 2001), environment and scientific temper.",
+            "Existing enforcement: named statutes of 1971, 1972, 1984.",
+            "Case for enforceability: civic discipline, public property, environment.",
+            "Case against: vagueness, coercion, Bijoe Emmanuel on conscience, Emergency origin.",
+            "Way forward: Verma Committee's operationalisation through education.",
+            "Conclusion: internalised duties sustain rights better than penalised ones.",
+            "For 10 marks: merge the two 'case' heads."
+          ],
+          "answer": "Duties matter as the civic culture that makes rights workable; selective statutory enforcement and education serve that end better than blanket justiciability."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: significance of Fundamental Duties; wants interpretive use with a case."
+            },
+            {
+              "angle": "Discuss: should the duties be made legally enforceable; wants both sides and the Verma Committee."
+            },
+            {
+              "angle": "Comment: scientific temper as a constitutional duty; wants 51A(h) and present relevance."
+            },
+            {
+              "angle": "Analyse: relation between Fundamental Rights and Duties; wants correlativity without subordinating rights."
+            },
+            {
+              "angle": "Evaluate: adequacy of the list; wants the NCRWC additions and the Swaran Singh omissions."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

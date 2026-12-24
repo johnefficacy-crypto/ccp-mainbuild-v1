@@ -1,0 +1,348 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-sj-flagship-schemes-minorities-welfare",
+  "title": "Minorities welfare: safeguards, schemes and the equity debate",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Social Justice: Welfare, Health, Education and Poverty",
+    "topic_id": "86b1ca12-453f-4328-b55d-4f64a3cc7fc2",
+    "microtopic_id": "3d48b2dc-cfc4-4db4-907d-e2e2ff001153",
+    "microtopic_name": "Flagship schemes: minorities welfare"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 25 to 30, 350A and 350B",
+    "National Commission for Minorities Act, 1992",
+    "Social, Economic and Educational Status of the Muslim Community of India (Sachar Committee Report, 2006)",
+    "Ministry of Minority Affairs: Pradhan Mantri Jan Vikas Karyakram and PM VIKAS guidelines"
+  ],
+  "one_line": "Minorities have constitutional rights to religion, culture and their own institutions; welfare policy since the Sachar report adds area development, scholarships and skilling, with debate over targeting and recent scheme closures.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "arts",
+      "prompt": "Which Articles protect minorities' cultural and educational rights?",
+      "answer": "Article 29 (conserve language, script, culture) and Article 30 (establish and administer educational institutions).",
+      "section_key": "core"
+    },
+    {
+      "key": "notified",
+      "prompt": "Which are the six notified minority communities?",
+      "answer": "Muslims, Christians, Sikhs, Buddhists, Parsis (1993) and Jains (2014), under the NCM Act, 1992.",
+      "section_key": "core"
+    },
+    {
+      "key": "sachar",
+      "prompt": "What did the Sachar Committee (2006) find?",
+      "answer": "Muslims lag on education, formal employment, credit and public services; it proposed an Equal Opportunity Commission and a diversity index.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "misra",
+      "prompt": "What did the Ranganath Misra Commission (2007) recommend?",
+      "answer": "15% of government jobs and educational seats for minorities (10% for Muslims), and delinking Scheduled Caste status from religion.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "pmjvk",
+      "prompt": "What is PMJVK?",
+      "answer": "Pradhan Mantri Jan Vikas Karyakram (2018), successor to the 2008 Multi-sectoral Development Programme: schools, hostels, health centres in minority-concentration areas.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "pai",
+      "prompt": "How is 'minority' determined for Article 30?",
+      "answer": "State-wise, by population in the State concerned (T. M. A. Pai Foundation, 2002).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "vikas",
+      "prompt": "What is PM VIKAS?",
+      "answer": "Pradhan Mantri Virasat Ka Samvardhan: merges Seekho aur Kamao, USTTAD, Nai Manzil, Nai Roshni and Hamari Dharohar for skilling, artisans, women's leadership and education of dropouts.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Constitution does not define 'minority' but protects **religious and linguistic minorities**. Welfare policy is led by the **Ministry of Minority Affairs** (created 2006)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rights",
+              "text": "Freedom of religion (25 to 28); culture and institutions (29, 30); mother-tongue instruction (350A); Special Officer for Linguistic Minorities (350B)."
+            },
+            {
+              "label": "Institutions",
+              "text": "National Commission for Minorities; National Minorities Development and Finance Corporation (1994); Central Waqf Council; Haj Committee."
+            },
+            {
+              "label": "Policy frame",
+              "text": "Prime Minister's New 15-Point Programme (2006): education, employment, living conditions, prevention of communal violence."
+            },
+            {
+              "label": "Population",
+              "text": "About 19% of India in Census 2011."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "What it provides",
+            "Fact to quote"
+          ],
+          "rows": [
+            [
+              "PMJVK",
+              "Community infrastructure in identified areas",
+              "Covers minority-concentration blocks, towns and clusters"
+            ],
+            [
+              "Scholarships",
+              "Post-matric and merit-cum-means support by direct transfer",
+              "Pre-matric limited to Classes 9 and 10 since 2022"
+            ],
+            [
+              "PM VIKAS",
+              "Skilling, artisan support, women's leadership, education",
+              "Converged scheme"
+            ],
+            [
+              "NMDFC",
+              "Concessional loans for self-employment and education",
+              "Through State channelising agencies"
+            ],
+            [
+              "Jiyo Parsi",
+              "Arresting the decline of the Parsi population",
+              "Since 2013-14"
+            ],
+            [
+              "Waqf administration",
+              "Registration and management of waqf property",
+              "Waqf Act 1995, amended and renamed in 2025"
+            ],
+            [
+              "Education outreach",
+              "Modernisation support to madrasas; minority-institution status body",
+              "NCMEI Act 2004"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "National Commission for Minorities Act",
+              "1992",
+              "Statutory commission"
+            ],
+            [
+              "T. M. A. Pai Foundation v. State of Karnataka",
+              "2002",
+              "Minority status State-wise; regulation of aided institutions"
+            ],
+            [
+              "Bal Patil v. Union of India",
+              "2005",
+              "Caution against multiplying minority claims"
+            ],
+            [
+              "Sachar Committee",
+              "2006",
+              "Evidence base for policy"
+            ],
+            [
+              "Ranganath Misra Commission",
+              "2007",
+              "Reservation recommendations"
+            ],
+            [
+              "Amitabh Kundu Committee",
+              "2014",
+              "Post-Sachar evaluation: gains modest; diversity index urged"
+            ],
+            [
+              "Aligarh Muslim University v. Naresh Agarwal",
+              "2024",
+              "Seven judges: test for minority character; 1967 Azeez Basha ruling overruled"
+            ],
+            [
+              "Prime Minister's New 15-Point Programme",
+              "2006",
+              "Earmarking in mainstream schemes"
+            ],
+            [
+              "Census",
+              "2011",
+              "Muslims 14.2%, Christians 2.3%, Sikhs 1.7%, Buddhists 0.7%, Jains 0.4%"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "waqf",
+              "claim": "Waqf (Amendment) Act, 2025",
+              "value": "In force from April 2025; Supreme Court interim order of September 2025 stayed some provisions",
+              "as_of": "2025-09-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Minority Affairs; Supreme Court of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Targeting debate",
+              "text": "One view holds that deprivation, not religion, should guide welfare and that universal schemes already reach minorities; another cites Sachar's evidence of group-specific gaps."
+            },
+            {
+              "label": "Scheme closures",
+              "text": "Discontinuation of the Maulana Azad National Fellowship and narrowing of pre-matric scholarships in 2022 drew criticism; the Government cited overlap with other schemes and the RTE Act."
+            },
+            {
+              "label": "Fund use",
+              "text": "Under-spending and slow projects in PMJVK."
+            },
+            {
+              "label": "Data",
+              "text": "No recent community-wise socio-economic data."
+            },
+            {
+              "label": "Representation",
+              "text": "Low share in public employment and security forces noted by Sachar."
+            },
+            {
+              "label": "Waqf reform",
+              "text": "The 2025 changes are defended as transparency measures and challenged as interference with Article 26."
+            },
+            {
+              "label": "Intra-minority inequality",
+              "text": "Pasmanda Muslims and Dalit Christians lack Scheduled Caste status."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Direct transfer of scholarships; geo-tagging of PMJVK assets; convergence under PM VIKAS; digitisation of waqf records."
+            },
+            {
+              "label": "Sachar Committee",
+              "text": "Equal Opportunity Commission; diversity index; better access to credit and schools in Muslim-concentration areas."
+            },
+            {
+              "label": "Kundu Committee",
+              "text": "Anti-discrimination law; focus on girls' secondary education."
+            },
+            {
+              "label": "Proposal",
+              "text": "Community-disaggregated data in surveys to target need."
+            },
+            {
+              "label": "Commission of inquiry (2022)",
+              "text": "Examine Scheduled Caste status for converts; its report will bear on policy."
+            },
+            {
+              "label": "Principle",
+              "text": "Combine universal schemes with area-based top-ups where gaps persist."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Welfare of minorities in India requires both protection of identity and promotion of equity.\" Discuss with reference to constitutional safeguards and government schemes. (15 marks)",
+          "steps": [
+            "Intro: Articles 29 and 30; no definition of minority; six notified groups.",
+            "Identity protection: religion, institutions (T. M. A. Pai; AMU 2024), language.",
+            "Equity promotion: Sachar findings; 15-Point Programme; PMJVK, scholarships, PM VIKAS, NMDFC.",
+            "Assessment: Kundu review; fund use; scheme closures; data gap.",
+            "Debate: targeted versus universal welfare, stated neutrally.",
+            "Way forward: Equal Opportunity Commission, data, area approach.",
+            "Conclusion: equal citizenship needs both recognition and opportunity.",
+            "For 10 marks: two safeguards, three schemes, two issues."
+          ],
+          "answer": "The constitutional scheme protects minority identity; schemes address measurable gaps in education and livelihoods, and their design should follow evidence of deprivation."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: constitutional safeguards for minorities; wants Articles and leading cases."
+            },
+            {
+              "angle": "Evaluate: follow-up to the Sachar Committee; wants schemes and the Kundu review."
+            },
+            {
+              "angle": "Critically examine: area-based development for minorities; wants PMJVK's logic and performance."
+            },
+            {
+              "angle": "Analyse: rights of minority educational institutions; wants Article 30 and regulation limits."
+            },
+            {
+              "angle": "Comment: targeted versus universal welfare; wants both positions and evidence."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

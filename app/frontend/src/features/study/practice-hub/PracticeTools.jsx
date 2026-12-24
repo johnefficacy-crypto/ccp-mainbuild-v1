@@ -1,21 +1,25 @@
 /**
  * PracticeTools — the tools row under a subject tab (PRACTICE-1 L5): the
- * subject's own launchers (Sentence practice, Calculation Gym, weekly current
- * affairs) as served by the runtime policy, the English Daily mix (the
- * existing drill runtime, unchanged), and Improvement Lab on every tab.
- * Routes are unchanged; only the way in moved here.
+ * subject's own launchers (Calculation Gym, weekly current affairs) as served
+ * by the runtime policy, and Improvement Lab on every tab. Routes are
+ * unchanged; only the way in moved here.
+ *
+ * ENG-HUB-1: English's Daily mix and Sentence practice live in the English
+ * tab itself (EnglishPractice.jsx), so this row never shows them.
  */
 import React, { useState } from "react";
 import PropTypes from "prop-types";
 import { Link, useNavigate } from "react-router-dom";
 
-import { DAILY_MIX_ROUTE, ENGLISH_SUBJECT_ID } from "../english-drills/englishSubject";
 import { toolModes, usePracticeStart } from "./practiceData";
 
 const IMPROVEMENT_LAB_ROUTE = "/app/study/improvement-lab";
 
+// Launchers that live elsewhere: Sentence practice is in the English tab's
+// Writing section (ENG-HUB-1, one place each).
+const ELSEWHERE = new Set(["english_writing"]);
+
 const DESCRIPTIONS = {
-  english_writing: "Write sentences and get them checked.",
   calculation_gym: "Short timed drills for calculation speed.",
   weekly_current_affairs: "This week's current-affairs set.",
 };
@@ -53,7 +57,7 @@ export default function PracticeTools({ subject }) {
   const { post, busy } = usePracticeStart(subjectId);
   const [pending, setPending] = useState(null);
   const [note, setNote] = useState("");
-  const launchers = toolModes(subject).filter((m) => m.route_type === "server_launch");
+  const launchers = toolModes(subject).filter((m) => m.route_type === "server_launch" && !ELSEWHERE.has(m.type));
 
   const launch = async (mode) => {
     if (busy) return;
@@ -89,14 +93,6 @@ export default function PracticeTools({ subject }) {
             <span className="text-xs text-slate-500">{DESCRIPTIONS[mode.type] || ""}</span>
           </button>
         ))}
-        {subjectId === ENGLISH_SUBJECT_ID ? (
-          <ToolLink
-            to={DAILY_MIX_ROUTE}
-            title="Daily mix"
-            description="Short verbal drills, module by module."
-            testId="practice-tool-daily-mix"
-          />
-        ) : null}
         <ToolLink
           to={IMPROVEMENT_LAB_ROUTE}
           title="Improvement Lab"

@@ -1,0 +1,345 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-inst-ministries-departments-of-government",
+  "title": "Ministries and Departments: how the Union executive is organised",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Union and State Executive, Legislature and Judiciary",
+    "topic_id": "1df24f52-5774-44bf-b961-c53c030176b3",
+    "microtopic_id": "aa599a74-9435-4fdd-a3dd-31010ff63507",
+    "microtopic_name": "Ministries/Departments of government"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 53, 74, 75 and 77",
+    "Government of India (Allocation of Business) Rules, 1961; Government of India (Transaction of Business) Rules, 1961",
+    "Second Administrative Reforms Commission, 13th Report: Organisational Structure of Government of India (2009)",
+    "Central Secretariat Manual of Office Procedure (Department of Administrative Reforms and Public Grievances)"
+  ],
+  "one_line": "Business of the Union is allocated to ministries and departments by rules under Article 77; the structure delivers continuity but suffers from fragmentation, deep hierarchy and weak coordination.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "art77",
+      "prompt": "What does Article 77 provide?",
+      "answer": "All executive action is taken in the President's name; the President makes rules for convenient transaction and allocation of business among ministers.",
+      "section_key": "core"
+    },
+    {
+      "key": "rules",
+      "prompt": "Which two sets of rules organise the Union government?",
+      "answer": "Allocation of Business Rules, 1961 (who does what) and Transaction of Business Rules, 1961 (how decisions are taken, what goes to Cabinet).",
+      "section_key": "core"
+    },
+    {
+      "key": "levels",
+      "prompt": "What is the hierarchy inside a department?",
+      "answer": "Department (Secretary), wing (Additional or Joint Secretary), division (Director or Deputy Secretary), branch (Under Secretary), section (Section Officer).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "attached",
+      "prompt": "Distinguish attached and subordinate offices.",
+      "answer": "Attached offices give executive direction and technical advice for policy; subordinate offices are field units that carry it out.",
+      "section_key": "core"
+    },
+    {
+      "key": "cabsec",
+      "prompt": "What does the Cabinet Secretariat do?",
+      "answer": "Serves the Cabinet and its committees, ensures inter-ministerial coordination, administers the business rules; headed by the Cabinet Secretary.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "arc13",
+      "prompt": "What did the Second ARC's 13th Report recommend on ministries?",
+      "answer": "Reduce and group ministries (about 20 to 25), separate policy from implementation through executive agencies, cut levels of decision.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "karmayogi",
+      "prompt": "What is Mission Karmayogi?",
+      "answer": "The National Programme for Civil Services Capacity Building, 2020: role-based competencies, iGOT platform, Capacity Building Commission (2021).",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **ministry** is the political unit under a minister; a **department** is the administrative unit under a Secretary. The secretariat makes policy and oversees; field agencies execute."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Political head",
+              "text": "Cabinet Minister, Minister of State (with or without independent charge)."
+            },
+            {
+              "label": "Administrative head",
+              "text": "Secretary, the minister's principal adviser and chief accounting authority."
+            },
+            {
+              "label": "Staffing",
+              "text": "Tenure system and Central Staffing Scheme; officers come on deputation from All-India and Central Services."
+            },
+            {
+              "label": "Apex coordination",
+              "text": "Cabinet, Cabinet committees, Cabinet Secretariat, PMO, Committee of Secretaries."
+            },
+            {
+              "label": "Split system",
+              "text": "Secretariat (staff) distinct from executive organisations (line), a British legacy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Constitutional",
+              "Minister is responsible to Parliament for acts of civil servants",
+              "Article 75(3); individual responsibility by convention"
+            ],
+            [
+              "Structural",
+              "Tall hierarchy lengthens file movement",
+              "Up to six levels; desk-officer system tried since 1973"
+            ],
+            [
+              "Coordination",
+              "Subjects cut across ministries",
+              "Water, energy and transport split among several until mergers such as Jal Shakti (2019)"
+            ],
+            [
+              "Policy versus execution",
+              "Ministries do both, so policy work is crowded out",
+              "Second ARC: executive agencies"
+            ],
+            [
+              "Size",
+              "Coalition needs multiplied ministries",
+              "91st Amendment capped ministers, not ministries"
+            ],
+            [
+              "Personnel",
+              "Generalist rotation; limited domain expertise",
+              "Lateral recruitment at Joint Secretary level since 2018-19"
+            ],
+            [
+              "Technology",
+              "e-Office, PRAGATI, dashboards shorten monitoring loops",
+              "PRAGATI launched 2015"
+            ]
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "hierarchy",
+          "svg": "<svg viewBox=\"0 0 420 240\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Five stacked layers from department at the top to section at the bottom, each with the officer in charge.\"><rect x=\"10\" y=\"10\" width=\"400\" height=\"36\" rx=\"5\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"24\" y=\"33\" font-size=\"12\">Department</text><text x=\"398\" y=\"33\" font-size=\"10\" text-anchor=\"end\" fill=\"#555\">Secretary</text><rect x=\"10\" y=\"54\" width=\"400\" height=\"36\" rx=\"5\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"24\" y=\"77\" font-size=\"12\">Wing</text><text x=\"398\" y=\"77\" font-size=\"10\" text-anchor=\"end\" fill=\"#555\">Additional / Joint Secretary</text><rect x=\"10\" y=\"98\" width=\"400\" height=\"36\" rx=\"5\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"24\" y=\"121\" font-size=\"12\">Division</text><text x=\"398\" y=\"121\" font-size=\"10\" text-anchor=\"end\" fill=\"#555\">Director / Deputy Secretary</text><rect x=\"10\" y=\"142\" width=\"400\" height=\"36\" rx=\"5\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"24\" y=\"165\" font-size=\"12\">Branch</text><text x=\"398\" y=\"165\" font-size=\"10\" text-anchor=\"end\" fill=\"#555\">Under Secretary</text><rect x=\"10\" y=\"186\" width=\"400\" height=\"36\" rx=\"5\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"24\" y=\"209\" font-size=\"12\">Section</text><text x=\"398\" y=\"209\" font-size=\"10\" text-anchor=\"end\" fill=\"#555\">Section Officer</text></svg>",
+          "alt": "Five stacked layers from department at the top to section at the bottom, each with the officer in charge.",
+          "caption": "The standard hierarchy to draw; the Second ARC wanted any decision to pass no more than three or four of these levels."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Gopalaswami Ayyangar Report",
+              "1949",
+              "Reorganisation of the machinery of government"
+            ],
+            [
+              "First ARC",
+              "1966-70",
+              "Machinery of government; Department of Personnel created in 1970"
+            ],
+            [
+              "Allocation and Transaction of Business Rules",
+              "1961",
+              "Legal basis of the structure"
+            ],
+            [
+              "Second ARC, 13th Report",
+              "2009",
+              "Grouping of ministries; agencification"
+            ],
+            [
+              "Second ARC, 10th Report",
+              "2008",
+              "Personnel administration; domain assignment"
+            ],
+            [
+              "Ministry of Cooperation",
+              "2021",
+              "Recent example of a ministry created by amending the Allocation Rules"
+            ],
+            [
+              "Mission Karmayogi",
+              "2020",
+              "Capacity building; rule-based to role-based"
+            ],
+            [
+              "Sectoral Groups of Secretaries",
+              "2017",
+              "Cross-ministry planning"
+            ],
+            [
+              "NITI Aayog",
+              "2015",
+              "Think-tank role once played by the Planning Commission"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Silos",
+              "text": "Each department guards its turf; inter-ministerial consultation delays decisions."
+            },
+            {
+              "label": "Over-centralisation",
+              "text": "Small matters travel to the top; delegation is weak."
+            },
+            {
+              "label": "PMO and ministries",
+              "text": "Strong central monitoring speeds projects but can reduce ministerial ownership."
+            },
+            {
+              "label": "Proliferation",
+              "text": "Too many ministries, attached offices and autonomous bodies with overlapping mandates."
+            },
+            {
+              "label": "Short tenures",
+              "text": "Frequent transfers of Secretaries break continuity."
+            },
+            {
+              "label": "Capacity",
+              "text": "Generalists handle technical regulation; evaluation skills are scarce."
+            },
+            {
+              "label": "Accountability",
+              "text": "Diffuse responsibility when files pass many hands."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Mergers (Jal Shakti; Railways budget merged in 2017), e-Office, lateral entry, Capacity Building Commission, rationalisation of autonomous bodies."
+            },
+            {
+              "label": "Second ARC",
+              "text": "First-level integrated ministries by sector; no more than 20 to 25."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Policy in the ministry, execution in agencies with performance agreements."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Not more than three or four levels for any decision."
+            },
+            {
+              "label": "Second ARC, 10th Report",
+              "text": "Fixed minimum tenure; domain specialisation after mid-career."
+            },
+            {
+              "label": "Proposal",
+              "text": "Outcome budgets tied to each Secretary's accountability."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The structure of the Government of India is better suited to control than to delivery.\" Examine and suggest reforms. (15 marks)",
+          "steps": [
+            "Intro: Article 77; the two sets of 1961 rules.",
+            "Structure: ministry, department, wings; secretariat and field split.",
+            "Why it favours control: hierarchy, file system, centralised finance concurrence.",
+            "Costs: silos, delay, weak expertise, diffuse accountability.",
+            "Reform done: mergers, e-Office, PRAGATI, Mission Karmayogi, lateral entry.",
+            "Reform pending: Second ARC grouping, agencies, level-jumping, tenure.",
+            "Conclusion: fewer, flatter, specialised ministries.",
+            "For 10 marks: three costs, three reforms."
+          ],
+          "answer": "The secretariat system gives continuity and ministerial control, but delivery needs fewer ministries, flatter decision chains and executing agencies with clear outcomes."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: organisation of a Union ministry; wants levels, rules and a critique."
+            },
+            {
+              "angle": "Discuss: role of the Cabinet Secretariat and PMO in coordination; wants distinct functions."
+            },
+            {
+              "angle": "Critically analyse: lateral entry; wants expertise gains against reservation and neutrality concerns."
+            },
+            {
+              "angle": "Evaluate: Mission Karmayogi; wants what changes in training and its limits."
+            },
+            {
+              "angle": "Comment: 'minimum government, maximum governance'; wants mergers and digitisation as evidence."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

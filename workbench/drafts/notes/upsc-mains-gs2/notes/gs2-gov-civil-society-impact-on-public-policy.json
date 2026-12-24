@@ -1,0 +1,324 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-gov-civil-society-impact-on-public-policy",
+  "title": "Civil society and public policy: from protest to pre-legislative consultation",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Governance, Government Policies and Development Processes",
+    "topic_id": "15d17127-122d-4580-9728-8e53e91438d1",
+    "microtopic_id": "7f28b657-f93d-46f9-95a5-6d24a527b8e7",
+    "microtopic_name": "Civil-society organisations' impact on public policy formulation"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Right to Information Act, 2005; National Food Security Act, 2013; Mahatma Gandhi National Rural Employment Guarantee Act, 2005",
+    "Pre-Legislative Consultation Policy (Ministry of Law and Justice, 2014)",
+    "Second Administrative Reforms Commission, 9th Report: Social Capital, A Shared Destiny (2008)",
+    "National Policy on the Voluntary Sector (Planning Commission, 2007)"
+  ],
+  "one_line": "Civil-society organisations have shaped Indian law through campaigns, litigation and drafting, as with RTI, MGNREGA and food security; their influence raises questions of representativeness and accountability.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "define",
+      "prompt": "What is civil society?",
+      "answer": "The space of voluntary association between family, market and State: NGOs, movements, unions, professional bodies, community groups.",
+      "section_key": "core"
+    },
+    {
+      "key": "rti",
+      "prompt": "Which movement led to the RTI Act?",
+      "answer": "Mazdoor Kisan Shakti Sangathan's public hearings in Rajasthan (from 1994) and the National Campaign for People's Right to Information (1996).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "food",
+      "prompt": "How did civil society shape food security law?",
+      "answer": "PUCL v. Union of India (2001), the 'right to food' case, converted schemes into entitlements and led to the 2013 Act.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "nac",
+      "prompt": "What was the National Advisory Council?",
+      "answer": "An advisory body to the Union government (2004-14) through which activists helped draft RTI, MGNREGA and food security laws.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "plcp",
+      "prompt": "What does the Pre-Legislative Consultation Policy, 2014 require?",
+      "answer": "Draft Bills and rules to be published for at least 30 days with an explanatory note; comments summarised for the Cabinet.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "audit",
+      "prompt": "Where is social audit statutory?",
+      "answer": "Section 17 of MGNREGA; Meghalaya passed the first State social audit law in 2017.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "routes",
+      "prompt": "Name the four routes of influence.",
+      "answer": "Agenda-setting, drafting and consultation, litigation, and monitoring implementation.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Policy is no longer made by legislators and officials alone. Civil society brings **information from the ground, voice for the unorganised and scrutiny of delivery**; Article 19(1)(a) to (c) protects its speech, assembly and association."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Stages of influence",
+              "text": "Problem definition, agenda-setting, formulation, legitimation, implementation, evaluation."
+            },
+            {
+              "label": "Methods",
+              "text": "Campaigns and protest, research and data, public hearings, PIL, membership of committees, partnership in delivery."
+            },
+            {
+              "label": "Not the same as",
+              "text": "Pressure groups seeking sectional benefit; many civil-society groups claim a public-interest mandate."
+            },
+            {
+              "label": "Limits",
+              "text": "No electoral mandate; influence must pass through Parliament."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Agenda-setting",
+              "Movements turn a grievance into a policy problem",
+              "Chipko (1973) and forest policy; Narmada Bachao and rehabilitation policy"
+            ],
+            [
+              "Drafting",
+              "Activists write model Bills",
+              "RTI draft by NCPRI and the Press Council; Jan Lokpal Bill 2011"
+            ],
+            [
+              "Litigation",
+              "Courts convert demands into enforceable duties",
+              "Vishaka (1997); right to food orders from 2001"
+            ],
+            [
+              "Institutional access",
+              "Advisory councils and consultations",
+              "National Advisory Council; pre-budget consultations"
+            ],
+            [
+              "Monitoring",
+              "Social audit, report cards, budget analysis",
+              "Public Affairs Centre's citizen report cards, Bengaluru 1994"
+            ],
+            [
+              "Electoral integrity",
+              "Disclosure through litigation",
+              "ADR cases of 2002 and 2024"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "MKSS jan sunwais",
+              "1994",
+              "Origin of transparency campaign"
+            ],
+            [
+              "PUCL v. Union of India (right to food)",
+              "2001",
+              "Schemes as legal entitlements; commissioners to monitor"
+            ],
+            [
+              "RTI Act",
+              "2005",
+              "Campaign to statute"
+            ],
+            [
+              "MGNREGA",
+              "2005",
+              "Drafted with activists; social audit built in"
+            ],
+            [
+              "Forest Rights Act",
+              "2006",
+              "Campaign for Survival and Dignity"
+            ],
+            [
+              "Lokpal and Lokayuktas Act",
+              "2013",
+              "Followed the 2011 anti-corruption movement"
+            ],
+            [
+              "Street Vendors Act",
+              "2014",
+              "National Association of Street Vendors of India"
+            ],
+            [
+              "Second ARC, 9th Report",
+              "2008",
+              "Social capital; self-regulation and accreditation"
+            ],
+            [
+              "SEWA",
+              "1972",
+              "Organising informal women workers; input to social-security policy"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Representativeness",
+              "text": "Who do unelected groups speak for? Critics see urban, English-speaking elites; supporters point to grassroots membership."
+            },
+            {
+              "label": "Democratic legitimacy",
+              "text": "The 2011 demand that Parliament pass a particular draft raised the charge of bypassing representative institutions."
+            },
+            {
+              "label": "Funding",
+              "text": "Foreign and corporate donors may set priorities; FCRA rules tightened in 2020."
+            },
+            {
+              "label": "State-civil society distrust",
+              "text": "Activism on dams, mines and nuclear plants is seen by some in government as obstruction; activists cite constitutional rights."
+            },
+            {
+              "label": "Uneven access",
+              "text": "Well-networked groups are heard; small community organisations are not."
+            },
+            {
+              "label": "Consultation as formality",
+              "text": "Short comment periods; comments not published."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Pre-Legislative Consultation Policy 2014; MyGov platform; social audit units in States."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Accreditation and self-regulation of voluntary bodies; a national policy implemented through an independent council."
+            },
+            {
+              "label": "National Policy 2007",
+              "text": "Enabling environment, partnership and transparent funding."
+            },
+            {
+              "label": "Parliament",
+              "text": "Committees to take oral evidence widely and publish submissions."
+            },
+            {
+              "label": "Proposal",
+              "text": "Statutory pre-legislative consultation with reasons for rejecting suggestions."
+            },
+            {
+              "label": "Civil society",
+              "text": "Publish finances and governance to answer the legitimacy critique."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Civil society has moved from the margins to the centre of public policy formulation in India.\" Examine with examples, and discuss the concerns this raises. (15 marks)",
+          "steps": [
+            "Intro: define civil society; constitutional basis in Article 19.",
+            "Routes of influence with one example each: agenda (MKSS), drafting (RTI, MGNREGA), litigation (right to food), monitoring (social audit).",
+            "Why it mattered: information, voice, accountability.",
+            "Concerns: mandate, funding, elite capture, friction with the State.",
+            "Balance: institutionalised consultation, transparency on both sides.",
+            "Conclusion: complements, does not replace, representative democracy.",
+            "For 10 marks: three examples, three concerns."
+          ],
+          "answer": "Civil society enriches policy by supplying voice and evidence, and stays legitimate when it works through open consultation and remains transparent itself."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: role of civil society in policy formulation; wants stages and examples."
+            },
+            {
+              "angle": "Critically analyse: legitimacy of unelected activists in law-making; wants 2011 and both sides."
+            },
+            {
+              "angle": "Discuss: social audit as participatory governance; wants Section 17 and State practice."
+            },
+            {
+              "angle": "Evaluate: the Pre-Legislative Consultation Policy; wants requirements and compliance gaps."
+            },
+            {
+              "angle": "Comment: State regulation of NGO funding and policy advocacy; wants FCRA and rights."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

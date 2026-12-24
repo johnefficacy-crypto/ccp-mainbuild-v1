@@ -1,0 +1,351 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-con-citizenship",
+  "title": "Citizenship: constitutional scheme, the 1955 Act and current debates",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Indian Constitution",
+    "topic_id": "d9659825-4cb8-4cbc-8433-ac51db23b96c",
+    "microtopic_id": "1ad59809-b8c7-4369-8d87-d424b047a5ae",
+    "microtopic_name": "Citizenship"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Part II, Articles 5 to 11",
+    "Citizenship Act, 1955, as amended in 1986, 2003, 2005, 2015 and 2019",
+    "Sarbananda Sonowal v. Union of India (2005); In re Section 6A of the Citizenship Act (2024)",
+    "Citizenship (Amendment) Rules, 2024 (Ministry of Home Affairs)"
+  ],
+  "one_line": "The Constitution fixed citizenship only as on 26 January 1950 and left the rest to Parliament; the shift from birth to descent since 1986 and the 2019 amendment are the core of today's debate.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "art11",
+      "prompt": "Which Article empowers Parliament to regulate citizenship?",
+      "answer": "Article 11; the Citizenship Act, 1955 was made under it.",
+      "section_key": "core"
+    },
+    {
+      "key": "modes",
+      "prompt": "What are the five modes of acquiring citizenship under the 1955 Act?",
+      "answer": "Birth, descent, registration, naturalisation and incorporation of territory.",
+      "section_key": "core"
+    },
+    {
+      "key": "loss",
+      "prompt": "How is citizenship lost?",
+      "answer": "Renunciation, termination (on voluntarily acquiring another citizenship) and deprivation by the Government.",
+      "section_key": "core"
+    },
+    {
+      "key": "birth",
+      "prompt": "How has citizenship by birth narrowed?",
+      "answer": "Unconditional until 1 July 1987; then one parent must be Indian; from 3 December 2004 the other must not be an illegal migrant.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "caa",
+      "prompt": "What does the 2019 amendment provide?",
+      "answer": "Hindus, Sikhs, Buddhists, Jains, Parsis and Christians from Afghanistan, Bangladesh and Pakistan who entered by 31 December 2014 are not 'illegal migrants'; naturalisation in five years.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "s6a",
+      "prompt": "What is Section 6A?",
+      "answer": "The Assam Accord provision (1985): cut-off dates of 1 January 1966 and 25 March 1971; upheld by the Supreme Court in 2024.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "oci",
+      "prompt": "Is OCI dual citizenship?",
+      "answer": "No. Article 9 bars dual citizenship; an Overseas Citizen of India cardholder has no vote and cannot hold constitutional office.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India has **single citizenship**. Part II dealt only with who was a citizen **at the commencement** (domicile, migrants from Pakistan, persons abroad); everything after is statutory."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Anchor",
+              "text": "Articles 5 to 11; Citizenship Act, 1955."
+            },
+            {
+              "label": "Principle",
+              "text": "Began as **jus soli** (birth on the soil); now largely **jus sanguinis** (descent)."
+            },
+            {
+              "label": "Illegal migrant",
+              "text": "Defined in 2003 as a foreigner who entered without valid documents or overstayed; barred from registration and naturalisation."
+            },
+            {
+              "label": "Citizens-only rights",
+              "text": "Articles 15, 16, 19, 29, 30; the vote; eligibility for constitutional offices."
+            },
+            {
+              "label": "OCI",
+              "text": "Sections 7A to 7D (2005; merged with PIO card in 2015)."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'Citizenship and domicile: Articles 5 to 11 and the 1955 Act'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Constitutional",
+              "Parliament has plenary power, but laws must satisfy Article 14",
+              "Article 14 applies to 'any person'"
+            ],
+            [
+              "Historical",
+              "Partition migration fixed the first rules; the Assam movement (1979-85) the next",
+              "Assam Accord, 15 August 1985"
+            ],
+            [
+              "Legal change",
+              "Birthright narrowed in 1986 and 2003",
+              "Sections 3 and 2(1)(b)"
+            ],
+            [
+              "2019 amendment",
+              "Religion-and-country-based relaxation; Sixth Schedule and Inner Line areas excluded",
+              "Section 6B; rules notified 11 March 2024"
+            ],
+            [
+              "Federal",
+              "Citizenship is a Union subject, but identification affects States unevenly",
+              "Entry 17, Union List"
+            ],
+            [
+              "Humanitarian",
+              "India is not party to the 1951 Refugee Convention; no refugee law",
+              "Policy by executive order under foreigners law"
+            ],
+            [
+              "Security and demography",
+              "Irregular migration in the North-East",
+              "Sarbananda Sonowal (2005) on Article 355"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Citizenship Act",
+              "1955",
+              "Parent statute"
+            ],
+            [
+              "Assam Accord and Section 6A",
+              "1985",
+              "Special regime for Assam"
+            ],
+            [
+              "Citizenship (Amendment) Act",
+              "2003",
+              "'Illegal migrant'; Section 14A on a National Register of Indian Citizens"
+            ],
+            [
+              "Sarbananda Sonowal v. Union of India",
+              "2005",
+              "IMDT Act struck down; large-scale migration termed 'external aggression'"
+            ],
+            [
+              "NRC in Assam",
+              "2019",
+              "Final list of 31 August 2019 excluded about 19 lakh applicants"
+            ],
+            [
+              "Citizenship (Amendment) Act",
+              "2019",
+              "Six communities, three countries, cut-off 31 December 2014"
+            ],
+            [
+              "In re Section 6A",
+              "2024",
+              "Upheld 4 to 1; fraternity cannot be read to exclude"
+            ],
+            [
+              "Joint Parliamentary Committee on the 2016 Bill",
+              "2019",
+              "Background report to the 2019 Act"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-caa",
+              "claim": "Status of challenges to the Citizenship (Amendment) Act, 2019",
+              "value": "Rules notified 11 March 2024; petitions pending in the Supreme Court",
+              "as_of": "2024-03-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Home Affairs; Supreme Court of India"
+            },
+            {
+              "key": "p-ifa",
+              "claim": "Immigration and Foreigners Act, 2025",
+              "value": "In force 1 September 2025; replaces four older laws including the Foreigners Act, 1946",
+              "as_of": "2025-09-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Home Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Article 14 challenge",
+              "text": "Petitioners argue religion cannot be a basis of classification and that Ahmadiyyas, Rohingya and Sri Lankan Tamils are left out; the Government's stated position is that the Act addresses persecuted minorities of three theocratic neighbours and takes away no Indian's citizenship."
+            },
+            {
+              "label": "North-East",
+              "text": "Concern that regularising migrants dilutes the Assam Accord and indigenous identity."
+            },
+            {
+              "label": "Documentation",
+              "text": "The poor, women and the displaced struggle to prove birth and descent."
+            },
+            {
+              "label": "Statelessness",
+              "text": "Persons declared foreigners whom no country accepts face indefinite detention."
+            },
+            {
+              "label": "No refugee framework",
+              "text": "Ad hoc treatment of different groups."
+            },
+            {
+              "label": "NRC and NPR",
+              "text": "Federal disagreement over a nationwide register."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Pending",
+              "text": "Challenges to the 2019 Act are before the Supreme Court; the rules have operated since March 2024."
+            },
+            {
+              "label": "Supreme Court (2024)",
+              "text": "Complete the identification process under Section 6A under its supervision."
+            },
+            {
+              "label": "Done",
+              "text": "Online applications under the 2024 rules; long-term visas for specified groups."
+            },
+            {
+              "label": "Proposal",
+              "text": "A refugee and asylum law with a non-discriminatory determination procedure."
+            },
+            {
+              "label": "Proposal",
+              "text": "Strengthen civil registration (Registration of Births and Deaths (Amendment) Act, 2023) so that proof does not depend on old documents."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Examine the constitutional issues raised by the Citizenship (Amendment) Act, 2019. (15 marks)",
+          "steps": [
+            "Intro: Article 11 power; what the 2019 Act changes.",
+            "Arguments for validity: reasonable classification (persecuted minorities, three countries), Parliament's plenary power, no deprivation of existing citizens.",
+            "Arguments against: Article 14 and secularism, under-inclusion, link with a register.",
+            "Federal and regional angle: Assam Accord, Section 6A ruling (2024), exclusions for Sixth Schedule areas.",
+            "Status: rules of March 2024; matter sub judice.",
+            "Conclusion: the test is whether the classification bears a rational nexus with a legitimate object.",
+            "For 10 marks: two arguments per side and the status line."
+          ],
+          "answer": "The 2019 Act turns on whether a religion-and-country classification meant to protect persecuted minorities satisfies Article 14, a question the Supreme Court has yet to answer."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: constitutional validity of the 2019 amendment; wants both sides tied to Article 14 tests."
+            },
+            {
+              "angle": "Discuss: shift from jus soli to jus sanguinis; wants the 1986 and 2003 dates and reasons."
+            },
+            {
+              "angle": "Analyse: Section 6A and the Assam Accord; wants the cut-off dates and the 2024 ruling."
+            },
+            {
+              "angle": "Comment: need for a refugee law; wants India's non-party status and present practice."
+            },
+            {
+              "angle": "Evaluate: case for dual citizenship; wants Article 9, OCI as the compromise."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

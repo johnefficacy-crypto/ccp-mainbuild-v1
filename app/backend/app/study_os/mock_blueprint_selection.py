@@ -61,6 +61,7 @@ import logging
 from app.exam_intelligence.authored_scope import is_other_tier_row
 from app.exam_intelligence.diagnostics import (
     authored_pool_rows,
+    base_pool_rows,
     _E2E_FIXTURE_SOURCE_TYPE,
     _SELECTABLE_QUESTION_TYPES,
     _fetch_all,
@@ -234,17 +235,15 @@ def _exam_base_pool(sb, *, exam_id: str, selectable_statuses, now_iso: str) -> l
     statuses = list(selectable_statuses or [])
     if not statuses:
         return []
-    rows = _fetch_all(
-        lambda: sb.table("mock_question_bank")
-        .select(
+    # SCOPE-UPSC-1: base_pool_rows adds the source exam's shared-subject rows
+    # for IFoS / CAPF AC (authored_scope.SHARED_POOL_SOURCES); own rows otherwise.
+    rows = base_pool_rows(
+        sb, exam_id=exam_id, statuses=statuses,
+        select=(
             "id, exam_id, subject_id, topic_id, microtopic_id, difficulty, question_type, "
             "reviewer_status, is_current, is_current_based, valid_until, "
             "source_type, source_kind, pyq_question_id"
-        )
-        .eq("exam_id", exam_id)
-        .in_("reviewer_status", statuses)
-        .in_("question_type", list(_SELECTABLE_QUESTION_TYPES))
-        .or_(f"source_type.is.null,source_type.neq.{_E2E_FIXTURE_SOURCE_TYPE}")
+        ),
     )
     # REG-CORPUS-02: multi-exam authored rows (exam_id NULL) whose primary topic
     # carries this exam's topic-exam key. Same predicate as selectable_mcq_depth.

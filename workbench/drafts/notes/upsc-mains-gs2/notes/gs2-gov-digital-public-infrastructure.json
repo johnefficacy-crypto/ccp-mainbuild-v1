@@ -1,0 +1,358 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-gov-digital-public-infrastructure",
+  "title": "Digital Public Infrastructure: India Stack as a governance model",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Governance, Government Policies and Development Processes",
+    "topic_id": "15d17127-122d-4580-9728-8e53e91438d1",
+    "microtopic_id": "868b701a-e26f-4f03-9e46-827af0c3ea4e",
+    "microtopic_name": "Digital Public Infrastructure"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016; K. S. Puttaswamy v. Union of India (2018)",
+    "G20 New Delhi Leaders' Declaration (September 2023): G20 Framework for Systems of Digital Public Infrastructure",
+    "Digital Personal Data Protection Act, 2023",
+    "Economic Survey 2022-23, chapter on physical and digital infrastructure"
+  ],
+  "one_line": "India built shared digital rails for identity, payments and data exchange as public goods on which government and firms deliver services; the gains in inclusion come with risks of exclusion, privacy harm and concentration.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "define",
+      "prompt": "How did the G20 define DPI in 2023?",
+      "answer": "Shared digital systems that are secure and interoperable, built on open standards, to deliver equitable access to public and private services at societal scale.",
+      "section_key": "core"
+    },
+    {
+      "key": "layers",
+      "prompt": "What are the three layers of India Stack?",
+      "answer": "Identity (Aadhaar, e-KYC), payments (UPI, Aadhaar-enabled payments) and data exchange (DigiLocker, Account Aggregator, consent framework).",
+      "section_key": "core"
+    },
+    {
+      "key": "jam",
+      "prompt": "What is the JAM trinity?",
+      "answer": "Jan Dhan accounts, Aadhaar and mobile: the base for Direct Benefit Transfer, which began in 2013.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "aadhaar-case",
+      "prompt": "What did the 2018 Aadhaar judgment decide?",
+      "answer": "Aadhaar is valid for subsidies and for PAN linkage; Section 57 use by private entities was struck down; not mandatory for bank accounts or SIMs.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "upi",
+      "prompt": "Who runs UPI and when was it launched?",
+      "answer": "National Payments Corporation of India, a not-for-profit company promoted by RBI and banks; launched in 2016.",
+      "section_key": "core"
+    },
+    {
+      "key": "sectoral",
+      "prompt": "Name four sectoral DPIs.",
+      "answer": "CoWIN (vaccination), Ayushman Bharat Digital Mission (health, 2021), ONDC (commerce, 2022), DIKSHA (education).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "g20",
+      "prompt": "What did India's G20 presidency secure on DPI?",
+      "answer": "A common framework, a Global DPI Repository and the One Future Alliance to support DPI in low and middle-income countries.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "DPI is a **third path** between State-run monopolies and private walled gardens: government sets open protocols and public rails; many providers compete on top."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Design principles",
+              "text": "Open APIs, interoperability, modularity, consent-based data sharing, minimal data."
+            },
+            {
+              "label": "Governance",
+              "text": "UIDAI (statutory), NPCI (company under RBI oversight), National Health Authority, MeitY."
+            },
+            {
+              "label": "Why it matters for GS2",
+              "text": "Changes delivery (targeting, leak-proofing), citizen-State interface, and India's foreign-policy offer to the Global South."
+            },
+            {
+              "label": "Legal base",
+              "text": "Aadhaar Act 2016; Payment and Settlement Systems Act 2007; DPDP Act 2023."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Inclusion",
+              "Low-cost identity and accounts brought the unbanked into formal finance",
+              "Jan Dhan from 2014"
+            ],
+            [
+              "Welfare delivery",
+              "Direct transfers cut intermediaries and duplicate beneficiaries",
+              "DBT across several hundred schemes"
+            ],
+            [
+              "Economy",
+              "Near-zero-cost payments; credit from data trails",
+              "UPI; Account Aggregator (2021)"
+            ],
+            [
+              "State capacity",
+              "Reusable building blocks shorten roll-out of new schemes",
+              "CoWIN built on the same stack"
+            ],
+            [
+              "Federal",
+              "States plug in their own services",
+              "State family databases and service portals"
+            ],
+            [
+              "Diplomacy",
+              "Export of UPI and identity know-how",
+              "UPI links with Singapore, UAE, France, Mauritius, Sri Lanka, Nepal, Bhutan"
+            ]
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "stack",
+          "svg": "<svg viewBox=\"0 0 420 196\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Four stacked layers: identity at the base, then payments, then data exchange, with public and private services on top.\"><rect x=\"10\" y=\"10\" width=\"400\" height=\"36\" rx=\"5\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"24\" y=\"33\" font-size=\"12\">Services on top</text><text x=\"398\" y=\"33\" font-size=\"10\" text-anchor=\"end\" fill=\"#555\">banks, apps, schemes, start-ups</text><rect x=\"10\" y=\"54\" width=\"400\" height=\"36\" rx=\"5\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"24\" y=\"77\" font-size=\"12\">Data layer</text><text x=\"398\" y=\"77\" font-size=\"10\" text-anchor=\"end\" fill=\"#555\">DigiLocker, Account Aggregator</text><rect x=\"10\" y=\"98\" width=\"400\" height=\"36\" rx=\"5\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"24\" y=\"121\" font-size=\"12\">Payments layer</text><text x=\"398\" y=\"121\" font-size=\"10\" text-anchor=\"end\" fill=\"#555\">UPI, AePS</text><rect x=\"10\" y=\"142\" width=\"400\" height=\"36\" rx=\"5\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"24\" y=\"165\" font-size=\"12\">Identity layer</text><text x=\"398\" y=\"165\" font-size=\"10\" text-anchor=\"end\" fill=\"#555\">Aadhaar, e-KYC</text></svg>",
+          "alt": "Four stacked layers: identity at the base, then payments, then data exchange, with public and private services on top.",
+          "caption": "Draw the stack bottom-up: public rails below, competing providers above."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Aadhaar",
+              "2009",
+              "First number issued in 2010; statutory backing in 2016"
+            ],
+            [
+              "Direct Benefit Transfer",
+              "2013",
+              "Subsidies to bank accounts"
+            ],
+            [
+              "Unified Payments Interface",
+              "2016",
+              "Real-time interoperable payments"
+            ],
+            [
+              "Puttaswamy v. Union of India (Aadhaar)",
+              "2018",
+              "Validity with limits; proportionality"
+            ],
+            [
+              "Account Aggregator framework",
+              "2021",
+              "Consent-based financial data sharing under RBI"
+            ],
+            [
+              "ONDC",
+              "2022",
+              "Open network to unbundle e-commerce platforms"
+            ],
+            [
+              "G20 New Delhi Declaration",
+              "2023",
+              "DPI framework and repository"
+            ],
+            [
+              "Digital Personal Data Protection Act",
+              "2023",
+              "Consent, purpose limitation, Data Protection Board"
+            ],
+            [
+              "Justice Srikrishna Committee",
+              "2018",
+              "Data protection framework: 'a free and fair digital economy'"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "upi-volume",
+              "claim": "UPI transactions in a month",
+              "value": "Above 20 billion (first crossed in August 2025)",
+              "as_of": "2025-08-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "National Payments Corporation of India"
+            },
+            {
+              "key": "p-dpdp",
+              "claim": "Digital Personal Data Protection Rules",
+              "value": "Notified in November 2025 with phased commencement",
+              "as_of": "2025-11-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Electronics and Information Technology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Exclusion",
+              "text": "Biometric failure, poor connectivity or seeding errors can deny rations and pensions to the eligible."
+            },
+            {
+              "label": "Privacy and surveillance",
+              "text": "Linking databases enables profiling; the DPDP Act gives the State wide exemptions."
+            },
+            {
+              "label": "Concentration",
+              "text": "Two apps handle most UPI volume; the market-share cap has been repeatedly deferred."
+            },
+            {
+              "label": "Fraud and security",
+              "text": "Rising digital payment fraud; breaches of linked databases."
+            },
+            {
+              "label": "Digital divide",
+              "text": "Gender and rural gaps in smartphone and internet use."
+            },
+            {
+              "label": "Accountability",
+              "text": "Key operators are companies or missions outside direct parliamentary scrutiny; grievance redress is thin."
+            },
+            {
+              "label": "Sustainability",
+              "text": "Zero merchant charges leave banks and apps without revenue to invest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Offline and feature-phone UPI; face authentication; exception-handling rules in the ration system; DPDP Rules notified."
+            },
+            {
+              "label": "Supreme Court (2018)",
+              "text": "No denial of benefits for authentication failure; minimal data retention."
+            },
+            {
+              "label": "Srikrishna Committee",
+              "text": "Independent regulator and strong purpose limits."
+            },
+            {
+              "label": "RBI and NPCI",
+              "text": "Enforce the market-share cap; fund security through a viable pricing model."
+            },
+            {
+              "label": "Proposal",
+              "text": "A statutory framework for DPI governance with audit and grievance redress."
+            },
+            {
+              "label": "Global",
+              "text": "Share modules through the Global DPI Repository with safeguards by design."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Digital Public Infrastructure has transformed service delivery in India, but technology cannot substitute for accountable institutions.\" Discuss. (15 marks)",
+          "steps": [
+            "Intro: G20 definition; three layers of India Stack.",
+            "Transformation: inclusion (JAM), DBT, payments, pandemic response.",
+            "Governance gains: lower leakage, speed, reusable platforms, federal adoption.",
+            "Limits: exclusion errors, privacy, concentration, fraud, digital divide.",
+            "Institutions needed: data protection enforcement, grievance redress, statutory oversight, offline alternatives.",
+            "Conclusion: DPI is a means; rights and remedies make it public.",
+            "For 10 marks: three gains, three limits, one institutional fix."
+          ],
+          "answer": "DPI lowers the cost of reaching every citizen, yet its public character depends on legal safeguards, working grievance redress and alternatives for those the technology fails."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: DPI as a tool of inclusive governance; wants layers and outcomes."
+            },
+            {
+              "angle": "Critically examine: Aadhaar-based welfare delivery; wants savings claims against exclusion evidence."
+            },
+            {
+              "angle": "Analyse: privacy and data protection in DPI; wants Puttaswamy tests and the 2023 Act."
+            },
+            {
+              "angle": "Evaluate: DPI in India's foreign policy; wants G20 outcomes and UPI linkages."
+            },
+            {
+              "angle": "Comment: market concentration in UPI; wants the cap and the pricing issue."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
