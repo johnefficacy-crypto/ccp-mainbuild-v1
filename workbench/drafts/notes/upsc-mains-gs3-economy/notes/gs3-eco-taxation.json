@@ -1,0 +1,375 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-eco-taxation",
+  "title": "Taxation: GST, direct-tax reform and the federal bargain",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Indian Economy: Planning, Resource Mobilization and Inclusive Growth",
+    "topic_id": "a0e48396-f946-44a9-b63f-e897ebf72178",
+    "microtopic_id": "555368d8-3c36-417a-9921-3c89ddef4c0d",
+    "microtopic_name": "Taxation"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 246A, 265, 269A, 270, 279A; Constitution (101st Amendment) Act, 2016",
+    "Central Goods and Services Tax Act, 2017",
+    "Income-tax Act, 2025",
+    "Report on the Revenue Neutral Rate and Structure of Rates for GST (Arvind Subramanian Committee), 2015",
+    "Union of India v. Mohit Minerals Pvt. Ltd. (Supreme Court, 2022)"
+  ],
+  "one_line": "India's tax reform has two tracks: a shared, destination-based GST run by the GST Council since 2017, and simpler, lower-rate direct taxes; the tests are buoyancy, fairness and States' fiscal autonomy.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "a279a",
+      "prompt": "How does the GST Council vote?",
+      "answer": "Article 279A: Centre has one-third of the votes cast, all States two-thirds; a decision needs three-fourths of the weighted votes.",
+      "section_key": "core"
+    },
+    {
+      "key": "mohit",
+      "prompt": "What did Mohit Minerals (2022) hold?",
+      "answer": "GST Council recommendations are not binding on Parliament or State legislatures; both have simultaneous power under Article 246A.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "outside",
+      "prompt": "What stays outside GST?",
+      "answer": "Alcohol for human consumption (constitutionally excluded); five petroleum products until the Council recommends a date; electricity.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "rates",
+      "prompt": "What is the GST rate structure after September 2025?",
+      "answer": "Mainly 5% and 18%, with 40% on sin and luxury goods, from 22 September 2025; the 12% and 28% slabs were removed.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "it-act",
+      "prompt": "What replaced the Income-tax Act, 1961?",
+      "answer": "The Income-tax Act, 2025, in force from 1 April 2026; it uses a single 'tax year'.",
+      "section_key": "core"
+    },
+    {
+      "key": "corp",
+      "prompt": "What were the 2019 corporate tax changes?",
+      "answer": "Base rate cut to 22% for existing domestic companies and 15% for new manufacturing companies, without exemptions (September 2019).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "retro",
+      "prompt": "How did the retrospective tax dispute end?",
+      "answer": "The Taxation Laws (Amendment) Act, 2021 withdrew the 2012 retrospective levy on indirect transfers, after the Vodafone and Cairn arbitrations.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tax types and definitions are in the Prelims note 'Taxation: direct taxes, GST and core tax concepts'."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Anchor",
+              "text": "**Article 265**; GST by the **101st Amendment, 2016**: **Articles 246A, 269A, 279A**; rolled out **1 July 2017**."
+            },
+            {
+              "label": "GST design",
+              "text": "Dual (CGST and SGST), **destination-based**, input tax credit across the chain; IGST on inter-State supply."
+            },
+            {
+              "label": "GST Council",
+              "text": "**Article 279A**: Union Finance Minister chairs; Centre one-third weight, States two-thirds; three-fourths majority."
+            },
+            {
+              "label": "Direct taxes",
+              "text": "**Income-tax Act, 2025** from **1 April 2026**; corporate rate cuts of **2019**; faceless assessment from **2020**."
+            },
+            {
+              "label": "Canons",
+              "text": "Equity, certainty, convenience, economy (Adam Smith): the yardstick for any reform question."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Efficiency",
+              "GST removed cascading and inter-State check-posts; a national market",
+              "E-way bill 2018; e-invoicing from 2020"
+            ],
+            [
+              "Equity",
+              "Indirect taxes are regressive; progressivity must come from direct taxes",
+              "No income tax up to ₹12 lakh in the new regime (from 2025-26)"
+            ],
+            [
+              "Federal",
+              "States pooled their taxing powers; compensation for five years ended June 2022",
+              "GST (Compensation to States) Act, 2017: 14% assured growth"
+            ],
+            [
+              "Base",
+              "Petroleum, alcohol and electricity outside GST break the credit chain",
+              "Article 279A(5) on petroleum"
+            ],
+            [
+              "Certainty",
+              "Retrospective and discretionary levies deter investment",
+              "2012 amendment after Vodafone; withdrawn 2021"
+            ],
+            [
+              "International",
+              "Profit shifting and digital firms challenge source taxation",
+              "GAAR from 1 April 2017; OECD two-pillar deal (2021), 15% minimum tax"
+            ],
+            [
+              "Administration",
+              "Technology-driven compliance; dispute backlog",
+              "GST Appellate Tribunal operational from 2025"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Kelkar Task Force",
+              "2002-04",
+              "Recommended a national GST; low rates, wide base"
+            ],
+            [
+              "Arvind Subramanian Committee",
+              "2015",
+              "Revenue-neutral rate 15-15.5%; standard rate 17-18%"
+            ],
+            [
+              "101st Constitution Amendment",
+              "2016",
+              "Concurrent taxing power; GST Council"
+            ],
+            [
+              "GST roll-out",
+              "2017",
+              "Subsumed 17 taxes and 13 cesses"
+            ],
+            [
+              "Corporate tax cut",
+              "2019",
+              "22% and 15% rates"
+            ],
+            [
+              "Taxation Laws (Amendment) Act",
+              "2021",
+              "End of retrospective tax"
+            ],
+            [
+              "Union of India v. Mohit Minerals",
+              "2022",
+              "Council's recommendations persuasive, not binding"
+            ],
+            [
+              "Angel tax abolished; 2% equalisation levy withdrawn",
+              "2024",
+              "Start-up and digital taxation"
+            ],
+            [
+              "GST rate rationalisation ('next-generation GST')",
+              "2025",
+              "Two main slabs; insurance premiums exempt"
+            ],
+            [
+              "Income-tax Act, 2025",
+              "2026",
+              "Simplified law, fewer sections"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gst-rates",
+              "claim": "GST rate structure",
+              "value": "Mainly 5% and 18%, with 40% on sin and luxury goods, from 22 September 2025",
+              "as_of": "2025-09-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "GST Council"
+            },
+            {
+              "key": "it-relief",
+              "claim": "Income-tax relief in the new regime",
+              "value": "No tax on income up to ₹12 lakh (₹12.75 lakh for salaried taxpayers), from 2025-26",
+              "as_of": "2025-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "comp-cess",
+              "claim": "GST compensation cess",
+              "value": "Ended for most goods in September 2025; tobacco products moved to new central levies in 2026",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Finance; GST Council"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "States' autonomy",
+              "text": "States lost independent rate-setting; several seek a larger say or revenue protection after rate cuts."
+            },
+            {
+              "label": "Revenue after rationalisation",
+              "text": "Lower rates must be offset by compliance and consumption growth."
+            },
+            {
+              "label": "Exclusions",
+              "text": "Fuel and alcohol outside the net keep cascading and State dependence on them."
+            },
+            {
+              "label": "Inverted duty and refunds",
+              "text": "Inputs taxed above outputs block working capital in some sectors."
+            },
+            {
+              "label": "Fake invoices",
+              "text": "Input-tax-credit fraud needs data analytics without burdening honest filers."
+            },
+            {
+              "label": "Narrow direct-tax base",
+              "text": "Few individual taxpayers; rising reliance on cess and surcharge outside the divisible pool."
+            },
+            {
+              "label": "Disputes",
+              "text": "Large tax amounts under litigation at every appellate level."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Rate rationalisation (2025); GST Appellate Tribunal; pre-filled returns; faceless assessment and appeals."
+            },
+            {
+              "label": "Done",
+              "text": "Taxpayers' Charter (2020); new Income-tax Act with plain drafting."
+            },
+            {
+              "label": "Arvind Subramanian Committee",
+              "text": "Few rates, minimal exemptions; bring excluded goods in over time."
+            },
+            {
+              "label": "Fifteenth Finance Commission",
+              "text": "Fix the inverted duty structure; merge slabs; keep the Council's working consensual."
+            },
+            {
+              "label": "Vijay Kelkar",
+              "text": "A single-rate GST with a share for local bodies as the end-state."
+            },
+            {
+              "label": "International",
+              "text": "Implement the global minimum tax while protecting source-country rights."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"GST has unified the market but strained fiscal federalism.\" Critically examine. (15 marks)",
+          "steps": [
+            "Intro: 101st Amendment; dual destination-based GST from 1 July 2017; Article 279A Council.",
+            "Unification: end of cascading and check-posts; common base; technology trail; 2025 two-slab structure.",
+            "Federal strain: loss of State tax autonomy; end of compensation in June 2022; voting weights; cess outside the pool.",
+            "Counter: pooled sovereignty; Council decides almost always by consensus; Mohit Minerals keeps legislatures' power.",
+            "Gaps: petroleum and alcohol outside; inverted duties; tribunal delays.",
+            "Conclusion: the bargain holds if revenue is predictable for States and the Council stays deliberative.",
+            "For 10 marks: drop the gaps head; two points each on unification and strain."
+          ],
+          "answer": "GST delivered a common market through pooled sovereignty; its durability depends on revenue certainty for States and a consensual Council."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: GST and cooperative federalism; wants Article 279A, compensation, Mohit Minerals."
+            },
+            {
+              "angle": "Discuss: rationale and effects of the 2025 rate rationalisation; wants simplicity, demand, revenue risk."
+            },
+            {
+              "angle": "Analyse: direct versus indirect taxes and equity; wants progressivity and the base problem."
+            },
+            {
+              "angle": "Examine: taxing the digital economy; wants equalisation levy, two-pillar solution."
+            },
+            {
+              "angle": "Evaluate: direct-tax reforms since 2019; wants certainty, simplification, litigation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

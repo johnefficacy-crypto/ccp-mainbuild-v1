@@ -1,0 +1,364 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-agri-public-distribution-system",
+  "title": "Public Distribution System: objectives, functioning and reform",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Agriculture",
+    "topic_id": "33995851-9a9c-48b7-8904-110bb83152b5",
+    "microtopic_id": "72931a61-5f04-42c2-8713-3dd02d2530e5",
+    "microtopic_name": "Public Distribution System"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Food Security Act, 2013",
+    "Report of the High Level Committee on Restructuring of FCI (Shanta Kumar), 2015",
+    "People's Union for Civil Liberties v. Union of India, Writ Petition (Civil) 196 of 2001 (Supreme Court interim orders)",
+    "Department of Food and Public Distribution, Annual Report 2025-26",
+    "Food Corporations Act, 1964"
+  ],
+  "one_line": "The PDS delivers subsidised, now free, foodgrain to about two-thirds of Indians under the National Food Security Act, 2013; technology has cut leakage, while coverage, nutrition and fiscal cost remain open.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "coverage",
+      "prompt": "Whom does the NFSA cover?",
+      "answer": "Up to 75% of the rural and 50% of the urban population, about two-thirds overall: priority households and Antyodaya households.",
+      "section_key": "core"
+    },
+    {
+      "key": "entitle",
+      "prompt": "What are the NFSA entitlements?",
+      "answer": "5 kg of foodgrain a person a month for priority households; 35 kg a household for Antyodaya; free of cost since 1 January 2023.",
+      "section_key": "core"
+    },
+    {
+      "key": "tpds",
+      "prompt": "When did the PDS become targeted?",
+      "answer": "1997 (Targeted PDS), after the Revamped PDS of 1992; Antyodaya Anna Yojana was added in December 2000.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "pucl",
+      "prompt": "What did the PUCL (right to food) case do?",
+      "answer": "From 2001 the Supreme Court read the right to food into Article 21 and turned food schemes into enforceable entitlements through interim orders.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "onorc",
+      "prompt": "What is One Nation One Ration Card?",
+      "answer": "Portability of NFSA entitlement: a beneficiary can lift grain from any fair price shop in the country using Aadhaar authentication; all States joined by 2022.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "shanta",
+      "prompt": "What did the Shanta Kumar Committee recommend on the PDS?",
+      "answer": "Cut coverage to about 40%, raise entitlement to 7 kg, move to cash transfers in stages and leave procurement to capable States.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "women",
+      "prompt": "Whose name is the ration card in?",
+      "answer": "The eldest woman of the household aged 18 or above is the head for the ration card (Section 13, NFSA).",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Provisions and numbers are in the Prelims note 'Food security: NFSA 2013, PDS, buffer stocks and ONORC'."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Objectives",
+              "text": "Food security for the poor, price stability, and an outlet for MSP procurement."
+            },
+            {
+              "label": "Law",
+              "text": "**National Food Security Act, 2013**: legal entitlement; **75% rural, 50% urban**; life-cycle approach (PDS, ICDS, mid-day meal, maternity benefit)."
+            },
+            {
+              "label": "Division of work",
+              "text": "Centre (through **FCI, 1965**) procures, stores, allocates; States identify households and run fair price shops."
+            },
+            {
+              "label": "Price",
+              "text": "Central issue prices of ₹3, 2, 1 a kg replaced by **free grain from 1 January 2023** (PMGKAY)."
+            },
+            {
+              "label": "Redress",
+              "text": "District Grievance Redressal Officer and State Food Commission (Sections 15, 16)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Evolution",
+              "Universal rationing to Revamped PDS (1992), Targeted PDS (1997), rights-based NFSA (2013)",
+              "Antyodaya Anna Yojana, 2000"
+            ],
+            [
+              "Technology",
+              "Digitised ration cards, Aadhaar seeding, electronic point-of-sale devices",
+              "Almost all fair price shops automated"
+            ],
+            [
+              "Portability",
+              "Migrants can draw rations anywhere",
+              "One Nation One Ration Card"
+            ],
+            [
+              "Fiscal",
+              "Gap between economic cost and issue price is fully on the budget",
+              "Food subsidy among the largest Union subsidies"
+            ],
+            [
+              "Procurement link",
+              "Open-ended wheat and rice purchase creates stocks above buffer norms",
+              "Open Market Sale Scheme; ethanol diversion"
+            ],
+            [
+              "Nutrition",
+              "Cereal-heavy basket; hidden hunger persists",
+              "Fortified rice across schemes; millets in some States"
+            ],
+            [
+              "Federal variation",
+              "Some States run near-universal or expanded PDS from own funds",
+              "Tamil Nadu, Chhattisgarh"
+            ]
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "pds-flow",
+          "svg": "<svg viewBox=\"0 0 592 124\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"pds-flow\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker></defs><rect x=\"8\" y=\"28\" width=\"104\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"60\" y=\"48\" font-size=\"12\" text-anchor=\"middle\">Procure</text><text x=\"60\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">at MSP</text><line x1=\"112\" y1=\"51\" x2=\"124\" y2=\"51\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"126\" y=\"28\" width=\"104\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"178\" y=\"48\" font-size=\"12\" text-anchor=\"middle\">Store</text><text x=\"178\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">FCI, State</text><line x1=\"230\" y1=\"51\" x2=\"242\" y2=\"51\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"244\" y=\"28\" width=\"104\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"296\" y=\"48\" font-size=\"12\" text-anchor=\"middle\">Allocate</text><text x=\"296\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">to States</text><line x1=\"348\" y1=\"51\" x2=\"360\" y2=\"51\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"362\" y=\"28\" width=\"104\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"414\" y=\"48\" font-size=\"12\" text-anchor=\"middle\">Fair price shop</text><text x=\"414\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">e-PoS, Aadhaar</text><line x1=\"466\" y1=\"51\" x2=\"478\" y2=\"51\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"480\" y=\"28\" width=\"104\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"532\" y=\"48\" font-size=\"12\" text-anchor=\"middle\">Household</text><text x=\"532\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">5 kg a head</text><text x=\"296\" y=\"116\" font-size=\"11\" text-anchor=\"middle\" fill=\"#555\">Centre handles the first three steps; States the last two</text></svg>",
+          "alt": "Five boxes in a row showing grain moving from procurement at MSP through storage and allocation to the fair price shop and the household.",
+          "caption": "Label each leakage or reform against its step: procurement skew, storage loss, e-PoS, portability."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Food Corporation of India",
+              "1965",
+              "Procurement and storage arm"
+            ],
+            [
+              "Revamped PDS; Targeted PDS",
+              "1992; 1997",
+              "Shift from universal to targeted"
+            ],
+            [
+              "Antyodaya Anna Yojana",
+              "2000",
+              "Poorest of the poor; 35 kg"
+            ],
+            [
+              "PUCL v. Union of India",
+              "2001",
+              "Right to food under Article 21"
+            ],
+            [
+              "National Food Security Act",
+              "2013",
+              "Statutory entitlement"
+            ],
+            [
+              "Shanta Kumar Committee",
+              "2015",
+              "Leakage of 46.7% (2011-12 data); restructuring"
+            ],
+            [
+              "One Nation One Ration Card",
+              "2019",
+              "Inter-State portability"
+            ],
+            [
+              "Supreme Court orders on migrant workers",
+              "2021-23",
+              "Ration cards for e-Shram registrants"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmgkay",
+              "claim": "Free foodgrain under PMGKAY",
+              "value": "Continued for five years from 1 January 2024 for about 81.35 crore beneficiaries",
+              "as_of": "2024-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Food and Public Distribution"
+            },
+            {
+              "key": "alloc",
+              "claim": "Budget allocation for PMGKAY, 2026-27",
+              "value": "₹2,27,429 crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "fps",
+              "claim": "Fair price shops and automation",
+              "value": "About 5.51 lakh shops; 99.8% with electronic point-of-sale devices",
+              "as_of": "2026-07-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Food and Public Distribution"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Old population base",
+              "text": "Coverage is frozen on Census 2011; many eligible people are outside until the next Census."
+            },
+            {
+              "label": "Exclusion errors",
+              "text": "Biometric failure and deletion of cards have been reported in field studies; inclusion errors persist too."
+            },
+            {
+              "label": "Leakage",
+              "text": "Lower than a decade ago after end-to-end computerisation, but not eliminated."
+            },
+            {
+              "label": "Fiscal and stock burden",
+              "text": "Free grain plus rising MSP raises subsidy; excess stocks carry storage cost."
+            },
+            {
+              "label": "Diet quality",
+              "text": "Pulses, oil and millets are largely absent from the central basket."
+            },
+            {
+              "label": "Cash versus kind",
+              "text": "Cash gives choice and saves cost; grain protects against price rise and intra-household diversion. Pilots in Chandigarh and Puducherry gave mixed results."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "End-to-end computerisation; ONORC; rice fortification; SMART-PDS; fair price shops as service points."
+            },
+            {
+              "label": "Shanta Kumar Committee",
+              "text": "Gradual cash transfers starting with large cities; restructure FCI; outsource stocking."
+            },
+            {
+              "label": "Supreme Court",
+              "text": "Update coverage beyond Census 2011 numbers; include migrant and unorganised workers."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Diversify the basket with millets and pulses; give beneficiaries a choice of cash or kind."
+            },
+            {
+              "label": "Accountability",
+              "text": "Social audits and vigilance committees under Sections 28 and 29 of the NFSA."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Technology has fixed the PDS's delivery problem but not its design problem.\" Critically examine. (15 marks)",
+          "steps": [
+            "Intro: NFSA 2013; two-thirds coverage; free grain since 2023.",
+            "Delivery gains: digitised cards, e-PoS, ONORC; leakage down from the 46.7% the Shanta Kumar Committee cited.",
+            "Residual delivery issues: authentication failures, dealer viability.",
+            "Design problems: Census 2011 base; cereal-only basket; open-ended procurement and stocks; fiscal cost.",
+            "Options: update coverage, diversify basket, choice of cash or kind, decentralised procurement.",
+            "Conclusion: keep the legal entitlement, redesign what is delivered and to whom.",
+            "For 10 marks: drop residual delivery issues."
+          ],
+          "answer": "Digitisation made the PDS reach its beneficiaries; the remaining reform is to update who is covered, what they get and how grain is procured."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: functioning of the PDS; wants gains from reforms and remaining gaps."
+            },
+            {
+              "angle": "Discuss: cash transfers versus food in kind; wants both positions and pilot evidence."
+            },
+            {
+              "angle": "Analyse: NFSA and nutritional security; wants life-cycle entitlements and diet quality."
+            },
+            {
+              "angle": "Evaluate: One Nation One Ration Card; wants migrant benefit, split-family and connectivity issues."
+            },
+            {
+              "angle": "Comment: restructuring FCI; wants Shanta Kumar recommendations and buffer management."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

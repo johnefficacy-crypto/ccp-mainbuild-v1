@@ -1,0 +1,373 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-eco-investment-models",
+  "title": "Investment models: public, private and PPP variants",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Indian Economy: Planning, Resource Mobilization and Inclusive Growth",
+    "topic_id": "a0e48396-f946-44a9-b63f-e897ebf72178",
+    "microtopic_id": "0759df3b-d42c-4c8c-a189-6915fda4b6c3",
+    "microtopic_name": "Investment models"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Report of the Committee on Revisiting and Revitalising the PPP Model of Infrastructure Development (Vijay Kelkar), November 2015",
+    "Department of Economic Affairs: Scheme for Financial Support to PPPs in Infrastructure (Viability Gap Funding), 2005, revised 2020",
+    "Ministry of Road Transport and Highways: Hybrid Annuity Model concession framework, 2016",
+    "Report of the Task Force on the National Infrastructure Pipeline, 2020",
+    "Economic Survey 2025-26, Ministry of Finance"
+  ],
+  "one_line": "An investment model decides who finances, builds, operates and bears the risk of an asset; India moved from public investment to BOT concessions and, after stalled projects, to hybrid annuity and asset recycling.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "ham",
+      "prompt": "How is risk shared in the hybrid annuity model?",
+      "answer": "The authority pays 40% of project cost during construction and the rest as annuities; it collects the toll and bears traffic risk.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "vgf",
+      "prompt": "What does viability gap funding offer?",
+      "answer": "A capital grant of up to 20% of project cost from the Centre and up to 20% more from the sponsor; higher for social sectors since 2020.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "kelkar",
+      "prompt": "Name three Kelkar Committee (2015) recommendations.",
+      "answer": "Allocate each risk to the party best able to manage it; allow structured renegotiation; set up independent sector regulators and a PPP institute.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "tot",
+      "prompt": "What is toll-operate-transfer?",
+      "answer": "A model from 2016: the right to collect toll on an operating highway is auctioned for a fixed term against an upfront payment.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "epc",
+      "prompt": "Who bears risk in EPC?",
+      "answer": "The Government finances and owns the asset; the contractor bears only construction risk for a fixed price.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "swiss",
+      "prompt": "What is the Swiss challenge method?",
+      "answer": "An unsolicited proposal is opened to counter-bids, and the original proposer may match the best bid; the Kelkar Committee discouraged it.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "hd",
+      "prompt": "Which models guided early Plan investment?",
+      "answer": "Harrod-Domar (growth depends on the saving rate and the capital-output ratio) and Mahalanobis (priority to capital-goods industry).",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Model definitions are in the Prelims note 'Infrastructure and PPP: models, funds and pipelines'."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Meaning",
+              "text": "The arrangement of finance, ownership, operation and risk for creating productive capacity."
+            },
+            {
+              "label": "Planning-era models",
+              "text": "**Harrod-Domar** (First Plan); **Mahalanobis** (Second Plan); public sector lead."
+            },
+            {
+              "label": "After 1991",
+              "text": "Private and foreign investment; **PPP** from the late 1990s (roads, ports, airports, power)."
+            },
+            {
+              "label": "PPP defined",
+              "text": "Long-term contract: private party builds or operates a public asset and bears significant risk, paid by users or government."
+            },
+            {
+              "label": "Support",
+              "text": "**Viability gap funding (2005)**; IIFCL (2006); **NIIF (2015)**; **NaBFID (2021)**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "EPC",
+              "Government funds; contractor builds for a fixed price",
+              "Used widely in highways after 2014"
+            ],
+            [
+              "BOT (toll)",
+              "Private party finances and builds, collects tolls, bears traffic risk",
+              "National Highways Development Project, 2000s"
+            ],
+            [
+              "BOT (annuity)",
+              "Private finance; fixed annuity from the authority; no traffic risk",
+              "Low-traffic roads"
+            ],
+            [
+              "Hybrid annuity",
+              "40% public payment during construction; 60% as annuities",
+              "Introduced 2016; highways and sewage plants (Namami Gange)"
+            ],
+            [
+              "Toll-operate-transfer; InvIT",
+              "Operating assets leased or pooled to recycle capital",
+              "NHAI bundles since 2018; National Monetisation Pipeline"
+            ],
+            [
+              "Other forms",
+              "BOO, BOOT, DBFOT, operations and maintenance, lease",
+              "Airports at Delhi and Mumbai (2006); ports"
+            ],
+            [
+              "Foreign investment",
+              "FDI for technology and equity; ECBs and sovereign funds for debt",
+              "100% automatic route in most infrastructure"
+            ]
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "risk-spectrum",
+          "svg": "<svg viewBox=\"0 0 592 124\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"risk-spectrum\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker></defs><rect x=\"8\" y=\"28\" width=\"104\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"60\" y=\"48\" font-size=\"12\" text-anchor=\"middle\">EPC</text><text x=\"60\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">public finance</text><line x1=\"112\" y1=\"51\" x2=\"124\" y2=\"51\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"126\" y=\"28\" width=\"104\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"178\" y=\"48\" font-size=\"12\" text-anchor=\"middle\">Hybrid annuity</text><text x=\"178\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">40% grant</text><line x1=\"230\" y1=\"51\" x2=\"242\" y2=\"51\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"244\" y=\"28\" width=\"104\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"296\" y=\"48\" font-size=\"12\" text-anchor=\"middle\">BOT annuity</text><text x=\"296\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">private finance</text><line x1=\"348\" y1=\"51\" x2=\"360\" y2=\"51\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"362\" y=\"28\" width=\"104\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"414\" y=\"48\" font-size=\"12\" text-anchor=\"middle\">BOT toll</text><text x=\"414\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">+ traffic risk</text><line x1=\"466\" y1=\"51\" x2=\"478\" y2=\"51\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"480\" y=\"28\" width=\"104\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"532\" y=\"48\" font-size=\"12\" text-anchor=\"middle\">Privatise</text><text x=\"532\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">full transfer</text><text x=\"296\" y=\"116\" font-size=\"11\" text-anchor=\"middle\" fill=\"#555\">Private share of finance and risk rises left to right</text></svg>",
+          "alt": "Five boxes in a row from EPC through hybrid annuity, BOT annuity and BOT toll to privatisation, showing rising private risk.",
+          "caption": "Place any model on this line by asking two questions: who finances, and who bears traffic risk."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Harrod-Domar; Mahalanobis models",
+              "1951; 1956",
+              "Planning-era public investment"
+            ],
+            [
+              "Rakesh Mohan Committee: India Infrastructure Report",
+              "1996",
+              "First case for commercialising infrastructure"
+            ],
+            [
+              "Viability Gap Funding scheme",
+              "2005",
+              "Grant support for PPPs"
+            ],
+            [
+              "Delhi and Mumbai airport concessions",
+              "2006",
+              "Brownfield PPP example"
+            ],
+            [
+              "Twelfth Plan",
+              "2012",
+              "About half of infrastructure investment expected from private sources"
+            ],
+            [
+              "NIIF",
+              "2015",
+              "Sovereign-anchored fund"
+            ],
+            [
+              "Kelkar Committee",
+              "2015",
+              "Revitalising PPP"
+            ],
+            [
+              "Hybrid annuity and toll-operate-transfer",
+              "2016",
+              "Response to stalled BOT projects"
+            ],
+            [
+              "National Infrastructure Pipeline",
+              "2019",
+              "₹111 lakh crore for 2020-25"
+            ],
+            [
+              "NaBFID Act",
+              "2021",
+              "Long-term development finance"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "capex",
+              "claim": "Central capital expenditure, Budget 2026-27",
+              "value": "₹12.2 lakh crore, about 3.1% of GDP",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "nmp2",
+              "claim": "National Monetisation Pipeline 2.0",
+              "value": "Launched 23 February 2026 for 2025-26 to 2029-30; potential about ₹16.72 lakh crore",
+              "as_of": "2026-02-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NITI Aayog"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Risk misallocation",
+              "text": "Early BOT contracts loaded traffic, land and clearance risk on developers."
+            },
+            {
+              "label": "Aggressive bidding",
+              "text": "Unrealistic bids led to stalled projects and bank NPAs after 2011."
+            },
+            {
+              "label": "Rigid contracts",
+              "text": "No orderly renegotiation over 20-30 year concessions; disputes go to long arbitration."
+            },
+            {
+              "label": "Financing",
+              "text": "Banks funded long projects with short deposits; bond market support thin."
+            },
+            {
+              "label": "Public dominance",
+              "text": "Since 2020 public capital spending has led; private investment in infrastructure has been slower to return."
+            },
+            {
+              "label": "Regulation and user charges",
+              "text": "Tariff setting is politically sensitive; few independent regulators."
+            },
+            {
+              "label": "Social sectors",
+              "text": "PPPs in health and education raise access and accountability concerns."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Hybrid annuity, toll-operate-transfer, InvITs; revised viability gap funding (2020) with higher support for social sectors."
+            },
+            {
+              "label": "Done",
+              "text": "India Infrastructure Project Development Fund; three-year pipeline of PPP projects announced in Budget 2025-26."
+            },
+            {
+              "label": "Kelkar Committee",
+              "text": "Risk to the party best placed to bear it; sector-specific renegotiation; independent regulators."
+            },
+            {
+              "label": "Kelkar Committee",
+              "text": "Amend the Prevention of Corruption Act to separate honest error from graft (amended 2018); set up a PPP institute."
+            },
+            {
+              "label": "Economic Survey 2024-25",
+              "text": "Public funds alone cannot meet the need; private participation must rise."
+            },
+            {
+              "label": "Dispute resolution",
+              "text": "Conciliation committees and time-bound arbitration for concessions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Why did the BOT model falter in India, and how far have the hybrid annuity model and asset monetisation addressed its weaknesses? (15 marks)",
+          "steps": [
+            "Intro: PPP defined; BOT (toll) dominated highways in the 2000s.",
+            "Why BOT faltered: land and clearance delays, traffic over-estimates, aggressive bids, bank NPAs.",
+            "Hybrid annuity: 40:60 structure; traffic risk with the authority; revived awards after 2016.",
+            "Monetisation: toll-operate-transfer and InvITs recycle capital from operating assets.",
+            "What remains: fiscal burden of annuities, thin private risk appetite, renegotiation and regulation gaps (Kelkar).",
+            "Conclusion: later models repaired risk allocation; durable private investment needs contracts and regulators that last a concession's life.",
+            "For 10 marks: merge hybrid annuity and monetisation into one head."
+          ],
+          "answer": "BOT failed on risk allocation; newer models shift risk back to the State, so contract and regulatory reform must restore private risk-taking."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: why PPP projects stalled; wants risk allocation and financing, with the Kelkar diagnosis."
+            },
+            {
+              "angle": "Compare: EPC, BOT and hybrid annuity; wants who finances and who bears which risk."
+            },
+            {
+              "angle": "Discuss: asset monetisation versus privatisation; wants ownership, term, proceeds."
+            },
+            {
+              "angle": "Critically analyse: PPP in social sectors; wants viability gap support against equity concerns."
+            },
+            {
+              "angle": "Suggest: reviving private investment in infrastructure; wants institutions, not only incentives."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

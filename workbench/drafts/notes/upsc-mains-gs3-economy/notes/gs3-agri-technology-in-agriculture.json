@@ -1,0 +1,362 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-agri-technology-in-agriculture",
+  "title": "Technology in agriculture: biotechnology, digital tools and e-technology",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Agriculture",
+    "topic_id": "33995851-9a9c-48b7-8904-110bb83152b5",
+    "microtopic_id": "679298f7-255d-4a9b-8988-523e5f4e09ae",
+    "microtopic_name": "Technology in agriculture"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Department of Agriculture and Farmers Welfare: Digital Agriculture Mission, Cabinet approval of 2 September 2024 (PIB)",
+    "Environment (Protection) Act, 1986: Rules for the Manufacture, Use, Import, Export and Storage of Hazardous Micro-organisms and Genetically Engineered Organisms, 1989",
+    "Gene Campaign v. Union of India (Supreme Court, 23 July 2024)",
+    "Protection of Plant Varieties and Farmers' Rights Act, 2001",
+    "Economic Survey 2025-26, Ministry of Finance"
+  ],
+  "one_line": "Technology can raise yields and cut risk on small farms through better seed, precise inputs and digital services; adoption is held back by cost, connectivity, extension gaps and unsettled biotechnology regulation.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "gm",
+      "prompt": "Which GM crop is commercially grown in India?",
+      "answer": "Only Bt cotton, approved in 2002; Bt brinjal has been under a moratorium since 2010.",
+      "section_key": "core"
+    },
+    {
+      "key": "geac",
+      "prompt": "Who appraises GM crops?",
+      "answer": "The Genetic Engineering Appraisal Committee under the Environment Ministry, set up by the 1989 Rules under the Environment (Protection) Act, 1986.",
+      "section_key": "core"
+    },
+    {
+      "key": "mustard",
+      "prompt": "What is the status of GM mustard?",
+      "answer": "GEAC cleared environmental release of DMH-11 in October 2022; in July 2024 the Supreme Court gave a split verdict and asked the Centre to frame a national policy on GM crops.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "agristack",
+      "prompt": "What is AgriStack?",
+      "answer": "The Digital Agriculture Mission's data layer: a farmers' registry with unique IDs, geo-referenced village maps and a crop-sown registry.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "edit",
+      "prompt": "How are genome-edited plants regulated?",
+      "answer": "Since March 2022, SDN-1 and SDN-2 edited plants free of foreign DNA are exempt from the GM biosafety rules.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ppvfr",
+      "prompt": "What does the PPV&FR Act, 2001 give farmers?",
+      "answer": "The right to save, use, sow, exchange and sell farm-saved seed of a protected variety, but not as branded seed.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "drone",
+      "prompt": "What is the Namo Drone Didi scheme?",
+      "answer": "A 2023 scheme to give drones to 15,000 women's self-help groups for renting out spraying services.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Kinds",
+              "text": "Biological (seed, biotechnology), chemical (nano-fertiliser), mechanical (machinery, drones), water (micro-irrigation), digital (advisories, markets, payments)."
+            },
+            {
+              "label": "Biotech regulation",
+              "text": "**1989 Rules** under the Environment (Protection) Act; **GEAC**; only **Bt cotton (2002)** is commercial."
+            },
+            {
+              "label": "Digital frame",
+              "text": "**Digital Agriculture Mission (2024)**: AgriStack, Krishi Decision Support System, digital crop survey."
+            },
+            {
+              "label": "Research system",
+              "text": "**ICAR (1929)**, agricultural universities, Krishi Vigyan Kendras."
+            },
+            {
+              "label": "E-technology",
+              "text": "Kisan Call Centre (2004, 1800-180-1551), mKisan, e-NAM, soil health portal, weather apps."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Seed and biotechnology",
+              "Supporters: yield, pest and climate tolerance, lower oil imports. Opponents: biosafety, herbicide use, seed monopoly, honey bees",
+              "GM mustard; Supreme Court, July 2024"
+            ],
+            [
+              "Genome editing",
+              "Faster, cheaper trait improvement without foreign genes",
+              "Two genome-edited rice varieties announced by ICAR, May 2025"
+            ],
+            [
+              "Precision inputs",
+              "Right dose, place and time: saves water and fertiliser",
+              "Per Drop More Crop (2015); nano urea (2021)"
+            ],
+            [
+              "Mechanisation",
+              "Timeliness and labour saving; custom hiring for small farms",
+              "Sub-Mission on Agricultural Mechanisation (2014)"
+            ],
+            [
+              "Digital public infrastructure",
+              "Farmer ID links land, crop, credit, insurance and benefits",
+              "AgriStack farmer registry"
+            ],
+            [
+              "Remote sensing",
+              "Crop forecasts, drought and yield assessment",
+              "FASAL; YES-TECH under PMFBY"
+            ],
+            [
+              "Markets and finance",
+              "Price discovery, direct payment, warehouse receipts",
+              "e-NAM; DBT"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "ICAR",
+              "1929",
+              "Apex research body"
+            ],
+            [
+              "PPV&FR Act",
+              "2001",
+              "Breeders' and farmers' rights"
+            ],
+            [
+              "Bt cotton approved",
+              "2002",
+              "Only commercial GM crop"
+            ],
+            [
+              "Kisan Call Centre",
+              "2004",
+              "Phone advisory in local languages"
+            ],
+            [
+              "Bt brinjal moratorium",
+              "2010",
+              "Precaution in a food crop"
+            ],
+            [
+              "Soil Health Card",
+              "2015",
+              "Plot-level nutrient advice"
+            ],
+            [
+              "e-NAM",
+              "2016",
+              "Online mandi trade"
+            ],
+            [
+              "Genome-editing exemption (SDN-1, SDN-2)",
+              "2022",
+              "Lighter regulation"
+            ],
+            [
+              "Namo Drone Didi",
+              "2023",
+              "Drones through women's SHGs"
+            ],
+            [
+              "Digital Agriculture Mission",
+              "2024",
+              "AgriStack and decision support"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "dam",
+              "claim": "Digital Agriculture Mission outlay",
+              "value": "₹2,817 crore, of which central share ₹1,940 crore",
+              "as_of": "2024-09-02",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Union Cabinet (PIB)"
+            },
+            {
+              "key": "fid",
+              "claim": "Farmer IDs generated under AgriStack",
+              "value": "About 11.64 crore against a target of 11 crore by 2026-27",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Scale",
+              "text": "Small plots make machines and sensors costly per hectare."
+            },
+            {
+              "label": "Digital divide",
+              "text": "Smartphone access, connectivity and digital literacy vary by region, gender and age."
+            },
+            {
+              "label": "Extension gap",
+              "text": "Too few extension workers; advice not tailored to plot or tenant."
+            },
+            {
+              "label": "Data governance",
+              "text": "Consent, ownership and use of farmers' data; exclusion of tenants if IDs follow land records."
+            },
+            {
+              "label": "Regulatory uncertainty",
+              "text": "No settled national policy on GM food crops; long approval timelines."
+            },
+            {
+              "label": "Research spending",
+              "text": "Public agricultural R&D is a small fraction of agricultural GDP."
+            },
+            {
+              "label": "Illegal seed",
+              "text": "Unapproved herbicide-tolerant cotton spread shows enforcement limits."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Digital Agriculture Mission; drone rules eased and subsidy; custom hiring centres; 109 climate-resilient and biofortified varieties released in August 2024."
+            },
+            {
+              "label": "Done",
+              "text": "Kisan e-Mitra chatbot; National Pest Surveillance System (2024)."
+            },
+            {
+              "label": "Supreme Court, 2024",
+              "text": "Frame a national GM policy after consulting States, farmers and experts."
+            },
+            {
+              "label": "Swaminathan Task Force on Biotechnology, 2004",
+              "text": "An autonomous, science-based biotechnology regulator."
+            },
+            {
+              "label": "Dalwai Committee",
+              "text": "Extension reform: one-stop, technology-backed advisory; private and FPO participation."
+            },
+            {
+              "label": "Data",
+              "text": "Apply the Digital Personal Data Protection Act, 2023 to farm data; consent-based sharing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "How can e-technology help Indian farmers? Examine the constraints in its adoption and suggest measures. (15 marks)",
+          "steps": [
+            "Intro: small holdings need information and precision more than scale; Digital Agriculture Mission 2024.",
+            "Production: soil and weather advisories, pest surveillance, drones, remote sensing.",
+            "Markets and finance: e-NAM, price information, DBT, credit and insurance linked to farmer ID.",
+            "Constraints: connectivity and literacy, extension gap, data governance, tenant exclusion, cost.",
+            "Measures: last-mile extension through KVKs and FPOs, custom hiring, data safeguards, local-language voice services.",
+            "Conclusion: technology pays when bundled with extension, credit and markets.",
+            "For 10 marks: merge production with markets and finance."
+          ],
+          "answer": "Digital and biological technologies can offset the handicap of small farms, provided access, extension and data rights reach the smallest cultivator."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: role of e-technology in aid of farmers; wants named platforms by function."
+            },
+            {
+              "angle": "Critically analyse: GM crops in India; wants both positions, regulatory steps and the 2024 judgment."
+            },
+            {
+              "angle": "Discuss: AgriStack; wants components, benefits, data concerns."
+            },
+            {
+              "angle": "Evaluate: drones and precision farming for smallholders; wants custom-hiring economics."
+            },
+            {
+              "angle": "Suggest: reforming agricultural extension; wants KVKs, digital advisory, private participation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

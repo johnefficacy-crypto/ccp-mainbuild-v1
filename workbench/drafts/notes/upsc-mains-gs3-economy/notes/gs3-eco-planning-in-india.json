@@ -1,0 +1,348 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-eco-planning-in-india",
+  "title": "Planning in India: from the Planning Commission to NITI Aayog",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Indian Economy: Planning, Resource Mobilization and Inclusive Growth",
+    "topic_id": "a0e48396-f946-44a9-b63f-e897ebf72178",
+    "microtopic_id": "6354dd20-e475-4180-bf00-2e9ea8dd5cfc",
+    "microtopic_name": "Planning in India"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 39(b), 39(c), 243ZD, 243ZE; Seventh Schedule, List III, Entry 20",
+    "Cabinet Secretariat Resolution of 1 January 2015 constituting NITI Aayog",
+    "Planning Commission, Twelfth Five Year Plan (2012-17), Volume I",
+    "NITI Aayog, Strategy for New India @ 75 (2018)",
+    "NCERT Class XI, Indian Economic Development, chapter 2"
+  ],
+  "one_line": "India moved from centralised, allocative Five Year Plans (1951-2017) to indicative planning under NITI Aayog; the live question is who now coordinates long-term priorities and Centre-State resource sharing.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "anchor",
+      "prompt": "Which constitutional entry covers economic and social planning?",
+      "answer": "Entry 20 of the Concurrent List; the Planning Commission itself was created by a Cabinet resolution of 15 March 1950, not by the Constitution or a statute.",
+      "section_key": "core"
+    },
+    {
+      "key": "niti",
+      "prompt": "When and how was NITI Aayog created?",
+      "answer": "By Cabinet resolution on 1 January 2015; it is neither constitutional nor statutory and has no power to allocate funds.",
+      "section_key": "core"
+    },
+    {
+      "key": "models",
+      "prompt": "Which growth models shaped the first two Plans?",
+      "answer": "Harrod-Domar for the First Plan (1951-56); the Mahalanobis heavy-industry model for the Second (1956-61).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "holidays",
+      "prompt": "When were the plan holidays and the rolling plan?",
+      "answer": "Annual plans 1966-69 and 1990-92; the Rolling Plan 1978-80.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "indicative",
+      "prompt": "Which Plan began indicative planning?",
+      "answer": "The Eighth Plan (1992-97), after the 1991 reforms; the State became facilitator and the Plan set directions, not quotas.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "dpc",
+      "prompt": "Which articles provide for planning from below?",
+      "answer": "Article 243ZD (District Planning Committee) and Article 243ZE (Metropolitan Planning Committee), added by the 74th Amendment, 1992.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "plan-nonplan",
+      "prompt": "When did the Plan and non-Plan distinction end in the Budget?",
+      "answer": "From Budget 2017-18, as the C. Rangarajan Committee (2011) had recommended; spending is now shown as revenue and capital.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Plan-by-plan facts are in the Prelims note 'Economic planning: plan models, Five Year Plans and NITI Aayog'; this sheet holds the arguments."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Anchor",
+              "text": "**Entry 20, Concurrent List** (economic and social planning); Directive Principles in **Articles 39(b) and 39(c)**."
+            },
+            {
+              "label": "Planning Commission",
+              "text": "Cabinet resolution, **15 March 1950**; Prime Minister as chairman; **twelve Plans, 1951-2017**."
+            },
+            {
+              "label": "NDC",
+              "text": "National Development Council, **6 August 1952**: Chief Ministers approved the Plans."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Cabinet resolution, **1 January 2015**; Governing Council of all Chief Ministers; think tank, **no fund allocation**."
+            },
+            {
+              "label": "Shift",
+              "text": "From 'how much each State gets' (Gadgil formula, 1969) to 'what works' (indices, rankings, advice)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Imperative planning, 1951-91",
+              "State fixed targets and allocated investment; public sector at the 'commanding heights'",
+              "Mahalanobis model, Second Plan; Industrial Policy Resolution 1956"
+            ],
+            [
+              "Breaks in the cycle",
+              "Wars, drought and payments crises interrupted Plans",
+              "Plan holidays 1966-69 and 1990-92; Rolling Plan 1978-80"
+            ],
+            [
+              "Indicative planning, 1992-2017",
+              "Plan signalled priorities; markets allocated capital",
+              "Eighth Plan (1992-97); Eleventh Plan theme 'faster and more inclusive growth'"
+            ],
+            [
+              "Federal",
+              "Plan transfers gave the Commission leverage over States",
+              "Gadgil (1969) and Gadgil-Mukherjee (1991) formulas"
+            ],
+            [
+              "After 2015",
+              "Funds flow through the Finance Ministry and the Finance Commission; NITI advises",
+              "States' share of the divisible pool 42% (14th FC), 41% since"
+            ],
+            [
+              "Decentralised",
+              "Constitution expects district plans consolidated upward",
+              "Articles 243ZD and 243ZE; most DPCs are weak"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "National Planning Committee (Indian National Congress)",
+              "1938",
+              "Pre-independence roots; chaired by Jawaharlal Nehru"
+            ],
+            [
+              "Bombay Plan; Gandhian Plan (S.N. Agarwal)",
+              "1944",
+              "Industry's and Gandhians' rival blueprints"
+            ],
+            [
+              "Gadgil formula",
+              "1969",
+              "Formula-based Plan assistance to States"
+            ],
+            [
+              "73rd and 74th Amendments",
+              "1992",
+              "Planning functions for panchayats, DPCs"
+            ],
+            [
+              "C. Rangarajan Committee on public expenditure",
+              "2011",
+              "End the Plan and non-Plan split"
+            ],
+            [
+              "Three Year Action Agenda (NITI Aayog)",
+              "2017",
+              "Replaced the Five Year Plan document"
+            ],
+            [
+              "Aspirational Districts Programme",
+              "2018",
+              "112 districts ranked on outcomes; competitive federalism"
+            ],
+            [
+              "SDG India Index",
+              "2018",
+              "NITI's State ranking on the 2030 goals"
+            ],
+            [
+              "Aspirational Blocks Programme",
+              "2023",
+              "500 blocks; planning pushed below the district"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "niti-vc",
+              "claim": "Vice-Chairperson of NITI Aayog",
+              "value": "Suman Bery, since 1 May 2022",
+              "as_of": "2022-05-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "NITI Aayog"
+            },
+            {
+              "key": "devolution",
+              "claim": "States' share in the divisible pool, 2026-31",
+              "value": "41%, as recommended by the Sixteenth Finance Commission",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Finance Commission; Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "No financial lever",
+              "text": "NITI can recommend but cannot fund; States negotiate with the Finance Ministry instead."
+            },
+            {
+              "label": "Status",
+              "text": "Rests on an executive resolution; mandate can change without Parliament."
+            },
+            {
+              "label": "Federal forum",
+              "text": "NDC is dormant; the Governing Council meets about once a year and some Chief Ministers have stayed away."
+            },
+            {
+              "label": "Centrally sponsored schemes",
+              "text": "States say scheme design and matching shares still shrink their fiscal space."
+            },
+            {
+              "label": "Planning from below",
+              "text": "District plans are rarely prepared or integrated, despite Article 243ZD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "NITI's indices (SDG, health, export preparedness), Aspirational Districts and Blocks, State Support Mission (2023) to build State planning bodies."
+            },
+            {
+              "label": "Done",
+              "text": "Rationalisation of centrally sponsored schemes after the Chief Ministers' sub-group report (2015)."
+            },
+            {
+              "label": "Punchhi Commission, 2010",
+              "text": "Activate the Inter-State Council under Article 263 as the regular forum for Centre-State policy."
+            },
+            {
+              "label": "Second ARC, 6th Report",
+              "text": "Strengthen District Planning Committees with staff, data and a real consolidating role."
+            },
+            {
+              "label": "Debate",
+              "text": "Some States seek a body linking plans to funds; the Union holds that the Finance Commission route respects State autonomy better."
+            },
+            {
+              "label": "Long horizon",
+              "text": "Tie the Viksit Bharat 2047 vision to measurable medium-term targets reviewed in Parliament."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The replacement of the Planning Commission by NITI Aayog changed the form of planning more than the need for it.\" Discuss. (15 marks)",
+          "steps": [
+            "Intro: Planning Commission (1950, resolution) to NITI Aayog (1 January 2015); Entry 20, List III.",
+            "Why change: 1991 reforms made allocative planning obsolete; one-size Plans ill-suited diverse States.",
+            "What NITI does: advice, indices, Aspirational Districts (112), Governing Council as a federal forum.",
+            "What was lost: Plan transfers and appraisal; funds now with the Finance Ministry; NDC dormant.",
+            "Continuing need: long-horizon investment, regional balance, district planning under Article 243ZD.",
+            "Conclusion: planning survives as strategy and coordination; its credibility depends on a link to resources and States' voice.",
+            "For 10 marks: merge 'what NITI does' and 'what was lost' into one balance-sheet paragraph."
+          ],
+          "answer": "Planning has shifted from allocation to strategy; without a resource link and a working federal forum, strategy risks staying advisory."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: NITI Aayog versus Planning Commission; wants differences in power, composition and federal role, not a list of initiatives."
+            },
+            {
+              "angle": "Critically examine: relevance of planning in a market economy; wants market failures, regional gaps, long-gestation investment."
+            },
+            {
+              "angle": "Evaluate: cooperative and competitive federalism through NITI; wants indices and Governing Council, with States' objections."
+            },
+            {
+              "angle": "Analyse: achievements and failures of Five Year Plans; wants one success and one shortfall per phase."
+            },
+            {
+              "angle": "Suggest: strengthening decentralised planning; wants Articles 243ZD and 243ZE and the Second ARC."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

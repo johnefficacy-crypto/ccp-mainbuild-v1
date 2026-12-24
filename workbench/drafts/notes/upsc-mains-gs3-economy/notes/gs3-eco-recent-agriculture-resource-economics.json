@@ -1,0 +1,389 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-eco-recent-agriculture-resource-economics",
+  "title": "Recent developments: agriculture and resource economics",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Indian Economy: Planning, Resource Mobilization and Inclusive Growth",
+    "topic_id": "a0e48396-f946-44a9-b63f-e897ebf72178",
+    "microtopic_id": "50f567a0-1935-4a77-be6f-edbc18a9800f",
+    "microtopic_name": "Recent developments: agriculture & resource economics"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Union Budget 2025-26 and Union Budget 2026-27: Budget Speech and Budget at a Glance",
+    "Department of Agriculture and Farmers Welfare: Final Estimates of Production of Foodgrains 2025-26",
+    "PIB: Cabinet approvals of PM Dhan-Dhaanya Krishi Yojana (16 July 2025) and Mission for Aatmanirbharta in Pulses (1 October 2025)",
+    "Ministry of Mines: National Critical Mineral Mission, approved 29 January 2025",
+    "Economic Survey 2025-26, Ministry of Finance"
+  ],
+  "one_line": "Farm policy in 2025-26 turned to district-level convergence, pulses and oilseed self-reliance and digital registries, while resource policy centred on critical minerals; record output sits beside unresolved price and water questions.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "pmddky",
+      "prompt": "What is PM Dhan-Dhaanya Krishi Yojana?",
+      "answer": "A scheme for 100 low-productivity districts converging existing schemes of several ministries; outlay ₹24,000 crore a year for six years from 2025-26.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "pulses",
+      "prompt": "What does the Mission for Aatmanirbharta in Pulses provide?",
+      "answer": "A six-year mission (₹11,440 crore) for tur, urad and masur with assured procurement of registered farmers' produce by NAFED and NCCF.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "oilseeds",
+      "prompt": "What is the National Mission on Edible Oils-Oilseeds?",
+      "answer": "Approved October 2024 with ₹10,103 crore, to raise oilseed output and cut import dependence by 2030-31.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ncmm",
+      "prompt": "What is the National Critical Mineral Mission?",
+      "answer": "Approved January 2025 with ₹16,300 crore over seven years for exploration, overseas acquisition, processing and recycling of critical minerals.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "msp",
+      "prompt": "What is the standing MSP rule?",
+      "answer": "At least 1.5 times the all-India A2+FL cost, announced for 22 crops on CACP's advice since 2018-19.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "vbgramg",
+      "prompt": "What replaced MGNREGA?",
+      "answer": "The VB-G RAM G Act, 2025, in force from 1 July 2026, guaranteeing 125 days of work a rural household a year.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "agristack",
+      "prompt": "What is the farmer registry?",
+      "answer": "State-run digital registers under AgriStack giving each landholding farmer a unique ID linked to land records, used for scheme delivery.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Standing structure",
+              "text": "Agriculture is a State subject; the Centre acts through MSP, subsidies, missions and credit."
+            },
+            {
+              "label": "Price support",
+              "text": "MSP for **22 crops** at **1.5 × (A2+FL)**; procurement mainly of wheat and rice."
+            },
+            {
+              "label": "Income support",
+              "text": "**PM-KISAN (2019)**: ₹6,000 a year."
+            },
+            {
+              "label": "Self-reliance gaps",
+              "text": "Edible oils (over half imported) and pulses."
+            },
+            {
+              "label": "Resource frame",
+              "text": "Mines and Minerals (Development and Regulation) Act, 1957: auctions since 2015; critical minerals list of 30 (2023)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Theme",
+            "What is happening",
+            "Anchor"
+          ],
+          "rows": [
+            [
+              "Area approach",
+              "Target lagging districts through convergence instead of new subsidies",
+              "Modelled on Aspirational Districts (2018)"
+            ],
+            [
+              "Crop diversification",
+              "Shift incentives from wheat and rice to pulses and oilseeds",
+              "Missions on pulses and oilseeds; 100% procurement of three pulses"
+            ],
+            [
+              "Digital public infrastructure",
+              "Farmer ID, crop survey and decision support",
+              "Digital Agriculture Mission (2024)"
+            ],
+            [
+              "Sustainability",
+              "Natural farming and reduced chemical use",
+              "National Mission on Natural Farming (2024); PM-PRANAM"
+            ],
+            [
+              "Rural employment",
+              "Statutory work guarantee recast with a higher day limit and a new Centre-State cost share",
+              "VB-G RAM G Act, 2025"
+            ],
+            [
+              "Minerals",
+              "Secure lithium, cobalt, rare earths for energy transition and electronics",
+              "National Critical Mineral Mission; auctions of critical-mineral blocks"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Background item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "PM-KISAN",
+              "2019",
+              "Baseline income support"
+            ],
+            [
+              "Agriculture Infrastructure Fund",
+              "2020",
+              "Post-harvest credit"
+            ],
+            [
+              "Critical minerals list (30 minerals)",
+              "2023",
+              "Basis for the mission"
+            ],
+            [
+              "Digital Agriculture Mission",
+              "2024",
+              "AgriStack"
+            ],
+            [
+              "National Mission on Edible Oils-Oilseeds",
+              "2024",
+              "Import substitution"
+            ],
+            [
+              "National Mission on Natural Farming",
+              "2024",
+              "₹2,481 crore; chemical-free clusters"
+            ],
+            [
+              "National Critical Mineral Mission",
+              "2025",
+              "Resource security"
+            ],
+            [
+              "PM Dhan-Dhaanya Krishi Yojana",
+              "2025",
+              "100 districts; convergence"
+            ],
+            [
+              "Mission for Aatmanirbharta in Pulses",
+              "2025",
+              "Pulses self-reliance by 2030-31"
+            ],
+            [
+              "VB-G RAM G Act",
+              "2025",
+              "Successor to MGNREGA"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fg2526",
+              "claim": "Total foodgrain production, Final Estimates 2025-26",
+              "value": "3,785.38 lakh tonnes (2024-25: 3,577.32 lakh tonnes)",
+              "as_of": "2026-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "pulses",
+              "claim": "Pulses and oilseeds, Final Estimates 2025-26",
+              "value": "Pulses 272.40 lakh tonnes; oilseeds 432.55 lakh tonnes",
+              "as_of": "2026-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "msp",
+              "claim": "MSP: paddy (kharif 2026-27) and wheat (rabi 2027-28)",
+              "value": "Paddy common ₹2,441; wheat ₹2,610 a quintal",
+              "as_of": "2026-09-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Cabinet Committee on Economic Affairs"
+            },
+            {
+              "key": "gramg",
+              "claim": "Rural employment guarantee law",
+              "value": "VB-G RAM G Act, 2025 in force from 1 July 2026; cost sharing 60:40 for most States",
+              "as_of": "2026-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Rural Development"
+            },
+            {
+              "key": "fid",
+              "claim": "Farmer IDs under AgriStack",
+              "value": "About 11.64 crore generated",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "agbud",
+              "claim": "Ministry of Agriculture and Farmers Welfare, Budget Estimates 2026-27",
+              "value": "₹1,40,529 crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Price realisation",
+              "text": "Record output has coincided with market prices below MSP for several pulses and oilseeds."
+            },
+            {
+              "label": "Legal MSP demand",
+              "text": "Farmers' organisations continue to seek a statutory guarantee; the Government points to higher MSPs and procurement."
+            },
+            {
+              "label": "Federal cost sharing",
+              "text": "States carry a larger share under the new rural employment law; several have objected."
+            },
+            {
+              "label": "Water and soil",
+              "text": "Cereal-centric incentives still dominate irrigated regions."
+            },
+            {
+              "label": "Registry exclusion",
+              "text": "Tenants and those with unsettled records risk being left out of ID-linked delivery."
+            },
+            {
+              "label": "Mineral dependence",
+              "text": "Processing capacity for critical minerals is concentrated abroad, mainly in China."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "District convergence scheme; pulses and oilseed missions; MSP increases; farmer registry."
+            },
+            {
+              "label": "Done",
+              "text": "Critical-mineral auctions, overseas exploration through KABIL, customs-duty exemptions on critical-mineral scrap."
+            },
+            {
+              "label": "Committee on MSP (2022)",
+              "text": "Report awaited on making MSP more effective and transparent, natural farming and crop diversification."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Price-deficiency payments and private procurement to support diversification without large stocks."
+            },
+            {
+              "label": "Economic Survey",
+              "text": "Raise research and extension spending; build climate resilience into varieties and insurance."
+            },
+            {
+              "label": "Minerals",
+              "text": "Recycling, processing parks and partnerships to reduce single-source dependence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Examine the recent shift in India's agricultural policy from price and input support towards area-based convergence and self-reliance missions. (15 marks)",
+          "steps": [
+            "Intro: standing model: MSP, input subsidies, PM-KISAN; record foodgrain output in 2025-26.",
+            "New instruments: PM Dhan-Dhaanya Krishi Yojana (100 districts), pulses and oilseed missions, natural farming, digital registry.",
+            "Rationale: regional yield gaps, import dependence in oils and pulses, fiscal and ecological cost of cereal bias.",
+            "Concerns: price realisation, MSP guarantee demand, State finances, exclusion in digital delivery.",
+            "Resource link: critical minerals for the energy transition; processing dependence.",
+            "Conclusion: the shift is from more support to better-targeted support; outcomes depend on procurement and State capacity.",
+            "For 10 marks: drop the resource link."
+          ],
+          "answer": "Policy is moving from blanket price and input support to targeted districts, crops and digital delivery; assured markets and State capacity will decide results."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: self-reliance in pulses and edible oils; wants missions, prices, trade policy."
+            },
+            {
+              "angle": "Discuss: district-convergence approach in agriculture; wants design and the Aspirational Districts precedent."
+            },
+            {
+              "angle": "Critically analyse: replacement of MGNREGA; wants provisions of the new Act and both sets of arguments."
+            },
+            {
+              "angle": "Comment: critical minerals and India's energy transition; wants mission components and dependence."
+            },
+            {
+              "angle": "Evaluate: digital public infrastructure for agriculture; wants benefits and exclusion risks."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

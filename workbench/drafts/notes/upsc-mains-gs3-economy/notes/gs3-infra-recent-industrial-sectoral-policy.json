@@ -1,0 +1,398 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-infra-recent-industrial-sectoral-policy",
+  "title": "Recent developments: industrial and sectoral policy",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Industry, Infrastructure and Investment Models",
+    "topic_id": "6aa37e76-dc98-4e85-8b5f-4717d422fc2e",
+    "microtopic_id": "ce7c5c58-b604-4317-b3a3-27daa3622074",
+    "microtopic_name": "Recent developments: industrial & sectoral policy"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Union Budget 2025-26 Speech",
+    "Union Budget 2026-27: Budget Speech and Budget at a Glance",
+    "PIB: Cabinet approvals of the Electronics Component Manufacturing Scheme (28 March 2025) and the Research Development and Innovation Scheme (1 July 2025)",
+    "Ministry of Electronics and Information Technology: India Semiconductor Mission programme documents",
+    "Economic Survey 2025-26, Ministry of Finance"
+  ],
+  "one_line": "Sector policy since 2024 targets strategic gaps: semiconductors, electronics components, critical minerals, shipbuilding and clean energy, through incentives and missions, alongside deregulation for small firms.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "ecms",
+      "prompt": "What is the Electronics Component Manufacturing Scheme?",
+      "answer": "Approved March 2025 with ₹22,919 crore to build domestic production of passive components, sub-assemblies and capital equipment.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ism",
+      "prompt": "What does the India Semiconductor Mission offer?",
+      "answer": "Fiscal support of up to 50% of project cost for fabs, display fabs and assembly-test units, from a ₹76,000 crore programme (2021).",
+      "section_key": "core"
+    },
+    {
+      "key": "ncmm",
+      "prompt": "What is the aim of the National Critical Mineral Mission?",
+      "answer": "Secure supply of critical minerals through exploration, overseas assets, processing and recycling; ₹16,300 crore over seven years from 2025.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ship",
+      "prompt": "What did the 2025 shipbuilding package contain?",
+      "answer": "About ₹69,725 crore for financial assistance, a Maritime Development Fund and shipbuilding clusters; large ships were given infrastructure status.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "msme",
+      "prompt": "How were MSME limits changed in 2025?",
+      "answer": "Investment limits raised 2.5 times and turnover limits doubled from 1 April 2025: up to ₹125 crore investment and ₹500 crore turnover for medium units.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ev",
+      "prompt": "What is PM E-DRIVE?",
+      "answer": "A scheme from October 2024 with ₹10,900 crore for electric two- and three-wheelers, buses, trucks and charging infrastructure; it replaced FAME-II.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "nuclear",
+      "prompt": "What nuclear goal did Budget 2025-26 set?",
+      "answer": "100 GW of nuclear capacity by 2047, with a ₹20,000 crore mission for small modular reactors.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Standing frame",
+              "text": "1991 policy plus **Make in India (2014)** and **Atmanirbhar Bharat (2020)**."
+            },
+            {
+              "label": "Instruments",
+              "text": "**PLI** for 14 sectors; capital subsidies (**India Semiconductor Mission, 2021**); missions; customs-duty calibration."
+            },
+            {
+              "label": "Strategic logic",
+              "text": "Reduce import dependence in electronics, energy and defence; join global value chains."
+            },
+            {
+              "label": "Ease of doing business",
+              "text": "Decriminalisation (Jan Vishwas Act, 2023), labour codes, single-window systems."
+            },
+            {
+              "label": "Federal role",
+              "text": "States compete with land, power and capital subsidies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Theme",
+            "What is happening",
+            "Anchor"
+          ],
+          "rows": [
+            [
+              "Semiconductors",
+              "Fab, assembly and design incentives; first units moving to production",
+              "India Semiconductor Mission"
+            ],
+            [
+              "Electronics",
+              "From assembly to components",
+              "Electronics Component Manufacturing Scheme (2025)"
+            ],
+            [
+              "Critical minerals and magnets",
+              "Mission plus processing incentives",
+              "National Critical Mineral Mission (2025)"
+            ],
+            [
+              "Clean energy and mobility",
+              "Electric vehicles, green hydrogen, solar manufacturing",
+              "PM E-DRIVE (2024); National Green Hydrogen Mission (2023)"
+            ],
+            [
+              "Nuclear",
+              "Opening to wider participation and small modular reactors",
+              "Nuclear Energy Mission (Budget 2025-26)"
+            ],
+            [
+              "Maritime",
+              "Shipbuilding and ship-repair capacity",
+              "Shipbuilding package (2025)"
+            ],
+            [
+              "MSMEs and deregulation",
+              "Higher size limits, credit guarantees, review of regulations",
+              "Budget 2025-26; High-Level Committee for Regulatory Reforms"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Background item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Make in India",
+              "2014",
+              "Standing framework"
+            ],
+            [
+              "PLI schemes",
+              "2020",
+              "Output-linked incentives"
+            ],
+            [
+              "India Semiconductor Mission",
+              "2021",
+              "Chip ecosystem"
+            ],
+            [
+              "National Green Hydrogen Mission",
+              "2023",
+              "5 million tonnes a year by 2030"
+            ],
+            [
+              "IndiaAI Mission",
+              "2024",
+              "₹10,372 crore for compute and applications"
+            ],
+            [
+              "BioE3 Policy",
+              "2024",
+              "Biomanufacturing"
+            ],
+            [
+              "PM E-DRIVE",
+              "2024",
+              "Electric mobility"
+            ],
+            [
+              "National Critical Mineral Mission",
+              "2025",
+              "Resource security"
+            ],
+            [
+              "Electronics Component Manufacturing Scheme",
+              "2025",
+              "Deeper value addition"
+            ],
+            [
+              "National Manufacturing Mission; RDI Scheme",
+              "2025",
+              "Umbrella policy; ₹1 lakh crore for private R&D"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "msme",
+              "claim": "MSME classification",
+              "value": "From 1 April 2025: investment up to ₹2.5, 25, 125 crore; turnover up to ₹10, 100, 500 crore",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of MSME"
+            },
+            {
+              "key": "ins-fdi",
+              "claim": "FDI limit in insurance",
+              "value": "100% under the 2025 Act, in force from February 2026",
+              "as_of": "2026-02-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Finance; DPIIT"
+            },
+            {
+              "key": "labour",
+              "claim": "Labour codes",
+              "value": "In force from 21 November 2025; central rules notified 8 May 2026",
+              "as_of": "2026-05-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Labour and Employment"
+            },
+            {
+              "key": "ncmm",
+              "claim": "National Critical Mineral Mission",
+              "value": "Approved January 2025; ₹16,300 crore over seven years",
+              "as_of": "2025-01-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Mines"
+            },
+            {
+              "key": "ecms",
+              "claim": "Electronics Component Manufacturing Scheme",
+              "value": "Approved 28 March 2025; outlay ₹22,919 crore",
+              "as_of": "2025-03-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Electronics and Information Technology"
+            },
+            {
+              "key": "fdi",
+              "claim": "FDI equity inflow, 2025-26",
+              "value": "About US$58.8 billion; computer software and hardware the largest sector",
+              "as_of": "2026-05-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "DPIIT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Subsidy competition",
+              "text": "Global chip and clean-tech subsidies are far larger; fiscal cost per job is high."
+            },
+            {
+              "label": "Technology access",
+              "text": "Fabs and equipment depend on foreign partners and export-control regimes."
+            },
+            {
+              "label": "Depth of value addition",
+              "text": "Component and material imports persist behind assembled exports."
+            },
+            {
+              "label": "Scheme overlap",
+              "text": "Many missions and incentives with different rules and ministries."
+            },
+            {
+              "label": "Skilled workforce",
+              "text": "Shortage of process engineers and technicians."
+            },
+            {
+              "label": "Policy predictability",
+              "text": "Changes in tariffs, standards and incentive terms affect long-gestation investment."
+            },
+            {
+              "label": "Regional equity",
+              "text": "New plants cluster in a few States with strong infrastructure."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Semiconductor and component schemes; critical-mineral mission; shipbuilding package; higher MSME limits."
+            },
+            {
+              "label": "Done",
+              "text": "RDI scheme for private research; customs-duty cuts on capital goods for batteries and electronics."
+            },
+            {
+              "label": "Economic Survey 2024-25",
+              "text": "Deregulation and lower compliance cost matter more for most firms than subsidy."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Consolidate incentives; focus on components, skills and testing infrastructure."
+            },
+            {
+              "label": "Evaluation",
+              "text": "Independent periodic evaluation, timely disbursal of incentives and sunset clauses."
+            },
+            {
+              "label": "Partnerships",
+              "text": "Technology and supply agreements with trusted partners for chips and minerals."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"India's new industrial policy is sector-specific and security-driven.\" Examine with examples and assess the risks. (15 marks)",
+          "steps": [
+            "Intro: from horizontal liberalisation (1991) to vertical incentives (PLI, missions).",
+            "Examples: semiconductors, electronics components, critical minerals, shipbuilding, clean mobility.",
+            "Rationale: supply-chain shocks, import dependence, technology denial, energy transition.",
+            "Complement: horizontal reforms: MSME limits, labour codes, deregulation.",
+            "Risks: fiscal cost, picking winners, subsidy races, shallow value addition, State-level disparity.",
+            "Conclusion: targeted support is justified where security or learning effects are strong, with evaluation and sunset clauses.",
+            "For 10 marks: three examples only; merge rationale into the intro."
+          ],
+          "answer": "Targeted missions address strategic dependence; their pay-off depends on deep value addition, skills and periodic evaluation, not on subsidy alone."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: India's semiconductor strategy; wants incentives, progress, constraints."
+            },
+            {
+              "angle": "Discuss: critical minerals and industrial policy; wants mission, dependence, partnerships."
+            },
+            {
+              "angle": "Critically analyse: return of industrial policy; wants case for and against vertical incentives."
+            },
+            {
+              "angle": "Comment: revised MSME definition; wants rationale and likely effects."
+            },
+            {
+              "angle": "Evaluate: electric-mobility policy; wants schemes, manufacturing depth, charging network."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

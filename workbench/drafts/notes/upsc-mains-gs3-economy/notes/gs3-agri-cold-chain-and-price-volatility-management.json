@@ -1,0 +1,362 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-agri-cold-chain-and-price-volatility-management",
+  "title": "Cold chain and price volatility: managing perishables",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Agriculture",
+    "topic_id": "33995851-9a9c-48b7-8904-110bb83152b5",
+    "microtopic_id": "995a17a5-b4a8-42aa-b692-eb7550d8c358",
+    "microtopic_name": "Cold-chain and price-volatility management"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Centre for Cold-chain Development, All India Cold-chain Infrastructure Capacity: Assessment of Status and Gap, 2015",
+    "Department of Consumer Affairs: Price Stabilisation Fund guidelines",
+    "Ministry of Food Processing Industries: Operation Greens guidelines, 2018",
+    "Essential Commodities Act, 1955, as amended",
+    "Reserve Bank of India, working papers on price dynamics and value chains of vegetables, fruits, pulses and livestock products, 2024"
+  ],
+  "one_line": "Tomato, onion and potato prices swing between glut and spike because storage, processing and market information are thin; India's tools are buffers, trade controls and, more durably, an integrated cold chain.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "top",
+      "prompt": "What are the TOP crops and why do they matter?",
+      "answer": "Tomato, onion and potato: a small weight in the price index but the main source of food-price volatility.",
+      "section_key": "core"
+    },
+    {
+      "key": "psf",
+      "prompt": "What is the Price Stabilisation Fund?",
+      "answer": "A fund set up in 2014-15, with the Department of Consumer Affairs since 2016, to build and release buffers of pulses and onion.",
+      "section_key": "core"
+    },
+    {
+      "key": "nccd",
+      "prompt": "What did the NCCD's 2015 study find?",
+      "answer": "Bulk cold storage was close to requirement, but pack-houses, reefer vehicles and ripening chambers were severely short.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "og",
+      "prompt": "What is Operation Greens?",
+      "answer": "A 2018 scheme for TOP value chains: FPOs, storage and processing, plus a 50% subsidy on transport and storage in gluts; widened to other perishables in 2020.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "cobweb",
+      "prompt": "What does the cobweb model explain?",
+      "answer": "Farmers plant on last season's price; a high price brings a glut and crash, a low price brings shortage and spike.",
+      "section_key": "core"
+    },
+    {
+      "key": "eca",
+      "prompt": "Which law allows stock limits?",
+      "answer": "The Essential Commodities Act, 1955.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "potato",
+      "prompt": "What does existing cold storage mostly hold?",
+      "answer": "Potato: about three-quarters of capacity, concentrated in Uttar Pradesh and West Bengal.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Problem",
+              "text": "Perishable, seasonal, regionally concentrated output; inelastic demand: small supply shocks move prices sharply."
+            },
+            {
+              "label": "Cobweb cycle",
+              "text": "Planting follows last year's price; glut and shortage alternate."
+            },
+            {
+              "label": "Cold chain",
+              "text": "Farm-gate pack-house, pre-cooling, reefer transport, cold store, ripening chamber, retail: an unbroken sequence."
+            },
+            {
+              "label": "Short-run tools",
+              "text": "Buffer stocks (**PSF**), stock limits (**ECA, 1955**), export bans or minimum export prices, imports."
+            },
+            {
+              "label": "Long-run tools",
+              "text": "**Operation Greens (2018)**, Agriculture Infrastructure Fund, processing, market intelligence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Consumers",
+              "Spikes hit household budgets and headline inflation",
+              "Vegetables' outsized role in CPI swings"
+            ],
+            [
+              "Farmers",
+              "Gluts force distress sale; farmer's share of the consumer rupee about a third in TOP",
+              "RBI working papers, 2024"
+            ],
+            [
+              "Infrastructure",
+              "Storage is single-commodity and regionally concentrated; the links before and after are missing",
+              "NCCD 2015"
+            ],
+            [
+              "Trade policy",
+              "Export curbs cool prices at home but cost farmers and reputation abroad",
+              "Onion export restrictions, 2019-2024"
+            ],
+            [
+              "Stock rules",
+              "Stock limits deter hoarding and also private storage investment",
+              "ECA amendment of 2020 repealed in 2021"
+            ],
+            [
+              "Information",
+              "Little reliable sowing and price forecasting for horticulture",
+              "Market Intelligence and Early Warning System under Operation Greens"
+            ],
+            [
+              "Energy",
+              "Power cost and reliability decide cold-store viability",
+              "Solar-powered cold rooms under MIDH and AIF"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Essential Commodities Act",
+              "1955",
+              "Stock limits; control orders"
+            ],
+            [
+              "Market Intervention Scheme",
+              "Ongoing",
+              "Purchase of perishables in a glut, cost shared with States"
+            ],
+            [
+              "National Horticulture Mission (now MIDH)",
+              "2005",
+              "Cold-chain subsidy"
+            ],
+            [
+              "NCCD set up",
+              "2012",
+              "Standards and planning body for cold chain"
+            ],
+            [
+              "Price Stabilisation Fund",
+              "2014-15",
+              "Onion and pulses buffer"
+            ],
+            [
+              "NCCD gap study",
+              "2015",
+              "Where the shortages are"
+            ],
+            [
+              "Operation Greens",
+              "2018",
+              "TOP value chains"
+            ],
+            [
+              "Kisan Rail; Krishi Udan",
+              "2020",
+              "Refrigerated movement of perishables"
+            ],
+            [
+              "Agriculture Infrastructure Fund",
+              "2020",
+              "₹1 lakh crore, 3% interest subvention"
+            ],
+            [
+              "PM-AASHA continued with PSF",
+              "2024",
+              "Integrated price-support umbrella"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "top-prod",
+              "claim": "Potato, onion and tomato production, 2025-26 (Third Advance Estimates)",
+              "value": "Potato 655.70, onion 288.96, tomato 214.11 lakh tonnes",
+              "as_of": "2026-11-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "aif",
+              "claim": "Agriculture Infrastructure Fund",
+              "value": "₹1 lakh crore; 3% interest subvention on loans up to ₹2 crore",
+              "as_of": "2020-07-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Concentration",
+              "text": "Cold stores cluster in two States and one crop."
+            },
+            {
+              "label": "Missing first mile",
+              "text": "Few pack-houses and pre-coolers at the farm gate, where most loss occurs."
+            },
+            {
+              "label": "Viability",
+              "text": "High capital and energy costs; seasonal use; small lots."
+            },
+            {
+              "label": "Policy unpredictability",
+              "text": "Sudden export bans and stock limits discourage investment in storage."
+            },
+            {
+              "label": "Onion storage",
+              "text": "Traditional ventilated structures lose a large share of stored bulbs."
+            },
+            {
+              "label": "Weak processing demand",
+              "text": "Few processable varieties; little absorption of surplus."
+            },
+            {
+              "label": "Data",
+              "text": "Horticulture estimates arrive late and are revised."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Operation Greens; PSF onion buffer with irradiation trials; Kisan Rail; AIF and MIDH support for pack-houses."
+            },
+            {
+              "label": "Done",
+              "text": "Warehouse receipts made electronic and negotiable under the Warehousing (Development and Regulation) Act, 2007."
+            },
+            {
+              "label": "NCCD, 2015",
+              "text": "Shift subsidy from bulk stores to pack-houses, reefer transport and ripening units."
+            },
+            {
+              "label": "Dalwai Committee",
+              "text": "Plan storage by production cluster; FPO-owned infrastructure."
+            },
+            {
+              "label": "RBI, 2024",
+              "text": "Private mandis, e-NAM, futures trading and processing to raise farmers' share and damp volatility."
+            },
+            {
+              "label": "Trade",
+              "text": "Rule-based, pre-announced triggers for export and import measures."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Why do prices of perishables such as tomato, onion and potato remain volatile in India? Suggest a strategy that protects both farmers and consumers. (15 marks)",
+          "steps": [
+            "Intro: TOP crops: seasonal, perishable, concentrated; small weight, large effect on inflation.",
+            "Supply causes: cobweb planting, weather shocks, regional concentration.",
+            "Chain causes: missing pack-houses and reefers (NCCD 2015), potato-centric storage, low processing.",
+            "Policy causes: ad hoc export bans and stock limits; thin market information.",
+            "Strategy: cluster-based cold chain (Operation Greens, AIF), buffers with clear rules (PSF), forecasting, FPO aggregation, processing.",
+            "Conclusion: stability comes from storage and information, with trade and stock tools as rule-based backstops.",
+            "For 10 marks: merge chain and policy causes."
+          ],
+          "answer": "Volatility in perishables is a supply-chain failure; an end-to-end cold chain, better information and predictable policy protect farmer and consumer together."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: causes of vegetable price volatility; wants supply, chain and policy causes."
+            },
+            {
+              "angle": "Discuss: gaps in India's cold chain; wants the NCCD finding that the gap is not bulk storage."
+            },
+            {
+              "angle": "Critically analyse: export bans as a price tool; wants consumer gain against farmer and trade cost."
+            },
+            {
+              "angle": "Evaluate: Operation Greens and the Price Stabilisation Fund; wants design and limits."
+            },
+            {
+              "angle": "Suggest: raising the farmer's share of the consumer rupee; wants marketing and processing steps."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

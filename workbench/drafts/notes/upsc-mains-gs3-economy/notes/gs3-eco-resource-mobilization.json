@@ -1,0 +1,371 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-eco-resource-mobilization",
+  "title": "Resource mobilisation: taxes, savings, disinvestment and asset monetisation",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Indian Economy: Planning, Resource Mobilization and Inclusive Growth",
+    "topic_id": "a0e48396-f946-44a9-b63f-e897ebf72178",
+    "microtopic_id": "8315bdbd-f2f0-46cf-b51c-375066551f9b",
+    "microtopic_name": "Resource mobilization"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 265, 266, 270, 271, 280, 292, 293",
+    "Union Budget 2026-27: Budget Speech and Budget at a Glance",
+    "Fiscal Responsibility and Budget Management Act, 2003",
+    "NITI Aayog, National Monetisation Pipeline (2021) and NMP 2.0 (2026)",
+    "Department of Investment and Public Asset Management: New Public Sector Enterprise Policy, 2021"
+  ],
+  "one_line": "Resource mobilisation is how the State and the economy raise funds for development: tax and non-tax revenue, borrowing, household savings, disinvestment, monetisation and foreign capital, each with a cost.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "a265",
+      "prompt": "Which article requires a law for every tax?",
+      "answer": "Article 265: no tax shall be levied or collected except by authority of law.",
+      "section_key": "core"
+    },
+    {
+      "key": "cess",
+      "prompt": "Why do cesses and surcharges matter for States?",
+      "answer": "Under Articles 270 and 271 they stay outside the divisible pool, so they are not shared with States.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "pse",
+      "prompt": "What does the 2021 Public Sector Enterprise Policy say?",
+      "answer": "A bare minimum public presence in four strategic sectors; privatise, merge or close public enterprises elsewhere.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "nmp",
+      "prompt": "What is asset monetisation?",
+      "answer": "Leasing operating public assets to private investors for a fixed term for upfront or periodic payment; ownership stays with the Government.",
+      "section_key": "core"
+    },
+    {
+      "key": "nmp1",
+      "prompt": "What did the first National Monetisation Pipeline achieve?",
+      "answer": "About ₹5.3 lakh crore against a ₹6 lakh crore target for 2021-22 to 2024-25.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "a293",
+      "prompt": "What limits State borrowing?",
+      "answer": "Article 293(3): a State indebted to the Centre needs its consent to borrow; the normal ceiling is 3% of GSDP.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "hh",
+      "prompt": "Why are household financial savings watched?",
+      "answer": "They fund government and corporate borrowing; net household financial saving fell to about 5% of GDP in 2022-23, a multi-decade low.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Public sources",
+              "text": "Tax revenue; non-tax revenue (dividends, spectrum, RBI surplus); **borrowing**; disinvestment; monetisation."
+            },
+            {
+              "label": "Private and external",
+              "text": "Household and corporate savings; FDI, FPI, external commercial borrowings, multilateral loans."
+            },
+            {
+              "label": "Tax anchor",
+              "text": "**Article 265**; sharing under **Article 270** on Finance Commission advice (**Article 280**)."
+            },
+            {
+              "label": "Borrowing anchor",
+              "text": "**Article 292** (Union), **293** (States); limits under the **FRBM Act, 2003**."
+            },
+            {
+              "label": "Asset monetisation",
+              "text": "Brownfield assets leased, not sold: toll-operate-transfer, InvITs, REITs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Tax",
+              "Widen the base rather than raise rates; direct taxes now exceed half of gross tax revenue",
+              "GST 2017; Income-tax Act, 2025 in force from 1 April 2026"
+            ],
+            [
+              "Non-tax",
+              "Lumpy and unpredictable",
+              "RBI surplus transfer under the Bimal Jalan framework (2019)"
+            ],
+            [
+              "Borrowing",
+              "Cheapest politically, costliest later: interest takes about a quarter of Union spending",
+              "FRBM debt anchor: about 50% of GDP by March 2031"
+            ],
+            [
+              "Disinvestment",
+              "Targets missed in most years; strategic sales slow",
+              "Air India transferred to the Tata group, January 2022; LIC listing, May 2022"
+            ],
+            [
+              "Monetisation",
+              "Recycles capital from old assets into new ones",
+              "NMP 1.0 and 2.0; InvITs of NHAI and PowerGrid"
+            ],
+            [
+              "Federal",
+              "States depend on devolution, GST and borrowing within Article 293",
+              "Cess and surcharge outside the pool; 41% devolution"
+            ],
+            [
+              "Local bodies",
+              "Own revenue very low; property tax under-used",
+              "Municipal bonds; Finance Commission grants"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Kelkar Task Force on direct and indirect taxes",
+              "2002",
+              "Low rates, few exemptions, wide base"
+            ],
+            [
+              "FRBM Act",
+              "2003",
+              "Borrowing discipline"
+            ],
+            [
+              "Tax Administration Reform Commission (Shome)",
+              "2014",
+              "Taxpayer services; merge CBDT and CBEC functions"
+            ],
+            [
+              "Kelkar Committee on PPP",
+              "2015",
+              "Risk sharing; independent regulators"
+            ],
+            [
+              "GST",
+              "2017",
+              "Destination-based tax; compliance trail"
+            ],
+            [
+              "Bimal Jalan Committee",
+              "2019",
+              "RBI economic capital framework and surplus transfer"
+            ],
+            [
+              "New Public Sector Enterprise Policy",
+              "2021",
+              "Strategic and non-strategic sectors"
+            ],
+            [
+              "National Monetisation Pipeline",
+              "2021",
+              "₹6 lakh crore pipeline over four years"
+            ],
+            [
+              "NaBFID Act",
+              "2021",
+              "Development finance institution for infrastructure"
+            ],
+            [
+              "GST rate rationalisation",
+              "2025",
+              "Mainly 5% and 18% from 22 September 2025"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fd-be27",
+              "claim": "Union fiscal deficit, Budget Estimates 2026-27",
+              "value": "4.3% of GDP; Central Government debt 55.6% of GDP",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "nmp2",
+              "claim": "National Monetisation Pipeline 2.0",
+              "value": "Launched 23 February 2026 for 2025-26 to 2029-30; potential about ₹16.72 lakh crore",
+              "as_of": "2026-02-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NITI Aayog"
+            },
+            {
+              "key": "borrow27",
+              "claim": "Union market borrowing through dated securities, 2026-27",
+              "value": "Gross about ₹17.2 lakh crore; net about ₹11.7 lakh crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Narrow base",
+              "text": "A small share of adults pays income tax; agriculture income is exempt."
+            },
+            {
+              "label": "Tax-to-GDP",
+              "text": "Combined Centre-State ratio stays below most G20 peers."
+            },
+            {
+              "label": "Household savings",
+              "text": "Shift from deposits to markets and higher household debt reduce the pool banks rely on."
+            },
+            {
+              "label": "Cess reliance",
+              "text": "Growth of cesses and surcharges shrinks the shareable pool; States object."
+            },
+            {
+              "label": "Disinvestment slippage",
+              "text": "Valuation, labour and land issues delay strategic sales."
+            },
+            {
+              "label": "Monetisation risks",
+              "text": "Pricing, user charges and monopoly concerns; the CAG and Opposition parties have asked for transparency in valuation."
+            },
+            {
+              "label": "Litigation",
+              "text": "Large sums locked in tax disputes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Faceless assessment; GST e-invoicing; Vivad se Vishwas dispute schemes; simplified Income-tax Act, 2025."
+            },
+            {
+              "label": "Done",
+              "text": "Fifty-year interest-free capex loans to States, partly tied to reforms."
+            },
+            {
+              "label": "Fifteenth Finance Commission",
+              "text": "Raise property-tax floors as a condition for urban grants; review cesses."
+            },
+            {
+              "label": "Kelkar Committee, 2015",
+              "text": "Renegotiation frameworks and independent regulators to draw private capital into PPPs."
+            },
+            {
+              "label": "N.K. Singh Committee, 2017",
+              "text": "Independent fiscal council to check revenue forecasts."
+            },
+            {
+              "label": "Deepen markets",
+              "text": "Corporate and municipal bond markets; pension and insurance funds as long-term investors."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Discuss the options before the Government for mobilising resources for infrastructure without breaching its fiscal consolidation path. (15 marks)",
+          "steps": [
+            "Intro: need: capital expenditure of ₹12.2 lakh crore in 2026-27 against a 4.3% deficit and a debt anchor.",
+            "Tax route: base widening through GST data and the new Income-tax Act; limits of rate increases.",
+            "Non-debt capital receipts: disinvestment record; PSE Policy 2021; monetisation (NMP 1.0 result, NMP 2.0).",
+            "Private and institutional capital: PPP (Kelkar 2015), NaBFID, InvITs, NIIF, bond markets.",
+            "Federal layer: States' capex loans, Article 293 limits, municipal finance.",
+            "Conclusion: sustainable mobilisation recycles assets and crowds in private savings, keeping borrowing for capital formation.",
+            "For 10 marks: drop the federal layer; one line each on tax and non-tax."
+          ],
+          "answer": "Infrastructure can be funded within fiscal limits only by widening the tax base, recycling public assets and crowding in long-term private savings."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: asset monetisation as a financing tool; wants how it differs from privatisation, results and risks."
+            },
+            {
+              "angle": "Critically examine: disinvestment policy; wants objectives, record against targets, PSE Policy 2021."
+            },
+            {
+              "angle": "Analyse: low tax-to-GDP ratio; wants structural causes and reforms, not rate changes."
+            },
+            {
+              "angle": "Examine: cess and surcharge and fiscal federalism; wants Articles 270, 271 and Finance Commission views."
+            },
+            {
+              "angle": "Suggest: mobilising household savings for long-term investment; wants pension, insurance, bond-market depth."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

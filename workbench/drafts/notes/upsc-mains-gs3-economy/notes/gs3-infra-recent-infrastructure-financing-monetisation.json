@@ -1,0 +1,389 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-infra-recent-infrastructure-financing-monetisation",
+  "title": "Recent developments: infrastructure financing and monetisation",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Industry, Infrastructure and Investment Models",
+    "topic_id": "6aa37e76-dc98-4e85-8b5f-4717d422fc2e",
+    "microtopic_id": "57138567-7b38-438c-93d2-23f3a4dff4af",
+    "microtopic_name": "Recent developments: infrastructure financing & monetisation"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Union Budget 2026-27: Budget Speech and Budget at a Glance",
+    "NITI Aayog, National Monetisation Pipeline 2.0, February 2026",
+    "National Bank for Financing Infrastructure and Development Act, 2021",
+    "SEBI (Infrastructure Investment Trusts) Regulations, 2014",
+    "Reserve Bank of India (Project Finance) Directions, 2025"
+  ],
+  "one_line": "With central capital spending near its fiscal limit, infrastructure finance is turning to asset recycling under a second monetisation pipeline, InvITs, NaBFID and State and urban funding mechanisms.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "nmp",
+      "prompt": "How does monetisation differ from privatisation?",
+      "answer": "Monetisation leases operating assets for a fixed term and the Government keeps ownership; privatisation transfers ownership and control.",
+      "section_key": "core"
+    },
+    {
+      "key": "nmp1",
+      "prompt": "What did the first pipeline achieve?",
+      "answer": "About ₹5.3 lakh crore against a ₹6 lakh crore target for 2021-22 to 2024-25, roughly 89%.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "invit",
+      "prompt": "What is an InvIT?",
+      "answer": "A trust that pools operating infrastructure assets and sells units to investors; it must distribute at least 90% of net distributable cash flows.",
+      "section_key": "core"
+    },
+    {
+      "key": "nabfid",
+      "prompt": "What is NaBFID?",
+      "answer": "A development finance institution set up under a 2021 Act with ₹20,000 crore of government equity to provide long-term infrastructure credit.",
+      "section_key": "core"
+    },
+    {
+      "key": "states",
+      "prompt": "How does the Centre support State capital spending?",
+      "answer": "Fifty-year interest-free loans under the Special Assistance to States for Capital Investment scheme, part tied to reforms.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ucf",
+      "prompt": "What is the Urban Challenge Fund?",
+      "answer": "A ₹1 lakh crore fund announced in Budget 2025-26 to finance up to 25% of bankable city projects, with at least 50% from bonds, loans or PPP.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "pf",
+      "prompt": "What do the RBI's 2025 project-finance directions change?",
+      "answer": "Uniform rules for lenders from 1 October 2025, with standard-asset provisioning of 1% for projects under construction (1.25% for commercial real estate).",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Concession models are in the Mains note 'Investment models: public, private and PPP variants'."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Need",
+              "text": "National Infrastructure Pipeline scale of investment cannot be met from the budget alone."
+            },
+            {
+              "label": "Public sources",
+              "text": "Budget capital expenditure; borrowing by NHAI, Railways and other agencies; loans to States."
+            },
+            {
+              "label": "Institutions",
+              "text": "**NaBFID (2021)**, **NIIF (2015)**, IIFCL (2006)."
+            },
+            {
+              "label": "Market instruments",
+              "text": "**InvITs (2014 regulations)**, REITs, toll-operate-transfer, municipal and green bonds."
+            },
+            {
+              "label": "Monetisation",
+              "text": "**National Monetisation Pipeline** (2021) and **NMP 2.0** (2026)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Theme",
+            "What is happening",
+            "Anchor"
+          ],
+          "rows": [
+            [
+              "Asset recycling",
+              "Proceeds from operating assets fund new construction",
+              "NMP 1.0 result; NMP 2.0 launched"
+            ],
+            [
+              "Budget capex",
+              "Still the anchor, but growth is flattening as the debt target binds",
+              "₹12.2 lakh crore in 2026-27"
+            ],
+            [
+              "States",
+              "Capex loans and reform-linked borrowing space",
+              "Special Assistance scheme"
+            ],
+            [
+              "Cities",
+              "Challenge funding to push bankable projects and municipal bonds",
+              "Urban Challenge Fund"
+            ],
+            [
+              "Long-term lenders",
+              "Development finance and credit enhancement to bring in insurers and pension funds",
+              "NaBFID partial credit enhancement (Budget 2025-26)"
+            ],
+            [
+              "Retail and institutional investors",
+              "Listed InvITs widen ownership",
+              "Public InvITs of highways and power transmission"
+            ],
+            [
+              "Prudential rules",
+              "Harmonised project-finance norms for banks and NBFCs",
+              "RBI directions, 2025"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Background item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Viability Gap Funding",
+              "2005",
+              "Grant for PPPs"
+            ],
+            [
+              "SEBI InvIT Regulations",
+              "2014",
+              "Pooled asset vehicles"
+            ],
+            [
+              "NIIF",
+              "2015",
+              "Sovereign-anchored equity"
+            ],
+            [
+              "Toll-operate-transfer",
+              "2016",
+              "Highway monetisation model"
+            ],
+            [
+              "National Infrastructure Pipeline",
+              "2019",
+              "Investment need"
+            ],
+            [
+              "NaBFID Act",
+              "2021",
+              "Development finance institution"
+            ],
+            [
+              "National Monetisation Pipeline",
+              "2021",
+              "First asset pipeline"
+            ],
+            [
+              "Sovereign green bonds",
+              "2023",
+              "Green financing"
+            ],
+            [
+              "Budget 2025-26: second asset monetisation plan, Urban Challenge Fund, Maritime Development Fund",
+              "2025",
+              "New financing windows"
+            ],
+            [
+              "RBI Project Finance Directions",
+              "2025",
+              "Lender rules"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nmp2",
+              "claim": "National Monetisation Pipeline 2.0",
+              "value": "Launched 23 February 2026 for 2025-26 to 2029-30; potential about ₹16.72 lakh crore",
+              "as_of": "2026-02-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NITI Aayog"
+            },
+            {
+              "key": "nmp1",
+              "claim": "National Monetisation Pipeline 1.0 result",
+              "value": "About ₹5.3 lakh crore realised, roughly 89% of the ₹6 lakh crore target",
+              "as_of": "2026-02-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NITI Aayog"
+            },
+            {
+              "key": "capex",
+              "claim": "Central capital expenditure, Budget 2026-27",
+              "value": "₹12.2 lakh crore, about 3.1% of GDP",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "ul",
+              "claim": "Infrastructure financiers in the NBFC Upper Layer",
+              "value": "REC, PFC, IRFC and HUDCO added to the 2026-27 list of 17 entities",
+              "as_of": "2026-08-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "reit",
+              "claim": "Classification of REIT and InvIT units for mutual funds",
+              "value": "REIT units treated as equity from 1 January 2026; InvITs remain hybrid",
+              "as_of": "2026-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "SEBI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Sector concentration",
+              "text": "Roads, power and coal delivered most monetisation; railways and others fell short."
+            },
+            {
+              "label": "Valuation and transparency",
+              "text": "Critics, including Opposition parties, question pricing and concentration of buyers; the Government points to competitive bidding."
+            },
+            {
+              "label": "User charges",
+              "text": "Concessionaires need predictable tolls and tariffs, which are politically sensitive."
+            },
+            {
+              "label": "Thin long-term debt market",
+              "text": "Insurance and pension funds invest mainly in top-rated paper."
+            },
+            {
+              "label": "State and city capacity",
+              "text": "Few States and municipal bodies have bankable pipelines or credit ratings."
+            },
+            {
+              "label": "Agency debt",
+              "text": "Past borrowing by highway and rail agencies limits fresh leverage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "NMP 2.0; public InvITs; NaBFID lending and credit enhancement; three-year PPP pipelines by ministries."
+            },
+            {
+              "label": "Done",
+              "text": "Harmonised project-finance norms; green bonds; India Infrastructure Project Development Fund."
+            },
+            {
+              "label": "Kelkar Committee, 2015",
+              "text": "Independent regulators and renegotiation frameworks to restore private risk appetite."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Standard contracts, asset-level data rooms and State monetisation pipelines."
+            },
+            {
+              "label": "Fifteenth Finance Commission",
+              "text": "Strengthen municipal finances as the base for city borrowing."
+            },
+            {
+              "label": "Regulators",
+              "text": "Let pension and insurance funds hold more infrastructure paper with credit enhancement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Discuss the role of asset monetisation and new financing institutions in sustaining India's infrastructure investment. (15 marks)",
+          "steps": [
+            "Intro: capital expenditure of ₹12.2 lakh crore; debt anchor limits further increase.",
+            "Asset monetisation: concept; NMP 1.0 (about 89% of target); NMP 2.0 scale and sectors.",
+            "Vehicles and institutions: InvITs, toll-operate-transfer, NaBFID, NIIF; credit enhancement.",
+            "State and urban layer: capex loans, Urban Challenge Fund, municipal bonds.",
+            "Concerns: valuation, sector concentration, user charges, thin bond market.",
+            "Conclusion: recycling and institutional capital can sustain investment if contracts are transparent and regulators credible.",
+            "For 10 marks: merge vehicles with the State and urban layer."
+          ],
+          "answer": "As budgets tighten, infrastructure must be financed by recycling public assets and attracting long-term institutional money, under transparent contracts."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: National Monetisation Pipeline; wants concept, record, concerns."
+            },
+            {
+              "angle": "Examine: role of NaBFID and development finance; wants why banks alone cannot fund long projects."
+            },
+            {
+              "angle": "Analyse: InvITs as a financing tool; wants structure, investor base, limits."
+            },
+            {
+              "angle": "Comment: financing urban infrastructure; wants municipal bonds, challenge fund, capacity."
+            },
+            {
+              "angle": "Evaluate: Centre's capex loans to States; wants design, reform conditions, federal issues."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

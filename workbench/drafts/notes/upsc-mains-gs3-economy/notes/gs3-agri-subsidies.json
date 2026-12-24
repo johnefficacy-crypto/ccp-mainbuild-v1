@@ -1,0 +1,367 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-agri-subsidies",
+  "title": "Farm subsidies: direct and indirect support, costs and reform",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Agriculture",
+    "topic_id": "33995851-9a9c-48b7-8904-110bb83152b5",
+    "microtopic_id": "43116335-ee15-41c5-90bd-d56b3ef29c17",
+    "microtopic_name": "Subsidies"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "WTO Agreement on Agriculture, 1994: Articles 6 and 7 and Annex 2",
+    "Department of Fertilizers: Nutrient Based Subsidy Policy, 2010",
+    "Economic Survey 2015-16, chapter on the fertiliser sector",
+    "Report of the High Level Committee on Restructuring of FCI (Shanta Kumar), 2015",
+    "Union Budget 2025-26: Expenditure Profile"
+  ],
+  "one_line": "India supports farmers through cheap fertiliser, power, water and credit, price support and direct income transfers; the debate is over shifting from price-distorting input subsidies to direct, investment-friendly support.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "types",
+      "prompt": "What are direct and indirect farm subsidies?",
+      "answer": "Direct: cash paid to the farmer (PM-KISAN). Indirect: lower prices of inputs (fertiliser, power, irrigation, credit) or higher output prices (MSP).",
+      "section_key": "core"
+    },
+    {
+      "key": "urea",
+      "prompt": "How is urea priced?",
+      "answer": "At a statutory maximum retail price of ₹242 per 45 kg bag since 2018; the Government pays manufacturers the difference from cost.",
+      "section_key": "core"
+    },
+    {
+      "key": "nbs",
+      "prompt": "What is the Nutrient Based Subsidy?",
+      "answer": "Since April 2010, a fixed subsidy per kg of nutrient for phosphatic and potassic fertilisers, with retail prices left to companies; urea is outside it.",
+      "section_key": "core"
+    },
+    {
+      "key": "boxes",
+      "prompt": "How does the WTO classify farm support?",
+      "answer": "Amber box: trade-distorting, capped at 10% of production value for developing countries. Blue: production-limiting. Green: minimal distortion, uncapped.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "a62",
+      "prompt": "Which WTO provision lets India subsidise inputs for poor farmers?",
+      "answer": "Article 6.2 of the Agreement on Agriculture: input subsidies to low-income or resource-poor farmers in developing countries are exempt.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "pmkisan",
+      "prompt": "What does PM-KISAN pay?",
+      "answer": "₹6,000 a year in three instalments to landholding farmer families, from February 2019.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "pranam",
+      "prompt": "What is PM-PRANAM?",
+      "answer": "A 2023 scheme that passes half of the fertiliser-subsidy saving to States that reduce chemical fertiliser use.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Input subsidies",
+              "text": "Fertiliser (urea price control; **NBS, 2010**), power, canal water, credit (interest subvention), seed, machinery."
+            },
+            {
+              "label": "Output support",
+              "text": "**MSP** and procurement; food subsidy is its consumer side."
+            },
+            {
+              "label": "Direct support",
+              "text": "**PM-KISAN (2019)**; State schemes: Rythu Bandhu (Telangana, 2018), KALIA (Odisha, 2018)."
+            },
+            {
+              "label": "WTO frame",
+              "text": "Amber, blue, green boxes; **10% de minimis**; **Article 6.2**; peace clause for stockholding."
+            },
+            {
+              "label": "Delivery",
+              "text": "Fertiliser DBT (2018): subsidy released to firms after Aadhaar-authenticated sale at the retail point."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Rationale",
+              "Small farmers, food security, price stability; offsets low output prices",
+              "Green Revolution package of the 1960s"
+            ],
+            [
+              "Fiscal",
+              "Fertiliser and food are the two largest explicit subsidies after interest",
+              "Union Budget expenditure profile"
+            ],
+            [
+              "Ecological",
+              "Cheap urea skews nutrient use; free power drains aquifers",
+              "NPK ratio far from 4:2:1; Punjab, Haryana water tables"
+            ],
+            [
+              "Equity",
+              "Benefits rise with land, water and input use; tenants often miss direct transfers",
+              "Shanta Kumar Committee, 2015"
+            ],
+            [
+              "Leakage",
+              "Diversion of urea to industry and across borders",
+              "Neem coating made 100% in 2015"
+            ],
+            [
+              "Trade rules",
+              "Rice support exceeded 10%; India invoked the Bali peace clause",
+              "Notifications to the WTO from marketing year 2018-19"
+            ],
+            [
+              "Global comparison",
+              "Rich countries give more per farmer, largely as green-box payments",
+              "India's position on the 1986-88 reference price"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Retention Price Scheme for urea",
+              "1977",
+              "Origin of fertiliser subsidy"
+            ],
+            [
+              "WTO Agreement on Agriculture",
+              "1995",
+              "Subsidy boxes and limits"
+            ],
+            [
+              "Nutrient Based Subsidy",
+              "2010",
+              "Decontrol of P and K prices"
+            ],
+            [
+              "Bali peace clause",
+              "2013",
+              "Shield for public stockholding"
+            ],
+            [
+              "Neem-coated urea",
+              "2015",
+              "Curb diversion; slow release"
+            ],
+            [
+              "Economic Survey 2015-16",
+              "2016",
+              "Fertiliser subsidy as a case for JAM"
+            ],
+            [
+              "Fertiliser DBT",
+              "2018",
+              "Point-of-sale authentication"
+            ],
+            [
+              "PM-KISAN",
+              "2019",
+              "Direct income support"
+            ],
+            [
+              "PM-KUSUM",
+              "2019",
+              "Solar pumps to cut power subsidy"
+            ],
+            [
+              "PM-PRANAM",
+              "2023",
+              "Incentive to States to cut chemical fertiliser"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fert",
+              "claim": "Fertiliser subsidy, Budget Estimates 2025-26",
+              "value": "About ₹1.67 lakh crore",
+              "as_of": "2025-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "food",
+              "claim": "Food subsidy, Budget Estimates 2025-26",
+              "value": "About ₹2.03 lakh crore",
+              "as_of": "2025-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "pmk",
+              "claim": "PM-KISAN, Budget Estimates 2026-27",
+              "value": "₹63,500 crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Nutrient imbalance",
+              "text": "Urea is far cheaper than phosphatic and potassic fertiliser, so nitrogen is over-applied."
+            },
+            {
+              "label": "Import dependence",
+              "text": "Fertiliser and feedstock imports expose the budget to world prices."
+            },
+            {
+              "label": "Groundwater",
+              "text": "Unmetered or free farm power removes any signal of scarcity."
+            },
+            {
+              "label": "Crowding out",
+              "text": "Subsidies exceed public investment in irrigation, research and extension."
+            },
+            {
+              "label": "Targeting",
+              "text": "Input subsidies cannot distinguish small from large users; cash transfers miss tenants."
+            },
+            {
+              "label": "Political economy",
+              "text": "Price increases for urea or power are electorally costly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Neem coating; fertiliser DBT; nano urea; One Nation One Fertiliser (2022); PM-KUSUM; PM-PRANAM."
+            },
+            {
+              "label": "Done",
+              "text": "PM-KISAN and State income-support schemes as green-box-compatible support."
+            },
+            {
+              "label": "Shanta Kumar Committee",
+              "text": "Pay fertiliser subsidy directly to farmers at about ₹7,000 a hectare and decontrol prices."
+            },
+            {
+              "label": "Economic Survey 2015-16",
+              "text": "Bring urea under nutrient-based pricing; use JAM for transfers."
+            },
+            {
+              "label": "Power",
+              "text": "Separate farm feeders, meter supply and pay the subsidy as cash (Punjab's 'Pani Bachao, Paise Kamao' pilot)."
+            },
+            {
+              "label": "WTO",
+              "text": "Seek a permanent solution on stockholding and an updated reference price."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Input subsidies helped India achieve food security but now impose fiscal and ecological costs.\" Discuss the case for moving to direct income support. (15 marks)",
+          "steps": [
+            "Intro: types of subsidy; their role in the Green Revolution.",
+            "Costs: fiscal weight (fertiliser, food); nutrient imbalance; groundwater; leakage.",
+            "Equity and trade: benefits tied to input use; amber-box limits and the peace clause.",
+            "Case for direct support: neutral to crop and input choice; green-box status; PM-KISAN experience.",
+            "Cautions: tenants excluded; input price shock for small farmers; land records; inflation indexation.",
+            "Conclusion: phase the shift: urea into NBS with a per-hectare transfer, metered power with cash-back, and reinvest savings.",
+            "For 10 marks: merge the two cost heads."
+          ],
+          "answer": "Direct support can keep farmers' incomes whole while restoring price signals, if tenants are covered and the transition is gradual."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: direct versus indirect farm subsidies; wants definitions, examples, distortion."
+            },
+            {
+              "angle": "Critically examine: urea pricing policy; wants NBS exclusion, imbalance, reform options."
+            },
+            {
+              "angle": "Analyse: India's farm subsidies and WTO rules; wants boxes, de minimis, Article 6.2, peace clause."
+            },
+            {
+              "angle": "Evaluate: PM-KISAN; wants coverage, adequacy, tenant exclusion."
+            },
+            {
+              "angle": "Suggest: reforming power subsidy to agriculture; wants feeders, metering, solar pumps."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

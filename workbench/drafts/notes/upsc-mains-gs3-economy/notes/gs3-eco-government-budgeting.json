@@ -1,0 +1,364 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-eco-government-budgeting",
+  "title": "Government budgeting: process, techniques and parliamentary control",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Indian Economy: Planning, Resource Mobilization and Inclusive Growth",
+    "topic_id": "a0e48396-f946-44a9-b63f-e897ebf72178",
+    "microtopic_id": "9c509bfc-1f48-495e-9fdd-d30bad67fd54",
+    "microtopic_name": "Government budgeting"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 110, 112-117, 150, 151, 265-267",
+    "Rules of Procedure and Conduct of Business in Lok Sabha",
+    "General Financial Rules, 2017",
+    "Second Administrative Reforms Commission, 14th Report: Strengthening Financial Management Systems (2009)",
+    "Union Budget 2026-27: Budget Speech and Budget at a Glance"
+  ],
+  "one_line": "The Budget is Parliament's annual authorisation of taxing and spending under Articles 112 to 117; the reform agenda is to move scrutiny from outlays to outcomes and to close gaps in legislative control.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "afs",
+      "prompt": "What does the Constitution call the Budget?",
+      "answer": "The 'annual financial statement' (Article 112); State budgets fall under Article 202.",
+      "section_key": "core"
+    },
+    {
+      "key": "charged",
+      "prompt": "What is the difference between charged and voted expenditure?",
+      "answer": "Charged items (Article 112(3)), such as interest and judges' salaries, are discussed but not voted; the rest is voted as demands for grants by the Lok Sabha.",
+      "section_key": "core"
+    },
+    {
+      "key": "cuts",
+      "prompt": "Name the three cut motions.",
+      "answer": "Policy cut (reduce the demand to ₹1), economy cut (by a specified amount) and token cut (by ₹100).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "guillotine",
+      "prompt": "What is the guillotine?",
+      "answer": "On the last allotted day the Speaker puts all outstanding demands to vote without discussion.",
+      "section_key": "issues"
+    },
+    {
+      "key": "zbb",
+      "prompt": "What is zero-based budgeting?",
+      "answer": "Every item is justified afresh each year, not as an increment on last year; adopted by the Centre in 1986-87.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "outcome",
+      "prompt": "When did outcome budgeting begin?",
+      "answer": "2005-06; since 2017-18 an Outcome Budget with measurable indicators accompanies the Budget.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "changes",
+      "prompt": "Which three changes took effect with Budget 2017-18?",
+      "answer": "Presentation on 1 February, merger of the Railway Budget, and removal of the Plan and non-Plan classification.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Articles and stages are tabulated in the Prelims note 'Union Budget: constitutional articles, funds and stages'."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Anchor",
+              "text": "**Article 112** (annual financial statement); **113** (demands for grants); **114** (Appropriation Bill); **110, 117** (Money and Finance Bills)."
+            },
+            {
+              "label": "Funds",
+              "text": "Consolidated Fund and Public Account (**Article 266**); Contingency Fund (**Article 267**)."
+            },
+            {
+              "label": "Interim authority",
+              "text": "**Article 116**: vote on account, vote of credit, exceptional grant; **Article 115**: supplementary and excess grants."
+            },
+            {
+              "label": "Audit loop",
+              "text": "CAG prescribes account forms (**Article 150**) and reports (**Article 151**) to Parliament; examined by the **Public Accounts Committee**."
+            },
+            {
+              "label": "Classification",
+              "text": "Revenue and capital accounts; Plan and non-Plan ended in **2017-18**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Line-item budgeting",
+              "Controls inputs object by object; says nothing on results",
+              "Traditional form; basis of appropriation audit"
+            ],
+            [
+              "Performance budgeting",
+              "Links money to activities and physical targets",
+              "Introduced 1968 on the first ARC's advice"
+            ],
+            [
+              "Zero-based budgeting",
+              "Fresh justification of each programme",
+              "1986-87; used to weed out schemes"
+            ],
+            [
+              "Outcome budgeting",
+              "Tracks results for citizens, not just outputs",
+              "From 2005-06; Output-Outcome Monitoring Framework of NITI Aayog"
+            ],
+            [
+              "Gender and child budgeting",
+              "Tags allocations benefiting women and children",
+              "Gender Budget Statement since 2005-06"
+            ],
+            [
+              "Legislative control",
+              "General discussion, committee scrutiny, voting with cut motions, Appropriation and Finance Bills",
+              "Departmentally related standing committees since 1993"
+            ],
+            [
+              "Post-budget control",
+              "Audit and committee follow-up",
+              "PAC (1921), Estimates Committee (1950), Committee on Public Undertakings (1964)"
+            ]
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "budget-cycle",
+          "svg": "<svg viewBox=\"0 0 592 124\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"budget-cycle\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker></defs><rect x=\"8\" y=\"28\" width=\"104\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"60\" y=\"48\" font-size=\"12\" text-anchor=\"middle\">Presentation</text><text x=\"60\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">1 February</text><line x1=\"112\" y1=\"51\" x2=\"124\" y2=\"51\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"126\" y=\"28\" width=\"104\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"178\" y=\"48\" font-size=\"12\" text-anchor=\"middle\">Scrutiny</text><text x=\"178\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">DRSCs, recess</text><line x1=\"230\" y1=\"51\" x2=\"242\" y2=\"51\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"244\" y=\"28\" width=\"104\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"296\" y=\"48\" font-size=\"12\" text-anchor=\"middle\">Voting</text><text x=\"296\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">demands, cuts</text><line x1=\"348\" y1=\"51\" x2=\"360\" y2=\"51\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"362\" y=\"28\" width=\"104\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"414\" y=\"48\" font-size=\"12\" text-anchor=\"middle\">Appropriation</text><text x=\"414\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">+ Finance Bill</text><line x1=\"466\" y1=\"51\" x2=\"478\" y2=\"51\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"480\" y=\"28\" width=\"104\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"532\" y=\"48\" font-size=\"12\" text-anchor=\"middle\">Audit</text><text x=\"532\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">CAG, PAC</text><path d=\"M532,76 L532,98 L60,98 L60,78\" fill=\"none\" stroke=\"#555\" stroke-dasharray=\"4 3\" marker-end=\"url(#a)\"/><text x=\"296\" y=\"116\" font-size=\"11\" text-anchor=\"middle\" fill=\"#555\">Article 112 to 114, then Article 151</text></svg>",
+          "alt": "Five boxes in a row: presentation, committee scrutiny, voting of demands, Appropriation and Finance Bills, audit by CAG and PAC, with a dashed arrow back to presentation.",
+          "caption": "Draw the cycle with the audit step feeding the next Budget; the weak links are voting (guillotine) and audit follow-up."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "First ARC: performance budgeting",
+              "1968",
+              "Origin of results focus"
+            ],
+            [
+              "Zero-based budgeting adopted",
+              "1986-87",
+              "Technique example"
+            ],
+            [
+              "Departmentally related standing committees",
+              "1993",
+              "Detailed scrutiny of demands"
+            ],
+            [
+              "Gender Budget Statement; Outcome Budget",
+              "2005-06",
+              "Results and equity tagging"
+            ],
+            [
+              "Second ARC, 14th Report",
+              "2009",
+              "Accrual accounting; multi-year budgeting; realistic estimates"
+            ],
+            [
+              "Bibek Debroy Committee on Railways",
+              "2015",
+              "Merger of the Railway Budget"
+            ],
+            [
+              "Budget advanced to 1 February",
+              "2017",
+              "Spending authority from 1 April"
+            ],
+            [
+              "Justice K.S. Puttaswamy v. Union of India (Aadhaar)",
+              "2018",
+              "Scope of Money Bill certification under Article 110"
+            ],
+            [
+              "Rojer Mathew v. South Indian Bank",
+              "2019",
+              "Money Bill question referred to a larger bench"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "budget27",
+              "claim": "Union Budget 2026-27 headline numbers",
+              "value": "Total expenditure ₹53.5 lakh crore; capital expenditure ₹12.2 lakh crore; fiscal deficit 4.3% of GDP",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "contingency",
+              "claim": "Corpus of the Contingency Fund of India",
+              "value": "₹30,000 crore (raised from ₹500 crore by the Finance Act, 2021)",
+              "as_of": "2021-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-31",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Guillotine",
+              "text": "Most demands are passed without discussion on the floor."
+            },
+            {
+              "label": "Estimates quality",
+              "text": "Large gaps between budget, revised and actual figures; savings and supplementary demands side by side."
+            },
+            {
+              "label": "Money Bill route",
+              "text": "Use of Article 110 certification for wider laws limits the Rajya Sabha; the question is before a larger Supreme Court bench."
+            },
+            {
+              "label": "Off-budget and cess",
+              "text": "Extra-budgetary resources and earmarked cesses escape normal voting and sharing."
+            },
+            {
+              "label": "Weak follow-up",
+              "text": "PAC examines only a fraction of audit paragraphs; action-taken notes are late."
+            },
+            {
+              "label": "Cash accounting",
+              "text": "Liabilities and assets are not fully visible; March spending rush."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "1 February presentation; Outcome Budget; Public Financial Management System and just-in-time release through single nodal agencies."
+            },
+            {
+              "label": "Done",
+              "text": "Off-budget food-subsidy borrowing brought on budget from 2020-21."
+            },
+            {
+              "label": "Second ARC, 14th Report",
+              "text": "Realistic estimates, medium-term expenditure framework, phased accrual accounting."
+            },
+            {
+              "label": "Twelfth Finance Commission",
+              "text": "Move government accounts to accrual basis; GASAB to set standards."
+            },
+            {
+              "label": "N.K. Singh Committee",
+              "text": "Independent Fiscal Council; several parliamentary reports also suggest a Parliamentary Budget Office."
+            },
+            {
+              "label": "NCRWC, 2002",
+              "text": "Strengthen committee scrutiny; longer and compulsory examination of demands."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Parliamentary control over the public purse in India is more formal than real.\" Critically examine and suggest reforms. (15 marks)",
+          "steps": [
+            "Intro: Articles 112-114 and 265-266: no tax, no withdrawal without law.",
+            "Formal controls: general discussion, standing committees (1993), cut motions, Appropriation and Finance Bills.",
+            "Why weak: guillotine, short sittings, supplementary demands, Money Bill certification, off-budget items.",
+            "Post-budget: CAG reports under Article 151; PAC backlog; executive not bound by committee findings.",
+            "Counter-view: committees work across party lines; outcome budgets and PFMS improved information.",
+            "Reforms and conclusion: Parliamentary Budget Office, accrual accounts, mandatory committee time; control must rest on information and time.",
+            "For 10 marks: drop the counter-view to one clause; give three reforms."
+          ],
+          "answer": "The constitutional scheme gives Parliament full control; in practice time, information and procedure limit it, and reform must supply all three."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: effectiveness of parliamentary control over finance; wants procedure, committees and their limits."
+            },
+            {
+              "angle": "Discuss: outcome budgeting versus traditional budgeting; wants definitions with an Indian example each."
+            },
+            {
+              "angle": "Evaluate: the 2017 budget reforms; wants gains and criticisms of each of the three changes."
+            },
+            {
+              "angle": "Explain: gender budgeting and its limits; wants the statement's two parts and utilisation gaps."
+            },
+            {
+              "angle": "Comment: Money Bills and bicameralism; wants Article 110, Puttaswamy and the pending reference."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

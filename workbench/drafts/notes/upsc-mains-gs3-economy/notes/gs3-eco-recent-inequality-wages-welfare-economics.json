@@ -1,0 +1,394 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-eco-recent-inequality-wages-welfare-economics",
+  "title": "Recent developments: inequality, wages and welfare economics",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Indian Economy: Planning, Resource Mobilization and Inclusive Growth",
+    "topic_id": "a0e48396-f946-44a9-b63f-e897ebf72178",
+    "microtopic_id": "4f0a8f23-1e09-4558-901b-30c67e3015b1",
+    "microtopic_name": "Recent developments: inequality, wages & welfare economics"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "MoSPI, Household Consumption Expenditure Survey 2023-24 fact sheet",
+    "Code on Wages, 2019",
+    "World Bank, Poverty and Equity Brief: India, 2025",
+    "Reserve Bank of India, State Finances: A Study of Budgets of 2024-25",
+    "Union Budget 2026-27: Budget Speech and Budget at a Glance",
+    "Economic Survey 2025-26, Ministry of Finance"
+  ],
+  "one_line": "Surveys show falling poverty and narrowing consumption gaps while income and wealth studies report concentration at the top; welfare policy is shifting to cash transfers, free grain and tax relief, with costs for State budgets.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "gini",
+      "prompt": "What did HCES 2023-24 show?",
+      "answer": "Consumption Gini fell to 0.237 (rural) and 0.284 (urban); the urban-rural gap in average consumption narrowed to about 70%.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "why-differ",
+      "prompt": "Why do inequality estimates differ?",
+      "answer": "Consumption surveys understate top incomes and measure spending; tax-and-wealth studies estimate income and assets with assumptions. They are not comparable.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "wages",
+      "prompt": "What does the Code on Wages change?",
+      "answer": "A universal minimum wage for all employees and a national floor wage set by the Centre, in force from 21 November 2025.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "cpc",
+      "prompt": "What is the status of the Eighth Central Pay Commission?",
+      "answer": "Terms of reference were approved in October 2025 with Justice Ranjana Prakash Desai as chairperson; it has 18 months to report.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ups",
+      "prompt": "What is the Unified Pension Scheme?",
+      "answer": "From 1 April 2025, an assured pension of 50% of average basic pay of the last 12 months for central employees with 25 years' service.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "rbi-states",
+      "prompt": "What has the RBI said on State welfare schemes?",
+      "answer": "Its State Finances report cautions that rising subsidies and cash transfers can crowd out capital spending.",
+      "section_key": "issues"
+    },
+    {
+      "key": "line",
+      "prompt": "What is the last official consumption-poverty estimate?",
+      "answer": "21.9% for 2011-12 (Tendulkar method); no official line has been notified since.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The standing concepts are in the Mains note 'Inclusive growth: meaning, measurement and policy record'."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constitutional frame",
+              "text": "**Article 38(2)** (reduce income inequality); **Article 39**; **Article 43** (living wage)."
+            },
+            {
+              "label": "Poverty measures",
+              "text": "Tendulkar line (**21.9%**, 2011-12); National MPI (**14.96%**, 2019-21); World Bank lines."
+            },
+            {
+              "label": "Wage law",
+              "text": "**Code on Wages, 2019**: floor wage; in force **2025**."
+            },
+            {
+              "label": "Welfare architecture",
+              "text": "NFSA grain, PM-KISAN, PM-JAY, pensions, employment guarantee; delivered through DBT."
+            },
+            {
+              "label": "New trend",
+              "text": "Unconditional cash transfers to women by many States."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Theme",
+            "What is happening",
+            "Anchor"
+          ],
+          "rows": [
+            [
+              "Poverty",
+              "Multidimensional and extreme poverty have fallen sharply on survey evidence",
+              "National MPI; World Bank 2025 brief"
+            ],
+            [
+              "Inequality",
+              "Consumption Gini falling; top income-share studies show concentration; methods differ",
+              "HCES 2023-24; World Inequality Lab (2024), contested by government economists"
+            ],
+            [
+              "Wages",
+              "Real wage growth modest; profits strong",
+              "Economic Survey 2024-25 on profits and wages"
+            ],
+            [
+              "Welfare model",
+              "From subsidised goods to cash and free entitlements",
+              "PMGKAY to 2028; State transfers to women"
+            ],
+            [
+              "Tax policy",
+              "Relief for the middle class through income-tax and GST changes",
+              "No tax up to ₹12 lakh; GST two-slab structure"
+            ],
+            [
+              "Public employees",
+              "Pay and pension commitments rising",
+              "Unified Pension Scheme; Eighth Pay Commission"
+            ],
+            [
+              "Fiscal federalism",
+              "States fund much of the new welfare",
+              "RBI State Finances report"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Background item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Tendulkar Committee",
+              "2009",
+              "Last official poverty line"
+            ],
+            [
+              "Code on Wages",
+              "2019",
+              "Floor wage principle"
+            ],
+            [
+              "National MPI (NITI Aayog)",
+              "2023",
+              "14.96% in 2019-21"
+            ],
+            [
+              "World Inequality Lab paper on India",
+              "2024",
+              "Top 1% income share estimate; method debated"
+            ],
+            [
+              "HCES 2023-24",
+              "2024",
+              "Consumption levels and Gini"
+            ],
+            [
+              "Economic Survey 2024-25",
+              "2025",
+              "Profit-wage divergence"
+            ],
+            [
+              "Unified Pension Scheme",
+              "2025",
+              "Assured pension within NPS framework"
+            ],
+            [
+              "World Bank poverty lines update",
+              "2025",
+              "$3.00 a day at 2021 PPP"
+            ],
+            [
+              "Eighth Central Pay Commission terms of reference",
+              "2025",
+              "Pay revision cycle"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "mpce",
+              "claim": "Average monthly per capita consumption, 2023-24",
+              "value": "₹4,122 rural and ₹6,996 urban (without imputing free items)",
+              "as_of": "2024-12-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "MoSPI, HCES"
+            },
+            {
+              "key": "wb",
+              "claim": "India below the World Bank lines",
+              "value": "Extreme poverty 2.6% in 2023 at $3.00 a day; 16.1% below the $4.20 line",
+              "as_of": "2026-10-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "World Bank"
+            },
+            {
+              "key": "hdi",
+              "claim": "India in the Human Development Report 2026",
+              "value": "Rank 127 of 193; HDI 0.700",
+              "as_of": "2026-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "UNDP"
+            },
+            {
+              "key": "it",
+              "claim": "Income-tax relief in the new regime",
+              "value": "No tax on income up to ₹12 lakh (₹12.75 lakh for salaried taxpayers), from 2025-26",
+              "as_of": "2025-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "ups",
+              "claim": "Unified Pension Scheme enrolment",
+              "value": "About 1.18 lakh central employees had opted in by 19 July 2026",
+              "as_of": "2026-07-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Finance; PFRDA"
+            },
+            {
+              "key": "pmgkay",
+              "claim": "Free foodgrain allocation, Budget 2026-27",
+              "value": "₹2,27,429 crore for PMGKAY",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Data gaps",
+              "text": "No official poverty line; income is not surveyed directly; Census overdue until 2027."
+            },
+            {
+              "label": "Competing readings",
+              "text": "The same period yields 'falling inequality' and 'rising concentration' depending on source."
+            },
+            {
+              "label": "Welfare versus investment",
+              "text": "Cash transfers and subsidies compete with capital and social-sector spending in State budgets."
+            },
+            {
+              "label": "Wage stagnation",
+              "text": "Slow real wage growth limits consumption-led growth."
+            },
+            {
+              "label": "Targeting",
+              "text": "Universal schemes are simple but costly; targeted ones exclude some of the poor."
+            },
+            {
+              "label": "'Freebies' debate",
+              "text": "One side calls transfers empowerment and demand support; the other, fiscally unsustainable. The matter is before the Supreme Court."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Free grain to 2028; tax relief; wage code; expanded health cover for those aged 70 and above."
+            },
+            {
+              "label": "Done",
+              "text": "State transfer schemes for women; DBT architecture."
+            },
+            {
+              "label": "RBI",
+              "text": "Rationalise subsidies; protect capital outlay; disclose contingent liabilities."
+            },
+            {
+              "label": "Rangarajan Committee",
+              "text": "Update the poverty line to guide targeting."
+            },
+            {
+              "label": "Economic Survey 2024-25",
+              "text": "A fairer division of income between profits and wages sustains demand."
+            },
+            {
+              "label": "Finance Commissions",
+              "text": "Clear definitions of merit and non-merit subsidies; outcome-linked transfers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"India's welfare state is expanding even as the debate on inequality remains unsettled.\" Examine the recent trends and their fiscal implications. (15 marks)",
+          "steps": [
+            "Intro: Article 38(2); welfare delivered through DBT; no official poverty line since 2011-12.",
+            "Evidence on poverty and inequality: MPI and World Bank show decline; HCES Gini falling; top-share studies differ, and why.",
+            "Welfare expansion: free grain, cash transfers to women, health cover, tax relief, pensions.",
+            "Wages: wage code and floor wage; slow real wage growth.",
+            "Fiscal implications: State budgets (RBI), pay and pension commitments, trade-off with capital spending.",
+            "Conclusion: protect the vulnerable through well-targeted transfers while investing in jobs and human capital.",
+            "For 10 marks: merge welfare expansion with wages."
+          ],
+          "answer": "Deprivation has fallen and welfare has widened; the open questions are how unequal incomes are and how much transfer spending State budgets can sustain."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: is inequality rising in India; wants both data sources and why they disagree."
+            },
+            {
+              "angle": "Discuss: cash transfers to women by States; wants benefits, costs, RBI's caution."
+            },
+            {
+              "angle": "Critically analyse: the 'freebies' debate; wants both positions and constitutional values."
+            },
+            {
+              "angle": "Comment: minimum wages and the floor wage; wants code provisions and enforcement."
+            },
+            {
+              "angle": "Evaluate: India's poverty measurement; wants Tendulkar, MPI, World Bank lines, gaps."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

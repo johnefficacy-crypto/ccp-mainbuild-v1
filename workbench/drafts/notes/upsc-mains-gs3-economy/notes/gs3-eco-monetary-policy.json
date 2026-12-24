@@ -1,0 +1,368 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-eco-monetary-policy",
+  "title": "Monetary policy: inflation targeting, transmission and its limits",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Indian Economy: Planning, Resource Mobilization and Inclusive Growth",
+    "topic_id": "a0e48396-f946-44a9-b63f-e897ebf72178",
+    "microtopic_id": "7be96824-296a-4a7c-8328-5463940d40f7",
+    "microtopic_name": "Monetary policy"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Reserve Bank of India Act, 1934: Chapter IIIF, Sections 45ZA to 45ZO (inserted by the Finance Act, 2016)",
+    "Report of the Expert Committee to Revise and Strengthen the Monetary Policy Framework (Urjit Patel), January 2014",
+    "Monetary Policy Framework Agreement, 20 February 2015",
+    "Reserve Bank of India, Annual Report 2025-26",
+    "Economic Survey 2023-24, Ministry of Finance"
+  ],
+  "one_line": "Since 2016 a six-member Monetary Policy Committee sets the repo rate to keep CPI inflation at 4% within 2-6%; the debates are about food-driven inflation, weak transmission and the growth trade-off.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "s45za",
+      "prompt": "Who sets the inflation target and for how long?",
+      "answer": "The Central Government, in consultation with the RBI, once every five years (Section 45ZA); currently 4% with a 2-6% band to 31 March 2031.",
+      "section_key": "core"
+    },
+    {
+      "key": "mpc",
+      "prompt": "How is the MPC composed?",
+      "answer": "Six members: three from the RBI including the Governor as chairperson, three appointed by the Government; the Governor has a casting vote.",
+      "section_key": "core"
+    },
+    {
+      "key": "failure",
+      "prompt": "What counts as failure to meet the target?",
+      "answer": "Average inflation outside the 2-6% band for three consecutive quarters; the RBI must then report causes and remedies to the Government (Section 45ZN).",
+      "section_key": "core"
+    },
+    {
+      "key": "first-fail",
+      "prompt": "When did that first happen?",
+      "answer": "In 2022: inflation stayed above 6% for the first three quarters and the RBI sent its report in November 2022.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "eblr",
+      "prompt": "What is the external benchmark lending rate system?",
+      "answer": "From 1 October 2019 new floating retail and MSME loans are linked to an external rate, usually the repo; it replaced reliance on MCLR (2016).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sdf",
+      "prompt": "What is the floor of the liquidity corridor?",
+      "answer": "The Standing Deposit Facility, introduced April 2022, 25 basis points below the repo; the MSF is the ceiling.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "trilemma",
+      "prompt": "State the impossible trinity.",
+      "answer": "A country cannot have a fixed exchange rate, free capital movement and independent monetary policy together; India manages a middle path.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tools and rates are tabulated in the Prelims note 'RBI and monetary policy: MPC, policy rates and tools'."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Objective",
+              "text": "Price stability while keeping in mind growth: **Preamble to the RBI Act**, as amended 2016."
+            },
+            {
+              "label": "Target",
+              "text": "**CPI (Combined) 4% ± 2%**, set by the Government under **Section 45ZA**; renewed to **March 2031**."
+            },
+            {
+              "label": "MPC",
+              "text": "**Section 45ZB**: six members, at least four meetings a year, minutes published on the 14th day."
+            },
+            {
+              "label": "Accountability",
+              "text": "**Section 45ZN**: report on failure after three quarters outside the band."
+            },
+            {
+              "label": "Evolution",
+              "text": "Monetary targeting (Chakravarty, 1985); multiple indicators (1998); flexible inflation targeting (2016)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Transmission",
+              "Policy rate to money market to bank rates to demand to prices; faster to new loans than to deposits",
+              "EBLR from October 2019; small-savings rates set separately"
+            ],
+            [
+              "Supply shocks",
+              "Food and fuel drive headline inflation; rate action works on demand",
+              "Food weight 36.75% in the 2024-base CPI"
+            ],
+            [
+              "Target debate",
+              "Economic Survey 2023-24 suggested examining a target excluding food; the RBI's position is that headline is what households face",
+              "Target retained unchanged in March 2026"
+            ],
+            [
+              "Growth trade-off",
+              "Tightening protects real incomes, raises borrowing cost",
+              "Dissenting votes in MPC minutes"
+            ],
+            [
+              "External",
+              "Rate gap with the US moves capital flows and the rupee",
+              "Impossible trinity; forex intervention and sterilisation"
+            ],
+            [
+              "Fiscal",
+              "Large government borrowing shapes yields and liquidity",
+              "RBI as debt manager; open market operations"
+            ]
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "transmission",
+          "svg": "<svg viewBox=\"0 0 592 124\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"transmission\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker></defs><rect x=\"8\" y=\"28\" width=\"104\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"60\" y=\"48\" font-size=\"12\" text-anchor=\"middle\">Repo rate</text><text x=\"60\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">MPC decision</text><line x1=\"112\" y1=\"51\" x2=\"124\" y2=\"51\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"126\" y=\"28\" width=\"104\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"178\" y=\"48\" font-size=\"12\" text-anchor=\"middle\">Money market</text><text x=\"178\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">call rate, yields</text><line x1=\"230\" y1=\"51\" x2=\"242\" y2=\"51\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"244\" y=\"28\" width=\"104\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"296\" y=\"48\" font-size=\"12\" text-anchor=\"middle\">Bank rates</text><text x=\"296\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">loans, deposits</text><line x1=\"348\" y1=\"51\" x2=\"360\" y2=\"51\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"362\" y=\"28\" width=\"104\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"414\" y=\"48\" font-size=\"12\" text-anchor=\"middle\">Demand</text><text x=\"414\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">credit, spending</text><line x1=\"466\" y1=\"51\" x2=\"478\" y2=\"51\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"480\" y=\"28\" width=\"104\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"532\" y=\"48\" font-size=\"12\" text-anchor=\"middle\">Inflation</text><text x=\"532\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">and output</text><text x=\"296\" y=\"116\" font-size=\"11\" text-anchor=\"middle\" fill=\"#555\">Lag of several quarters; weakest link is bank rates</text></svg>",
+          "alt": "Five boxes in a row showing the monetary transmission chain from the repo rate through money-market rates and bank rates to demand and inflation.",
+          "caption": "Draw this chain in any transmission answer and mark where it breaks: deposit rates and administered small-savings rates."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Chakravarty Committee",
+              "1985",
+              "Monetary targeting with feedback"
+            ],
+            [
+              "End of ad hoc Treasury bills",
+              "1997",
+              "Stopped automatic monetisation"
+            ],
+            [
+              "Urjit Patel Committee",
+              "2014",
+              "CPI as nominal anchor; 4% ± 2%; MPC"
+            ],
+            [
+              "RBI Act amendment (Finance Act)",
+              "2016",
+              "Statutory MPC; first meeting October 2016"
+            ],
+            [
+              "External benchmark lending rate",
+              "2019",
+              "Faster pass-through"
+            ],
+            [
+              "Standing Deposit Facility",
+              "2022",
+              "Collateral-free absorption"
+            ],
+            [
+              "RBI report under Section 45ZN",
+              "2022",
+              "First accountability trigger"
+            ],
+            [
+              "Target renewed",
+              "2026",
+              "4% ± 2% for April 2026 to March 2031"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rates",
+              "claim": "Policy rates after the December 2026 review",
+              "value": "Repo 6.00%; SDF 5.75%; MSF and Bank Rate 6.25%",
+              "as_of": "2026-12-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "ratios",
+              "claim": "Reserve ratios",
+              "value": "CRR 3.00% and SLR 18.00% of net demand and time liabilities",
+              "as_of": "2025-11-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "next-mpc",
+              "claim": "Next MPC meeting",
+              "value": "3-5 February 2027",
+              "as_of": "2026-12-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "governor",
+              "claim": "Governor of the RBI",
+              "value": "Sanjay Malhotra, 26th Governor, since 11 December 2024",
+              "as_of": "2024-12-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Food-heavy index",
+              "text": "Monsoon and vegetable prices swing headline inflation beyond the reach of interest rates."
+            },
+            {
+              "label": "Incomplete transmission",
+              "text": "Deposit rates, MCLR-linked loans and administered small-savings rates adjust slowly."
+            },
+            {
+              "label": "Informal credit",
+              "text": "A large part of small borrowers is outside the bank-rate channel."
+            },
+            {
+              "label": "Fiscal overhang",
+              "text": "Heavy public borrowing can push the central bank to manage yields."
+            },
+            {
+              "label": "Capital flows",
+              "text": "Defending the rupee drains liquidity and can work against the rate stance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Statutory target and MPC; published minutes; external benchmarks; SDF; new CPI base (2024)."
+            },
+            {
+              "label": "Urjit Patel Committee",
+              "text": "Fiscal consolidation and removal of administered rates as preconditions for transmission."
+            },
+            {
+              "label": "RBI, review of framework",
+              "text": "Keep headline CPI as target; flexibility through the band and the horizon."
+            },
+            {
+              "label": "Economic Survey 2023-24",
+              "text": "Consider targeting inflation excluding food and protect the poor through direct transfers."
+            },
+            {
+              "label": "Supply side",
+              "text": "Storage, pulses and oilseeds output and trade policy to tame food prices."
+            },
+            {
+              "label": "Markets",
+              "text": "Deeper bond and money markets to carry rate signals beyond banks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Flexible inflation targeting has anchored expectations but cannot by itself deliver price stability in India.\" Discuss. (15 marks)",
+          "steps": [
+            "Intro: 2016 amendment; 4% ± 2%; MPC; target renewed to 2031.",
+            "What it achieved: lower and less volatile inflation than 2010-13; transparency; accountability (Section 45ZN, 2022).",
+            "Limits: food and fuel shocks; food weight in CPI; weak transmission channels.",
+            "Debate: target headline or exclude food (Economic Survey 2023-24 versus the RBI view).",
+            "Complements: fiscal prudence, supply-side food management, market deepening.",
+            "Conclusion: the framework anchors expectations; supply and fiscal policy must carry the rest.",
+            "For 10 marks: merge limits and debate; one line on complements."
+          ],
+          "answer": "Inflation targeting gives India a credible anchor, but food supply, fiscal policy and transmission decide whether the target is met."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: effectiveness of the MPC framework; wants record against the band and accountability provisions."
+            },
+            {
+              "angle": "Critically examine: should food be excluded from the target; wants both positions with reasons."
+            },
+            {
+              "angle": "Explain: obstacles to monetary transmission; wants benchmarks, deposit structure, small savings."
+            },
+            {
+              "angle": "Analyse: growth-inflation trade-off after a supply shock; wants why rate hikes still matter (second-round effects)."
+            },
+            {
+              "angle": "Comment: central bank independence and fiscal dominance; wants 1997, 2006 FRBM bar, Section 45ZA."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

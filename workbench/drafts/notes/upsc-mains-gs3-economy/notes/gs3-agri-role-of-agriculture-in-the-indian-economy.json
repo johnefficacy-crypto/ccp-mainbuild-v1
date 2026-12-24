@@ -1,0 +1,371 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-agri-role-of-agriculture-in-the-indian-economy",
+  "title": "Role of agriculture in the Indian economy",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Agriculture",
+    "topic_id": "33995851-9a9c-48b7-8904-110bb83152b5",
+    "microtopic_id": "96f80871-5186-4d46-84f8-bb0dca95bbc6",
+    "microtopic_name": "Role of agriculture in the Indian economy"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Economic Survey 2025-26, Ministry of Finance",
+    "Agriculture Census 2015-16, Department of Agriculture and Farmers Welfare",
+    "MoSPI, Situation Assessment of Agricultural Households (NSS 77th Round), 2019",
+    "Report of the Committee on Doubling Farmers' Income (Ashok Dalwai), 2018",
+    "National Commission on Farmers (M.S. Swaminathan), Reports 2004-06"
+  ],
+  "one_line": "Agriculture gives under a fifth of India's output but supports nearly half its workers; its role has shifted from feeding the nation to raising farm incomes, nutrition and resilience on shrinking holdings.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "shares",
+      "prompt": "What are agriculture's shares in output and work?",
+      "answer": "About 18% of gross value added against about 46% of workers (PLFS 2023-24).",
+      "section_key": "core"
+    },
+    {
+      "key": "holding",
+      "prompt": "What is the average operational holding?",
+      "answer": "1.08 hectares (Agriculture Census 2015-16), down from 2.28 hectares in 1970-71; 86% of holdings are small or marginal.",
+      "section_key": "core"
+    },
+    {
+      "key": "income",
+      "prompt": "What did the 2019 Situation Assessment Survey find on farm income?",
+      "answer": "Average monthly income of an agricultural household was ₹10,218 in 2018-19; wages, not crops, were the largest source.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "dfi",
+      "prompt": "What did the Dalwai Committee propose?",
+      "answer": "Doubling real farm income between 2015-16 and 2022-23 through productivity, diversification to high-value produce, better prices and non-farm work.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ncf",
+      "prompt": "What MSP formula did the Swaminathan Commission recommend?",
+      "answer": "At least 50% above the weighted average cost of production (read by farmers' groups as C2 plus 50%).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "list",
+      "prompt": "Where does agriculture sit in the Seventh Schedule?",
+      "answer": "Entry 14 of the State List; Article 48 directs the State to organise agriculture and animal husbandry on modern scientific lines.",
+      "section_key": "core"
+    },
+    {
+      "key": "climate",
+      "prompt": "What did the Economic Survey 2017-18 estimate on climate risk?",
+      "answer": "Climate change could cut farm incomes by 15-18% on average and 20-25% in unirrigated areas.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Anchor",
+              "text": "**Entry 14, State List**; **Article 48** (Directive Principle)."
+            },
+            {
+              "label": "Structural fact",
+              "text": "About **18%** of GVA, about **46%** of workers: low output per worker."
+            },
+            {
+              "label": "Holdings",
+              "text": "Average **1.08 ha**; **86%** small and marginal (Agriculture Census 2015-16)."
+            },
+            {
+              "label": "Classical roles",
+              "text": "Food, raw material, labour, savings, market for industry, foreign exchange (Johnston and Mellor, 1961)."
+            },
+            {
+              "label": "New roles",
+              "text": "Nutrition security, rural demand, energy (ethanol, solar), ecosystem services."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Food security",
+              "From import dependence to surplus and exports of rice, sugar, marine products",
+              "Foodgrain output above 350 million tonnes"
+            ],
+            [
+              "Employment",
+              "Absorbs labour that industry has not; women's share rising ('feminisation')",
+              "PLFS; women about 14% of land holders"
+            ],
+            [
+              "Growth and demand",
+              "Farm incomes drive rural consumption of industrial goods",
+              "Tractor and two-wheeler sales track the monsoon"
+            ],
+            [
+              "Inflation",
+              "Food prices dominate the consumer price index",
+              "Food weight 36.75% in the 2024-base CPI"
+            ],
+            [
+              "Composition",
+              "Livestock, fisheries and horticulture grow faster than crops",
+              "Livestock about 30% of agricultural GVA; horticulture output exceeds foodgrain"
+            ],
+            [
+              "Poverty",
+              "Agricultural growth cuts poverty more than growth elsewhere",
+              "World Development Report 2008"
+            ],
+            [
+              "Environment",
+              "Largest user of water; source of methane and residue burning; highly climate-exposed",
+              "Economic Survey 2017-18 estimate"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Green Revolution",
+              "1966-67",
+              "Self-sufficiency in cereals"
+            ],
+            [
+              "National Agriculture Policy",
+              "2000",
+              "4% growth aim; 'rainbow revolution'"
+            ],
+            [
+              "National Commission on Farmers",
+              "2004-06",
+              "Farmer-centred policy; MSP formula"
+            ],
+            [
+              "National Policy for Farmers",
+              "2007",
+              "Income, not only output, as the goal"
+            ],
+            [
+              "Shanta Kumar Committee",
+              "2015",
+              "Only about 6% of farmers sell at MSP"
+            ],
+            [
+              "Dalwai Committee",
+              "2018",
+              "Doubling farmers' income strategy"
+            ],
+            [
+              "Situation Assessment Survey",
+              "2019",
+              "Income and indebtedness of farm households"
+            ],
+            [
+              "PM-KISAN",
+              "2019",
+              "₹6,000 a year direct income support"
+            ],
+            [
+              "Agriculture Infrastructure Fund",
+              "2020",
+              "₹1 lakh crore for post-harvest assets"
+            ],
+            [
+              "Digital Agriculture Mission",
+              "2024",
+              "Farmer registry and crop survey"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "agri-gva",
+              "claim": "Share of agriculture and allied activities in GVA",
+              "value": "About 18% at current prices",
+              "as_of": "2026-01-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Economic Survey; NSO"
+            },
+            {
+              "key": "foodgrain",
+              "claim": "Total foodgrain production",
+              "value": "357.73 million tonnes in 2024-25 (Final Estimates)",
+              "as_of": "2025-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "agri-growth",
+              "claim": "Growth of agriculture and allied GVA, 2025-26",
+              "value": "3.1% (First Advance Estimates)",
+              "as_of": "2026-01-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "NSO, MoSPI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fragmentation",
+              "text": "Holdings too small for mechanisation or bargaining power."
+            },
+            {
+              "label": "Low productivity",
+              "text": "Yields of rice and pulses below world averages; half the area rain-fed."
+            },
+            {
+              "label": "Price risk",
+              "text": "Gluts and crashes; MSP procurement concentrated in wheat and rice and in a few States."
+            },
+            {
+              "label": "Disguised unemployment",
+              "text": "Marginal product of much farm labour is near zero."
+            },
+            {
+              "label": "Resource stress",
+              "text": "Groundwater decline in the north-west; soil nutrient imbalance."
+            },
+            {
+              "label": "Low investment",
+              "text": "Public spending tilts to subsidies over research, irrigation and extension."
+            },
+            {
+              "label": "Tenancy and women",
+              "text": "Tenants and women cultivators lack recorded rights, so miss credit and schemes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "PM-KISAN; MSP at 1.5 times A2+FL cost since 2018-19; 10,000 farmer producer organisations."
+            },
+            {
+              "label": "Done",
+              "text": "Per Drop More Crop; Soil Health Cards; e-NAM; Agriculture Infrastructure Fund."
+            },
+            {
+              "label": "Dalwai Committee",
+              "text": "Shift from production to income: high-value crops, livestock, processing, markets."
+            },
+            {
+              "label": "Swaminathan Commission",
+              "text": "Asset reform (land, water, credit), remunerative prices and an 'evergreen revolution'."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Land leasing law and crop diversification away from water-intensive cereals."
+            },
+            {
+              "label": "Economic Survey",
+              "text": "More public investment in research and extension; move labour to non-farm rural work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Agriculture's falling share in GDP has not reduced its importance to the Indian economy.\" Discuss. (15 marks)",
+          "steps": [
+            "Intro: about 18% of GVA, about 46% of workers; State subject, Article 48.",
+            "Why it still matters: food and nutrition security; rural demand; inflation; exports.",
+            "Livelihood dimension: small holdings (1.08 ha), wage dependence (SAS 2019), women in farming.",
+            "Changing composition: livestock, horticulture, fisheries; processing and energy links.",
+            "Constraints: productivity, price risk, water, climate (Economic Survey 2017-18).",
+            "Way forward and conclusion: income focus (Dalwai), diversification, non-farm jobs; importance now lies in livelihoods and stability.",
+            "For 10 marks: merge composition into 'why it still matters'."
+          ],
+          "answer": "A shrinking output share hides a large livelihood share; agriculture matters for jobs, prices, demand and resilience."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: agriculture-industry linkages; wants forward and backward links with examples."
+            },
+            {
+              "angle": "Examine: why farm incomes stay low despite record output; wants holdings, prices, costs, non-farm work."
+            },
+            {
+              "angle": "Critically analyse: doubling farmers' income; wants the Dalwai strategy and evidence on outcome."
+            },
+            {
+              "angle": "Comment: feminisation of agriculture; wants causes, land rights and policy gaps."
+            },
+            {
+              "angle": "Analyse: agriculture and inflation management; wants supply shocks and trade tools."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

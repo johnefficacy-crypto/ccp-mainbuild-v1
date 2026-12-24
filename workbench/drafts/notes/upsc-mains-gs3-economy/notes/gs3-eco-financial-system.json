@@ -1,0 +1,371 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-eco-financial-system",
+  "title": "Financial system: structure, regulation and market deepening",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Indian Economy: Planning, Resource Mobilization and Inclusive Growth",
+    "topic_id": "a0e48396-f946-44a9-b63f-e897ebf72178",
+    "microtopic_id": "1de694d1-42a7-4f17-be68-d528c5c7ca1e",
+    "microtopic_name": "Financial system"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Securities and Exchange Board of India Act, 1992",
+    "Report of the Financial Sector Legislative Reforms Commission (B.N. Srikrishna), 2013",
+    "Reserve Bank of India, Financial Stability Report, December 2025",
+    "Report of the Committee on Financial Sector Reforms (Raghuram Rajan): A Hundred Small Steps, 2008",
+    "Economic Survey 2025-26, Ministry of Finance"
+  ],
+  "one_line": "India's financial system is bank-led with sectoral regulators coordinated by the FSDC; the reform task is to deepen bond, insurance and pension markets while containing risks from non-banks and retail speculation.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "fsdc",
+      "prompt": "What is the FSDC?",
+      "answer": "Financial Stability and Development Council, set up in December 2010 by executive order, chaired by the Finance Minister; its sub-committee is chaired by the RBI Governor.",
+      "section_key": "core"
+    },
+    {
+      "key": "fslrc",
+      "prompt": "What did the FSLRC recommend?",
+      "answer": "A single Indian Financial Code, a unified regulator for non-banking finance, a resolution corporation, a financial redress agency and a public debt management agency.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "sbr",
+      "prompt": "How are NBFCs regulated since October 2022?",
+      "answer": "In four layers by size and risk: base, middle, upper and top; rules tighten up the pyramid.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "fo",
+      "prompt": "What did SEBI's 2024 study of derivatives find?",
+      "answer": "About 93% of individual traders in equity futures and options lost money over 2021-22 to 2023-24.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ifsca",
+      "prompt": "Which body regulates GIFT City?",
+      "answer": "The International Financial Services Centres Authority, under the IFSCA Act, 2019: a unified regulator for the IFSC.",
+      "section_key": "core"
+    },
+    {
+      "key": "dicgc",
+      "prompt": "What is the deposit insurance cover?",
+      "answer": "₹5 lakh per depositor per bank since 4 February 2020; payment within 90 days after the 2021 amendment.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ins-fdi",
+      "prompt": "What is the FDI limit in insurance?",
+      "answer": "100% under the 2025 amendments, in force from February 2026; it was 26% (2000), 49% (2015) and 74% (2021).",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Regulator-by-regulator facts are in the Prelims note 'Financial regulators and investor protection'."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Structure",
+              "text": "Institutions (banks, NBFCs, insurers, funds), markets (money, debt, equity, forex), instruments and infrastructure."
+            },
+            {
+              "label": "Regulators",
+              "text": "**RBI**, **SEBI** (1992), **IRDAI** (1999), **PFRDA** (2013 Act), **IFSCA** (2019 Act)."
+            },
+            {
+              "label": "Coordination",
+              "text": "**FSDC, 2010**, chaired by the Finance Minister."
+            },
+            {
+              "label": "Character",
+              "text": "**Bank-dominated**; government securities market large, corporate bond market shallow."
+            },
+            {
+              "label": "Pending law",
+              "text": "**Securities Markets Code, 2025** would merge the SEBI Act, SCRA and Depositories Act; not enacted."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Banks versus markets",
+              "Long-term infrastructure finance sits badly on short-term deposits; bond markets should carry it",
+              "NaBFID (2021); corporate bond market under a fifth of GDP"
+            ],
+            [
+              "Non-banks",
+              "NBFCs extend reach but borrow from banks and markets",
+              "IL&FS (2018); scale-based regulation (2022)"
+            ],
+            [
+              "Household savings",
+              "Shift from deposits and gold to mutual funds and equities",
+              "Systematic investment plans; demat accounts"
+            ],
+            [
+              "Investor protection",
+              "Retail entry into derivatives raised losses",
+              "SEBI study (2024) and curbs on index derivatives"
+            ],
+            [
+              "Insurance and pensions",
+              "Low penetration limits long-term capital and risk cover",
+              "Insurance FDI at 100%; NPS; Unified Pension Scheme (2025)"
+            ],
+            [
+              "Regulatory architecture",
+              "Sectoral regulators leave gaps and overlaps",
+              "FSLRC (2013); FSDC"
+            ],
+            [
+              "Infrastructure",
+              "World-class payments and settlement",
+              "UPI (2016); T+1 settlement (2023)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Narasimham Committee I",
+              "1991",
+              "Start of financial liberalisation"
+            ],
+            [
+              "SEBI Act",
+              "1992",
+              "Statutory market regulator"
+            ],
+            [
+              "Percy Mistry Committee",
+              "2007",
+              "Mumbai as an international financial centre"
+            ],
+            [
+              "Raghuram Rajan Committee",
+              "2008",
+              "'A Hundred Small Steps': inclusion and market reform"
+            ],
+            [
+              "FSDC",
+              "2010",
+              "Inter-regulatory coordination"
+            ],
+            [
+              "FSLRC (Srikrishna)",
+              "2013",
+              "Indian Financial Code"
+            ],
+            [
+              "H.R. Khan Committee",
+              "2016",
+              "Corporate bond market development"
+            ],
+            [
+              "FRDI Bill",
+              "2017",
+              "Resolution corporation; withdrawn 2018 over 'bail-in' fears"
+            ],
+            [
+              "IFSCA Act",
+              "2019",
+              "Unified regulator at GIFT City"
+            ],
+            [
+              "DICGC cover raised; Act amended",
+              "2020, 2021",
+              "₹5 lakh; 90-day payout"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "smc",
+              "claim": "Status of the Securities Markets Code, 2025",
+              "value": "Introduced 18 December 2025; Standing Committee report 23 July 2026; not enacted",
+              "as_of": "2026-12-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Parliament of India"
+            },
+            {
+              "key": "mf-aum",
+              "claim": "Mutual fund assets under management",
+              "value": "About ₹88.9 lakh crore at end-November 2026; monthly SIP inflow about ₹31,965 crore",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "AMFI; SEBI"
+            },
+            {
+              "key": "ins-pen",
+              "claim": "Insurance penetration",
+              "value": "3.7% of GDP in 2023-24 (life 2.8%, non-life 1.0%)",
+              "as_of": "2024-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "IRDAI Annual Report"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Shallow bond market",
+              "text": "Issuance is mostly private placement by top-rated financial firms; little secondary trading."
+            },
+            {
+              "label": "Interconnectedness",
+              "text": "Banks, NBFCs and mutual funds fund each other; stress travels fast."
+            },
+            {
+              "label": "No resolution regime",
+              "text": "No statutory framework for failing financial firms other than banks' special provisions."
+            },
+            {
+              "label": "Retail speculation",
+              "text": "Derivatives and app-based trading expose new investors to losses."
+            },
+            {
+              "label": "Low insurance and pension cover",
+              "text": "Most informal workers have neither."
+            },
+            {
+              "label": "Mis-selling and digital fraud",
+              "text": "Grievance redress is fragmented across regulators."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Scale-based NBFC regulation; T+1 settlement; account aggregators; unified regulations in the IFSC."
+            },
+            {
+              "label": "Done",
+              "text": "Insurance FDI raised to 100%; partial credit guarantee and backstop facilities for corporate bonds."
+            },
+            {
+              "label": "FSLRC",
+              "text": "A non-sectoral financial code, resolution corporation and unified redress agency."
+            },
+            {
+              "label": "H.R. Khan Committee",
+              "text": "Widen the issuer and investor base; repo in corporate bonds; credit enhancement."
+            },
+            {
+              "label": "Raghuram Rajan Committee",
+              "text": "Many small reforms: inclusion, competition, less directed credit."
+            },
+            {
+              "label": "SEBI",
+              "text": "Suitability norms and higher contract sizes in derivatives; investor education."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"A bank-dominated financial system cannot finance India's long-term investment needs.\" Examine and suggest reforms. (15 marks)",
+          "steps": [
+            "Intro: structure: banks and NBFCs dominate credit; five regulators; FSDC.",
+            "Why banks fall short: asset-liability mismatch; the NPA cycle after infrastructure lending in 2008-14.",
+            "Alternatives and their state: corporate bonds (shallow), insurance and pension funds (low penetration), InvITs, NaBFID.",
+            "Risks in deepening: NBFC contagion (IL&FS), retail derivative losses, absent resolution law.",
+            "Reforms: Khan Committee steps, FSLRC architecture, insurance and pension expansion.",
+            "Conclusion: banks for working capital, markets and institutions for long-term risk; regulation must keep pace.",
+            "For 10 marks: drop the risks head to one line under reforms."
+          ],
+          "answer": "Long-gestation investment needs bond, insurance and pension capital alongside banks, under regulation that covers the gaps between sectors."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: why India's corporate bond market is shallow; wants issuer, investor and insolvency factors."
+            },
+            {
+              "angle": "Discuss: role and regulation of NBFCs; wants reach, funding model, 2018 crisis, layers."
+            },
+            {
+              "angle": "Critically analyse: sectoral versus unified financial regulation; wants FSLRC and arguments against."
+            },
+            {
+              "angle": "Comment: financialisation of household savings; wants benefits and the derivative-loss evidence."
+            },
+            {
+              "angle": "Evaluate: GIFT City as an international financial centre; wants unified regulator, tax regime, competition."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

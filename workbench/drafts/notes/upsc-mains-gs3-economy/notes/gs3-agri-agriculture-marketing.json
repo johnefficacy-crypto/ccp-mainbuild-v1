@@ -1,0 +1,374 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-agri-agriculture-marketing",
+  "title": "Agricultural marketing: mandis, MSP and the reform debate",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Agriculture",
+    "topic_id": "33995851-9a9c-48b7-8904-110bb83152b5",
+    "microtopic_id": "7144a5ba-9350-439f-9f89-f6e0c5418d3b",
+    "microtopic_name": "Agriculture marketing"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Seventh Schedule, List II, Entries 14 and 28; List III, Entry 33",
+    "Model Agricultural Produce and Livestock Marketing (Promotion and Facilitation) Act, 2017",
+    "Report of the High Level Committee on Restructuring of FCI (Shanta Kumar), 2015",
+    "Farm Laws Repeal Act, 2021",
+    "Commission for Agricultural Costs and Prices, Price Policy Reports 2026-27"
+  ],
+  "one_line": "Farm marketing is a State subject built around regulated APMC mandis and MSP procurement for a few crops; reform aims at more buyers and better prices, and how to get there is contested.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "entries",
+      "prompt": "Which entries govern agricultural markets?",
+      "answer": "Markets and fairs: Entry 28, State List; trade in foodstuffs: Entry 33, Concurrent List, which the Centre relied on for the 2020 laws.",
+      "section_key": "core"
+    },
+    {
+      "key": "msp",
+      "prompt": "Is MSP statutory?",
+      "answer": "No. It is announced for 22 crops on CACP advice; only sugarcane's fair and remunerative price has legal force (Sugarcane (Control) Order, 1966).",
+      "section_key": "core"
+    },
+    {
+      "key": "formula",
+      "prompt": "What is the MSP formula since 2018-19?",
+      "answer": "At least 1.5 times the A2+FL cost (paid-out costs plus family labour); farmers' unions seek 1.5 times C2, which adds imputed rent and interest.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "farm-laws",
+      "prompt": "What happened to the 2020 farm laws?",
+      "answer": "Three Acts passed in September 2020 were stayed by the Supreme Court in January 2021 and repealed by the Farm Laws Repeal Act, 2021.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "enam",
+      "prompt": "What is e-NAM?",
+      "answer": "The electronic National Agriculture Market, launched 14 April 2016: an online trading portal linking existing APMC mandis.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "shanta",
+      "prompt": "What did the Shanta Kumar Committee find on MSP reach?",
+      "answer": "Only about 6% of farmers sold to procurement agencies; procurement is concentrated in a few States.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ncf-density",
+      "prompt": "What market density did the National Commission on Farmers recommend?",
+      "answer": "A regulated market within 5 km, about one per 80 sq km; the actual average is closer to one per 500 sq km.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "MSP mechanics are in the Prelims note 'Agricultural marketing: MSP, CACP, procurement and mandis'."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Anchor",
+              "text": "**Entry 28, State List**; State APMC Acts from the 1960s; **Entry 33, Concurrent List**."
+            },
+            {
+              "label": "APMC system",
+              "text": "Notified produce sold in regulated yards through licensed commission agents by open auction."
+            },
+            {
+              "label": "MSP",
+              "text": "**22 crops** plus sugarcane FRP; recommended by **CACP (1965)**; **1.5 × (A2+FL)** since 2018-19."
+            },
+            {
+              "label": "Model laws",
+              "text": "Model APMC Act **2003**; APLM Act **2017**; Model Contract Farming Act **2018**."
+            },
+            {
+              "label": "Digital and collective",
+              "text": "**e-NAM (2016)**; **10,000 FPOs** scheme (2020)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Regulated markets",
+              "Built to end exploitation by traders; over time created local monopolies of licensed agents",
+              "Model APMC Act 2003; Bihar repealed its Act in 2006"
+            ],
+            [
+              "Price support",
+              "MSP works where procurement exists: wheat, rice, some pulses and cotton",
+              "Shanta Kumar Committee 2015"
+            ],
+            [
+              "Legal MSP debate",
+              "Farmers' unions: a legal guarantee gives income security. Opposing view: fiscal cost, trade-rule limits, crop distortion",
+              "Committee on MSP set up July 2022"
+            ],
+            [
+              "2020 laws",
+              "Government: more buyers and contract options. Protesting farmers: threat to mandis and MSP, passed without consultation",
+              "Repealed 2021"
+            ],
+            [
+              "Price spread",
+              "Farmers get about a third of the consumer rupee in tomato, onion and potato",
+              "RBI working papers, 2024"
+            ],
+            [
+              "Infrastructure",
+              "Storage, grading and transport gaps force distress sale",
+              "Agriculture Infrastructure Fund 2020"
+            ],
+            [
+              "Federal",
+              "Reform must run through States",
+              "Model Acts adopted partially"
+            ]
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "chain",
+          "svg": "<svg viewBox=\"0 0 592 124\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"chain\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker></defs><rect x=\"8\" y=\"28\" width=\"104\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"60\" y=\"48\" font-size=\"12\" text-anchor=\"middle\">Farmer</text><text x=\"60\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">small lots</text><line x1=\"112\" y1=\"51\" x2=\"124\" y2=\"51\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"126\" y=\"28\" width=\"104\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"178\" y=\"48\" font-size=\"12\" text-anchor=\"middle\">Village trader</text><text x=\"178\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">or agent</text><line x1=\"230\" y1=\"51\" x2=\"242\" y2=\"51\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"244\" y=\"28\" width=\"104\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"296\" y=\"48\" font-size=\"12\" text-anchor=\"middle\">Mandi auction</text><text x=\"296\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">APMC yard</text><line x1=\"348\" y1=\"51\" x2=\"360\" y2=\"51\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"362\" y=\"28\" width=\"104\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"414\" y=\"48\" font-size=\"12\" text-anchor=\"middle\">Wholesaler</text><text x=\"414\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">storage, transport</text><line x1=\"466\" y1=\"51\" x2=\"478\" y2=\"51\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"480\" y=\"28\" width=\"104\" height=\"46\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"532\" y=\"48\" font-size=\"12\" text-anchor=\"middle\">Retailer</text><text x=\"532\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">to consumer</text><text x=\"296\" y=\"116\" font-size=\"11\" text-anchor=\"middle\" fill=\"#555\">Each link adds margin and loss; farmer's share falls</text></svg>",
+          "alt": "Five boxes in a row showing produce moving from farmer through village trader, mandi auction and wholesaler to retailer.",
+          "caption": "Draw the chain and mark where reform shortens it: direct sale, FPO aggregation, e-NAM."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Agricultural Prices Commission (CACP from 1985)",
+              "1965",
+              "MSP recommendations"
+            ],
+            [
+              "Model APMC Act",
+              "2003",
+              "Private markets, direct purchase, contract farming"
+            ],
+            [
+              "National Commission on Farmers",
+              "2006",
+              "Market density norm; cost-plus-50% price"
+            ],
+            [
+              "Shanta Kumar Committee",
+              "2015",
+              "Low MSP reach; cash transfer option"
+            ],
+            [
+              "e-NAM",
+              "2016",
+              "Online inter-mandi trade"
+            ],
+            [
+              "Model APLM Act",
+              "2017",
+              "Single licence, single-point levy"
+            ],
+            [
+              "PM-AASHA",
+              "2018",
+              "Price support, deficiency payment, private procurement pilots"
+            ],
+            [
+              "Three farm Acts",
+              "2020",
+              "Trade outside mandis; contract farming; stock-limit easing"
+            ],
+            [
+              "Farm Laws Repeal Act",
+              "2021",
+              "Withdrawal after protests"
+            ],
+            [
+              "Draft National Policy Framework on Agricultural Marketing",
+              "2024",
+              "Unified national market; States' response mixed"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "msp-paddy",
+              "claim": "MSP of paddy (common), kharif marketing season 2026-27",
+              "value": "₹2,441 a quintal",
+              "as_of": "2026-05-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Cabinet Committee on Economic Affairs"
+            },
+            {
+              "key": "msp-wheat",
+              "claim": "MSP of wheat, rabi marketing season 2027-28",
+              "value": "₹2,610 a quintal",
+              "as_of": "2026-09-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Cabinet Committee on Economic Affairs"
+            },
+            {
+              "key": "enam",
+              "claim": "Mandis integrated with e-NAM",
+              "value": "1,656 mandis in 23 States and 4 Union Territories",
+              "as_of": "2026-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Thin market network",
+              "text": "Too few regulated markets; most small farmers sell in the village to traders."
+            },
+            {
+              "label": "Cartelisation",
+              "text": "Limited licences and high commissions and cesses in some States."
+            },
+            {
+              "label": "Procurement skew",
+              "text": "Open-ended wheat and rice purchase distorts cropping and stocks."
+            },
+            {
+              "label": "Fragmented reform",
+              "text": "States adopted model Acts unevenly; e-NAM trade is mostly within one mandi."
+            },
+            {
+              "label": "Trust deficit",
+              "text": "After 2020-21, reform proposals are read through the lens of MSP security."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "e-NAM expansion; FPO promotion; upgrading rural haats to Gramin Agricultural Markets; Kisan Rail."
+            },
+            {
+              "label": "Done",
+              "text": "PM-AASHA continued; 100% procurement of tur, urad and masur at MSP up to 2028-29."
+            },
+            {
+              "label": "Swaminathan Commission",
+              "text": "A market within 5 km; remunerative prices; farmers' cooperatives in marketing."
+            },
+            {
+              "label": "Shanta Kumar Committee",
+              "text": "Decentralised procurement; deficiency payments or cash transfers where procurement is weak."
+            },
+            {
+              "label": "Dalwai Committee",
+              "text": "Treat marketing as the driver of income; place it in the Concurrent List."
+            },
+            {
+              "label": "Consensus route",
+              "text": "Negotiate reforms with States and farmer bodies; strengthen mandis while opening alternatives."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Critically examine the constraints in agricultural marketing in India. Can market reform and price support coexist? (15 marks)",
+          "steps": [
+            "Intro: State subject; APMC mandis; MSP for 22 crops.",
+            "Constraints: market density, licensed-agent monopolies, levies, storage and grading gaps; price spread evidence (RBI 2024).",
+            "Price support: reach limited to a few crops and States (Shanta Kumar); pressure for a legal guarantee.",
+            "Reform attempts: model Acts, e-NAM, the 2020 laws and their repeal: lessons on consultation and federalism.",
+            "Coexistence: more buyers plus a credible floor (PM-AASHA, deficiency payments), FPOs for scale.",
+            "Conclusion: competition and a safety net are complements if designed with States and farmers.",
+            "For 10 marks: merge reform attempts into constraints."
+          ],
+          "answer": "Farmers need both more buyers and a dependable floor; reform works when it adds market choices without weakening the mandi and MSP safety net."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: the APMC system; wants original purpose, capture, reforms."
+            },
+            {
+              "angle": "Discuss: demand for a legal guarantee of MSP; wants both positions and fiscal, trade and cropping effects."
+            },
+            {
+              "angle": "Evaluate: e-NAM; wants design, progress, limits."
+            },
+            {
+              "angle": "Analyse: the farm laws episode; wants provisions, objections, repeal, lessons, without taking sides."
+            },
+            {
+              "angle": "Comment: FPOs as a marketing solution; wants scale benefits and capacity gaps."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

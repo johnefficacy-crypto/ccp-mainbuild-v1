@@ -1,0 +1,366 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-eco-inclusive-growth",
+  "title": "Inclusive growth: meaning, measurement and policy record",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Indian Economy: Planning, Resource Mobilization and Inclusive Growth",
+    "topic_id": "a0e48396-f946-44a9-b63f-e897ebf72178",
+    "microtopic_id": "46e69d27-cd73-4302-ab40-a6be2ec9d86c",
+    "microtopic_name": "Inclusive growth"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 38(2), 39, 41, 43, 46",
+    "Planning Commission, Eleventh Five Year Plan (2007-12): Inclusive Growth",
+    "NITI Aayog, National Multidimensional Poverty Index: A Progress Review 2023",
+    "MoSPI, Household Consumption Expenditure Survey 2023-24",
+    "Economic Survey 2025-26, Ministry of Finance"
+  ],
+  "one_line": "Inclusive growth means growth whose opportunities and gains reach the poor, women, lagging regions and excluded groups; India has cut multidimensional poverty sharply while debates on inequality and job quality continue.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "define",
+      "prompt": "Which Plan made inclusive growth its theme?",
+      "answer": "The Eleventh Plan (2007-12): 'faster and more inclusive growth'; the Twelfth added 'sustainable'.",
+      "section_key": "core"
+    },
+    {
+      "key": "article",
+      "prompt": "Which article asks the State to reduce inequalities of income?",
+      "answer": "Article 38(2), inserted by the 44th Amendment, 1978.",
+      "section_key": "core"
+    },
+    {
+      "key": "mpi",
+      "prompt": "How far did multidimensional poverty fall between NFHS-4 and NFHS-5?",
+      "answer": "From 24.85% (2015-16) to 14.96% (2019-21); about 13.5 crore people moved out.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "tendulkar",
+      "prompt": "What is the last official consumption-poverty estimate?",
+      "answer": "21.9% for 2011-12 on the Tendulkar line; the Rangarajan Committee (2014) put it at 29.5%.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "jam",
+      "prompt": "What is the JAM trinity?",
+      "answer": "Jan Dhan accounts, Aadhaar and mobile: the base for direct benefit transfer (Economic Survey 2014-15).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "gini",
+      "prompt": "What did HCES 2023-24 show on consumption inequality?",
+      "answer": "The Gini coefficient fell to 0.237 in rural and 0.284 in urban areas, from 0.266 and 0.314 in 2022-23.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "kuznets",
+      "prompt": "What does the Kuznets curve say?",
+      "answer": "Inequality first rises and then falls as income grows: an inverted U. It is a hypothesis, not a law.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Poverty lines and index facts are in the Prelims notes 'Poverty estimation: committees, poverty lines and the MPI' and 'Growth and development indicators'."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Meaning",
+              "text": "Growth that creates opportunity broadly and shares gains: **Eleventh Plan (2007-12)**."
+            },
+            {
+              "label": "Constitutional anchor",
+              "text": "**Article 38(2)** (minimise inequalities), **39(b), (c)**, **41**, **43**, **46**."
+            },
+            {
+              "label": "Versus pro-poor growth",
+              "text": "Inclusive growth stresses participation in production (jobs, assets), not only transfers."
+            },
+            {
+              "label": "Measures",
+              "text": "Poverty headcount, **MPI**, Gini, labour-force participation, regional and social-group gaps."
+            },
+            {
+              "label": "Instruments",
+              "text": "Rights-based laws (NFSA 2013, RTE 2009), **JAM** and DBT, financial inclusion, skilling."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Poverty",
+              "Sharp fall in multidimensional poverty; no official consumption line since 2011-12",
+              "National MPI 14.96% (2019-21)"
+            ],
+            [
+              "Inequality",
+              "Consumption surveys show falling Gini; tax-data studies show rising top income shares. The two measure different things",
+              "HCES 2023-24; World Inequality Lab paper (2024), whose method the Government contests"
+            ],
+            [
+              "Employment",
+              "Participation up, but through self-employment and unpaid work",
+              "PLFS; e-Shram registry of unorganised workers (2021)"
+            ],
+            [
+              "Gender",
+              "Female labour-force participation rising from a low base",
+              "PLFS 2025; Maternity Benefit (Amendment) Act 2017"
+            ],
+            [
+              "Regional",
+              "Per capita income of the richest large States is several times that of the poorest",
+              "Aspirational Districts Programme (2018)"
+            ],
+            [
+              "Financial",
+              "Accounts near universal; credit and insurance depth lag",
+              "PMJDY (2014); RBI Financial Inclusion Index"
+            ],
+            [
+              "Social groups",
+              "Gaps for SC, ST households persist on most indicators",
+              "NFHS-5; PM-JANMAN (2023) for PVTGs"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Tendulkar Committee",
+              "2009",
+              "Poverty line; 21.9% in 2011-12"
+            ],
+            [
+              "Rangarajan Committee",
+              "2014",
+              "Higher line; 29.5% in 2011-12"
+            ],
+            [
+              "MGNREGA",
+              "2005",
+              "Demand-based wage work; replaced by the VB-G RAM G Act, 2025"
+            ],
+            [
+              "National Food Security Act",
+              "2013",
+              "Coverage of up to 75% rural, 50% urban"
+            ],
+            [
+              "PM Jan Dhan Yojana",
+              "2014",
+              "Account base for DBT"
+            ],
+            [
+              "PM-KISAN",
+              "2019",
+              "₹6,000 a year income support to farmers"
+            ],
+            [
+              "National MPI (NITI Aayog)",
+              "2021, 2023",
+              "12 indicators; State and district poverty"
+            ],
+            [
+              "NITI Aayog discussion paper on MPI",
+              "2024",
+              "Projection: 11.28% in 2022-23"
+            ],
+            [
+              "World Bank poverty lines update",
+              "2025",
+              "$3.00 a day at 2021 PPP"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "mpce",
+              "claim": "Average monthly per capita consumption expenditure, 2023-24",
+              "value": "₹4,122 rural and ₹6,996 urban (without imputing free items)",
+              "as_of": "2024-12-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "MoSPI, HCES"
+            },
+            {
+              "key": "wb-extreme",
+              "claim": "India below the World Bank extreme-poverty line",
+              "value": "2.6% in 2023 at $3.00 a day (2021 PPP)",
+              "as_of": "2026-10-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "World Bank"
+            },
+            {
+              "key": "pmjdy",
+              "claim": "PMJDY accounts",
+              "value": "Over 57 crore; more than half held by women (2025-26)",
+              "as_of": "2026-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Financial Services"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Measurement gap",
+              "text": "No official poverty line since 2011-12; Census delayed to 2027, so survey frames are old."
+            },
+            {
+              "label": "Job quality",
+              "text": "Informal, low-productivity work dominates; real wage growth is slow."
+            },
+            {
+              "label": "Leakage and exclusion",
+              "text": "Aadhaar-linked delivery cut leakage but exclusion errors are reported in field studies."
+            },
+            {
+              "label": "Human development",
+              "text": "Stunting, learning poverty and out-of-pocket health spending remain high."
+            },
+            {
+              "label": "Regional divergence",
+              "text": "Lagging States are also the youngest, so their gaps shape the demographic dividend."
+            },
+            {
+              "label": "Fiscal trade-off",
+              "text": "Transfers compete with capital spending within deficit limits."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "DBT across several hundred schemes; free foodgrain under PMGKAY to December 2028."
+            },
+            {
+              "label": "Done",
+              "text": "Ayushman Bharat PM-JAY cover of ₹5 lakh a family; extended to all aged 70 and above (2024)."
+            },
+            {
+              "label": "Done",
+              "text": "Code on Social Security, 2020, in force from 21 November 2025, covers gig and platform workers."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Use district and block indices to target the weakest areas (Aspirational Blocks, 2023)."
+            },
+            {
+              "label": "Rangarajan Committee",
+              "text": "Update the poverty line methodology on current consumption baskets."
+            },
+            {
+              "label": "Economic Survey",
+              "text": "Skilling, women's workforce participation and MSME growth as the durable route to inclusion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Inclusive growth requires more than redistribution; it requires that the poor participate in growth itself.\" Discuss with reference to India's recent record. (15 marks)",
+          "steps": [
+            "Intro: define inclusive growth; Eleventh Plan; Article 38(2).",
+            "Record on poverty: MPI 24.85% to 14.96%; Tendulkar 21.9% as the last official line.",
+            "Redistribution: NFSA, DBT through JAM, PM-KISAN, health cover; what they achieve.",
+            "Participation gap: PLFS on self-employment, low female participation, informal work; regional divergence.",
+            "Inequality debate: HCES Gini falling versus top-income-share studies; state both and why they differ.",
+            "Way forward and conclusion: jobs, skills, MSMEs, human capital; transfers as floor, productive work as ladder.",
+            "For 10 marks: drop the inequality debate to one line inside the record."
+          ],
+          "answer": "Transfers have lowered deprivation; inclusion will be durable only when the poor gain productive work, skills and assets."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: is growth in India inclusive; wants evidence on poverty, jobs, gender and regions, with both readings of inequality."
+            },
+            {
+              "angle": "Examine: JAM and DBT as tools of inclusion; wants savings, reach and exclusion errors."
+            },
+            {
+              "angle": "Critically analyse: poverty estimation after Tendulkar; wants committees, MPI and the data gap."
+            },
+            {
+              "angle": "Comment: financial inclusion beyond accounts; wants credit, insurance, usage."
+            },
+            {
+              "angle": "Suggest: making growth employment-intensive; wants sectors and skills, not a scheme list."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

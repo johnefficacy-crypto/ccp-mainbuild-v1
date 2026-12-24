@@ -1,0 +1,362 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-agri-food-processing-and-related-industries",
+  "title": "Food processing: scope, location, supply chain and policy",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Agriculture",
+    "topic_id": "33995851-9a9c-48b7-8904-110bb83152b5",
+    "microtopic_id": "908b958d-0ffc-410c-aa31-0ca2f623ed88",
+    "microtopic_name": "Food processing and related industries"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Food Processing Industries, Annual Report 2025-26",
+    "Pradhan Mantri Kisan SAMPADA Yojana guidelines, 2017",
+    "Food Safety and Standards Act, 2006",
+    "NABARD Consultancy Services, Study to Determine Post-Harvest Losses of Agri Produces in India, 2022",
+    "Economic Survey 2025-26, Ministry of Finance"
+  ],
+  "one_line": "Food processing links farm to factory, cuts waste and creates rural non-farm jobs; India processes a small share of its perishables because supply chains, scale and standards are weak.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "define",
+      "prompt": "What are primary, secondary and tertiary processing?",
+      "answer": "Primary: cleaning, grading, milling. Secondary: turning that into ingredients (oil, flour, pulp). Tertiary: ready-to-eat or ready-to-cook products.",
+      "section_key": "core"
+    },
+    {
+      "key": "updown",
+      "prompt": "What are upstream and downstream requirements?",
+      "answer": "Upstream: raw material supply, varieties, aggregation, cold chain to the plant. Downstream: packaging, storage, distribution, retail, export.",
+      "section_key": "core"
+    },
+    {
+      "key": "fdi",
+      "prompt": "What is the FDI policy for food processing?",
+      "answer": "100% under the automatic route in manufacturing; 100% under the government route for retail trading of food products made in India.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sampada",
+      "prompt": "What does PM Kisan SAMPADA Yojana fund?",
+      "answer": "Mega food parks, integrated cold chain, agro-processing clusters, backward and forward linkages, food-testing laboratories and Operation Greens.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "pmfme",
+      "prompt": "What is PMFME?",
+      "answer": "PM Formalisation of Micro Food Processing Enterprises (2020): ₹10,000 crore; 35% credit-linked subsidy up to ₹10 lakh; One District One Product.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "plisfpi",
+      "prompt": "What is the PLI scheme for food processing?",
+      "answer": "Approved 2021 with ₹10,900 crore: sales-linked incentives for ready-to-eat foods, processed fruit and vegetables, marine products, mozzarella and millet products.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "loss",
+      "prompt": "How large are post-harvest losses?",
+      "answer": "About ₹1.53 lakh crore a year (NABCONS study, 2022, reference year 2020-21).",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Scope",
+              "text": "Value addition from primary to tertiary processing; 'sunrise sector' linking agriculture and manufacturing."
+            },
+            {
+              "label": "Significance",
+              "text": "Cuts waste, raises farm-gate prices, rural jobs, exports, nutrition, price stability."
+            },
+            {
+              "label": "Location factors",
+              "text": "Raw-material perishability and weight loss pull plants to producing areas; market, cold chain, water, power and labour decide the rest."
+            },
+            {
+              "label": "Regulation",
+              "text": "**FSSAI** under the **Food Safety and Standards Act, 2006**; APEDA (1986) and MPEDA (1972) for exports."
+            },
+            {
+              "label": "Policy",
+              "text": "**PM Kisan SAMPADA (2017)**, **PMFME (2020)**, **PLISFPI (2021)**; priority-sector status for lending."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Employment",
+              "One of the largest employers in registered manufacturing; most units are unregistered micro enterprises",
+              "Annual Survey of Industries; PMFME target of 2 lakh units"
+            ],
+            [
+              "Farm link",
+              "Assured buyers through contract and cluster sourcing",
+              "Operation Greens (2018); dairy cooperatives as the model"
+            ],
+            [
+              "Waste",
+              "Losses concentrated in fruit, vegetables and inland fish",
+              "NABCONS 2022"
+            ],
+            [
+              "Location",
+              "Sugar and dairy near producers; bakery and beverages near markets; marine near ports",
+              "Mega food parks; agro-processing clusters"
+            ],
+            [
+              "Supply chain",
+              "Aggregation, grading, cold storage, reefer transport, traceability",
+              "Integrated cold chain scheme"
+            ],
+            [
+              "Investment",
+              "Open FDI regime; incentives for scale and brands",
+              "PLISFPI"
+            ],
+            [
+              "Standards",
+              "Domestic safety and export sanitary rules; rejections for residues",
+              "FSSAI; APEDA traceability systems"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "MPEDA; APEDA",
+              "1972; 1986",
+              "Export promotion bodies"
+            ],
+            [
+              "Food Safety and Standards Act",
+              "2006",
+              "Single food law and regulator"
+            ],
+            [
+              "Mega Food Parks scheme",
+              "2008",
+              "Hub-and-spoke infrastructure"
+            ],
+            [
+              "PM Kisan SAMPADA Yojana",
+              "2017",
+              "Umbrella scheme"
+            ],
+            [
+              "Operation Greens",
+              "2018",
+              "Tomato, onion, potato value chains; widened in 2020"
+            ],
+            [
+              "Agriculture Infrastructure Fund",
+              "2020",
+              "Post-harvest assets"
+            ],
+            [
+              "PMFME",
+              "2020",
+              "Formalising micro units; ODOP"
+            ],
+            [
+              "PLISFPI",
+              "2021",
+              "Scale and global brands"
+            ],
+            [
+              "NIFTEM Act",
+              "2021",
+              "Institutes at Kundli and Thanjavur made institutions of national importance"
+            ],
+            [
+              "Makhana Board (Budget 2025-26)",
+              "2025",
+              "Commodity-specific value chain in Bihar"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "phl",
+              "claim": "Annual value of post-harvest losses",
+              "value": "About ₹1.53 lakh crore (reference year 2020-21)",
+              "as_of": "2022-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "NABCONS; Ministry of Food Processing Industries"
+            },
+            {
+              "key": "wfi",
+              "claim": "Most recent World Food India",
+              "value": "Fourth edition, 25-28 September 2025, New Delhi",
+              "as_of": "2025-09-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Food Processing Industries"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Low processing levels",
+              "text": "Only a small fraction of fruit and vegetables is processed; far below peer exporters."
+            },
+            {
+              "label": "Fragmented supply",
+              "text": "Small farms, non-processable varieties, seasonal gluts."
+            },
+            {
+              "label": "Cold-chain gaps",
+              "text": "Pack-houses and reefer vehicles short even where bulk cold storage exists."
+            },
+            {
+              "label": "Informality",
+              "text": "Micro units lack credit, technology, branding and compliance capacity."
+            },
+            {
+              "label": "Regulatory load",
+              "text": "Multiple licences and State-level differences; evolving labelling norms."
+            },
+            {
+              "label": "Export barriers",
+              "text": "Sanitary and phytosanitary standards and residue limits."
+            },
+            {
+              "label": "Mega food parks",
+              "text": "Several approved parks were slow to become operational."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "SAMPADA infrastructure; PMFME; PLISFPI; 100% FDI; lower GST on many processed foods (2025)."
+            },
+            {
+              "label": "Done",
+              "text": "One District One Product; FPO-linked agro-processing clusters."
+            },
+            {
+              "label": "Dalwai Committee",
+              "text": "Build processing near production clusters; treat post-harvest management as part of farming."
+            },
+            {
+              "label": "Economic Survey",
+              "text": "Skilling, testing laboratories and logistics as the binding constraints."
+            },
+            {
+              "label": "Contract and cluster farming",
+              "text": "Processable varieties with assured purchase; State adoption of the model contract law."
+            },
+            {
+              "label": "Standards",
+              "text": "Harmonise FSSAI norms with Codex; traceability for export markets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Discuss the scope and significance of the food processing industry in India, with reference to its upstream and downstream requirements. (15 marks)",
+          "steps": [
+            "Intro: define the sector and its three levels; link between agriculture and manufacturing.",
+            "Scope: large and diverse raw-material base; rising demand for processed food; exports.",
+            "Significance: farm income, waste reduction (₹1.53 lakh crore losses), jobs, nutrition.",
+            "Upstream: varieties, aggregation by FPOs, pack-houses, cold chain to plant.",
+            "Downstream: packaging, storage, logistics, retail, standards and export certification.",
+            "Constraints and policy: SAMPADA, PMFME, PLISFPI; conclusion: the chain is as strong as its weakest link.",
+            "For 10 marks: one paragraph for scope and significance; keep upstream and downstream separate."
+          ],
+          "answer": "Processing can lift farm incomes and jobs only when upstream supply and downstream logistics are built as one chain around production clusters."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: scope and significance of food processing; wants data on waste and jobs."
+            },
+            {
+              "angle": "Explain: location factors of food-processing units; wants raw material versus market pull with examples."
+            },
+            {
+              "angle": "Examine: supply chain management challenges; wants each link's gap and scheme."
+            },
+            {
+              "angle": "Evaluate: mega food parks and PMFME; wants outcomes and reasons for slow progress."
+            },
+            {
+              "angle": "Analyse: food processing and farmers' income; wants contract sourcing, FPOs, price stability."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-infra-infrastructure",
+  "title": "Infrastructure: energy, ports, roads, airports, railways",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Industry, Infrastructure and Investment Models",
+    "topic_id": "6aa37e76-dc98-4e85-8b5f-4717d422fc2e",
+    "microtopic_id": "8d38dfff-a6cb-417e-83ff-cfd307e61cf2",
+    "microtopic_name": "Infrastructure"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Report of the Task Force on the National Infrastructure Pipeline, 2020",
+    "National Logistics Policy, 2022",
+    "Electricity Act, 2003",
+    "Major Port Authorities Act, 2021",
+    "Union Budget 2026-27: Budget Speech and Budget at a Glance",
+    "Economic Survey 2025-26, Ministry of Finance"
+  ],
+  "one_line": "Infrastructure lowers the cost of every other activity; India has raised public capital spending sharply and plans across modes through PM Gati Shakti, while distribution-company finances, logistics cost and urban services remain weak links.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "hml",
+      "prompt": "What counts as infrastructure for policy and lending?",
+      "answer": "The Harmonised Master List of Infrastructure Sub-sectors (2012): transport and logistics, energy, water and sanitation, communication, social and commercial infrastructure.",
+      "section_key": "core"
+    },
+    {
+      "key": "gati",
+      "prompt": "What is PM Gati Shakti?",
+      "answer": "A National Master Plan launched 13 October 2021: a GIS platform on which ministries and States plan projects together for multimodal connectivity.",
+      "section_key": "core"
+    },
+    {
+      "key": "nlp",
+      "prompt": "What are the National Logistics Policy targets?",
+      "answer": "Bring logistics cost to global benchmarks by 2030 and place India among the top 25 on the Logistics Performance Index (rank 38 in 2023).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "dfc",
+      "prompt": "What are the Dedicated Freight Corridors?",
+      "answer": "Eastern (Ludhiana to Sonnagar, 1,337 km) and Western (Dadri to JNPT, 1,506 km) freight-only rail lines built by DFCCIL.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "udan",
+      "prompt": "What does UDAN do?",
+      "answer": "Regional air connectivity since 2016: viability gap funding and capped fares on routes to unserved and underserved airports.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ports",
+      "prompt": "How are major and non-major ports governed?",
+      "answer": "Major ports by the Centre under the Major Port Authorities Act, 2021; non-major ports by States (Concurrent List, Entry 31).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "target",
+      "prompt": "What is India's non-fossil capacity goal?",
+      "answer": "500 GW of non-fossil capacity by 2030 and half of installed capacity from non-fossil sources, the latter reached in 2025.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Funding models are in the Mains note 'Investment models' and the Prelims note 'Infrastructure and PPP: models, funds and pipelines'."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Definition",
+              "text": "Physical and social facilities with high fixed cost, long life and wide spill-overs; listed in the **Harmonised Master List (2012)**."
+            },
+            {
+              "label": "Planning",
+              "text": "**National Infrastructure Pipeline** (2020-25, ₹111 lakh crore); **PM Gati Shakti (2021)**; **National Logistics Policy (2022)**."
+            },
+            {
+              "label": "Power",
+              "text": "**Electricity Act, 2003**: delicensed generation, open access, regulators."
+            },
+            {
+              "label": "Transport law",
+              "text": "National Highways Act 1956; Railways Act 1989; **Major Port Authorities Act 2021**; Bharatiya Vayuyan Adhiniyam 2024."
+            },
+            {
+              "label": "Finance",
+              "text": "Budget capital expenditure, PPP, NaBFID, NIIF, InvITs, monetisation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Energy",
+              "Capacity surplus and fast renewable growth; distribution is the weak link",
+              "AT&C losses; Revamped Distribution Sector Scheme (2021)"
+            ],
+            [
+              "Roads",
+              "Carry most freight and passengers; highway building pace high",
+              "Bharatmala; hybrid annuity awards"
+            ],
+            [
+              "Railways",
+              "Capacity-constrained trunk routes; freight share has fallen over decades",
+              "Dedicated Freight Corridors; National Rail Plan aim of 45% freight share by 2030"
+            ],
+            [
+              "Ports and shipping",
+              "Turnaround time improved; draft, hinterland links and transhipment gaps",
+              "Sagarmala (2015); Vadhavan port approved 2024"
+            ],
+            [
+              "Airports",
+              "Fast traffic growth; PPP at large airports; regional links through UDAN",
+              "Greenfield Airports Policy 2008"
+            ],
+            [
+              "Logistics",
+              "Cost assessed at about 8% of GDP on newer estimates; modal mix skewed to road",
+              "National Logistics Policy; Unified Logistics Interface Platform"
+            ],
+            [
+              "Urban and digital",
+              "Metro, water and sanitation backlogs; telecom and digital public infrastructure are strengths",
+              "Smart Cities Mission; BharatNet; 5G from 2022"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Rakesh Mohan Committee",
+              "1996",
+              "Commercialisation; private participation"
+            ],
+            [
+              "Electricity Act",
+              "2003",
+              "Competition in power"
+            ],
+            [
+              "Sagarmala",
+              "2015",
+              "Port-led development"
+            ],
+            [
+              "Bibek Debroy Committee",
+              "2015",
+              "Railway restructuring"
+            ],
+            [
+              "UDAN",
+              "2016",
+              "Regional air connectivity"
+            ],
+            [
+              "National Infrastructure Pipeline",
+              "2019",
+              "Project list of ₹111 lakh crore"
+            ],
+            [
+              "Coalition for Disaster Resilient Infrastructure",
+              "2019",
+              "India-led body on resilient assets"
+            ],
+            [
+              "PM Gati Shakti",
+              "2021",
+              "Integrated planning platform"
+            ],
+            [
+              "National Logistics Policy",
+              "2022",
+              "Cost and LPI targets"
+            ],
+            [
+              "DPIIT-NCAER logistics cost assessment",
+              "2023",
+              "About 8% of GDP, below older estimates of 13-14%"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "capex",
+              "claim": "Central capital expenditure, Budget 2026-27",
+              "value": "₹12.2 lakh crore, about 3.1% of GDP",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "nonfossil",
+              "claim": "Non-fossil installed power capacity",
+              "value": "300.5 GW of about 552 GW total on 31 July 2026 (over 54%)",
+              "as_of": "2026-07-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Central Electricity Authority; MNRE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Distribution companies",
+              "text": "Tariffs below cost, subsidy arrears and losses weaken the whole power chain."
+            },
+            {
+              "label": "Land and clearances",
+              "text": "Acquisition, forest and utility-shifting delays cause time and cost overruns."
+            },
+            {
+              "label": "Financing",
+              "text": "Heavy reliance on the budget; private investment yet to recover fully."
+            },
+            {
+              "label": "Modal imbalance",
+              "text": "Road-heavy freight raises cost and emissions."
+            },
+            {
+              "label": "Urban finance",
+              "text": "Municipal bodies cannot fund or maintain assets from own revenue."
+            },
+            {
+              "label": "Maintenance and safety",
+              "text": "New build favoured over upkeep; bridge collapses and rail accidents draw attention to asset quality."
+            },
+            {
+              "label": "Climate resilience",
+              "text": "Assets exposed to floods, heat and cyclones; transmission needed for renewables."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Record capital expenditure; PM Gati Shakti; National Logistics Policy; fifty-year capex loans to States."
+            },
+            {
+              "label": "Done",
+              "text": "RDSS smart metering; Green Energy Corridors; Kavach train-protection roll-out."
+            },
+            {
+              "label": "Kelkar Committee, 2015",
+              "text": "Better risk sharing and independent regulation to bring private capital back."
+            },
+            {
+              "label": "Debroy Committee",
+              "text": "Independent rail regulator; accounting reform; private train operations."
+            },
+            {
+              "label": "Fifteenth Finance Commission",
+              "text": "Tie urban grants to property-tax and service-level reform."
+            },
+            {
+              "label": "Resilience",
+              "text": "Build to CDRI standards; plan transmission and storage with renewable capacity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"India's infrastructure challenge has shifted from building assets to making them work as a system.\" Discuss with reference to energy and transport. (15 marks)",
+          "steps": [
+            "Intro: capital expenditure of ₹12.2 lakh crore; National Infrastructure Pipeline; Gati Shakti.",
+            "Asset creation: highways, renewables, airports, freight corridors.",
+            "System gaps in energy: distribution losses and finances; transmission and storage for renewables.",
+            "System gaps in transport: modal mix, first- and last-mile links to ports, logistics cost.",
+            "Enablers: integrated planning (Gati Shakti), National Logistics Policy, regulators, user charges, maintenance budgets.",
+            "Conclusion: returns on new assets depend on institutions that price, maintain and connect them.",
+            "For 10 marks: one paragraph each for energy and transport, then enablers."
+          ],
+          "answer": "Assets are being built at record pace; their pay-off depends on fixing distribution, intermodal links, maintenance and the finances of the bodies that run them."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: role of infrastructure in inclusive growth; wants cost, access and regional effects."
+            },
+            {
+              "angle": "Examine: problems of the power distribution sector; wants losses, tariffs, reform schemes."
+            },
+            {
+              "angle": "Evaluate: PM Gati Shakti and the National Logistics Policy; wants what integrated planning changes."
+            },
+            {
+              "angle": "Analyse: reviving railway freight share; wants freight corridors, tariffs, terminals."
+            },
+            {
+              "angle": "Comment: port-led development; wants Sagarmala components and hinterland links."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

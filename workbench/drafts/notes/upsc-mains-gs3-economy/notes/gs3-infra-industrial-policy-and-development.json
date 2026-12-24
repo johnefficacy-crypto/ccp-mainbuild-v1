@@ -1,0 +1,380 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-infra-industrial-policy-and-development",
+  "title": "Industrial policy: from licensing to incentives, and its effect on growth",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Industry, Infrastructure and Investment Models",
+    "topic_id": "6aa37e76-dc98-4e85-8b5f-4717d422fc2e",
+    "microtopic_id": "46074ad9-2254-4c6c-8959-30fb921b8df4",
+    "microtopic_name": "Industrial policy and development"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Industrial Policy Resolutions, 1948 and 1956",
+    "Statement on Industrial Policy, 24 July 1991",
+    "Industries (Development and Regulation) Act, 1951",
+    "National Manufacturing Policy, 2011",
+    "Department for Promotion of Industry and Internal Trade: Production Linked Incentive scheme notifications, 2020-21"
+  ],
+  "one_line": "Industrial policy moved from state control (1948-1990) to liberalisation in 1991 and, since 2014, to targeted incentives; manufacturing's share has nevertheless stayed in the mid-teens against a 25% goal.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "ipr56",
+      "prompt": "What did the Industrial Policy Resolution, 1956 do?",
+      "answer": "Sorted industries into Schedule A (17, State monopoly), Schedule B (12, State-led) and the rest for private enterprise; called the 'economic constitution'.",
+      "section_key": "core"
+    },
+    {
+      "key": "nip91",
+      "prompt": "List the main changes of the 1991 policy.",
+      "answer": "Licensing abolished for all but a short list; public-sector reservation cut from 17 to 8 (now 2); MRTP asset limits removed; automatic approval for foreign equity up to 51%.",
+      "section_key": "core"
+    },
+    {
+      "key": "reserved",
+      "prompt": "Which industries remain reserved for the public sector?",
+      "answer": "Atomic energy and railway operations (the latter with private participation in specified activities).",
+      "section_key": "core"
+    },
+    {
+      "key": "nmp",
+      "prompt": "What did the National Manufacturing Policy, 2011 target?",
+      "answer": "Manufacturing at 25% of GDP and 100 million additional jobs, through National Investment and Manufacturing Zones.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "pli",
+      "prompt": "How does a production-linked incentive work?",
+      "answer": "A firm gets 4-6% (varying by sector) of incremental sales over a base year for about five years; 14 sectors, outlay ₹1.97 lakh crore.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "mrtp",
+      "prompt": "What replaced the MRTP Act, 1969?",
+      "answer": "The Competition Act, 2002: it regulates anti-competitive conduct and combinations, not size as such.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "janvishwas",
+      "prompt": "What did the Jan Vishwas Act, 2023 do?",
+      "answer": "Decriminalised 183 provisions across 42 central Acts to ease compliance.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Policy dates and MSME limits are in the Prelims note 'Industrial policy, IIP and core industries, MSME definitions'."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Control era",
+              "text": "**IPR 1948** (mixed economy); **IDRA 1951** (licensing); **IPR 1956**; MRTP Act **1969**; FERA **1973**."
+            },
+            {
+              "label": "Early easing",
+              "text": "Policy statements of **1977** (small industry, district centres) and **1980**; broad-banding in **1985**."
+            },
+            {
+              "label": "1991",
+              "text": "Delicensing; public-sector dereservation; foreign investment and technology; MRTP limits removed."
+            },
+            {
+              "label": "Since 2014",
+              "text": "**Make in India (2014)**, **Startup India (2016)**, **Atmanirbhar Bharat (2020)**, **PLI (2020)**, **PM Gati Shakti (2021)**."
+            },
+            {
+              "label": "Today's licence list",
+              "text": "Tobacco products, defence and aerospace equipment, industrial explosives, hazardous chemicals."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Growth effect, pre-1991",
+              "Built a diversified base and capital-goods capacity; also high costs, shortages and low productivity",
+              "IPR 1956; 'licence-permit raj'"
+            ],
+            [
+              "Growth effect, post-1991",
+              "Competition, quality and consumer choice improved; services grew faster than manufacturing",
+              "Manufacturing share of GVA in the mid-teens"
+            ],
+            [
+              "Targeted incentives",
+              "PLI ties support to output and scale; mobile phones and pharmaceuticals lead",
+              "14 PLI sectors"
+            ],
+            [
+              "Protection debate",
+              "Tariffs and quality-control orders shield domestic firms; critics see higher input costs and weaker exports",
+              "Tariff increases since 2018"
+            ],
+            [
+              "Small firms",
+              "Reservation for small-scale industry ended in 2015; threshold effects discourage growth",
+              "MSME definition revised 2020 and 2025"
+            ],
+            [
+              "Ease of doing business",
+              "Decriminalisation, single-window clearances, labour codes",
+              "Jan Vishwas Act 2023; labour codes in force 2025"
+            ],
+            [
+              "Regional spread",
+              "Corridors and parks to move industry beyond a few States",
+              "National Industrial Corridor Development Programme"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Industrial Policy Resolution",
+              "1948",
+              "Mixed economy; four categories"
+            ],
+            [
+              "IDRA",
+              "1951",
+              "Licensing framework"
+            ],
+            [
+              "Industrial Policy Resolution",
+              "1956",
+              "Schedules A, B, C"
+            ],
+            [
+              "MRTP Act",
+              "1969",
+              "Control of large houses"
+            ],
+            [
+              "New Industrial Policy",
+              "1991",
+              "Liberalisation"
+            ],
+            [
+              "Competition Act",
+              "2002",
+              "Conduct-based regulation"
+            ],
+            [
+              "National Manufacturing Policy",
+              "2011",
+              "25% target; NIMZs"
+            ],
+            [
+              "Make in India",
+              "2014",
+              "Investment and ease of doing business"
+            ],
+            [
+              "PLI schemes",
+              "2020",
+              "Output-linked subsidy"
+            ],
+            [
+              "Jan Vishwas Act",
+              "2023",
+              "Decriminalisation of minor offences"
+            ],
+            [
+              "National Manufacturing Mission (Budget 2025-26)",
+              "2025",
+              "Policy support across small, medium and large units"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pli",
+              "claim": "PLI schemes",
+              "value": "14 sectors; total outlay ₹1.97 lakh crore",
+              "as_of": "2021-09-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "DPIIT; NITI Aayog"
+            },
+            {
+              "key": "msme-def",
+              "claim": "MSME classification from 1 April 2025",
+              "value": "Investment up to ₹2.5, 25 and 125 crore; turnover up to ₹10, 100 and 500 crore",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of MSME"
+            },
+            {
+              "key": "labour",
+              "claim": "Labour codes",
+              "value": "All four in force from 21 November 2025; central rules notified 8 May 2026",
+              "as_of": "2026-05-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Labour and Employment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Stagnant share",
+              "text": "Manufacturing has not reached the 25% goal set in 2011."
+            },
+            {
+              "label": "Import dependence",
+              "text": "Electronics components, active pharmaceutical ingredients, solar cells; assembly-led value addition."
+            },
+            {
+              "label": "Cost disadvantages",
+              "text": "Logistics, power tariffs for industry, land and compliance costs."
+            },
+            {
+              "label": "Scale",
+              "text": "Dominance of micro units; few mid-sized firms."
+            },
+            {
+              "label": "Incentive design",
+              "text": "PLI uptake uneven across sectors; fiscal cost and questions on domestic value added."
+            },
+            {
+              "label": "Skills and R&D",
+              "text": "Low private research spending; skill mismatch."
+            },
+            {
+              "label": "Policy stability",
+              "text": "Frequent tariff and standards changes complicate investment planning."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "PLI; corporate tax of 15% for new manufacturers (2019); National Logistics Policy 2022; PM MITRA parks; labour codes."
+            },
+            {
+              "label": "Done",
+              "text": "India Semiconductor Mission (2021); twelve industrial smart cities approved in 2024."
+            },
+            {
+              "label": "National Manufacturing Policy",
+              "text": "Zones with integrated infrastructure, easier exit, skill and technology funds."
+            },
+            {
+              "label": "Economic Survey 2024-25",
+              "text": "State-level deregulation of land, building and labour rules to cut small firms' costs."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Join global value chains: lower input tariffs, large coastal employment zones."
+            },
+            {
+              "label": "Institutional",
+              "text": "Announce a consolidated industrial policy statement to replace the 1991 text."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Trace the changes in India's industrial policy since 1991 and examine their effect on industrial growth. (15 marks)",
+          "steps": [
+            "Intro: pre-1991 regime: IPR 1956, licensing, MRTP; the 1991 statement as the break.",
+            "Phase 1, 1991-2010: delicensing, dereservation, FDI, tariff cuts; competition and productivity gains.",
+            "Phase 2, 2011 onwards: National Manufacturing Policy, Make in India, PLI, Atmanirbhar Bharat: the State returns as promoter.",
+            "Effects: diversified, competitive industry and export successes; share of manufacturing flat, jobs limited, import-dependent sectors.",
+            "Why: factor-market and infrastructure constraints outlasted product-market reform.",
+            "Conclusion and way forward: costs of doing business, scale, skills; incentives as a bridge, not a substitute.",
+            "For 10 marks: merge the two phases into one chronology."
+          ],
+          "answer": "Policy freed industry in 1991 and now steers it with incentives; growth has followed where costs fell, which is why factor-market reform remains decisive."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: effects of liberalisation on industrial growth; wants gains and the stagnant manufacturing share."
+            },
+            {
+              "angle": "Critically evaluate: PLI schemes; wants design, sector results, fiscal and value-added concerns."
+            },
+            {
+              "angle": "Discuss: is India returning to protectionism; wants tariff trend, both readings."
+            },
+            {
+              "angle": "Analyse: why Make in India has not raised manufacturing's share; wants structural constraints."
+            },
+            {
+              "angle": "Compare: IPR 1956 and the 1991 policy; wants role of State, private and foreign capital."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

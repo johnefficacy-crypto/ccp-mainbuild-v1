@@ -1,0 +1,398 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-eco-recent-industry-infrastructure-manufacturing",
+  "title": "Recent developments: industry, infrastructure and manufacturing economics",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Indian Economy: Planning, Resource Mobilization and Inclusive Growth",
+    "topic_id": "a0e48396-f946-44a9-b63f-e897ebf72178",
+    "microtopic_id": "2958a963-1280-41ca-9c2f-7fd6b4202b93",
+    "microtopic_name": "Recent developments: industry, infrastructure & manufacturing economics"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Union Budget 2026-27: Budget Speech and Budget at a Glance",
+    "MoSPI press notes on the 2022-23 base national accounts series (27 February 2026) and Provisional Estimates 2025-26 (29 May 2026)",
+    "GST Council, 56th meeting recommendations, 3 September 2025",
+    "Union Budget 2025-26 Speech (National Manufacturing Mission)",
+    "Economic Survey 2025-26, Ministry of Finance"
+  ],
+  "one_line": "Growth of 7.7% in 2025-26 was led by public capital spending and services; manufacturing policy now rests on PLI, a National Manufacturing Mission and simpler GST, with private investment still the missing piece.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "growth",
+      "prompt": "What was real GDP growth in 2025-26?",
+      "answer": "7.7% on the Provisional Estimates in the 2022-23 base series.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "base",
+      "prompt": "What changed in national accounts in 2026?",
+      "answer": "The base year moved from 2011-12 to 2022-23 on 27 February 2026, with new data sources such as GST records.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "nmm",
+      "prompt": "What is the National Manufacturing Mission?",
+      "answer": "Announced in Budget 2025-26 to give policy support, governance and monitoring for small, medium and large industry under Make in India, with a clean-tech focus.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "gst",
+      "prompt": "How did GST change in September 2025?",
+      "answer": "Rates were merged mainly into 5% and 18%, with 40% for sin and luxury goods, from 22 September 2025.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "capex",
+      "prompt": "What is the capital-expenditure strategy?",
+      "answer": "High central capital spending plus fifty-year interest-free loans to States, to crowd in private investment.",
+      "section_key": "core"
+    },
+    {
+      "key": "core",
+      "prompt": "What do the eight core industries indicate?",
+      "answer": "They form 40.27% of the Index of Industrial Production and signal the direction of industrial activity.",
+      "section_key": "core"
+    },
+    {
+      "key": "nonfossil",
+      "prompt": "Which energy milestone was crossed in 2025?",
+      "answer": "Non-fossil sources passed 50% of installed power capacity in June 2025, five years ahead of the 2030 pledge.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Growth model",
+              "text": "Public capital expenditure-led since 2020-21, to crowd in private investment."
+            },
+            {
+              "label": "Manufacturing aim",
+              "text": "**25%** of GDP (National Manufacturing Policy, 2011); share in the mid-teens."
+            },
+            {
+              "label": "Instruments",
+              "text": "**PLI (14 sectors)**, PM Gati Shakti, National Logistics Policy, labour codes, GST simplification."
+            },
+            {
+              "label": "Indicators",
+              "text": "IIP, **eight core industries (40.27%)**, PMI, GST collections, capacity utilisation (RBI OBICUS)."
+            },
+            {
+              "label": "Measurement",
+              "text": "National accounts on the **2022-23 base** from February 2026."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Theme",
+            "What is happening",
+            "Anchor"
+          ],
+          "rows": [
+            [
+              "Public investment",
+              "Budget capital spending near record levels; States supported by long-term loans",
+              "₹12.2 lakh crore in 2026-27"
+            ],
+            [
+              "Private investment",
+              "Corporate balance sheets are strong; fresh capacity addition cautious amid trade uncertainty",
+              "RBI capacity-utilisation surveys"
+            ],
+            [
+              "Manufacturing",
+              "Electronics, automobiles and pharmaceuticals lead; labour-intensive sectors face tariff headwinds",
+              "PLI; mobile phone exports"
+            ],
+            [
+              "Tax reform",
+              "Fewer GST slabs lower rates on consumer goods and inputs",
+              "56th GST Council meeting"
+            ],
+            [
+              "Energy transition",
+              "Renewable capacity rising faster than grid and storage",
+              "50% non-fossil capacity reached June 2025"
+            ],
+            [
+              "Logistics",
+              "Freight corridors, port capacity and multimodal parks",
+              "National Logistics Policy 2022"
+            ],
+            [
+              "Statistics",
+              "New base years for GDP, CPI and IIP",
+              "2022-23 GDP series"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Background item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "National Manufacturing Policy",
+              "2011",
+              "25% target"
+            ],
+            [
+              "Make in India",
+              "2014",
+              "Investment promotion"
+            ],
+            [
+              "PLI schemes",
+              "2020",
+              "14 sectors; ₹1.97 lakh crore"
+            ],
+            [
+              "PM Gati Shakti",
+              "2021",
+              "Integrated infrastructure planning"
+            ],
+            [
+              "India Semiconductor Mission",
+              "2021",
+              "₹76,000 crore incentive"
+            ],
+            [
+              "National Logistics Policy",
+              "2022",
+              "Logistics cost and LPI goals"
+            ],
+            [
+              "National Manufacturing Mission",
+              "2025",
+              "Umbrella for manufacturing policy"
+            ],
+            [
+              "GST rate rationalisation",
+              "2025",
+              "Two main slabs"
+            ],
+            [
+              "Labour codes in force",
+              "2025",
+              "Compliance reform"
+            ],
+            [
+              "New GDP series (base 2022-23)",
+              "2026",
+              "Rebased sector shares"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gdp",
+              "claim": "Real GDP growth, 2025-26",
+              "value": "7.7% (Provisional Estimates, 2022-23 base series)",
+              "as_of": "2026-05-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NSO, MoSPI"
+            },
+            {
+              "key": "capex",
+              "claim": "Central capital expenditure, Budget 2026-27",
+              "value": "₹12.2 lakh crore, about 3.1% of GDP; effective capital expenditure 4.4%",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "nonfossil",
+              "claim": "Non-fossil installed power capacity",
+              "value": "300.5 GW of about 552 GW on 31 July 2026 (over 54%)",
+              "as_of": "2026-07-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Central Electricity Authority; MNRE"
+            },
+            {
+              "key": "gst",
+              "claim": "GST rate structure",
+              "value": "Mainly 5% and 18%, with 40% on sin and luxury goods, from 22 September 2025",
+              "as_of": "2025-09-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "GST Council"
+            },
+            {
+              "key": "nmp2",
+              "claim": "National Monetisation Pipeline 2.0",
+              "value": "Launched 23 February 2026; potential about ₹16.72 lakh crore over 2025-26 to 2029-30",
+              "as_of": "2026-02-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NITI Aayog"
+            },
+            {
+              "key": "labour",
+              "claim": "Labour codes",
+              "value": "In force from 21 November 2025; central rules notified 8 May 2026",
+              "as_of": "2026-05-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Labour and Employment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Private capex",
+              "text": "Investment by firms has not kept pace with profits and public spending."
+            },
+            {
+              "label": "External headwinds",
+              "text": "Tariffs abroad and cheap imports at home squeeze labour-intensive and metal sectors."
+            },
+            {
+              "label": "Uneven PLI results",
+              "text": "Strong in electronics and pharmaceuticals; slow in textiles, batteries and some others."
+            },
+            {
+              "label": "Jobs",
+              "text": "Capital-intensive growth adds few factory jobs relative to the workforce."
+            },
+            {
+              "label": "Grid and storage",
+              "text": "Renewable capacity outpaces transmission; curtailment in some States."
+            },
+            {
+              "label": "State capacity",
+              "text": "Project execution and deregulation differ widely across States."
+            },
+            {
+              "label": "Data transition",
+              "text": "Comparisons across the old and new series need care."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Record capital spending; GST simplification; labour codes; National Manufacturing Mission; second monetisation pipeline."
+            },
+            {
+              "label": "Done",
+              "text": "Quality-control-order review and customs tariff simplification announced in recent Budgets."
+            },
+            {
+              "label": "Economic Survey 2024-25",
+              "text": "Deregulation by States; lower cost of compliance for MSMEs."
+            },
+            {
+              "label": "Trade",
+              "text": "Use the new FTAs to place Indian plants inside partner supply chains."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Integration with global value chains; large-scale employment zones."
+            },
+            {
+              "label": "Energy",
+              "text": "Transmission, storage and market reform to absorb renewables."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Public investment has carried India's recent growth; the next phase depends on private manufacturing investment.\" Discuss. (15 marks)",
+          "steps": [
+            "Intro: growth of 7.7% in 2025-26; capital expenditure of ₹12.2 lakh crore.",
+            "Role of public investment: infrastructure build-out, crowding-in intent, States' capex loans.",
+            "State of manufacturing: share in the mid-teens; PLI gains in electronics; weak labour-intensive sectors.",
+            "Why private investment lags: demand uncertainty, global tariffs, regulatory cost, imports.",
+            "Policy: National Manufacturing Mission, GST simplification, labour codes, logistics, deregulation by States.",
+            "Conclusion: fiscal limits make private investment the necessary next engine; policy must lower costs and risk.",
+            "For 10 marks: merge the first two body heads."
+          ],
+          "answer": "Public capital spending built the platform; durable growth and jobs now require private manufacturing investment drawn in by lower costs and policy certainty."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: public capex-led growth; wants rationale, results, limits."
+            },
+            {
+              "angle": "Examine: performance of PLI across sectors; wants where it worked and why not elsewhere."
+            },
+            {
+              "angle": "Analyse: effect of GST rationalisation on industry; wants demand, inverted duties, revenue."
+            },
+            {
+              "angle": "Comment: new GDP series; wants why base revision matters and cautions."
+            },
+            {
+              "angle": "Evaluate: India's energy transition for industry; wants capacity milestone and grid constraints."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

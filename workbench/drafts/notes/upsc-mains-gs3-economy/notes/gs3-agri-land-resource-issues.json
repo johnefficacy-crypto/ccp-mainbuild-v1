@@ -1,0 +1,349 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-agri-land-resource-issues",
+  "title": "Land resource issues: degradation, fragmentation and competing uses",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Agriculture",
+    "topic_id": "33995851-9a9c-48b7-8904-110bb83152b5",
+    "microtopic_id": "25e83c40-2433-4a40-b97f-b77cb08c5179",
+    "microtopic_name": "Land resource issues"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Space Applications Centre (ISRO), Desertification and Land Degradation Atlas of India, 2021",
+    "Department of Land Resources, Wastelands Atlas of India, 2019",
+    "Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013",
+    "United Nations Convention to Combat Desertification: New Delhi Declaration, COP14, 2019",
+    "Jagpal Singh v. State of Punjab (Supreme Court, 2011)"
+  ],
+  "one_line": "Nearly 30% of India's land is degrading while holdings shrink and cities, industry and energy compete for farmland; land policy must restore soil, secure commons and plan land use.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "degraded",
+      "prompt": "How much of India's land is degraded?",
+      "answer": "97.85 million hectares, 29.77% of the geographical area, in 2018-19 (ISRO atlas, 2021).",
+      "section_key": "core"
+    },
+    {
+      "key": "ldn",
+      "prompt": "What restoration commitment has India made?",
+      "answer": "To restore 26 million hectares of degraded land by 2030, raised from 21 million at UNCCD COP14 in New Delhi (2019).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "causes",
+      "prompt": "Which processes cause most degradation?",
+      "answer": "Water erosion first, then vegetation degradation and wind erosion.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "npk",
+      "prompt": "What is the recommended NPK use ratio?",
+      "answer": "4:2:1; actual use is skewed towards nitrogen because urea is priced far below other fertilisers.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "larr",
+      "prompt": "What consent does the LARR Act, 2013 require?",
+      "answer": "70% of affected families for public-private partnership projects and 80% for private projects, plus a social impact assessment.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "jagpal",
+      "prompt": "What did Jagpal Singh (2011) direct?",
+      "answer": "States must evict illegal occupants of village common lands and restore them to the gram sabha.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "waste",
+      "prompt": "How much land is wasteland?",
+      "answer": "55.76 million hectares, 16.96% of the geographical area (Wastelands Atlas, 2019).",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Scale",
+              "text": "**97.85 million ha (29.77%)** degraded; **55.76 million ha** wasteland."
+            },
+            {
+              "label": "Legal frame",
+              "text": "Land and land improvement: **Entry 18, State List**; acquisition: **Entry 42, Concurrent List**; **LARR Act, 2013**."
+            },
+            {
+              "label": "Holdings",
+              "text": "Average **1.08 ha**; division continues with each generation."
+            },
+            {
+              "label": "Global pledge",
+              "text": "Land degradation neutrality by **2030** (SDG 15.3); **26 million ha** restoration."
+            },
+            {
+              "label": "Land use",
+              "text": "Net sown area about 141 million ha, flat for decades; growth must come from intensity and yield."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Degradation",
+              "Water and wind erosion, salinity, waterlogging, loss of vegetation",
+              "ISRO atlas: highest shares in Rajasthan, Maharashtra, Gujarat"
+            ],
+            [
+              "Soil health",
+              "Nitrogen overuse, low organic carbon, micronutrient deficiency",
+              "Soil Health Card scheme (2015); NPK ratio 4:2:1"
+            ],
+            [
+              "Fragmentation",
+              "Uneconomic plots; boundary land lost; disputes",
+              "Agriculture Census 2015-16"
+            ],
+            [
+              "Diversion",
+              "Urban growth, highways, industry and solar parks take cultivable land",
+              "LARR Act 2013: limits on acquiring multi-cropped irrigated land"
+            ],
+            [
+              "Commons",
+              "Grazing land, tanks and village forests encroached or reallocated",
+              "Jagpal Singh (2011)"
+            ],
+            [
+              "Water link",
+              "Canal seepage causes waterlogging; over-pumping causes subsidence and salinity",
+              "Indira Gandhi Canal command"
+            ],
+            [
+              "Tribal and forest land",
+              "Shifting cultivation, mining and unsettled rights",
+              "Forest Rights Act, 2006"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Drought Prone Areas Programme",
+              "1973-74",
+              "Early area development approach"
+            ],
+            [
+              "National Wastelands Development Board",
+              "1985",
+              "Institutional focus on wasteland"
+            ],
+            [
+              "UN Convention to Combat Desertification",
+              "1994",
+              "India ratified 1996"
+            ],
+            [
+              "Integrated Watershed Management Programme",
+              "2009",
+              "Now watershed component of PMKSY"
+            ],
+            [
+              "Jagpal Singh v. State of Punjab",
+              "2011",
+              "Protection of village commons"
+            ],
+            [
+              "LARR Act",
+              "2013",
+              "Consent, social impact assessment, rehabilitation"
+            ],
+            [
+              "Soil Health Card scheme",
+              "2015",
+              "Plot-level nutrient advice"
+            ],
+            [
+              "UNCCD COP14, New Delhi",
+              "2019",
+              "26 million ha pledge"
+            ],
+            [
+              "ISRO Desertification Atlas",
+              "2021",
+              "Data: 29.77% degraded"
+            ],
+            [
+              "Green Credit Programme",
+              "2023",
+              "Plantation on degraded land"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "forest",
+              "claim": "Forest and tree cover",
+              "value": "25.17% of geographical area; forest cover alone 21.76% (India State of Forest Report 2023)",
+              "as_of": "2024-12-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Forest Survey of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "No national land-use policy",
+              "text": "The 2013 draft was not adopted; land-use decisions are sectoral and ad hoc."
+            },
+            {
+              "label": "Perverse pricing",
+              "text": "Urea and power subsidies encourage practices that degrade soil and water."
+            },
+            {
+              "label": "Weak commons governance",
+              "text": "Panchayats lack records and powers to protect common land."
+            },
+            {
+              "label": "Acquisition disputes",
+              "text": "Delay, litigation and distrust on both sides; State amendments diluted consent clauses in some cases."
+            },
+            {
+              "label": "Data gaps",
+              "text": "Land-use statistics and cadastral maps are dated."
+            },
+            {
+              "label": "Climate stress",
+              "text": "More intense rain and drought accelerate erosion and desertification."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Watershed Development Component of PMKSY 2.0; Soil Health Cards; neem-coated urea; PM-PRANAM (2023) to reduce chemical fertiliser."
+            },
+            {
+              "label": "Done",
+              "text": "Digitised land records; Green Credit Programme; Aravalli Green Wall initiative (2023)."
+            },
+            {
+              "label": "UNCCD commitment",
+              "text": "Restore 26 million ha by 2030 through watershed, agroforestry and pasture work."
+            },
+            {
+              "label": "National Agroforestry Policy, 2014",
+              "text": "Trees on farms to rebuild soil and income."
+            },
+            {
+              "label": "Draft National Land Utilisation Policy, 2013",
+              "text": "Zone land by suitability; protect prime farmland."
+            },
+            {
+              "label": "Second ARC and Haque Committee",
+              "text": "Empower local bodies over commons; legal leasing so fallow land is cultivated."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Land degradation and fragmentation together threaten India's agricultural future. Analyse the causes and suggest a strategy. (15 marks)",
+          "steps": [
+            "Intro: 29.77% of land degraded (ISRO 2021); average holding 1.08 ha.",
+            "Degradation: erosion, salinity, nutrient imbalance; policy causes (urea price, free power).",
+            "Fragmentation: inheritance, weak consolidation, leasing bans; effect on mechanisation and credit.",
+            "Competing uses: urbanisation, infrastructure, energy; commons shrinking (Jagpal Singh).",
+            "Strategy: watershed and agroforestry; soil-based nutrient pricing; leasing and FPO-based pooling; land-use planning; LARR safeguards.",
+            "Conclusion: tie restoration to the 26 million ha pledge and local institutions.",
+            "For 10 marks: drop competing uses to one line in the strategy."
+          ],
+          "answer": "Land is degrading and dividing at once; restoration, pooling of operations and planned land use must proceed together."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Analyse: causes and consequences of land degradation; wants ISRO data and policy-induced causes."
+            },
+            {
+              "angle": "Discuss: desertification and India's international commitments; wants UNCCD, LDN, 26 million ha."
+            },
+            {
+              "angle": "Examine: fragmentation of holdings; wants effects and remedies short of forced consolidation."
+            },
+            {
+              "angle": "Critically examine: diversion of agricultural land for development; wants LARR provisions and food-security concern."
+            },
+            {
+              "angle": "Suggest: a national land-use policy; wants zoning, commons, role of panchayats."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
