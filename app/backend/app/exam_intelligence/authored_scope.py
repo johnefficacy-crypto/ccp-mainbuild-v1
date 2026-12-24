@@ -91,6 +91,10 @@ EXAM_TOPIC_KEYS: dict[str, str] = {
     "national-rbi-assistant": "bank",
     "national-sbi-clerk-junior-associate": "bank",
     "sbi-po": "bank",
+    # SCOPE-RBIB-1 (G1): Phase I General Awareness draws the same topics, once
+    # the section maps the two subjects. No Computer Knowledge (G2): it is
+    # unkeyed, and no RBI Grade B section maps it.
+    "rbi-grade-b": "bank",
 }
 
 #: Subjects whose topics are shared across exam bodies and carry no

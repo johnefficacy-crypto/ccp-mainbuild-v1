@@ -4,7 +4,7 @@ K1: computer-knowledge is body-agnostic, so an exam draws CK topics only when on
 of its sections maps the subject (primary or secondary). K2: the 7 banking slugs
 hold topic key "bank". K3 (operator, scripts/scope_bank_1.py) appends "bank" to
 the Banking / Financial Awareness topics that carry "ifsca". K5: IFSCA, SEBI,
-PFRDA, NABARD and RBI Grade B resolve exactly as before.
+PFRDA and NABARD resolve exactly as before (RBI Grade B joined in SCOPE-RBIB-1).
 """
 from __future__ import annotations
 
@@ -104,9 +104,10 @@ def test_regulators_unchanged(slug, key, want):
     assert _eligible(slug) == want
 
 
-def test_rbi_grade_b_unchanged_no_key_no_banking_topics():
-    assert scope.topic_key_for_exam_slug("rbi-grade-b") is None
-    assert _eligible("rbi-grade-b") == set()                 # GK section, but no GK topic in this world
+def test_rbi_grade_b_draws_banking_and_fa_but_no_ck():
+    """SCOPE-RBIB-1 gave RBI Grade B the key; its own tests are in test_scope_rbib_1.py."""
+    assert scope.topic_key_for_exam_slug("rbi-grade-b") == "bank"
+    assert _eligible("rbi-grade-b") == {"t-bank", "t-fa"}
 
 
 def test_nabard_keyed_topics_unchanged_but_its_ck_section_now_draws_ck():

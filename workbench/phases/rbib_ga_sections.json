@@ -1,0 +1,20 @@
+{
+ "ticket": "SCOPE-RBIB-1",
+ "endpoint": "POST /api/admin/exam-intelligence-cms/exam-phase-sections/{section_id}/subjects (payload: subject_slugs, dry_run)",
+ "notes": [
+  "RBI Grade B has no pattern pack (BLOCKED-SOURCE: Information Handout), so its Phase I General Awareness section gets its secondary subjects through the CMS endpoint.",
+  "section_id is null because this file was prepared without database access: step 2 of docs/runbooks/scope-rbib-1.md reads it with SQL.",
+  "Do not add computer-knowledge: RBI Grade B has no Computer Knowledge section (G2).",
+  "When an rbi-grade-b pack is written, its Phase I General Awareness section must list these subjects as secondaries: a pack commit replaces the section's whole subject list."
+ ],
+ "sections": [
+  {
+   "exam_slug": "rbi-grade-b",
+   "exam_cycle_id": "0e74fc02-06b0-48fe-9810-47f9dd813fb9",
+   "phase_slug": "phase-i",
+   "primary_subject_slug": "general-awareness",
+   "section_id": null,
+   "add_subject_slugs": ["banking", "financial-awareness"]
+  }
+ ]
+}
