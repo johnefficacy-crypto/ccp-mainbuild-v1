@@ -16,7 +16,6 @@ jest.mock("../../lib/api", () => ({
   },
 }));
 
-jest.mock("../../features/study/components/PlanChangeLogCard", () => () => null);
 jest.mock("../../features/study/components/PlanByTopic", () => () => null);
 jest.mock("../../features/study/components/ExamCycleTimeline", () => () => null);
 

@@ -25,7 +25,6 @@ jest.mock(
 // Heavy sibling cards make their own fetches; stub to isolate NextActionCard.
 jest.mock("../../features/study/components/ExamCycleTimeline", () => () => null);
 jest.mock("../../features/study/components/ExamJourneyCard", () => () => null);
-jest.mock("../../features/study/components/PlanChangeLogCard", () => () => null);
 jest.mock("../../shared/components/HowItWorksHeaderButton", () => () => null);
 
 // eslint-disable-next-line global-require

@@ -11,7 +11,7 @@ import ExamTimeline from "./exam-timeline/ExamTimeline";
 import PlannedVsActualChart from "./PlannedVsActualChart";
 import CycleSubjectProgress from "./CycleSubjectProgress";
 import PlanRiskFlags from "./PlanRiskFlags";
-import { RegenTriggerStrip } from "./PlanChangeLogCard";
+import RegenTriggerStrip from "./RegenTriggerStrip";
 
 const STATUS_TONE = {
   ahead: { tone: "sage", label: "Ahead" },

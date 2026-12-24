@@ -6,7 +6,6 @@ jest.mock("../../lib/api", () => ({
   api: { get: jest.fn(), post: jest.fn() },
 }));
 jest.mock("../../features/study/components/ExamCycleTimeline", () => () => null);
-jest.mock("../../features/study/components/PlanChangeLogCard", () => () => null);
 
 import { pickNextAction, formatDueRelative } from "./StudyHome";
 
