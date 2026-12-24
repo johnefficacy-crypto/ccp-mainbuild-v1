@@ -1,0 +1,351 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-con-directive-principles",
+  "title": "Directive Principles: the welfare agenda, its implementation and limits",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Indian Constitution",
+    "topic_id": "d9659825-4cb8-4cbc-8433-ac51db23b96c",
+    "microtopic_id": "3054faef-da32-471c-8112-1970f79c1dbc",
+    "microtopic_name": "Directive Principles of State Policy"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Part IV, Articles 36 to 51",
+    "Constituent Assembly Debates, November 1948 (Ambedkar on Directive Principles)",
+    "National Commission to Review the Working of the Constitution, Report (2002)",
+    "NCERT Class XI, Indian Constitution at Work, chapter 2"
+  ],
+  "one_line": "Part IV is non-justiciable but 'fundamental in the governance of the country'; it has been implemented through legislation and through Article 21, yet uneven State capacity keeps many directives unmet.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "art37",
+      "prompt": "What does Article 37 say?",
+      "answer": "Directive Principles are not enforceable by any court but are fundamental in governance, and the State has a duty to apply them in making laws.",
+      "section_key": "core"
+    },
+    {
+      "key": "source",
+      "prompt": "Where were the Directive Principles borrowed from?",
+      "answer": "The Irish Constitution of 1937; the form also follows the 'Instrument of Instructions' of the 1935 Act.",
+      "section_key": "core"
+    },
+    {
+      "key": "added42",
+      "prompt": "Which directives did the 42nd Amendment add?",
+      "answer": "Articles 39A (legal aid), 43A (workers' participation), 48A (environment), and a recast 39(f) on children.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "art45",
+      "prompt": "How did the 86th Amendment change Article 45?",
+      "answer": "It now covers early childhood care and education up to age six; ages 6 to 14 moved to Article 21A.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "art43b",
+      "prompt": "Which directive is the newest?",
+      "answer": "Article 43B on cooperative societies, added by the 97th Amendment, 2011.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "art44",
+      "prompt": "What does Article 44 direct?",
+      "answer": "The State shall endeavour to secure a uniform civil code throughout the territory of India.",
+      "section_key": "issues"
+    },
+    {
+      "key": "art40",
+      "prompt": "Which directive led to the 73rd Amendment?",
+      "answer": "Article 40: organisation of village panchayats as units of self-government.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Directive Principles are **instructions to the State** on social and economic policy. Ambedkar called them a 'novel feature': governments answer for them **to the electorate**, not to courts."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Anchor",
+              "text": "Part IV, Articles 36 to 51; 'State' has the Article 12 meaning."
+            },
+            {
+              "label": "Common grouping",
+              "text": "Socialistic (38, 39, 39A, 41, 42, 43, 43A, 47), Gandhian (40, 43, 43B, 46, 47, 48), liberal-intellectual (44, 45, 48, 48A, 49, 50, 51)."
+            },
+            {
+              "label": "Outside Part IV",
+              "text": "Article 335 (claims of SCs and STs to services), 350A (mother-tongue instruction), 351 (Hindi)."
+            },
+            {
+              "label": "Protected laws",
+              "text": "Article 31C shields laws giving effect to Article 39(b) and (c) from challenge under Articles 14 and 19."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'Directive Principles (Part IV) and Fundamental Duties (Part IVA)'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Welfare State",
+              "Minimise inequalities in income, status and opportunity",
+              "Article 38(2), added by the 44th Amendment"
+            ],
+            [
+              "Economic democracy",
+              "Ownership of material resources to serve the common good",
+              "Article 39(b), (c); bank nationalisation, land reform"
+            ],
+            [
+              "Labour",
+              "Living wage, humane conditions, maternity relief",
+              "Articles 42, 43; Code on Wages 2019"
+            ],
+            [
+              "Local democracy",
+              "Village panchayats",
+              "Article 40; 73rd Amendment 1992"
+            ],
+            [
+              "Health and nutrition",
+              "Raise nutrition and public health as a primary duty",
+              "Article 47; National Food Security Act 2013"
+            ],
+            [
+              "Justice system",
+              "Free legal aid; judiciary separate from executive",
+              "Articles 39A, 50; Legal Services Authorities Act 1987"
+            ],
+            [
+              "Foreign policy",
+              "International peace, respect for treaty obligations",
+              "Article 51"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Irish Constitution",
+              "1937",
+              "Source; originally from the Spanish Republic's constitution"
+            ],
+            [
+              "B. N. Rau",
+              "1947",
+              "Proposed dividing rights into justiciable and non-justiciable"
+            ],
+            [
+              "State of Madras v. Champakam Dorairajan",
+              "1951",
+              "Directives subordinate to Fundamental Rights"
+            ],
+            [
+              "Kesavananda Bharati v. State of Kerala",
+              "1973",
+              "Parts III and IV are complementary"
+            ],
+            [
+              "Minerva Mills v. Union of India",
+              "1980",
+              "Balance between the two Parts is a basic feature"
+            ],
+            [
+              "Unni Krishnan v. State of Andhra Pradesh",
+              "1993",
+              "Article 45 read into Article 21: education up to 14"
+            ],
+            [
+              "MGNREGA",
+              "2005",
+              "Article 41, right to work, given statutory form"
+            ],
+            [
+              "Ninety-seventh Amendment",
+              "2011",
+              "Article 43B, cooperatives"
+            ],
+            [
+              "Uttarakhand Uniform Civil Code Act",
+              "2024",
+              "First State law made under the Article 44 direction since the Constitution began"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-mgnrega",
+              "claim": "Statute now giving effect to the Article 41 work guarantee",
+              "value": "VB-G RAM G Act, 2025 (125 days), which replaced MGNREGA, 2005; in force 1 July 2026",
+              "as_of": "2026-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Rural Development"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "No sanction",
+              "text": "Non-implementation has no legal consequence; K. T. Shah called them 'a cheque payable when able'."
+            },
+            {
+              "label": "Resource constraint",
+              "text": "Most directives need money; States with weak revenue lag."
+            },
+            {
+              "label": "Vagueness",
+              "text": "Terms like 'living wage' and 'common good' leave wide discretion."
+            },
+            {
+              "label": "Federal strain",
+              "text": "Many subjects are in the State List but Central schemes drive spending."
+            },
+            {
+              "label": "Uniform civil code",
+              "text": "Supporters cite gender justice and national integration; opponents cite Article 25, minority and tribal customary law; the 21st Law Commission (2018) called it 'neither necessary nor desirable at this stage'."
+            },
+            {
+              "label": "Prohibition and cow protection",
+              "text": "Articles 47 and 48 raise livelihood and personal-liberty objections."
+            },
+            {
+              "label": "Outdated balance",
+              "text": "Critics from both left and right question the mix of Gandhian and socialist aims."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done, by statute",
+              "text": "RTE 2009, NFSA 2013, MGNREGA 2005 and its 2025 successor, Maternity Benefit (Amendment) Act 2017, Legal Services Authorities Act 1987."
+            },
+            {
+              "label": "Done, by amendment",
+              "text": "73rd and 74th (Article 40), 86th (Articles 21A and 45), 97th (Article 43B)."
+            },
+            {
+              "label": "Done, by courts",
+              "text": "Directives used to give content to Article 21 and to judge reasonableness of restrictions."
+            },
+            {
+              "label": "NCRWC (2002)",
+              "text": "A body to review implementation periodically; rename Part IV 'Directive Principles of State Policy and Action'."
+            },
+            {
+              "label": "NCRWC (2002)",
+              "text": "Report to Parliament on progress towards the right to work, health, food, education."
+            },
+            {
+              "label": "Fiscal",
+              "text": "Outcome budgeting linked to specific directives."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Directive Principles are not mere pious declarations.\" Evaluate with reference to their implementation since 1950. (15 marks)",
+          "steps": [
+            "Intro: Article 37; Ambedkar's 'instrument of instructions'.",
+            "Legislative record: land reform, panchayats, legal aid, MGNREGA, NFSA, RTE.",
+            "Constitutional record: amendments adding 39A, 43A, 43B, 48A, 21A.",
+            "Judicial record: read into Article 21; balance as basic structure (Minerva Mills).",
+            "Gaps: Article 44, Article 47 nutrition outcomes, living wage, equal pay.",
+            "Conclusion: political and judicial enforcement has made them operative, though unevenly.",
+            "For 10 marks: one example per record, two gaps."
+          ],
+          "answer": "Though unenforceable, the Directive Principles have set the agenda of legislation and constitutional interpretation, and their real weakness is fiscal and administrative, not legal."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Evaluate: implementation of Directive Principles; wants laws matched to articles."
+            },
+            {
+              "angle": "Discuss: relevance in a liberalised economy; wants Article 39 versus market reforms."
+            },
+            {
+              "angle": "Critically examine: uniform civil code; wants Article 44, Law Commission 2018 and both sides."
+            },
+            {
+              "angle": "Analyse: should some directives be made justiciable; wants RTE as precedent and the capacity objection."
+            },
+            {
+              "angle": "Comment: Gandhian principles today; wants panchayats, cooperatives, cottage industry."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

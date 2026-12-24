@@ -1,0 +1,360 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-inst-governor-cm-state-legislature",
+  "title": "Governor, Chief Minister and State Legislature: discretion and its abuse",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Union and State Executive, Legislature and Judiciary",
+    "topic_id": "1df24f52-5774-44bf-b961-c53c030176b3",
+    "microtopic_id": "21b8574b-4143-4333-9d38-d916fd1035a2",
+    "microtopic_name": "The Governor, Chief Minister, Advocate-General, and State Legislature"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 153 to 167, 168 to 213, and 356",
+    "Shamsher Singh v. State of Punjab (1974); Nabam Rebia v. Deputy Speaker (2016); B. P. Singhal v. Union of India (2010)",
+    "Commission on Centre-State Relations (Sarkaria), Report (1988)",
+    "Commission on Centre-State Relations (Punchhi), Report (2010)"
+  ],
+  "one_line": "The Governor is a constitutional head bound by the State Cabinet's advice except in narrow areas of discretion; disputes over government formation and assent to Bills have made the office the main federal flashpoint.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "appoint",
+      "prompt": "How is the Governor appointed and for how long?",
+      "answer": "By the President (Article 155); five-year term but holds office during the President's pleasure (Article 156).",
+      "section_key": "core"
+    },
+    {
+      "key": "art163",
+      "prompt": "What does Article 163 say on discretion?",
+      "answer": "The Governor acts on ministerial advice except where the Constitution requires discretion; the Governor's decision on whether a matter is discretionary is final.",
+      "section_key": "core"
+    },
+    {
+      "key": "art200",
+      "prompt": "What options does Article 200 give on a Bill?",
+      "answer": "Assent, withhold, return (if not a Money Bill) for reconsideration, or reserve for the President; a returned Bill passed again must be assented to.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "singhal",
+      "prompt": "What did B. P. Singhal (2010) hold?",
+      "answer": "A Governor cannot be removed for being out of sync with the Union government's ideology; removal must not be arbitrary or mala fide.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "rebia",
+      "prompt": "What did Nabam Rebia (2016) hold?",
+      "answer": "The Governor cannot summon, prorogue or dissolve the House without ministerial advice; discretion is limited to what the Constitution specifies.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "councils",
+      "prompt": "How is a Legislative Council created or abolished?",
+      "answer": "Parliament by ordinary law after the Assembly passes a resolution by special majority (Article 169).",
+      "section_key": "core"
+    },
+    {
+      "key": "advgen",
+      "prompt": "What is the Advocate-General's position?",
+      "answer": "Appointed by the Governor (Article 165); qualified to be a High Court judge; may speak in the legislature without a vote (Article 177).",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The State executive mirrors the Union's: a **nominal Governor**, a **Chief Minister** who commands the Assembly's majority (Article 164), and a Council collectively responsible to it. The difference is that the Governor is **appointed by the Union** and has **stated discretion**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Discretion in text",
+              "text": "Reserving Bills (200), reporting failure of constitutional machinery (356), Sixth Schedule and Article 371 functions."
+            },
+            {
+              "label": "Situational discretion",
+              "text": "Inviting a Chief Minister in a hung Assembly; testing majority; dissolution."
+            },
+            {
+              "label": "State legislature",
+              "text": "Unicameral in most States; Council has only delaying power."
+            },
+            {
+              "label": "Ordinances",
+              "text": "Article 213."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'Governor and the State executive: Articles 153 to 167, 200 and 213'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Dual role",
+              "Constitutional head of the State and link with the Union",
+              "Sarkaria: must be a 'detached figure'"
+            ],
+            [
+              "Government formation",
+              "Choice of whom to invite decides outcomes",
+              "Goa and Manipur 2017; Karnataka 2018; Maharashtra 2019"
+            ],
+            [
+              "Floor test",
+              "Majority is tested in the House, not in Raj Bhavan",
+              "S. R. Bommai (1994); Shivraj Singh Chouhan (2020)"
+            ],
+            [
+              "Assent to Bills",
+              "No time limit in the text; 'as soon as possible' for return",
+              "Articles 200, 201"
+            ],
+            [
+              "Removal",
+              "Pleasure doctrine limited by non-arbitrariness",
+              "B. P. Singhal (2010)"
+            ],
+            [
+              "Chancellor",
+              "Governor as university Chancellor under State laws; States legislating to change it",
+              "Statutory, not constitutional, role"
+            ],
+            [
+              "Second chamber",
+              "Councils seen as either revising bodies or parking places",
+              "Six States have one"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Shamsher Singh v. State of Punjab",
+              "1974",
+              "Governor acts on advice"
+            ],
+            [
+              "S. R. Bommai v. Union of India",
+              "1994",
+              "Floor test; review of Article 356"
+            ],
+            [
+              "B. P. Singhal v. Union of India",
+              "2010",
+              "Limits on removal"
+            ],
+            [
+              "Nabam Rebia v. Deputy Speaker",
+              "2016",
+              "Limits on discretion over the House"
+            ],
+            [
+              "State of Tamil Nadu v. Governor of Tamil Nadu",
+              "2025",
+              "Governor cannot withhold assent indefinitely or reserve a re-passed Bill"
+            ],
+            [
+              "First ARC",
+              "1969",
+              "Guidelines for Governors' discretion"
+            ],
+            [
+              "Rajamannar Committee",
+              "1971",
+              "Consult the State on appointment"
+            ],
+            [
+              "Sarkaria Commission",
+              "1988",
+              "Eminent outsider, not recently active in politics"
+            ],
+            [
+              "Punchhi Commission",
+              "2010",
+              "Fixed five-year tenure; removal by Assembly resolution; six-month limit on Bills"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-reference",
+              "claim": "Advisory opinion on timelines for assent (Special Reference No. 1 of 2025)",
+              "value": "No judicially fixed timelines and no deemed assent; prolonged unexplained inaction open to limited review",
+              "as_of": "2025-11-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Supreme Court of India"
+            },
+            {
+              "key": "p-councils",
+              "claim": "States with a Legislative Council",
+              "value": "Six: Andhra Pradesh, Bihar, Karnataka, Maharashtra, Telangana, Uttar Pradesh",
+              "as_of": "2019-10-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Legislative Department"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Appointment",
+              "text": "Retired politicians of the ruling party at the Centre are often chosen; no consultation with the Chief Minister is required."
+            },
+            {
+              "label": "Partisan discretion",
+              "text": "Inviting the smaller formation, delaying floor tests, or recommending President's Rule."
+            },
+            {
+              "label": "Bills kept pending",
+              "text": "Tamil Nadu, Kerala, Punjab and Telangana approached the Supreme Court between 2023 and 2025."
+            },
+            {
+              "label": "Other view",
+              "text": "Governors and the Union argue that the office must guard against unconstitutional State laws and report honestly."
+            },
+            {
+              "label": "Weak legislatures",
+              "text": "Assemblies sit for few days; budgets pass with little debate; ordinances are frequent."
+            },
+            {
+              "label": "Speaker's role",
+              "text": "Delay in defection petitions decides government survival."
+            },
+            {
+              "label": "Legislative Councils",
+              "text": "Created and abolished for political convenience."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Supreme Court (2023, 2025)",
+              "text": "A Governor cannot veto by inaction; a Bill returned and re-passed must receive assent."
+            },
+            {
+              "label": "Supreme Court advisory opinion (2025)",
+              "text": "Courts cannot prescribe timelines or deem assent, though prolonged inaction is reviewable."
+            },
+            {
+              "label": "Sarkaria Commission",
+              "text": "Appoint a person from outside the State after consulting its Chief Minister."
+            },
+            {
+              "label": "Punchhi Commission",
+              "text": "Six months to decide on a Bill; impeachment-style removal."
+            },
+            {
+              "label": "NCRWC (2002)",
+              "text": "A committee of the Prime Minister, Home Minister, Speaker and Chief Minister to select Governors."
+            },
+            {
+              "label": "State legislatures",
+              "text": "Minimum sittings; committee systems on the central pattern."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The office of Governor has become the weakest link in Indian federalism.\" Critically examine in the light of recent judicial pronouncements. (15 marks)",
+          "steps": [
+            "Intro: Articles 153, 155, 163; design as a link.",
+            "Areas of controversy: appointment and removal, government formation, Article 356, assent to Bills.",
+            "Judicial correction: Bommai, Singhal, Nabam Rebia, 2023 and 2025 rulings.",
+            "Other side: constitutional sentinel role; reservation of Bills as federal check.",
+            "Reforms: Sarkaria, Punchhi, NCRWC.",
+            "Conclusion: bind discretion by convention and timelines, keep the office.",
+            "For 10 marks: two controversies, two cases, two reforms."
+          ],
+          "answer": "The Governor's office strains federalism when discretion substitutes for ministerial advice; the cure lies in appointment conventions and time-bound decisions, not abolition."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: discretionary powers of the Governor; wants Article 163 and case limits."
+            },
+            {
+              "angle": "Discuss: Governor's power over Bills; wants Article 200 options and the 2023-25 rulings."
+            },
+            {
+              "angle": "Analyse: need for Legislative Councils; wants Article 169 and both views."
+            },
+            {
+              "angle": "Comment: Sarkaria and Punchhi on appointment and removal; wants specific recommendations."
+            },
+            {
+              "angle": "Evaluate: Chief Minister's position relative to the Prime Minister's; wants similarities and the Governor factor."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

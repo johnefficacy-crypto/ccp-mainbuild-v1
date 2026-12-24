@@ -1,0 +1,361 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-inst-constitutional-bodies-ec-upsc-fc",
+  "title": "Constitutional bodies I: Election Commission, Public Service Commissions, Finance Commission",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Union and State Executive, Legislature and Judiciary",
+    "topic_id": "1df24f52-5774-44bf-b961-c53c030176b3",
+    "microtopic_id": "a2c93b38-f280-4559-9e54-5a26dc6cb93c",
+    "microtopic_name": "Constitutional bodies"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 324 to 329; 315 to 323; 280 and 281",
+    "Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023",
+    "Anoop Baranwal v. Union of India (2023); T. N. Seshan v. Union of India (1995)",
+    "Report of the Fifteenth Finance Commission (2020)"
+  ],
+  "one_line": "The Election Commission, the Public Service Commissions and the Finance Commission are insulated by the Constitution so that elections, recruitment and fiscal transfers stay outside day-to-day executive control.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "art324",
+      "prompt": "What does Article 324 vest in the Election Commission?",
+      "answer": "Superintendence, direction and control of elections to Parliament, State legislatures and the offices of President and Vice-President.",
+      "section_key": "core"
+    },
+    {
+      "key": "cec-remove",
+      "prompt": "How are the CEC and other Commissioners removed?",
+      "answer": "CEC: like a Supreme Court judge. Others: only on the CEC's recommendation (Article 324(5)).",
+      "section_key": "core"
+    },
+    {
+      "key": "act2023",
+      "prompt": "Who selects Election Commissioners under the 2023 Act?",
+      "answer": "A committee of the Prime Minister, a Union Cabinet Minister and the Leader of the Opposition in the Lok Sabha.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "baranwal",
+      "prompt": "What did Anoop Baranwal (2023) direct?",
+      "answer": "Until Parliament legislated, selection by the Prime Minister, Leader of the Opposition and the Chief Justice of India.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "upsc",
+      "prompt": "How independent is the UPSC?",
+      "answer": "Members removable only on the Supreme Court's finding (Article 317); expenses charged; Chairman ineligible for further government employment (319). Its advice is not binding.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "fc",
+      "prompt": "What does the Finance Commission recommend?",
+      "answer": "Tax devolution, grants-in-aid under Article 275, and measures to augment State funds for panchayats and municipalities (Article 280).",
+      "section_key": "core"
+    },
+    {
+      "key": "fc-term",
+      "prompt": "How often is a Finance Commission constituted?",
+      "answer": "Every five years or earlier, by the President; a Chairman and four members.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "These bodies draw authority **directly from the Constitution**, so their powers cannot be reduced by ordinary law. Per guide 9.7 this sheet covers three; the second sheet covers the CAG, law officers, the three National Commissions and the GST Council."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Election Commission",
+              "text": "Article 324; multi-member since 1993; decisions by majority."
+            },
+            {
+              "label": "UPSC and State PSCs",
+              "text": "Articles 315 to 323; recruitment to services, consultation on promotions and discipline (320)."
+            },
+            {
+              "label": "Finance Commission",
+              "text": "Articles 280 and 281; quasi-judicial 'balancing wheel of fiscal federalism'."
+            },
+            {
+              "label": "Reports",
+              "text": "UPSC and Finance Commission reports are laid before Parliament with an action-taken memorandum."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims notes 'Constitutional bodies: who appoints, for how long, and how removed' and 'Elections: Part XV, Election Commission and Representation of the People Acts'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Appointment",
+              "Executive-dominated selection is the main independence concern",
+              "2023 Act replaced the Chief Justice with a Cabinet Minister"
+            ],
+            [
+              "Security of tenure",
+              "Unequal protection within the Election Commission",
+              "Article 324(5) proviso"
+            ],
+            [
+              "Powers of the EC",
+              "Plenary where law is silent, but subject to valid law",
+              "Mohinder Singh Gill (1978)"
+            ],
+            [
+              "Model Code of Conduct",
+              "Consensus-based, no statutory force, enforced through Article 324",
+              "In use since 1960s; consolidated 1991"
+            ],
+            [
+              "UPSC",
+              "Merit recruitment; advisory only; government must explain non-acceptance to Parliament",
+              "Article 323"
+            ],
+            [
+              "State PSCs",
+              "Paper leaks, vacancies and litigation erode trust",
+              "Members appointed by Governor, removed by President"
+            ],
+            [
+              "Finance Commission",
+              "Vertical and horizontal sharing; terms of reference set by the Union",
+              "15th FC used 2011 population with a demographic-performance offset"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "T. N. Seshan v. Union of India",
+              "1995",
+              "Multi-member Commission upheld; CEC is first among equals"
+            ],
+            [
+              "Mohinder Singh Gill v. CEC",
+              "1978",
+              "Article 324 is a reservoir of power where law is silent"
+            ],
+            [
+              "Anoop Baranwal v. Union of India",
+              "2023",
+              "Independent selection committee until a law is made"
+            ],
+            [
+              "Association for Democratic Reforms v. ECI",
+              "2024",
+              "Plea for full VVPAT count rejected; safeguards added"
+            ],
+            [
+              "Dinesh Goswami Committee",
+              "1990",
+              "Electoral reform; appointment of Commissioners"
+            ],
+            [
+              "Law Commission, 255th Report",
+              "2015",
+              "Collegium for appointments; equal protection for all Commissioners"
+            ],
+            [
+              "Fourteenth Finance Commission",
+              "2015",
+              "Devolution raised to 42%"
+            ],
+            [
+              "Fifteenth Finance Commission",
+              "2020",
+              "41% after Jammu and Kashmir's reorganisation; performance grants"
+            ],
+            [
+              "Second ARC, 10th Report",
+              "2008",
+              "Limit PSC role to recruitment; reform State PSCs"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-cec",
+              "claim": "Chief Election Commissioner",
+              "value": "Gyanesh Kumar, in office since 19 February 2025",
+              "as_of": "2025-02-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Election Commission of India"
+            },
+            {
+              "key": "p-fc16",
+              "claim": "Finance Commission whose award is in force",
+              "value": "Sixteenth (Chairman Arvind Panagariya); 2026-27 to 2030-31; devolution 41%",
+              "as_of": "2026-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Finance Commission of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Selection of Commissioners",
+              "text": "Critics say a 2:1 government majority weakens perceived neutrality; the Government says Parliament has now legislated as Article 324(2) envisaged. A challenge is pending."
+            },
+            {
+              "label": "Enforcement asymmetry",
+              "text": "Complaints of uneven action on Model Code violations."
+            },
+            {
+              "label": "Electoral rolls and EVMs",
+              "text": "Recurrent trust deficits despite court-endorsed safeguards."
+            },
+            {
+              "label": "No bar on post-retirement office",
+              "text": "For Election Commissioners."
+            },
+            {
+              "label": "UPSC",
+              "text": "Advice ignored without consequence; lateral entry outside the Commission's normal route."
+            },
+            {
+              "label": "Finance Commission",
+              "text": "No permanent secretariat; Union-set terms of reference; cesses shrink the pool it divides."
+            },
+            {
+              "label": "State Finance Commissions",
+              "text": "Irregular and weak, so the local-body mandate of Article 280(3)(bb) and (c) suffers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Law Commission (2015)",
+              "text": "Same removal protection for all Election Commissioners; an independent secretariat."
+            },
+            {
+              "label": "Goswami Committee",
+              "text": "Statutory backing for parts of the Model Code."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Collegium headed by the Prime Minister with the Speaker, Leader of the Opposition, Law Minister and Deputy Chairman of the Rajya Sabha."
+            },
+            {
+              "label": "Finance Commission",
+              "text": "Permanent secretariat; coordination with the GST Council."
+            },
+            {
+              "label": "State PSCs",
+              "text": "National standards for selection of members; technology against leaks; Public Examinations (Prevention of Unfair Means) Act, 2024."
+            },
+            {
+              "label": "Parliament",
+              "text": "Debate UPSC and Finance Commission reports on the floor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The independence of constitutional bodies depends as much on the manner of appointment as on security of tenure.\" Discuss with reference to the Election Commission of India. (15 marks)",
+          "steps": [
+            "Intro: Article 324; why insulation matters.",
+            "Tenure safeguards: removal of CEC; charged expenditure; gaps for other Commissioners.",
+            "Appointment: executive practice, Anoop Baranwal (2023), the 2023 Act.",
+            "Debate: government's legislative competence versus perceived neutrality.",
+            "Functional independence: Model Code, rolls, EVM-VVPAT, own secretariat.",
+            "Reforms: Law Commission 255th Report, Goswami.",
+            "Conclusion: process that inspires cross-party confidence.",
+            "For 10 marks: drop functional detail."
+          ],
+          "answer": "Tenure protects a Commissioner once appointed, but public trust is decided earlier, by who selects and how; both need cross-party credibility."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: independence of the Election Commission; wants appointment, removal, finances."
+            },
+            {
+              "angle": "Critically examine: the 2023 appointment law; wants Baranwal and both positions."
+            },
+            {
+              "angle": "Evaluate: role of the Finance Commission in fiscal federalism; wants Article 280 and recent criteria."
+            },
+            {
+              "angle": "Analyse: UPSC as guardian of merit; wants Articles 317 to 320 and limits."
+            },
+            {
+              "angle": "Comment: statutory status for the Model Code; wants ECI's own reservation about delay."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+# REVIEW: UPSC Mains GS2 revision notes (run MAINS-GS2)
+
+Built 2026-12-24. 20 of 84 units written. No web access in this run: every fact is from memory or carried from the Prelims neighbour notes, as marked below.
+
+## Notes
+
+| card_code | unit | words | min | visuals |
+|---|---|---|---|---|
+| `gs2-con-historical-evolution` | Historical evolution | 995 | 7 | 0 |
+| `gs2-con-preamble` | Preamble | 908 | 7 | 0 |
+| `gs2-con-fundamental-rights` | Fundamental Rights | 920 | 7 | 0 |
+| `gs2-con-directive-principles` | Directive Principles of State Policy | 971 | 7 | 0 |
+| `gs2-con-fundamental-duties` | Fundamental Duties | 886 | 6 | 0 |
+| `gs2-con-fundamental-rights-vs-dpsps` | Fundamental Rights vs DPSPs | 912 | 7 | 1 drawn |
+| `gs2-con-amendment-process` | Amendment process | 935 | 7 | 1 drawn |
+| `gs2-con-citizenship` | Citizenship | 971 | 7 | 0 |
+| `gs2-con-separation-of-powers` | Separation of powers | 896 | 6 | 0 |
+| `gs2-con-union-and-states` | Union and states | 970 | 7 | 0 |
+| `gs2-con-101st-amendment-gst` | 101st Amendment (GST) | 911 | 7 | 0 |
+| `gs2-con-comparative-constitutionalism` | Comparative constitutionalism | 908 | 7 | 0 |
+| `gs2-inst-the-president` | The President | 951 | 7 | 0 |
+| `gs2-inst-vice-president-and-prime-minister` | Vice-President and Prime Minister | 949 | 7 | 0 |
+| `gs2-inst-council-of-ministers-ag-parliament` | Council of Ministers, Attorney General of India, and Parliament | 895 | 6 | 0 |
+| `gs2-inst-governor-cm-state-legislature` | The Governor, Chief Minister, Advocate-General, and State Legislature | 995 | 7 | 0 |
+| `gs2-inst-the-judiciary` | The Judiciary | 935 | 7 | 0 |
+| `gs2-inst-constitutional-bodies-ec-upsc-fc` | Constitutional bodies | 980 | 7 | 0 |
+| `gs2-inst-constitutional-bodies-cag-ag-commissions` | Constitutional Bodies | 951 | 7 | 0 |
+| `gs2-inst-statutory-regulatory-quasi-judicial-bodies` | Statutory/regulatory/quasi-judicial bodies | 905 | 7 | 0 |
+
+## Facts to verify
+
+### A. Figure blocks
+
+24 entries, each with `as_of` and `stale_by`. Rows marked **(P)** repeat a value already asserted in a Prelims neighbour note and need the same check; they were not independently confirmed here.
+
+| note | claim | value written | as_of | stale_by | check with |
+|---|---|---|---|---|---|
+| `gs2-con-directive-principles` | **(P)** Statute now giving effect to the Article 41 work guarantee | VB-G RAM G Act, 2025 (125 days), which replaced MGNREGA, 2005; in force 1 July 2026 | 2026-07-01 | 2027-06-01 | Ministry of Rural Development |
+| `gs2-con-amendment-process` | **(P)** Latest Constitution Amendment Act in force | 106th Amendment Act, 2023 (women's reservation) | 2023-09-28 | 2027-03-31 | Legislative Department, Ministry of Law and Justice |
+| `gs2-con-amendment-process` | **(P)** Constitution (132nd Amendment) Bill, 2026 | Passed by both Houses in December 2026; State ratification and assent awaited | 2026-12-03 | 2027-03-31 | Lok Sabha Secretariat |
+| `gs2-con-citizenship` | **(P)** Status of challenges to the Citizenship (Amendment) Act, 2019 | Rules notified 11 March 2024; petitions pending in the Supreme Court | 2024-03-11 | 2027-06-01 | Ministry of Home Affairs; Supreme Court of India |
+| `gs2-con-citizenship` | **(P)** Immigration and Foreigners Act, 2025 | In force 1 September 2025; replaces four older laws including the Foreigners Act, 1946 | 2025-09-01 | 2027-06-01 | Ministry of Home Affairs |
+| `gs2-con-union-and-states` | **(P)** States' share in the divisible pool, 2026-27 to 2030-31 | 41% (Sixteenth Finance Commission, chaired by Arvind Panagariya) | 2026-02-01 | 2027-06-01 | Finance Commission of India; Ministry of Finance |
+| `gs2-con-union-and-states` | **(P)** Supreme Court on timelines for assent under Articles 200 and 201 | No court-fixed timelines or deemed assent; prolonged inaction reviewable (Special Reference 1 of 2025) | 2025-11-20 | 2027-06-01 | Supreme Court of India |
+| `gs2-con-101st-amendment-gst` | GST rate structure after the Council's 56th meeting | 5% and 18% main slabs; 40% on select luxury and sin goods; effective 22 September 2025 | 2025-09-22 | 2027-06-01 | GST Council; Central Board of Indirect Taxes and Customs |
+| `gs2-con-101st-amendment-gst` | Gross GST collection, 2024-25 | About ₹22.08 lakh crore | 2025-04-01 | 2027-04-30 | Ministry of Finance (monthly GST release) |
+| `gs2-inst-the-president` | **(P)** President of India | Droupadi Murmu, 15th President, in office since 25 July 2022; term ends July 2027 | 2022-07-25 | 2027-06-01 | President's Secretariat |
+| `gs2-inst-vice-president-and-prime-minister` | **(P)** Vice-President of India | C. P. Radhakrishnan, in office since 12 September 2025 | 2025-09-12 | 2027-06-01 | Vice-President's Secretariat |
+| `gs2-inst-vice-president-and-prime-minister` | **(P)** Constitution (130th Amendment) Bill, 2025 (ministers in custody for 30 days on serious charges lose office) | Before a Joint Parliamentary Committee; not passed | 2026-07-17 | 2027-03-31 | Lok Sabha Secretariat |
+| `gs2-inst-council-of-ministers-ag-parliament` | **(P)** Deputy Speaker of the Lok Sabha | Office vacant since June 2019 | 2026-06-01 | 2027-06-01 | Lok Sabha Secretariat |
+| `gs2-inst-council-of-ministers-ag-parliament` | **(P)** Attorney General for India | R. Venkataramani | 2025-10-01 | 2027-06-01 | Ministry of Law and Justice |
+| `gs2-inst-governor-cm-state-legislature` | **(P)** Advisory opinion on timelines for assent (Special Reference No. 1 of 2025) | No judicially fixed timelines and no deemed assent; prolonged unexplained inaction open to limited review | 2025-11-20 | 2027-06-01 | Supreme Court of India |
+| `gs2-inst-governor-cm-state-legislature` | **(P)** States with a Legislative Council | Six: Andhra Pradesh, Bihar, Karnataka, Maharashtra, Telangana, Uttar Pradesh | 2019-10-31 | 2027-06-01 | Legislative Department |
+| `gs2-inst-the-judiciary` | **(P)** Sanctioned strength of the Supreme Court, including the Chief Justice | 38, raised from 34 in 2026 | 2026-10-01 | 2027-06-01 | Department of Justice |
+| `gs2-inst-the-judiciary` | **(P)** Chief Justice of India | Justice Surya Kant, 53rd Chief Justice, since 24 November 2025 | 2025-11-24 | 2027-02-15 | Supreme Court of India |
+| `gs2-inst-the-judiciary` | Cases pending in all courts | More than 5 crore, about 85% of them in district and subordinate courts | 2025-01-01 | 2027-04-30 | National Judicial Data Grid |
+| `gs2-inst-constitutional-bodies-ec-upsc-fc` | **(P)** Chief Election Commissioner | Gyanesh Kumar, in office since 19 February 2025 | 2025-02-19 | 2027-06-01 | Election Commission of India |
+| `gs2-inst-constitutional-bodies-ec-upsc-fc` | **(P)** Finance Commission whose award is in force | Sixteenth (Chairman Arvind Panagariya); 2026-27 to 2030-31; devolution 41% | 2026-04-01 | 2027-06-01 | Finance Commission of India |
+| `gs2-inst-constitutional-bodies-cag-ag-commissions` | **(P)** Comptroller and Auditor General of India | K. Sanjay Murthy, in office since 21 November 2024 | 2024-11-21 | 2027-06-01 | Office of the CAG |
+| `gs2-inst-statutory-regulatory-quasi-judicial-bodies` | **(P)** Chairperson of the Lokpal | Justice A. M. Khanwilkar, in office since 10 March 2024 | 2024-03-10 | 2027-06-01 | Lokpal of India |
+| `gs2-inst-statutory-regulatory-quasi-judicial-bodies` | **(P)** Chairperson of the NHRC | Justice V. Ramasubramanian, appointed December 2024 | 2024-12-23 | 2027-06-01 | National Human Rights Commission |
+
+
+
+## Contested units
+
+Notes that need John's neutrality read (guide 9.6).
+
+| note | what is contested |
+|---|---|
+| `gs2-con-preamble` | Insertion of 'socialist' and 'secular' in 1976; meaning of secularism. |
+| `gs2-con-directive-principles` | Uniform civil code (Article 44); prohibition and cow protection. |
+| `gs2-con-amendment-process` | Whether the basic structure doctrine is legitimate judicial review or overreach. |
+| `gs2-con-citizenship` | Citizenship (Amendment) Act, 2019; NRC; Section 6A. |
+| `gs2-con-separation-of-powers` | Judicial activism versus overreach; collegium versus NJAC. |
+| `gs2-con-union-and-states` | Centre-State friction: Governors, fiscal centralisation, delimitation. |
+| `gs2-inst-governor-cm-state-legislature` | Governor's discretion, assent to Bills and Centre-State conflict. |
+| `gs2-inst-the-judiciary` | Collegium versus NJAC; judicial activism. |
+| `gs2-inst-constitutional-bodies-ec-upsc-fc` | Appointment of Election Commissioners; conduct of the Commission. |
+
+## Overlaps
+
+| note | neighbour note | angle taken |
+|---|---|---|
+| `gs2-con-historical-evolution` | `pre-pol-making-of-the-constitution` | Legacy and critique of the making; the Prelims note holds committees, dates and membership. |
+| `gs2-con-preamble` | `pre-pol-philosophy-of-the-constitution` | Legal status and debates; the Prelims note holds the salient features list. |
+| `gs2-con-fundamental-rights` | `pre-pol-fundamental-rights` | Interpretive trends and conflicts; the Prelims notes hold the article-by-article list. |
+| `gs2-con-fundamental-rights` | `pre-pol-right-to-life-and-personal-liberty` | Interpretive trends and conflicts; the Prelims notes hold the article-by-article list. |
+| `gs2-con-directive-principles` | `pre-pol-directive-principles-and-fundamental-duties` | Implementation record and debates; the Prelims note lists each article. |
+| `gs2-con-fundamental-duties` | `pre-pol-directive-principles-and-fundamental-duties` | Enforceability debate; the Prelims note lists the eleven duties. |
+| `gs2-con-fundamental-rights-vs-dpsps` | `pre-pol-judicial-review-and-basic-structure` | Only the rights-directives line of cases; basic structure doctrine itself is in the Prelims note. |
+| `gs2-con-amendment-process` | `pre-pol-constitutional-amendment-procedure` | Limits and critique; the Prelims note holds the list of provisions under each procedure. |
+| `gs2-con-citizenship` | `pre-pol-citizenship-and-domicile` | Constitutional debate; the Prelims note holds Articles 5 to 11 and the modes in detail. |
+| `gs2-con-separation-of-powers` | `pre-pol-judicial-review-and-basic-structure` | Inter-organ friction; the Prelims note covers judicial review doctrine. |
+| `gs2-con-union-and-states` | `pre-pol-federalism-in-india` | Working of federalism and friction points; the Prelims notes hold the article lists. |
+| `gs2-con-union-and-states` | `pre-pol-centre-state-relations` | Working of federalism and friction points; the Prelims notes hold the article lists. |
+| `gs2-con-101st-amendment-gst` | `pre-pol-centre-state-relations` | GST as a federal bargain; the Prelims note covers the whole Centre-State scheme. |
+| `gs2-con-comparative-constitutionalism` | `pre-pol-comparative-government-and-constitutions` | Comparison as argument; the Prelims note holds the borrowed-features list. |
+| `gs2-inst-the-president` | `pre-pol-president-and-union-executive` | Discretion and its limits; the Prelims note holds the articles and election arithmetic. |
+| `gs2-inst-vice-president-and-prime-minister` | `pre-pol-president-and-union-executive` | Working of the two offices; the Prelims notes hold the articles. |
+| `gs2-inst-vice-president-and-prime-minister` | `pre-pol-prime-minister-and-council-of-ministers` | Working of the two offices; the Prelims notes hold the articles. |
+| `gs2-inst-council-of-ministers-ag-parliament` | `pre-pol-parliament-composition-and-procedure` | Accountability deficit; the Prelims notes hold procedure and committee lists. |
+| `gs2-inst-council-of-ministers-ag-parliament` | `pre-pol-parliamentary-committees` | Accountability deficit; the Prelims notes hold procedure and committee lists. |
+| `gs2-inst-governor-cm-state-legislature` | `pre-pol-governor-and-the-state-executive` | Controversies and reform; the Prelims note holds Articles 153 to 167, 200 and 213. |
+| `gs2-inst-the-judiciary` | `pre-pol-supreme-court-jurisdiction-and-composition` | Reform debates; the Prelims notes hold composition and jurisdiction. |
+| `gs2-inst-the-judiciary` | `pre-pol-high-courts-and-subordinate-judiciary` | Reform debates; the Prelims notes hold composition and jurisdiction. |
+| `gs2-inst-constitutional-bodies-ec-upsc-fc` | `pre-pol-constitutional-bodies` | Independence debates for three bodies; the Prelims note tabulates appointment, tenure and removal for all. |
+| `gs2-inst-constitutional-bodies-ec-upsc-fc` | `pre-pol-election-and-representation` | Independence debates for three bodies; the Prelims note tabulates appointment, tenure and removal for all. |
+| `gs2-inst-constitutional-bodies-cag-ag-commissions` | `pre-pol-constitutional-bodies` | Effectiveness of audit, law officers and safeguard commissions; the Prelims note tabulates all bodies. |
+| `gs2-inst-statutory-regulatory-quasi-judicial-bodies` | `pre-pol-statutory-and-regulatory-bodies` | Independence and accountability; the Prelims note lists each body's Act and composition. |
+
+## Catalogue defects handled (guide 9.7)
+
+| note | handling |
+|---|---|
+| `gs2-inst-constitutional-bodies-ec-upsc-fc` | Catalogue has two units with the same name; this one (a2c93b38) covers the Election Commission, UPSC and State PSCs, and the Finance Commission. |
+| `gs2-inst-constitutional-bodies-cag-ag-commissions` | Second of the two same-named units (e957f7b7): CAG, Attorney General and Advocate-General, National Commissions for SCs, STs and Backward Classes, GST Council. |
+
+## Not written
+
+- Citizens' Charters (d6ff40b9-272f-444a-9e60-d384838b263c): not reached in this run.
+- Civil-society organisations' impact on public policy formulation (7f28b657-f93d-46f9-95a5-6d24a527b8e7): not reached in this run.
+- Development process and industry (bacbe426-6d8e-404e-9fe8-ebfbf658908a): not reached in this run.
+- Digital Public Infrastructure (868b701a-e26f-4f03-9e46-827af0c3ea4e): not reached in this run.
+- e-Governance (5b9d10c3-2e41-4dfb-858c-87fcc8003436): not reached in this run.
+- Effective implementation (fc8d8e93-5816-4ea6-85b5-0071708cd692): not reached in this run.
+- Elections in India (fd4be87b-b725-45b9-b6f1-aef0037001f7): not reached in this run.
+- Government intervention (0cb65f4f-7b06-49f0-9101-dd6aee6fa9ff): not reached in this run.
+- Important aspects of governance, transparency and accountability (31af056f-6b68-465a-a7d4-457779f961fb): not reached in this run.
+- Local government and governance (42676e0a-cfef-4a7d-99eb-106cdc037eea): not reached in this run.
+- Need and importance of government policies (3ae95ca7-5883-4a49-aa03-b245b9b6500a): not reached in this run.
+- NGOs (193d656c-b542-4f7d-a950-96bd80b389be): not reached in this run.
+- Political parties in India (4f0aa90b-bb3e-4e5c-abfa-70a39be2cca7): not reached in this run.
+- Poverty, hunger and health governance (55b8a5a7-5842-4572-a518-ab91a3841a16): not reached in this run.
+- Pressure groups and formal/informal associations (12162135-681a-4e58-87f3-31cf403b3cfb): not reached in this run.
+- Recent developments: delivery mechanisms & sectoral missions (b44a1adf-7f6e-4bf6-829b-4c25b6ab9cc5): not reached in this run.
+- Recent developments: digital governance & information regimes (f0eca3c5-d9c3-4667-b9ee-05f9b2b4333e): not reached in this run.
+- Recent developments: governance indices & accountability (dcd328bc-5dab-41b3-887d-74e4b6e878fa): not reached in this run.
+- Role of civil services in a democracy (9e99f300-81e6-42e9-8acf-0061160feb6c): not reached in this run.
+- Vulnerable-sections governance (db13324d-5fe6-4343-956d-716d9a769fb1): not reached in this run.
+- Evolution and key principles of Indian foreign policy (c5596c08-4ed2-4fc7-9809-3749d1d42e1d): not reached in this run.
+- Global institutions (974077d9-8ad9-46bb-8d6d-6291436c76c3): not reached in this run.
+- Important key concepts (7601505e-390d-45cb-af61-3fb992d2b7be): not reached in this run.
+- India and Asian nations (fe28f5e5-99c3-4c9d-829c-4c38a0b6ffe3): not reached in this run.
+- India and neighbours (7036549d-c1aa-4248-84c6-45ae201bba10): not reached in this run.
+- India and other regions (d292c4db-02c2-4fe3-a392-d9ff1f83d612): not reached in this run.
+- Indian diaspora (9db64cc9-59df-4af5-b4c2-62d4ce17b119): not reached in this run.
+- Major powers (46decb7a-a9bb-4819-b8d9-0f2ec973bd38): not reached in this run.
+- Multilateral relations (e32b2fcf-7fb1-46d1-acaa-c7c7ef6cfc5b): not reached in this run.
+- Recent developments: connectivity, security & new-frontier diplomacy (c84a04cf-d06b-44cf-a39b-2d1d233835da): not reached in this run.
+- Recent developments: global governance & multilateral institutions (7fe26c02-6058-4722-96df-1d695713e41d): not reached in this run.
+- Recent developments: india's neighbourhood & regional diplomacy (eb9512da-20be-4f9a-ba53-22b93a6f176d): not reached in this run.
+- Recent developments: strategic partnerships & major-power relations (086fcfd4-93cf-4440-967d-5af19b5cdad4): not reached in this run.
+- Security challenges in the Indian Ocean Region (7f4f03e7-1290-42be-b31f-075d0dcfef49): not reached in this run.
+- 'Health for All' target vs structural health-infrastructure gaps (e586510e-b291-4d77-8981-c9f92a1ab815): not reached in this run.
+- Citizen's Charter and RTI Act (0e370af1-44dc-430b-a830-9c549d036623): not reached in this run.
+- Commissions for vulnerable groups (5edc03f7-4c97-489f-84e6-1addba136647): not reached in this run.
+- Flagship schemes: disability welfare (afea4001-492a-4401-a2a7-b11008c4df59): not reached in this run.
+- Flagship schemes: education (64459010-b436-49e6-bee3-342a383da25b): not reached in this run.
+- Flagship schemes: health (7b153952-ed72-4146-8333-aa43bfb23c27): not reached in this run.
+- Flagship schemes: minorities welfare (3d48b2dc-cfc4-4db4-907d-e2e2ff001153): not reached in this run.
+- Flagship schemes: rural/urban development (2fd16a17-baff-495d-996a-77652c3d864b): not reached in this run.
+- Flagship schemes: SC/ST welfare (3e380cef-5f2b-408a-81a8-6f44e030ab6f): not reached in this run.
+- Flagship schemes: social security (dbf9a16f-478a-44da-b964-e0263038a356): not reached in this run.
+- Flagship schemes: start-up & skill development (9cb31537-3a8c-4f8c-91b4-ad2aa5857e68): not reached in this run.
+- Flagship schemes: women-and-child welfare (0c96b38b-4e87-4438-ac6f-2ec755dcdf36): not reached in this run.
+- Health, education and human-resource services (435af0f4-9815-4df8-8fd7-4e97c563eaf4): not reached in this run.
+- Inclusive growth (b23fb7b4-e3ee-46bd-be5e-6973dc95f363): not reached in this run.
+- Performance of major welfare programmes (d0aef2ad-4b7d-4f1d-b6f9-15501c29e2ab): not reached in this run.
+- Poverty and hunger (3162e4b3-2e3b-4032-9aae-fd72895470f2): not reached in this run.
+- Recent developments: digital-economy & platform regulation (77b22ac6-87d4-4d8b-a8f9-2d35cbc80206): not reached in this run.
+- Recent developments: governance, infrastructure & consumer welfare (2872c823-a067-4f07-98a6-2cafca7bc16c): not reached in this run.
+- Recent developments: health & nutrition welfare (c7fe32a5-b647-47a2-bfd6-b35571412589): not reached in this run.
+- Recent developments: marginalised-community & rights-based welfare (ef75955e-b8c2-4243-929e-22d91c8568f7): not reached in this run.
+- The Scheduled and Tribal Areas (f02bd5b5-6727-4646-a808-52706b98c296): not reached in this run.
+- Welfare schemes by constitutional arrangement (486d9558-b45c-4b18-bd76-313104277b4a): not reached in this run.
+- Local government (aed2b8f0-5d07-43b8-8d16-9d72b34efc31): not reached in this run.
+- Ministries/Departments of government (aa599a74-9435-4fdd-a3dd-31010ff63507): not reached in this run.
+- Political dynamics (7b31789a-f9ea-4044-bb4e-d8bed7defa2f): not reached in this run.
+- Recent developments: electoral & political-process reform (8741ea6c-6ddd-4cf5-8ea2-931a4915b1ea): not reached in this run.
+- Recent developments: federalism, reservation & constitutional status (4c1a049f-93d8-44e1-ad99-ea91ebbd6fce): not reached in this run.
+- Recent developments: judiciary, rights & rule of law (83499214-66c6-447c-81dc-24f619b81279): not reached in this run.
+- Representation of People's Act (f4efc600-4ddf-41b4-91a2-e9f4642f1f95): not reached in this run.
+- Various constitutional dimensions (cc3500be-2ae9-487b-a489-1987d400414f): not reached in this run.

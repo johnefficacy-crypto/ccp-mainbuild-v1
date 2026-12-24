@@ -1,0 +1,337 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-con-historical-evolution",
+  "title": "Historical evolution of the Constitution: colonial Acts to the Constituent Assembly",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Indian Constitution",
+    "topic_id": "d9659825-4cb8-4cbc-8433-ac51db23b96c",
+    "microtopic_id": "f0ac6dfe-35bd-4579-b34d-7a95fed47598",
+    "microtopic_name": "Historical evolution"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Preamble; Articles 393 to 395",
+    "Government of India Acts, 1919 and 1935; Indian Independence Act, 1947",
+    "Constituent Assembly Debates (Lok Sabha Secretariat), especially 13 December 1946 and 25 November 1949",
+    "NCERT Class XI, Indian Constitution at Work, chapter 1"
+  ],
+  "one_line": "The Constitution grew out of 175 years of colonial statutes and a nationalist counter-tradition; it kept the 1935 administrative frame but changed its source of authority to the people.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "first-central",
+      "prompt": "Which Act first created a central executive and a Supreme Court in British India?",
+      "answer": "The Regulating Act, 1773: Governor-General of Bengal with a council of four; Supreme Court at Calcutta, 1774.",
+      "section_key": "core"
+    },
+    {
+      "key": "separate-electorate",
+      "prompt": "Which Act introduced separate electorates?",
+      "answer": "The Indian Councils Act, 1909 (Morley-Minto), for Muslims; extended to other groups in 1919 and 1935.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "dyarchy",
+      "prompt": "Where did dyarchy operate under the 1919 and 1935 Acts?",
+      "answer": "1919: in the provinces (reserved and transferred subjects). 1935: proposed at the Centre, never implemented; provinces got autonomy.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "objectives",
+      "prompt": "Who moved the Objectives Resolution and when?",
+      "answer": "Jawaharlal Nehru on 13 December 1946; adopted 22 January 1947; it became the basis of the Preamble.",
+      "section_key": "core"
+    },
+    {
+      "key": "time-taken",
+      "prompt": "How long did the Constituent Assembly take?",
+      "answer": "2 years, 11 months and 18 days: 9 December 1946 to 26 November 1949; in force 26 January 1950.",
+      "section_key": "core"
+    },
+    {
+      "key": "austin",
+      "prompt": "How did Granville Austin describe the Constitution?",
+      "answer": "As 'first and foremost a social document', made through consensus and accommodation.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "borrowed",
+      "prompt": "What did the Constitution take from the 1935 Act?",
+      "answer": "Federal scheme with three lists, office of Governor, emergency provisions, public service commissions, much administrative detail.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Two streams meet in the Constitution: **British statutes** that built the institutions (legislatures, federation, courts, services) and the **national movement** that supplied the values (adult franchise, rights, social justice, secular citizenship)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Company phase (1773-1857)",
+              "text": "Regulating Act 1773, Pitt's India Act 1784, Charter Acts 1813, 1833 and 1853: centralisation and the first legislative council."
+            },
+            {
+              "label": "Crown phase (1858-1947)",
+              "text": "Government of India Act 1858; Councils Acts 1861, 1892, 1909; Government of India Acts 1919 and 1935."
+            },
+            {
+              "label": "Demand for an assembly",
+              "text": "M. N. Roy (1934); Congress (1935); conceded in the August Offer 1940 and the Cabinet Mission Plan 1946."
+            },
+            {
+              "label": "Making",
+              "text": "first sitting **9 December 1946**; Drafting Committee under B. R. Ambedkar (29 August 1947); adopted **26 November 1949**."
+            },
+            {
+              "label": "Original text",
+              "text": "395 Articles, 22 Parts, 8 Schedules."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'Making of the Constitution: Constituent Assembly and its committees'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Milestone",
+            "What it added",
+            "Legacy"
+          ],
+          "rows": [
+            [
+              "Regulating Act 1773",
+              "First parliamentary control over the Company; Governor-General of Bengal",
+              "Supreme Court at Calcutta (1774)"
+            ],
+            [
+              "Charter Act 1833",
+              "Governor-General of India; legislative centralisation; Law Member",
+              "Macaulay's Law Commission followed"
+            ],
+            [
+              "Charter Act 1853",
+              "Legislative council separated from the executive; open competition for the civil service",
+              "Seed of a parliament and a merit service"
+            ],
+            [
+              "Councils Act 1861",
+              "Indians nominated as non-officials; portfolio system; ordinance power",
+              "Ordinance power survives in Article 123"
+            ],
+            [
+              "Act of 1909",
+              "Elected element enlarged; separate electorates",
+              "Communal representation entered the law"
+            ],
+            [
+              "Act of 1919",
+              "Provincial dyarchy; bicameral Centre; direct elections on a narrow franchise",
+              "Preamble promised 'responsible government'"
+            ],
+            [
+              "Act of 1935",
+              "Federation, provincial autonomy, three lists, Federal Court (1937)",
+              "Largest single source of the 1950 text"
+            ],
+            [
+              "Independence Act 1947",
+              "Ended British paramountcy; Assembly became sovereign and also the legislature",
+              "Section 8"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Nehru Report",
+              "1928",
+              "First Indian draft: dominion status, fundamental rights, joint electorates"
+            ],
+            [
+              "Karachi Resolution",
+              "1931",
+              "Rights and economic programme; ancestor of Parts III and IV"
+            ],
+            [
+              "Objectives Resolution",
+              "1946",
+              "Sovereignty of the people, justice, safeguards for minorities"
+            ],
+            [
+              "B. N. Rau",
+              "1946-49",
+              "Constitutional Adviser; prepared the first draft from comparative study"
+            ],
+            [
+              "Ambedkar's closing speech",
+              "25 Nov 1949",
+              "'Grammar of anarchy'; political democracy needs social democracy"
+            ],
+            [
+              "Granville Austin",
+              "1966",
+              "'Social document'; consensus and accommodation as method"
+            ],
+            [
+              "Ivor Jennings",
+              "1953",
+              "Criticism: too long, too rigid, a 'lawyers' paradise'"
+            ],
+            [
+              "Kesavananda Bharati v. State of Kerala",
+              "1973",
+              "Court read the founding values as unamendable basic structure"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Colonial continuity",
+              "text": "Much of the 1935 Act's administrative scheme was carried over, including emergency and ordinance powers."
+            },
+            {
+              "label": "Representativeness",
+              "text": "The Assembly was elected indirectly by provincial legislatures chosen on a restricted franchise, not by adult suffrage."
+            },
+            {
+              "label": "Dominance",
+              "text": "Critics noted one-party dominance and the weight of lawyers; defenders point to committees that included opponents."
+            },
+            {
+              "label": "Borrowing",
+              "text": "Called a 'bag of borrowings'; Ambedkar replied that fundamental ideas of constitutions are no one's patent."
+            },
+            {
+              "label": "Length and detail",
+              "text": "Administrative provisions were written in because democratic conventions were untested."
+            },
+            {
+              "label": "Partition's shadow",
+              "text": "Fear of disintegration produced a strong Centre and single citizenship."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done, franchise",
+              "text": "Article 326 gave universal adult suffrage at one stroke, a break from every colonial Act."
+            },
+            {
+              "label": "Done, source of authority",
+              "text": "Article 395 repealed the 1947 and 1935 Acts so that the Constitution rests on 'We, the people'."
+            },
+            {
+              "label": "Done, living document",
+              "text": "Article 368 and judicial review allow adaptation; over a hundred amendments since 1951."
+            },
+            {
+              "label": "Ambedkar (1949)",
+              "text": "Hold to constitutional methods, avoid hero-worship, and build social democracy."
+            },
+            {
+              "label": "NCRWC (2002)",
+              "text": "Recommended reforms within the existing framework, not a new constitution."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Shed colonial administrative habits through citizen-centric rules."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The Constitution of India is a product of both colonial constitutional development and the national movement.\" Discuss. (15 marks)",
+          "steps": [
+            "Intro: adopted 26 November 1949 after nearly three years; two inheritances.",
+            "Colonial stream: 1861 to 1935; federation, lists, Governor, services, ordinance power.",
+            "Nationalist stream: Nehru Report 1928, Karachi 1931, Objectives Resolution 1946: franchise, rights, welfare.",
+            "Where the break lies: popular sovereignty (Article 395), adult suffrage (Article 326), justiciable rights, abolition of separate electorates.",
+            "Criticism and reply: 'borrowed' and 'unrepresentative' versus Ambedkar and Austin.",
+            "Conclusion: institutions inherited, purpose transformed.",
+            "For 10 marks: merge criticism into the conclusion; keep three Acts only."
+          ],
+          "answer": "The machinery is largely that of 1935, but its authority, franchise and goals come from the freedom struggle, which is why continuity of form did not mean continuity of purpose."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: colonial legacy in the Constitution; wants specific provisions traced to specific Acts."
+            },
+            {
+              "angle": "Critically examine: 'the Constituent Assembly was not representative'; wants the franchise fact and the counter-argument."
+            },
+            {
+              "angle": "Analyse: influence of the Government of India Act, 1935; wants federal scheme and emergency powers, plus what was rejected."
+            },
+            {
+              "angle": "Comment: Ambedkar's three warnings of 25 November 1949; wants present-day relevance."
+            },
+            {
+              "angle": "Evaluate: the Constitution as a 'living document'; wants amendment and interpretation as the two routes."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

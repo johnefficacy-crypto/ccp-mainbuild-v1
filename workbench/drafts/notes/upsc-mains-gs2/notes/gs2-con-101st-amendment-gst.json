@@ -1,0 +1,360 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-con-101st-amendment-gst",
+  "title": "101st Amendment: GST and the pooling of fiscal sovereignty",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Indian Constitution",
+    "topic_id": "d9659825-4cb8-4cbc-8433-ac51db23b96c",
+    "microtopic_id": "f1e0f21b-3a02-4120-a618-1264537b46d3",
+    "microtopic_name": "101st Amendment (GST)"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution (One Hundred and First Amendment) Act, 2016: Articles 246A, 269A, 279A, 366(12A)",
+    "Central Goods and Services Tax Act, 2017; Goods and Services Tax (Compensation to States) Act, 2017",
+    "Union of India v. Mohit Minerals (2022)",
+    "Fifteenth Finance Commission, Report for 2021-26, chapter on GST"
+  ],
+  "one_line": "The 101st Amendment gave the Union and States concurrent power to tax goods and services and created the GST Council, trading fiscal autonomy for a common market under shared decision-making.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "dates",
+      "prompt": "When was the 101st Amendment assented to and GST launched?",
+      "answer": "Assent on 8 September 2016; GST came into force on 1 July 2017.",
+      "section_key": "core"
+    },
+    {
+      "key": "art246a",
+      "prompt": "What does Article 246A do?",
+      "answer": "Gives Parliament and every State legislature power to make GST laws; Parliament alone for inter-State supply.",
+      "section_key": "core"
+    },
+    {
+      "key": "art279a",
+      "prompt": "Who sits on the GST Council?",
+      "answer": "Union Finance Minister (Chair), Union Minister of State for finance or revenue, and each State's finance or nominated minister.",
+      "section_key": "core"
+    },
+    {
+      "key": "voting",
+      "prompt": "How does the Council decide?",
+      "answer": "Three-fourths of weighted votes of members present; the Centre has one-third weight, all States together two-thirds; quorum is half the members.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "outside",
+      "prompt": "What lies outside GST?",
+      "answer": "Alcohol for human consumption; five petroleum products until the Council recommends a date; electricity.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "mohit",
+      "prompt": "What did Mohit Minerals (2022) hold?",
+      "answer": "Council recommendations are not binding on Parliament or States; they have persuasive value in a system of cooperative federalism.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "compensation",
+      "prompt": "What was the compensation promise?",
+      "answer": "Five years of compensation to States for revenue loss, assuming 14% annual growth over 2015-16; it ended on 30 June 2022.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "GST is a **destination-based, multi-stage tax on supply** with input credit, replacing Central excise, service tax, State VAT, entry tax, octroi and others. It is a **dual GST**: CGST and SGST on intra-State supply, IGST on inter-State supply and imports."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Anchor",
+              "text": "101st Amendment; Articles 246A, 269A, 279A; Article 268A repealed."
+            },
+            {
+              "label": "Ratification",
+              "text": "Needed and obtained from more than half the States, since legislative lists changed."
+            },
+            {
+              "label": "IGST",
+              "text": "Levied and collected by the Union, apportioned on the Council's recommendation (Article 269A)."
+            },
+            {
+              "label": "Council's remit",
+              "text": "Rates, exemptions, thresholds, model laws, special provisions for hill and north-eastern States."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'Centre-State relations: legislative, administrative and financial'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Federal",
+              "States gave up origin-based taxes; the Union gave up exclusive excise and service tax",
+              "Pooled sovereignty"
+            ],
+            [
+              "Voting design",
+              "The Centre holds a veto (one-third); so do any group of States with over a quarter of votes",
+              "Article 279A(9)"
+            ],
+            [
+              "Economic",
+              "One market: no check-posts, seamless credit, wider base",
+              "E-way bill; e-invoicing"
+            ],
+            [
+              "Revenue",
+              "Buoyancy rose after 2021; producing States lose to consuming States",
+              "Destination principle"
+            ],
+            [
+              "Compensation",
+              "Borrowing in 2020-21 and 2021-22 to pay States; cess extended to repay it",
+              "Compensation Act 2017"
+            ],
+            [
+              "Local bodies",
+              "Octroi and entry tax subsumed; cities lost own revenue",
+              "No assured share for third tier"
+            ],
+            [
+              "Dispute resolution",
+              "Council may set up a mechanism; none constituted so far",
+              "Article 279A(11)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Kelkar Task Force",
+              "2003",
+              "Recommended a national GST"
+            ],
+            [
+              "Empowered Committee of State Finance Ministers",
+              "2009",
+              "First discussion paper; dual GST design"
+            ],
+            [
+              "Constitution (122nd Amendment) Bill",
+              "2014",
+              "The Bill that became the 101st Amendment"
+            ],
+            [
+              "Arvind Subramanian Committee",
+              "2015",
+              "Revenue-neutral rate about 15 to 15.5%"
+            ],
+            [
+              "Union of India v. Mohit Minerals",
+              "2022",
+              "Recommendations persuasive, not binding"
+            ],
+            [
+              "Fifteenth Finance Commission",
+              "2020",
+              "Flagged inverted duty, rate complexity, compensation dependence"
+            ],
+            [
+              "GST Appellate Tribunal",
+              "2024",
+              "Notified and principal bench set up; long-delayed second appeal forum"
+            ],
+            [
+              "Rate rationalisation",
+              "2025",
+              "Two main slabs of 5% and 18% with a 40% rate on select goods, from 22 September 2025"
+            ],
+            [
+              "Anti-profiteering (Section 171, CGST Act)",
+              "2017",
+              "Duty to pass rate cuts on to consumers"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rates-2025",
+              "claim": "GST rate structure after the Council's 56th meeting",
+              "value": "5% and 18% main slabs; 40% on select luxury and sin goods; effective 22 September 2025",
+              "as_of": "2025-09-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "GST Council; Central Board of Indirect Taxes and Customs"
+            },
+            {
+              "key": "gross-gst",
+              "claim": "Gross GST collection, 2024-25",
+              "value": "About ₹22.08 lakh crore",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-04-30",
+              "institution": "Ministry of Finance (monthly GST release)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Autonomy",
+              "text": "A State cannot vary rates for local priorities; its remaining levers are fuel, alcohol, stamp duty."
+            },
+            {
+              "label": "Voting weights",
+              "text": "No single State, however large, can block; the Centre alone can."
+            },
+            {
+              "label": "End of compensation",
+              "text": "States with weak own revenue face a gap after June 2022."
+            },
+            {
+              "label": "Excluded items",
+              "text": "Petroleum and electricity outside the chain break input credit."
+            },
+            {
+              "label": "Compliance",
+              "text": "Frequent rate and form changes; fake invoicing and credit fraud."
+            },
+            {
+              "label": "Classification disputes",
+              "text": "Multiple rates invite litigation."
+            },
+            {
+              "label": "Binding force",
+              "text": "After Mohit Minerals, the legal basis of uniformity is consensus, not compulsion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "E-invoicing, e-way bills, tribunal benches, rate rationalisation in 2025."
+            },
+            {
+              "label": "Fifteenth Finance Commission",
+              "text": "Fewer rates; fix inverted duty structures; reduce exemptions."
+            },
+            {
+              "label": "Proposal",
+              "text": "Bring natural gas and aviation fuel into GST first, then petrol and diesel."
+            },
+            {
+              "label": "Proposal",
+              "text": "Constitute the Article 279A(11) dispute mechanism."
+            },
+            {
+              "label": "Proposal",
+              "text": "Share GST with local bodies through State Finance Commissions."
+            },
+            {
+              "label": "Convention",
+              "text": "Preserve decision by consensus; voting was used rarely (lottery rates, 2019)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"GST is the best example of cooperative federalism, yet it has strained Centre-State fiscal relations.\" Critically examine. (15 marks)",
+          "steps": [
+            "Intro: 101st Amendment, 2016; Articles 246A and 279A.",
+            "Cooperative side: pooled power, Council by consensus, common market.",
+            "Strains: loss of autonomy, voting weights, compensation dispute of 2020, cesses.",
+            "Legal position: Mohit Minerals (2022).",
+            "Reforms: rate rationalisation, petroleum inclusion, dispute body, share for local bodies.",
+            "Conclusion: a durable bargain if consensus is kept.",
+            "For 10 marks: three strains, two reforms."
+          ],
+          "answer": "GST replaced separate tax powers with shared rule-making; it works as cooperative federalism only while the Council decides by consensus and States see predictable revenue."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: GST and fiscal federalism; wants autonomy loss weighed against market gains."
+            },
+            {
+              "angle": "Discuss: structure and voting of the GST Council; wants Article 279A numbers."
+            },
+            {
+              "angle": "Analyse: implications of Mohit Minerals; wants persuasive value and contestation as part of federalism."
+            },
+            {
+              "angle": "Evaluate: performance of GST since 2017; wants buoyancy, compliance, rate structure."
+            },
+            {
+              "angle": "Comment: case for including petroleum; wants revenue dependence of States and cascading."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
