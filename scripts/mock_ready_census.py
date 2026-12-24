@@ -63,6 +63,21 @@ and it writes, instead of census.csv / census.txt:
                    with a 3 / 4 / 3 mix. Topics that reach 10 (so are offered)
                    but miss the mix are counted on their own line.
 
+CENSUS-FIX-1 — a slow or failing exam no longer kills the run:
+
+  * every GET is retried on HTTP 502 / 503 / 504 or a timeout, up to 3 times,
+    after 5 s, 15 s and 30 s. 401 is never retried: the script prints
+    "token expired — rerun Set-CcpToken" and stops.
+  * an exam that still fails is printed ("exam <slug> FAILED: <status>"),
+    written to census_errors.csv (exam_slug, exam_id, phase_id when known,
+    endpoint, status, first 200 characters of the body) and skipped; the run
+    goes on with the next exam and exits 3 (0 when no exam failed).
+  * census.csv / fixed_tests.csv get their header first and each exam's rows
+    as soon as the exam finishes (flushed), so a crash leaves every finished
+    exam on disk. census.txt / fixed_tests.txt are written at the end from the
+    exams that finished, with a "FAILED exams" list.
+  * each exam's elapsed seconds are printed, so the slow one shows.
+
 Usage (PowerShell, after `. D:\\GovtExamAgent\\Set-CcpToken.ps1; Set-CcpToken`):
 
   python scripts/mock_ready_census.py
@@ -73,8 +88,14 @@ from __future__ import annotations
 
 import argparse
 import csv
+import json
 import os
+import socket
 import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
 from collections import Counter
 from pathlib import Path
 from typing import Any
@@ -122,13 +143,92 @@ CSV_FIELDS = [
 ]
 
 
+ERROR_FIELDS = ["exam_slug", "exam_id", "phase_id", "endpoint", "status", "body"]
+RETRY_STATUSES = (502, 503, 504)
+RETRY_WAITS = (5, 15, 30)            # seconds before retry 1, 2, 3
+TOKEN_EXPIRED = "token expired — rerun Set-CcpToken"
+EXIT_EXAM_FAILED = 3
+
+
+class TokenExpired(cr.Stop):
+    """HTTP 401: never retried, the whole run stops."""
+
+
+class CallFailed(Exception):
+    """One GET failed for good (after any retries); the exam is skipped."""
+
+    def __init__(self, endpoint: str, status: Any, body: str = "") -> None:
+        super().__init__(f"{endpoint} -> {status}")
+        self.endpoint = endpoint
+        self.status = status
+        self.body = (body or "")[:200]
+
+
 class ReadOnlyApi(cr.Api):
-    """The shared client with every write verb refused."""
+    """The shared client with every write verb refused, and CENSUS-FIX-1's
+    retry: 502 / 503 / 504 or a timeout is retried after 5 s, 15 s, 30 s."""
+
+    def __init__(self, base: str, token: str, timeout: float = 90.0, sleep=time.sleep, log=print) -> None:
+        super().__init__(base, token, timeout)
+        self.sleep = sleep
+        self.log = log
+        self.retry = True
+
+    def _send(self, req: urllib.request.Request) -> bytes:
+        with urllib.request.urlopen(req, timeout=self.timeout) as resp:
+            return resp.read()
 
     def _call(self, method: str, path: str, params: dict | None = None, body: Any = None) -> Any:
         if method != "GET":
             raise cr.Stop(f"mock_ready_census is read-only: refused {method} {path}")
-        return super()._call(method, path, params, body)
+        url = self.base + path
+        if params:
+            url += "?" + urllib.parse.urlencode({k: v for k, v in params.items() if v is not None})
+        req = urllib.request.Request(url, method="GET")
+        req.add_header("Authorization", f"Bearer {self.token}")
+        req.add_header("Accept", "application/json")
+        endpoint = f"GET {path}"
+        waits = RETRY_WAITS if self.retry else ()
+        attempt = 0
+        while True:
+            try:
+                raw = self._send(req)
+                return json.loads(raw) if raw else None
+            except urllib.error.HTTPError as exc:
+                status, text = exc.code, exc.read().decode("utf-8", "replace")
+            except (TimeoutError, socket.timeout):
+                status, text = "timeout", ""
+            except urllib.error.URLError as exc:
+                if not isinstance(exc.reason, (TimeoutError, socket.timeout)):
+                    raise CallFailed(endpoint, "unreachable", str(exc.reason)) from None
+                status, text = "timeout", ""
+            if status == 401:
+                raise TokenExpired(TOKEN_EXPIRED)
+            if status not in RETRY_STATUSES and status != "timeout":
+                raise CallFailed(endpoint, status, text)
+            if attempt >= len(waits):
+                raise CallFailed(endpoint, status, text)
+            self.log(f"  · {endpoint}: {status}, retry {attempt + 1}/{len(waits)} in {waits[attempt]}s")
+            self.sleep(waits[attempt])
+            attempt += 1
+
+    def wake(self, attempts: int = 12, pause: float = 10.0, log=print) -> None:
+        """Render cold start: poll /api/health (no per-call retry here; the
+        poll is the retry). A 401 stops at once."""
+        self.retry = False
+        try:
+            for i in range(1, attempts + 1):
+                try:
+                    self.get("/api/health")
+                    return
+                except TokenExpired:
+                    raise
+                except Exception as exc:  # noqa: BLE001
+                    log(f"  · waking backend ({i}/{attempts}): {exc}")
+                    self.sleep(pause)
+            raise cr.Stop("backend did not answer /api/health")
+        finally:
+            self.retry = True
 
     def post(self, path: str, body: Any) -> Any:  # pragma: no cover - guarded by _call
         raise cr.Stop(f"mock_ready_census is read-only: refused POST {path}")
@@ -427,29 +527,11 @@ def locked_coverage_rows(api, exam_id: str) -> list[dict]:
 
 
 def run_fixed_tests(api, *, slugs: list[str], every: bool, log=print) -> list[dict]:
-    rows: list[dict] = []
-    for exam in select_exams(api, slugs=slugs, every=every, log=log):
-        log(f"· {exam.get('slug')}")
-        options = api.get(OPTIONS, {"exam_id": exam["id"]}) or {}
-        readiness = api.get(
-            f"{EI}/exams/{exam['id']}/mock-readiness",
-            {"selectable_status": SELECTABLE_STATUS, "min_per_section": MIN_PER_SECTION,
-             "min_locked_coverage": MIN_LOCKED_COVERAGE},
-        ) or {}
-        rows.extend(fixed_test_rows(exam, options, readiness, locked_coverage_rows(api, exam["id"])))
-    return rows
+    return census(api, slugs=slugs, every=every, fixed=True, log=log)[0]
 
 
-def write_fixed_outputs(rows: list[dict], out_dir: Path) -> tuple[Path, Path]:
-    out_dir.mkdir(parents=True, exist_ok=True)
-    csv_path, txt_path = out_dir / "fixed_tests.csv", out_dir / "fixed_tests.txt"
-    with csv_path.open("w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=FIXED_FIELDS, extrasaction="ignore")
-        w.writeheader()
-        for r in rows:
-            w.writerow(r)
-    txt_path.write_text("\n".join(fixed_summary_lines(rows)) + "\n", encoding="utf-8")
-    return csv_path, txt_path
+def write_fixed_outputs(rows: list[dict], out_dir: Path, failures: list[dict] | None = None) -> tuple[Path, Path]:
+    return write_outputs(rows, out_dir, failures, fixed=True)
 
 
 # ── Live reads ────────────────────────────────────────────────────────────
@@ -461,7 +543,8 @@ def locked_coverage_total(api, exam_id: str) -> int:
     return int(page.get("total") or 0)
 
 
-def select_exams(api, *, slugs: list[str], every: bool, log=print) -> list[dict]:
+def select_exams(api, *, slugs: list[str], every: bool, log=print,
+                 failures: list[dict] | None = None) -> list[dict]:
     exams = sorted(api.offset_pages(f"{CMS}/exams"), key=lambda e: str(e.get("slug")))
     if slugs:
         by_slug = {e.get("slug"): e for e in exams}
@@ -473,37 +556,133 @@ def select_exams(api, *, slugs: list[str], every: bool, log=print) -> list[dict]
         return exams
     picked = []
     for e in exams:
-        n = locked_coverage_total(api, e["id"])
+        try:
+            n = locked_coverage_total(api, e["id"])
+        except CallFailed as exc:
+            if failures is None:
+                raise
+            failures.append(_fail(e, exc, log=log))
+            continue
         if n:
             picked.append(e)
     log(f"· {len(picked)} of {len(exams)} exams have locked coverage")
     return picked
 
 
-def run(api, *, slugs: list[str], every: bool, log=print) -> list[dict]:
+def _fail(exam: dict, exc: CallFailed, phase_ids: list[str] | None = None, log=print) -> dict:
+    log(f"exam {exam.get('slug')} FAILED: {exc.status}")
+    return {"exam_slug": exam.get("slug"), "exam_id": exam.get("id"),
+            "phase_id": ";".join(str(p) for p in phase_ids or [] if p),
+            "endpoint": exc.endpoint, "status": exc.status, "body": exc.body}
+
+
+def exam_rows(api, exam: dict, *, fixed: bool, phase_ids: list[str]) -> list[dict]:
+    """Every read for one exam, then its rows. ``phase_ids`` is filled as soon
+    as ``options`` answers, so a later failure can name the phases."""
+    options = api.get(OPTIONS, {"exam_id": exam["id"]}) or {}
+    phase_ids.extend(ph.get("phase_id") for ph in options.get("phases") or [])
+    readiness = api.get(
+        f"{EI}/exams/{exam['id']}/mock-readiness",
+        {"selectable_status": SELECTABLE_STATUS, "min_per_section": MIN_PER_SECTION,
+         "min_locked_coverage": MIN_LOCKED_COVERAGE},
+    ) or {}
+    if fixed:
+        return fixed_test_rows(exam, options, readiness, locked_coverage_rows(api, exam["id"]))
+    return census_rows(exam, options, readiness)
+
+
+def census(api, *, slugs: list[str], every: bool, fixed: bool = False, log=print,
+           emit=None, failures: list[dict] | None = None) -> tuple[list[dict], list[dict]]:
+    """(rows, failures). A failing exam becomes one failure row and the loop
+    goes on; ``emit(rows)`` is called after each finished exam. Pass
+    ``failures`` to keep them when a Stop (401) ends the run early."""
     rows: list[dict] = []
-    for exam in select_exams(api, slugs=slugs, every=every, log=log):
+    failures = [] if failures is None else failures
+    for exam in select_exams(api, slugs=slugs, every=every, log=log, failures=failures):
         log(f"· {exam.get('slug')}")
-        options = api.get(OPTIONS, {"exam_id": exam["id"]}) or {}
-        readiness = api.get(
-            f"{EI}/exams/{exam['id']}/mock-readiness",
-            {"selectable_status": SELECTABLE_STATUS, "min_per_section": MIN_PER_SECTION,
-             "min_locked_coverage": MIN_LOCKED_COVERAGE},
-        ) or {}
-        rows.extend(census_rows(exam, options, readiness))
-    return rows
+        started = time.monotonic()
+        phase_ids: list[str] = []
+        try:
+            got = exam_rows(api, exam, fixed=fixed, phase_ids=phase_ids)
+        except CallFailed as exc:
+            failures.append(_fail(exam, exc, phase_ids, log=log))
+        else:
+            rows.extend(got)
+            if emit:
+                emit(got)
+        log(f"  {exam.get('slug')}: {time.monotonic() - started:.1f}s")
+    return rows, failures
 
 
-def write_outputs(rows: list[dict], out_dir: Path) -> tuple[Path, Path]:
-    out_dir.mkdir(parents=True, exist_ok=True)
-    csv_path, txt_path = out_dir / "census.csv", out_dir / "census.txt"
-    with csv_path.open("w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=CSV_FIELDS, extrasaction="ignore")
-        w.writeheader()
+def run(api, *, slugs: list[str], every: bool, log=print) -> list[dict]:
+    return census(api, slugs=slugs, every=every, log=log)[0]
+
+
+def output_names(fixed: bool) -> tuple[str, str, list[str]]:
+    return ("fixed_tests.csv", "fixed_tests.txt", FIXED_FIELDS) if fixed else ("census.csv", "census.txt", CSV_FIELDS)
+
+
+class IncrementalCsv:
+    """Header on open; each exam's rows appended and flushed as it finishes."""
+
+    def __init__(self, path: Path, fields: list[str]) -> None:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        self.path = path
+        self._f = path.open("w", newline="", encoding="utf-8")
+        self._w = csv.DictWriter(self._f, fieldnames=fields, extrasaction="ignore")
+        self._w.writeheader()
+        self._f.flush()
+
+    def write(self, rows: list[dict]) -> None:
         for r in rows:
+            self._w.writerow(r)
+        self._f.flush()
+        os.fsync(self._f.fileno())
+
+    def close(self) -> None:
+        self._f.close()
+
+    def __enter__(self) -> "IncrementalCsv":
+        return self
+
+    def __exit__(self, *exc) -> None:
+        self.close()
+
+
+def failed_lines(failures: list[dict]) -> list[str]:
+    if not failures:
+        return []
+    lines = ["", f"FAILED exams ({len(failures)}) — see census_errors.csv"]
+    for f in failures:
+        lines.append(f"   {f['exam_slug']}: {f['status']} on {f['endpoint']}")
+    return lines
+
+
+def write_summary(rows: list[dict], failures: list[dict], out_dir: Path, *, fixed: bool) -> tuple[Path, Path]:
+    """The .txt from what finished, plus census_errors.csv (header only when
+    nothing failed, so a stale file from an earlier run never lingers)."""
+    _, txt_name, _ = output_names(fixed)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    lines = (fixed_summary_lines if fixed else summary_lines)(rows) + failed_lines(failures)
+    txt_path = out_dir / txt_name
+    txt_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    err_path = out_dir / "census_errors.csv"
+    with err_path.open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=ERROR_FIELDS)
+        w.writeheader()
+        for r in failures:
             w.writerow(r)
-    txt_path.write_text("\n".join(summary_lines(rows)) + "\n", encoding="utf-8")
-    return csv_path, txt_path
+    return txt_path, err_path
+
+
+def write_outputs(rows: list[dict], out_dir: Path, failures: list[dict] | None = None,
+                  *, fixed: bool = False) -> tuple[Path, Path]:
+    """All at once (the run itself writes incrementally; see main)."""
+    csv_name, _, fields = output_names(fixed)
+    with IncrementalCsv(out_dir / csv_name, fields) as sink:
+        sink.write(rows)
+    txt_path, _ = write_summary(rows, failures or [], out_dir, fixed=fixed)
+    return out_dir / csv_name, txt_path
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -520,18 +699,33 @@ def main(argv: list[str] | None = None) -> int:
         print("CCP_ADMIN_JWT is not set — run Set-CcpToken first.", file=sys.stderr)
         return 2
     api = ReadOnlyApi(args.base, token)
-    try:
-        api.wake()
-        if args.fixed_tests:
-            rows = run_fixed_tests(api, slugs=args.exam, every=args.all)
-        else:
-            rows = run(api, slugs=args.exam, every=args.all)
-    except cr.Stop as exc:
-        print(f"STOP: {exc}", file=sys.stderr)
-        return 1
-    writer = write_fixed_outputs if args.fixed_tests else write_outputs
-    csv_path, txt_path = writer(rows, Path(args.out_dir))
-    print(f"wrote {csv_path} and {txt_path} ({len(rows)} rows)")
+    fixed = args.fixed_tests
+    out_dir = Path(args.out_dir)
+    csv_name, _, fields = output_names(fixed)
+    rows: list[dict] = []
+    failures: list[dict] = []
+
+    def emit(got: list[dict]) -> None:
+        rows.extend(got)
+        sink.write(got)
+
+    with IncrementalCsv(out_dir / csv_name, fields) as sink:
+        try:
+            api.wake()
+            census(api, slugs=args.exam, every=args.all, fixed=fixed, emit=emit, failures=failures)
+        except TokenExpired:
+            print(TOKEN_EXPIRED, file=sys.stderr)
+            write_summary(rows, failures, out_dir, fixed=fixed)
+            return 1
+        except cr.Stop as exc:
+            print(f"STOP: {exc}", file=sys.stderr)
+            write_summary(rows, failures, out_dir, fixed=fixed)
+            return 1
+    txt_path, err_path = write_summary(rows, failures, out_dir, fixed=fixed)
+    print(f"wrote {out_dir / csv_name} and {txt_path} ({len(rows)} rows)")
+    if failures:
+        print(f"{len(failures)} exam(s) FAILED — see {err_path}", file=sys.stderr)
+        return EXIT_EXAM_FAILED
     return 0
 
 
