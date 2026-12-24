@@ -899,20 +899,7 @@ def apply_correction_task(
     if plan_items:
         plan_id = plan_items[0].get("id")
 
-    task_payload = {
-        "user_id": user_id,
-        "plan_id": plan_id,
-        "title": correction.get("title"),
-        "task_type": "mock_correction",
-        "topic": correction.get("topic"),
-        "status": "planned",
-        "metadata": {
-            "source": "mock_correction",
-            "mock_test_id": correction.get("mock_test_id"),
-            "category": correction.get("category"),
-            "source_questions": correction.get("source_questions") or [],
-        },
-    }
+    task_payload = build_correction_task_payload(supabase, user_id, correction, plan_id)
     task_items = safe_required(
         lambda: supabase.table("study_tasks").insert(task_payload).execute(),
         op="study_tasks.insert_correction",
@@ -922,16 +909,20 @@ def apply_correction_task(
         raise RuntimeError("could not create study task")
     task = task_items[0]
 
+    # Only a correction that is still not applied may be linked: two taps at
+    # once must not both win.
+    applied_at = _now_iso()
     updated = _safe(
         lambda: (
             supabase.table("mock_correction_tasks")
             .update({
                 "state": "applied",
                 "study_task_id": task["id"],
-                "applied_at": _now_iso(),
+                "applied_at": applied_at,
             })
             .eq("id", correction_id)
             .eq("user_id", user_id)
+            .neq("state", "applied")
             .execute()
         ),
         default=None,
@@ -939,12 +930,134 @@ def apply_correction_task(
     updated_items = getattr(updated, "data", None) or []
     if updated_items:
         return _serialise_correction(updated_items[0])
-    correction.update({
-        "state": "applied",
-        "study_task_id": task["id"],
-        "applied_at": _now_iso(),
-    })
-    return _serialise_correction(correction)
+
+    # CORR-FIX-1: the correction was not linked, so the task just created
+    # would be an orphan on the learner's plan. Remove it.
+    removed = _safe(
+        lambda: (
+            supabase.table("study_tasks")
+            .delete()
+            .eq("id", task["id"])
+            .eq("user_id", user_id)
+            .execute()
+        ),
+        default=None,
+    )
+    if removed is None:
+        logger.error(
+            "CORR-FIX-1 orphan study task: correction %s was not marked applied and "
+            "study_tasks %s could not be deleted",
+            correction_id, task.get("id"),
+        )
+    current = _safe(
+        lambda: (
+            supabase.table("mock_correction_tasks")
+            .select("*")
+            .eq("id", correction_id)
+            .eq("user_id", user_id)
+            .limit(1)
+            .execute()
+        ),
+        default=None,
+    )
+    current_items = getattr(current, "data", None) or []
+    if current_items and current_items[0].get("state") == "applied":
+        # A concurrent apply won; return what it wrote.
+        return _serialise_correction(current_items[0])
+    raise RuntimeError("could not mark correction task applied")
+
+
+def _correction_topic(supabase: Any, topic_ref: Any) -> dict[str, Any]:
+    """Columns for the correction's topic.
+
+    A platform attempt stores a topic id; a manual mock stores the label the
+    learner typed. Only an id that exists in ``topics`` becomes ``topic_id``.
+    """
+    if not topic_ref:
+        return {}
+    if not _looks_like_uuid(topic_ref):
+        return {"topic": str(topic_ref)}
+    rows = _safe(
+        lambda: (
+            supabase.table("topics")
+            .select("id, name, subject_id")
+            .eq("id", str(topic_ref))
+            .limit(1)
+            .execute()
+        ),
+        default=None,
+    )
+    items = getattr(rows, "data", None) or []
+    if not items:
+        return {}
+    topic = items[0]
+    out: dict[str, Any] = {"topic_id": str(topic["id"]), "topic": topic.get("name")}
+    subject_id = topic.get("subject_id")
+    if subject_id:
+        out["subject_id"] = str(subject_id)
+        subjects = _safe(
+            lambda: (
+                supabase.table("subjects").select("id, name").eq("id", str(subject_id)).limit(1).execute()
+            ),
+            default=None,
+        )
+        subject_items = getattr(subjects, "data", None) or []
+        if subject_items:
+            out["subject"] = subject_items[0].get("name")
+    return out
+
+
+def build_correction_task_payload(
+    supabase: Any,
+    user_id: str,
+    correction: dict[str, Any],
+    plan_id: str | None,
+) -> dict[str, Any]:
+    """The ``study_tasks`` row for an applied correction.
+
+    CORR-FIX-1: every key is a real ``study_tasks`` column (migrations 002,
+    017, 034, 205, 289); tests/study_os/test_corr_fix_1_schema_contract.py
+    inserts this exact payload into that schema. The task is dated today so it
+    shows on Today, and is ``source='user'`` so the nightly regeneration keeps
+    it (migration 289).
+    """
+    # Imported here: planner_board imports the planner, which is heavy and is
+    # not needed by the read paths of this module.
+    from app.study_os.plan_preferences import get_plan_preferences
+    from app.study_os.planner import _DEFAULT_SIZE, _SIZE_MINUTES, _resolve_target_exam, _today_iso
+    from app.study_os.planner_board import day_label_for
+
+    mock_test_id = correction.get("mock_test_id")
+    context = {
+        "source": "mock_correction",
+        "mock_test_id": mock_test_id,
+        "category": correction.get("category"),
+        "source_questions": list(correction.get("source_questions") or []),
+    }
+    today = _today_iso()
+    prefs = _safe(lambda: get_plan_preferences(supabase, user_id), default=None) or {}
+    size = prefs.get("preferred_task_size") or _DEFAULT_SIZE
+    payload: dict[str, Any] = {
+        "user_id": user_id,
+        "plan_id": plan_id,
+        "title": correction.get("title") or "Mock correction",
+        "task_type": "mock_correction",
+        "status": "planned",
+        "source": "user",
+        "scheduled_date": today,
+        "day_label": day_label_for(today),
+        "planned_minutes": _SIZE_MINUTES.get(size, _SIZE_MINUTES[_DEFAULT_SIZE]),
+        "launch_type": "mock_correction",
+        "launch_context": context,
+        "why_this_task": dict(context),
+    }
+    if _looks_like_uuid(mock_test_id):
+        payload["launch_entity_id"] = str(mock_test_id)
+    payload.update(_correction_topic(supabase, correction.get("topic")))
+    exam = _safe(lambda: _resolve_target_exam(supabase, user_id), default=None)
+    if (exam or {}).get("id"):
+        payload["exam_id"] = exam["id"]
+    return payload
 
 
 def dismiss_correction_task(

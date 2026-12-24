@@ -350,7 +350,7 @@ def test_manual_persist_redraft_and_apply(monkeypatch):
     # apply → study_tasks with canonical category
     applied = mocks.apply_correction_task(sb, USER, again[0]["id"])
     task = sb.db["study_tasks"][-1]
-    assert task["metadata"]["category"] == applied["category"] in VALID_CORRECTION_CATEGORIES
+    assert task["why_this_task"]["category"] == applied["category"] in VALID_CORRECTION_CATEGORIES
 
 
 # ── 7. end-to-end cross-origin parity into study_tasks ────────────────────────
@@ -360,7 +360,7 @@ def _apply_all(sb, corrections):
     for c in corrections:
         mocks.apply_correction_task(sb, USER, c["id"])
     for t in sb.db["study_tasks"]:
-        cats[t["metadata"]["category"]] = t["title"]
+        cats[t["why_this_task"]["category"]] = t["title"]
     return cats
 
 

@@ -149,7 +149,12 @@ def test_apply_correction_task_creates_study_task_and_links():
     # study_tasks row was created and tagged.
     task_row = sb.db["study_tasks"][0]
     assert task_row["task_type"] == "mock_correction"
-    assert task_row["metadata"]["mock_test_id"] == m["id"]
+    # CORR-FIX-1: study_tasks has no metadata column; the context lives in
+    # why_this_task / launch_context.
+    assert "metadata" not in task_row
+    assert task_row["why_this_task"]["mock_test_id"] == m["id"]
+    assert task_row["launch_context"]["source"] == "mock_correction"
+    assert task_row["source"] == "user" and task_row["scheduled_date"]
     assert task_row["plan_id"] == "plan-1"
 
 
