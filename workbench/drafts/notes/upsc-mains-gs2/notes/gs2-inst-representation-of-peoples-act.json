@@ -1,0 +1,350 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-inst-representation-of-peoples-act",
+  "title": "Representation of the People Acts: disqualification, corrupt practices and reform",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Union and State Executive, Legislature and Judiciary",
+    "topic_id": "1df24f52-5774-44bf-b961-c53c030176b3",
+    "microtopic_id": "f4efc600-4ddf-41b4-91a2-e9f4642f1f95",
+    "microtopic_name": "Representation of People's Act"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Representation of the People Act, 1950; Representation of the People Act, 1951 (Sections 8, 29A, 33A, 62, 77, 123, 126)",
+    "Constitution of India: Articles 102, 191 and 324 to 329",
+    "Lily Thomas v. Union of India (2013); Association for Democratic Reforms v. Union of India (2002 and 2024)",
+    "Law Commission of India, 244th Report (2014) and 255th Report (2015)"
+  ],
+  "one_line": "The 1950 Act prepares rolls and seats; the 1951 Act governs the conduct of elections, disqualification and disputes. Court rulings since 2002 have added disclosure and immediate disqualification, but money and criminality persist.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "two-acts",
+      "prompt": "What does each RPA cover?",
+      "answer": "1950: allocation of seats, delimitation, electoral rolls, voter qualification. 1951: conduct of elections, candidate qualification and disqualification, corrupt practices, election disputes.",
+      "section_key": "core"
+    },
+    {
+      "key": "s8",
+      "prompt": "What does Section 8 of the 1951 Act provide?",
+      "answer": "Disqualification on conviction: listed offences under 8(1) and (2); any sentence of two years or more under 8(3); for the sentence and six years after release.",
+      "section_key": "core"
+    },
+    {
+      "key": "lily",
+      "prompt": "What did Lily Thomas (2013) strike down?",
+      "answer": "Section 8(4), which let sitting legislators continue for three months or pending appeal; disqualification is now immediate on conviction.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "s123",
+      "prompt": "What are 'corrupt practices'?",
+      "answer": "Section 123: bribery, undue influence, appeal on religion, race, caste, community or language, promoting enmity, false statements, booth capturing, excess expenditure.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "adr",
+      "prompt": "What did the 2002 ADR ruling require?",
+      "answer": "Candidates must disclose criminal antecedents, assets, liabilities and education by affidavit: the voter's right to know under Article 19(1)(a).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "petition",
+      "prompt": "Where is an election challenged?",
+      "answer": "By election petition in the High Court within 45 days of the result (Sections 80, 80A, 81); Article 329(b) bars other challenges.",
+      "section_key": "core"
+    },
+    {
+      "key": "s29a",
+      "prompt": "Can the Election Commission deregister a party?",
+      "answer": "Section 29A provides registration only; no express power to deregister except in narrow cases recognised by the Supreme Court (2002).",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Article 327 lets Parliament legislate on elections; the two Acts are that law. They translate **universal adult franchise (Article 326)** into rolls, constituencies, candidates and results."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Voter",
+              "text": "Citizen aged 18 (61st Amendment, 1988), ordinarily resident, enrolled in one constituency."
+            },
+            {
+              "label": "Qualifying dates",
+              "text": "Four a year since the Election Laws (Amendment) Act, 2021, which also permits voluntary Aadhaar linkage."
+            },
+            {
+              "label": "Candidate",
+              "text": "May contest from at most two seats (Section 33(7))."
+            },
+            {
+              "label": "Campaign rules",
+              "text": "Expenditure ceiling (Section 77), 48-hour silence period (126), ban on exit polls during polling (126A)."
+            },
+            {
+              "label": "Prisoners",
+              "text": "Those in custody cannot vote (Section 62(5)); undertrials may contest."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'Elections: Part XV, Election Commission and Representation of the People Acts'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Decriminalisation",
+              "Disqualification only on conviction, and trials are slow",
+              "Section 8; Public Interest Foundation (2018)"
+            ],
+            [
+              "Money",
+              "Candidate spending capped; party spending is not",
+              "Section 77 Explanation 1"
+            ],
+            [
+              "Transparency",
+              "Affidavits, publicity of pending cases, scrutiny of funding",
+              "Electoral bonds struck down in 2024"
+            ],
+            [
+              "Religion and caste",
+              "Appeal on these grounds by anyone, about candidate or voter, is corrupt practice",
+              "Abhiram Singh (2017), 4 to 3"
+            ],
+            [
+              "Voter's choice",
+              "NOTA on the ballot; no right to reject",
+              "PUCL v. Union of India (2013)"
+            ],
+            [
+              "Inclusion",
+              "Service voters, overseas electors (2010), postal ballot for over-85s and persons with disabilities",
+              "Proxy and remote voting debated"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Association for Democratic Reforms v. Union of India",
+              "2002",
+              "Disclosure by affidavit"
+            ],
+            [
+              "Lily Thomas v. Union of India",
+              "2013",
+              "Section 8(4) void"
+            ],
+            [
+              "PUCL v. Union of India",
+              "2013",
+              "NOTA"
+            ],
+            [
+              "Abhiram Singh v. C. D. Commachen",
+              "2017",
+              "Wide reading of Section 123(3)"
+            ],
+            [
+              "Public Interest Foundation v. Union of India",
+              "2018",
+              "Court cannot add disqualification; parties must publicise candidates' cases"
+            ],
+            [
+              "Law Commission, 244th Report",
+              "2014",
+              "Disqualify on framing of charges for offences punishable with five years or more"
+            ],
+            [
+              "Law Commission, 255th Report",
+              "2015",
+              "Party finance, paid news as an offence, stronger Commission"
+            ],
+            [
+              "Indrajit Gupta Committee",
+              "1998",
+              "Partial State funding in kind"
+            ],
+            [
+              "Election Laws (Amendment) Act",
+              "2021",
+              "Aadhaar linkage, four qualifying dates, gender-neutral 'spouse'"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "limits",
+              "claim": "Candidate expenditure ceiling",
+              "value": "Up to ₹95 lakh for a Lok Sabha seat and ₹40 lakh for an Assembly seat in larger States",
+              "as_of": "2022-01-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Election Commission of India; Conduct of Elections Rules, 1961"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Criminalisation",
+              "text": "A large and rising share of winners declare criminal cases; parties cite 'winnability'."
+            },
+            {
+              "label": "Trial delay",
+              "text": "Special courts for legislators exist but disposal is slow."
+            },
+            {
+              "label": "Unlimited party spending",
+              "text": "Makes the candidate ceiling notional."
+            },
+            {
+              "label": "Paid news and social media",
+              "text": "Not a defined electoral offence; silence period hard to enforce online."
+            },
+            {
+              "label": "Freebies",
+              "text": "Promises are not corrupt practice under Section 123 (S. Subramaniam Balaji, 2013); the matter was referred to a larger bench."
+            },
+            {
+              "label": "Election petitions",
+              "text": "Six-month target under Section 86 is rarely met."
+            },
+            {
+              "label": "Deregistration gap",
+              "text": "Hundreds of inactive registered parties; limited power to remove them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Supreme Court (2020)",
+              "text": "Parties must publish reasons for fielding candidates with criminal cases within 48 hours of selection."
+            },
+            {
+              "label": "Law Commission (2014)",
+              "text": "Bar on framing of charges, with safeguards of one-year cut-off before nomination."
+            },
+            {
+              "label": "Law Commission (2015)",
+              "text": "Cap or disclose party expenditure; make paid news an offence."
+            },
+            {
+              "label": "Election Commission",
+              "text": "Power to deregister parties and to make rules; totaliser for counting."
+            },
+            {
+              "label": "Fast-track courts",
+              "text": "Decide cases against legislators within a year, as directed in 2014."
+            },
+            {
+              "label": "Proposal",
+              "text": "Remote voting for migrants; common electoral roll."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Despite judicial intervention, the Representation of the People Act has not been able to check criminalisation of politics.\" Examine and suggest measures. (15 marks)",
+          "steps": [
+            "Intro: Section 8 scheme; extent of the problem from affidavit data.",
+            "Judicial steps: disclosure (2002), immediate disqualification (2013), NOTA, publicity directions (2018, 2020).",
+            "Why the problem persists: conviction threshold, slow trials, party incentives, money.",
+            "Limits of courts: cannot legislate a new disqualification.",
+            "Measures: Law Commission 244th Report, fast-track courts, party-finance reform, inner-party democracy.",
+            "Conclusion: Parliament must act where courts cannot.",
+            "For 10 marks: two judicial steps, two causes, two measures."
+          ],
+          "answer": "Courts have widened disclosure and closed the conviction loophole, but only legislative change on charges, trial speed and party finance can break the link between crime and candidacy."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: criminalisation of politics; wants Section 8, cases, Law Commission."
+            },
+            {
+              "angle": "Discuss: corrupt practices under Section 123; wants Abhiram Singh and freebies."
+            },
+            {
+              "angle": "Critically analyse: regulation of election expenditure; wants candidate versus party spending."
+            },
+            {
+              "angle": "Evaluate: disqualification on framing of charges; wants presumption of innocence versus public interest."
+            },
+            {
+              "angle": "Comment: Election Commission's powers over parties; wants Section 29A gap."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

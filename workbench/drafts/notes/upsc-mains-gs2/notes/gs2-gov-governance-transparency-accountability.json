@@ -1,0 +1,355 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-gov-governance-transparency-accountability",
+  "title": "Governance, transparency and accountability: concepts, tools and gaps",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Governance, Government Policies and Development Processes",
+    "topic_id": "15d17127-122d-4580-9728-8e53e91438d1",
+    "microtopic_id": "31af056f-6b68-465a-a7d4-457779f961fb",
+    "microtopic_name": "Important aspects of governance, transparency and accountability"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Right to Information Act, 2005; Lokpal and Lokayuktas Act, 2013; Prevention of Corruption Act, 1988 (as amended in 2018)",
+    "Second Administrative Reforms Commission, 1st Report: Right to Information, Master Key to Good Governance (2006)",
+    "Second Administrative Reforms Commission, 4th Report: Ethics in Governance (2007)",
+    "Good Governance Index (Department of Administrative Reforms and Public Grievances)"
+  ],
+  "one_line": "Good governance means power exercised under law, openly and answerably; India has built the tools (RTI, audit, vigilance, Lokpal, social audit) but vacancies, exemptions and weak follow-up limit them.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "undp",
+      "prompt": "What are the eight features of good governance (UN)?",
+      "answer": "Participation, rule of law, transparency, responsiveness, consensus orientation, equity and inclusiveness, effectiveness and efficiency, accountability.",
+      "section_key": "core"
+    },
+    {
+      "key": "wb",
+      "prompt": "Who brought 'governance' into development policy?",
+      "answer": "The World Bank: 'Sub-Saharan Africa' report (1989) and 'Governance and Development' (1992).",
+      "section_key": "core"
+    },
+    {
+      "key": "types",
+      "prompt": "Distinguish vertical, horizontal and social accountability.",
+      "answer": "Vertical: to voters. Horizontal: between institutions (legislature, CAG, courts). Social: citizens monitoring directly (social audit, RTI).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "s4",
+      "prompt": "What does Section 4 of the RTI Act require?",
+      "answer": "Proactive (suo motu) disclosure of organisation, functions, budgets, decisions and subsidy recipients.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "s17a",
+      "prompt": "What did the 2018 amendment to the Prevention of Corruption Act add?",
+      "answer": "Section 17A: prior approval before inquiry into decisions of public servants; bribe-giving made an offence; trial within two years.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "whistle",
+      "prompt": "What is the status of the Whistle Blowers Protection Act, 2014?",
+      "answer": "Enacted but not brought into force; a 2015 amendment Bill to narrow it lapsed.",
+      "section_key": "issues"
+    },
+    {
+      "key": "ggd",
+      "prompt": "When is Good Governance Day?",
+      "answer": "25 December, observed since 2014.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Governance** is how authority is exercised in managing a country's affairs; **transparency** is the availability of information on decisions; **accountability** is the obligation to explain and face consequences. Transparency without accountability only informs; accountability without transparency cannot begin."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constitutional roots",
+              "text": "Rule of law (Article 14), responsible government (75(3)), audit (148), right to know (19(1)(a))."
+            },
+            {
+              "label": "Statutory tools",
+              "text": "RTI Act 2005, Lokpal Act 2013, CVC Act 2003, Public Services Guarantee Acts."
+            },
+            {
+              "label": "Administrative tools",
+              "text": "Citizens' charters, e-governance, grievance redress (CPGRAMS), outcome budgets."
+            },
+            {
+              "label": "Kautilya and Gandhi",
+              "text": "Ruler's happiness in subjects' welfare; the 'talisman' of the poorest."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'Governance, transparency and accountability: RTI, charters and the civil service'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Political",
+              "Legislature questions the executive",
+              "Question Hour, committees, PAC on CAG reports"
+            ],
+            [
+              "Legal",
+              "Courts review arbitrariness",
+              "Articles 32, 226; PIL"
+            ],
+            [
+              "Administrative",
+              "Hierarchy, vigilance, conduct rules",
+              "CVC; departmental inquiries"
+            ],
+            [
+              "Financial",
+              "Audit of spending and results",
+              "CAG; outcome budget"
+            ],
+            [
+              "Social",
+              "Users verify delivery",
+              "Social audit; jan sunwai; citizen report cards"
+            ],
+            [
+              "Informational",
+              "Disclosure by default, secrecy by exception",
+              "RTI Sections 4, 8; Official Secrets Act 1923 as counter-pull"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "World Bank, Governance and Development",
+              "1992",
+              "Definition and four elements"
+            ],
+            [
+              "State of Uttar Pradesh v. Raj Narain",
+              "1975",
+              "Right to know flows from Article 19(1)(a)"
+            ],
+            [
+              "Santhanam Committee",
+              "1964",
+              "Vigilance architecture"
+            ],
+            [
+              "Second ARC, 1st Report",
+              "2006",
+              "Repeal the Official Secrets Act; RTI as master key"
+            ],
+            [
+              "Second ARC, 4th Report",
+              "2007",
+              "Ethics framework; false claims law; protect honest officers"
+            ],
+            [
+              "Lokpal and Lokayuktas Act",
+              "2013",
+              "Ombudsman over public servants including the Prime Minister with safeguards"
+            ],
+            [
+              "Good Governance Index",
+              "2019",
+              "DARPG ranking of States on ten sectors"
+            ],
+            [
+              "Vineet Narain v. Union of India",
+              "1997",
+              "Independence of investigation"
+            ],
+            [
+              "Whistle Blowers Protection Act",
+              "2014",
+              "Protection for public-interest disclosures; awaiting commencement"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-cpi",
+              "claim": "India in the Corruption Perceptions Index 2025 (released February 2026)",
+              "value": "Rank 91 of 182; score 39",
+              "as_of": "2026-02-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Transparency International (non-official; cite with attribution)"
+            },
+            {
+              "key": "p-8-1-j",
+              "claim": "Amendment of Section 8(1)(j), RTI Act by the Digital Personal Data Protection Act, 2023",
+              "value": "In force with the Rules notified in November 2025",
+              "as_of": "2025-11-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Electronics and Information Technology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "RTI erosion",
+              "text": "Vacancies and backlogs in Information Commissions; 2019 amendment on tenure; wider personal-information exemption after the data protection law."
+            },
+            {
+              "label": "Secrecy culture",
+              "text": "Official Secrets Act and conduct rules still shape officials' instincts."
+            },
+            {
+              "label": "Weak ombudsman",
+              "text": "Lokpal has seen few prosecutions; several States have weak Lokayuktas."
+            },
+            {
+              "label": "No whistle-blower cover",
+              "text": "Attacks on RTI users; the 2014 Act is not in force."
+            },
+            {
+              "label": "Decision paralysis",
+              "text": "Fear of post-facto inquiry slows honest officers; Section 17A answers this but can shield the corrupt."
+            },
+            {
+              "label": "Diffuse responsibility",
+              "text": "Many signatures, no owner."
+            },
+            {
+              "label": "Political finance",
+              "text": "Opacity at the source of corruption."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Online RTI, CPGRAMS reforms, GeM, DBT, faceless assessments, Mission Karmayogi."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Replace the Official Secrets Act with a chapter in the National Security Act; oath of transparency."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Code of ethics for ministers, legislators, civil servants; Lokpal at Union, Lokayukta in every State."
+            },
+            {
+              "label": "Operationalise",
+              "text": "Whistle Blowers Protection Act; time-bound filling of Commission vacancies."
+            },
+            {
+              "label": "Proactive disclosure",
+              "text": "Third-party audit of Section 4 compliance."
+            },
+            {
+              "label": "Social audit",
+              "text": "Extend beyond rural employment to food, pensions, housing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Transparency and accountability are the twin pillars of good governance.\" Discuss the mechanisms available in India and their limitations. (15 marks)",
+          "steps": [
+            "Intro: define the three terms; link in one line.",
+            "Transparency mechanisms: RTI (Sections 4, 6, 8), e-governance, proactive disclosure.",
+            "Accountability mechanisms: Parliament, CAG, courts, CVC, Lokpal, social audit.",
+            "Limitations: vacancies, exemptions, secrecy law, weak follow-up, no whistle-blower protection.",
+            "Reforms: Second ARC 1st and 4th Reports.",
+            "Conclusion: institutions exist; enforcement and culture lag.",
+            "For 10 marks: two mechanisms per pillar, three limits."
+          ],
+          "answer": "India's accountability architecture is broad but shallow: information is available more than ever, while consequences for failure remain uncertain."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: mechanisms of accountability in Indian governance; wants a typology with examples."
+            },
+            {
+              "angle": "Critically examine: RTI Act after two decades; wants achievements and dilution concerns."
+            },
+            {
+              "angle": "Analyse: Lokpal's limited impact; wants design and practice reasons."
+            },
+            {
+              "angle": "Evaluate: social audit as an accountability tool; wants statutory base and results."
+            },
+            {
+              "angle": "Comment: tension between transparency and privacy; wants Section 8(1)(j) and the data protection law."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

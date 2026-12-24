@@ -1,0 +1,334 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-gov-vulnerable-sections-governance",
+  "title": "Governance for vulnerable sections: laws, institutions and delivery gaps",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Governance, Government Policies and Development Processes",
+    "topic_id": "15d17127-122d-4580-9728-8e53e91438d1",
+    "microtopic_id": "db13324d-5fe6-4343-956d-716d9a769fb1",
+    "microtopic_name": "Vulnerable-sections governance"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 15, 16, 17, 23, 24, 46, 338 to 342A",
+    "Scheduled Castes and the Scheduled Tribes (Prevention of Atrocities) Act, 1989; Rights of Persons with Disabilities Act, 2016",
+    "Maintenance and Welfare of Parents and Senior Citizens Act, 2007; Transgender Persons (Protection of Rights) Act, 2019",
+    "National Legal Services Authority v. Union of India (2014)"
+  ],
+  "one_line": "India protects vulnerable groups through constitutional safeguards, special laws, dedicated commissions and earmarked budgets; the weak links are enforcement, convictions, data and the overlap of disadvantages.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Who are 'vulnerable sections' in GS2?",
+      "answer": "Scheduled Castes, Scheduled Tribes, backward classes, minorities, women, children, the elderly, persons with disabilities, transgender persons, unorganised and migrant workers.",
+      "section_key": "core"
+    },
+    {
+      "key": "poa",
+      "prompt": "What do the PoA Act and its amendments provide?",
+      "answer": "Listed atrocities, special courts, relief and rehabilitation; 2015 added offences and exclusive courts; 2018 inserted Section 18A (no preliminary inquiry, no anticipatory bail).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "rpwd",
+      "prompt": "What does the RPwD Act, 2016 guarantee?",
+      "answer": "21 specified disabilities; 4% reservation in government jobs and 5% in higher education for benchmark disabilities; accessibility duties.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nalsa",
+      "prompt": "What did NALSA (2014) decide?",
+      "answer": "Transgender persons are a 'third gender' with rights under Articles 14, 15, 16, 19 and 21, and the right to self-identify.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "elderly",
+      "prompt": "What does the 2007 senior citizens law provide?",
+      "answer": "Maintenance tribunals, an obligation on children and heirs, and old-age homes; a monthly ceiling of ₹10,000 that an amendment Bill seeks to remove.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "budget",
+      "prompt": "What are the earmarked budget plans called now?",
+      "answer": "Development Action Plan for Scheduled Castes (DAPSC) and for Scheduled Tribes (DAPST), earlier the SC Sub-Plan (1979) and Tribal Sub-Plan (1974).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "pvtg",
+      "prompt": "How many Particularly Vulnerable Tribal Groups are there?",
+      "answer": "75; PM-JANMAN (November 2023) targets their habitations with housing, roads, water and health.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The syllabus phrase is 'mechanisms, laws, institutions and bodies constituted for the protection and betterment of these vulnerable sections'. The architecture has four layers."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constitutional",
+              "text": "Equality and non-discrimination (14 to 17), protective discrimination (15(4), 16(4)), Directive Principles (39, 41, 46), special officers and commissions."
+            },
+            {
+              "label": "Statutory",
+              "text": "Group-specific protective and rights-giving laws."
+            },
+            {
+              "label": "Institutional",
+              "text": "National and State commissions, nodal ministries, special courts, legal services authorities."
+            },
+            {
+              "label": "Programmatic",
+              "text": "Scholarships, livelihoods, pensions, earmarked budgets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "What the framework secures",
+            "Law and body"
+          ],
+          "rows": [
+            [
+              "Scheduled Castes",
+              "Protection from untouchability and atrocities; manual scavenging ban",
+              "PCR Act 1955; PoA Act 1989; 2013 Act; NCSC"
+            ],
+            [
+              "Scheduled Tribes",
+              "Land, forest and self-governance rights",
+              "Fifth and Sixth Schedules; PESA 1996; Forest Rights Act 2006; NCST"
+            ],
+            [
+              "Women",
+              "Protection at home and work; property and representation",
+              "Domestic Violence Act 2005; POSH Act 2013; NCW"
+            ],
+            [
+              "Children",
+              "Care, protection, education",
+              "JJ Act 2015; POCSO 2012; RTE 2009; NCPCR"
+            ],
+            [
+              "Persons with disabilities",
+              "Rights-based law aligned to the UN Convention",
+              "RPwD Act 2016; Chief Commissioner"
+            ],
+            [
+              "Elderly and transgender persons",
+              "Maintenance; identity and non-discrimination",
+              "2007 Act; 2019 Act; National Council for Transgender Persons"
+            ],
+            [
+              "Workers",
+              "Social security for the unorganised",
+              "Code on Social Security 2020; e-Shram (2021)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Protection of Civil Rights Act",
+              "1955",
+              "Enforces Article 17"
+            ],
+            [
+              "Bonded Labour System (Abolition) Act",
+              "1976",
+              "Article 23"
+            ],
+            [
+              "PoA Act",
+              "1989",
+              "Atrocities law; amendments 2015, 2018"
+            ],
+            [
+              "Sachar Committee",
+              "2006",
+              "Socio-economic status of Muslims"
+            ],
+            [
+              "Forest Rights Act",
+              "2006",
+              "Individual and community forest rights"
+            ],
+            [
+              "NALSA v. Union of India",
+              "2014",
+              "Third gender"
+            ],
+            [
+              "Vikash Kumar v. UPSC",
+              "2021",
+              "Reasonable accommodation is a right, not charity"
+            ],
+            [
+              "Prohibition of Employment as Manual Scavengers Act",
+              "2013",
+              "Rehabilitation; liability for sewer deaths"
+            ],
+            [
+              "UN Convention on the Rights of Persons with Disabilities",
+              "2007",
+              "Ratified by India; basis of the 2016 Act"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Enforcement",
+              "text": "Low conviction rates and high pendency in atrocity and child-abuse cases."
+            },
+            {
+              "label": "Fund use",
+              "text": "Earmarked allocations diverted or shown notionally; no statutory backing at the Union level."
+            },
+            {
+              "label": "Commission weakness",
+              "text": "Recommendatory powers, vacancies, delayed reports."
+            },
+            {
+              "label": "Awareness and access",
+              "text": "Beneficiaries do not know entitlements; documentation barriers."
+            },
+            {
+              "label": "Intersectionality",
+              "text": "A Dalit woman with a disability faces layered exclusion that single-group schemes miss."
+            },
+            {
+              "label": "Data",
+              "text": "Disability and transgender numbers rest on Census 2011; no current caste data until the next census."
+            },
+            {
+              "label": "Misuse debate",
+              "text": "Some argue protective laws are misused; courts and Parliament have restored strict provisions while requiring fair procedure."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Exclusive special courts; e-Shram registry; SMILE scheme for transgender persons and persons in begging; Accessible India Campaign (2015); PM-JANMAN."
+            },
+            {
+              "label": "Parliamentary committees",
+              "text": "Statutory status for DAPSC and DAPST with non-lapsable funds, as some States have legislated."
+            },
+            {
+              "label": "NCSC and NCST reports",
+              "text": "Time-bound trial; victim and witness protection."
+            },
+            {
+              "label": "Supreme Court (2023)",
+              "text": "Eradicate manual scavenging in phases; higher compensation for sewer deaths."
+            },
+            {
+              "label": "Data",
+              "text": "Use the 2027 census and administrative data for group-wise outcomes."
+            },
+            {
+              "label": "Convergence",
+              "text": "Single registry so that a person's multiple entitlements reach together."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"India has no shortage of laws and institutions for vulnerable sections; the shortage is of enforcement.\" Analyse. (15 marks)",
+          "steps": [
+            "Intro: four-layer architecture in one line.",
+            "Breadth: sample of laws and bodies across groups.",
+            "Enforcement gaps: convictions, fund utilisation, toothless commissions, awareness.",
+            "Structural reasons: social power, police and prosecution capacity, fragmented delivery, poor data.",
+            "What has worked: special courts, scholarships, FRA titles where Gram Sabhas are active, digital registries.",
+            "Measures: binding timelines, statutory budgeting, intersectional design.",
+            "Conclusion: from protection on paper to capability in practice.",
+            "For 10 marks: three gaps, three measures."
+          ],
+          "answer": "The framework is comprehensive in text; outcomes depend on policing, prosecution, budgets and local institutions that treat the vulnerable as rights-holders."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Analyse: effectiveness of laws for vulnerable sections; wants enforcement evidence."
+            },
+            {
+              "angle": "Discuss: mechanisms for protection of SCs and STs; wants Acts, commissions, budgets."
+            },
+            {
+              "angle": "Critically examine: Transgender Persons Act, 2019; wants NALSA standard against the Act's certificate process."
+            },
+            {
+              "angle": "Evaluate: RPwD Act, 2016; wants shift to rights model and accessibility gaps."
+            },
+            {
+              "angle": "Comment: intersectionality in welfare design; wants an illustration and a fix."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

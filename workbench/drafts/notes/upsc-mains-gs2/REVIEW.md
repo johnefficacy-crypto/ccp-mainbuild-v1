@@ -1,6 +1,6 @@
 # REVIEW: UPSC Mains GS2 revision notes (run MAINS-GS2)
 
-Built 2026-12-24. 20 of 84 units written. No web access in this run: every fact is from memory or carried from the Prelims neighbour notes, as marked below.
+Built 2026-12-24. 42 of 84 units written. No web access in this run: every fact is from memory or carried from the Prelims neighbour notes, as marked below.
 
 ## Notes
 
@@ -21,17 +21,39 @@ Built 2026-12-24. 20 of 84 units written. No web access in this run: every fact 
 | `gs2-inst-the-president` | The President | 951 | 7 | 0 |
 | `gs2-inst-vice-president-and-prime-minister` | Vice-President and Prime Minister | 949 | 7 | 0 |
 | `gs2-inst-council-of-ministers-ag-parliament` | Council of Ministers, Attorney General of India, and Parliament | 895 | 6 | 0 |
-| `gs2-inst-governor-cm-state-legislature` | The Governor, Chief Minister, Advocate-General, and State Legislature | 995 | 7 | 0 |
-| `gs2-inst-the-judiciary` | The Judiciary | 935 | 7 | 0 |
+| `gs2-inst-governor-cm-state-legislature` | The Governor, Chief Minister, Advocate-General, and State Legislature | 987 | 7 | 0 |
+| `gs2-inst-the-judiciary` | The Judiciary | 937 | 7 | 0 |
 | `gs2-inst-constitutional-bodies-ec-upsc-fc` | Constitutional bodies | 980 | 7 | 0 |
 | `gs2-inst-constitutional-bodies-cag-ag-commissions` | Constitutional Bodies | 951 | 7 | 0 |
-| `gs2-inst-statutory-regulatory-quasi-judicial-bodies` | Statutory/regulatory/quasi-judicial bodies | 905 | 7 | 0 |
+| `gs2-inst-statutory-regulatory-quasi-judicial-bodies` | Statutory/regulatory/quasi-judicial bodies | 900 | 6 | 0 |
+| `gs2-inst-local-government` | Local government | 867 | 6 | 0 |
+| `gs2-inst-ministries-departments-of-government` | Ministries/Departments of government | 852 | 6 | 1 drawn |
+| `gs2-inst-political-dynamics` | Political dynamics | 891 | 6 | 0 |
+| `gs2-inst-representation-of-peoples-act` | Representation of People's Act | 964 | 7 | 0 |
+| `gs2-inst-various-constitutional-dimensions` | Various constitutional dimensions | 942 | 7 | 0 |
+| `gs2-gov-citizens-charters` | Citizens' Charters | 771 | 6 | 1 drawn |
+| `gs2-gov-civil-society-impact-on-public-policy` | Civil-society organisations' impact on public policy formulation | 811 | 6 | 0 |
+| `gs2-gov-development-process-and-industry` | Development process and industry | 861 | 6 | 0 |
+| `gs2-gov-digital-public-infrastructure` | Digital Public Infrastructure | 867 | 6 | 1 drawn |
+| `gs2-gov-e-governance` | e-Governance | 740 | 5 | 0 |
+| `gs2-gov-effective-implementation` | Effective implementation | 788 | 6 | 1 drawn |
+| `gs2-gov-elections-in-india` | Elections in India | 947 | 7 | 0 |
+| `gs2-gov-government-intervention` | Government intervention | 793 | 6 | 0 |
+| `gs2-gov-governance-transparency-accountability` | Important aspects of governance, transparency and accountability | 865 | 6 | 0 |
+| `gs2-gov-local-government-and-governance` | Local government and governance | 800 | 6 | 0 |
+| `gs2-gov-need-and-importance-of-government-policies` | Need and importance of government policies | 744 | 5 | 1 drawn |
+| `gs2-gov-ngos` | NGOs | 813 | 6 | 0 |
+| `gs2-gov-political-parties-in-india` | Political parties in India | 911 | 7 | 0 |
+| `gs2-gov-poverty-hunger-and-health-governance` | Poverty, hunger and health governance | 893 | 6 | 0 |
+| `gs2-gov-pressure-groups` | Pressure groups and formal/informal associations | 769 | 6 | 0 |
+| `gs2-gov-role-of-civil-services-in-a-democracy` | Role of civil services in a democracy | 853 | 6 | 0 |
+| `gs2-gov-vulnerable-sections-governance` | Vulnerable-sections governance | 866 | 6 | 0 |
 
 ## Facts to verify
 
 ### A. Figure blocks
 
-24 entries, each with `as_of` and `stale_by`. Rows marked **(P)** repeat a value already asserted in a Prelims neighbour note and need the same check; they were not independently confirmed here.
+43 entries, each with `as_of` and `stale_by`. Rows marked **(P)** repeat a value already asserted in a Prelims neighbour note and need the same check; they were not independently confirmed here.
 
 | note | claim | value written | as_of | stale_by | check with |
 |---|---|---|---|---|---|
@@ -59,6 +81,25 @@ Built 2026-12-24. 20 of 84 units written. No web access in this run: every fact 
 | `gs2-inst-constitutional-bodies-cag-ag-commissions` | **(P)** Comptroller and Auditor General of India | K. Sanjay Murthy, in office since 21 November 2024 | 2024-11-21 | 2027-06-01 | Office of the CAG |
 | `gs2-inst-statutory-regulatory-quasi-judicial-bodies` | **(P)** Chairperson of the Lokpal | Justice A. M. Khanwilkar, in office since 10 March 2024 | 2024-03-10 | 2027-06-01 | Lokpal of India |
 | `gs2-inst-statutory-regulatory-quasi-judicial-bodies` | **(P)** Chairperson of the NHRC | Justice V. Ramasubramanian, appointed December 2024 | 2024-12-23 | 2027-06-01 | National Human Rights Commission |
+| `gs2-inst-local-government` | Elected panchayat representatives | About 31 lakh in roughly 2.6 lakh panchayats; about 14 lakh (46%) are women | 2024-04-24 | 2027-04-30 | Ministry of Panchayati Raj |
+| `gs2-inst-political-dynamics` | Largest party and alliance in the 18th Lok Sabha at the 2024 election | BJP 240 of 543 seats; NDA 293; majority mark 272 | 2024-06-04 | 2027-06-01 | Election Commission of India |
+| `gs2-inst-representation-of-peoples-act` | Candidate expenditure ceiling | Up to ₹95 lakh for a Lok Sabha seat and ₹40 lakh for an Assembly seat in larger States | 2022-01-06 | 2027-06-01 | Election Commission of India; Conduct of Elections Rules, 1961 |
+| `gs2-inst-various-constitutional-dimensions` | **(P)** Most recent President's Rule | Manipur: imposed 13 February 2025, revoked 4 February 2026 | 2026-02-04 | 2027-06-01 | Ministry of Home Affairs |
+| `gs2-gov-development-process-and-industry` | SHG network under DAY-NRLM | About 10 crore rural women in roughly 90 lakh self-help groups | 2024-12-31 | 2027-04-30 | Ministry of Rural Development |
+| `gs2-gov-development-process-and-industry` | Annual CSR expenditure reported by companies | About ₹30,000 crore in 2022-23 | 2023-03-31 | 2027-04-30 | Ministry of Corporate Affairs (National CSR Portal) |
+| `gs2-gov-digital-public-infrastructure` | UPI transactions in a month | Above 20 billion (first crossed in August 2025) | 2025-08-31 | 2027-03-31 | National Payments Corporation of India |
+| `gs2-gov-digital-public-infrastructure` | **(P)** Digital Personal Data Protection Rules | Notified in November 2025 with phased commencement | 2025-11-14 | 2027-06-01 | Ministry of Electronics and Information Technology |
+| `gs2-gov-e-governance` | Women and men aged 15 to 49 who have ever used the internet (NFHS-5, 2019-21) | 33.3% of women; 57.1% of men | 2021-11-24 | 2027-06-01 | Ministry of Health and Family Welfare (NFHS) |
+| `gs2-gov-elections-in-india` | Turnout in the 2024 Lok Sabha election | About 66% of roughly 97 crore electors | 2024-06-04 | 2027-06-01 | Election Commission of India |
+| `gs2-gov-elections-in-india` | **(P)** Constitution (129th Amendment) Bill, 2024 on simultaneous elections | Before a Joint Parliamentary Committee; not passed | 2026-07-11 | 2027-03-31 | Lok Sabha Secretariat |
+| `gs2-gov-elections-in-india` | **(P)** Constitution (132nd Amendment) Bill, 2026 (Lok Sabha up to 850 seats; delimitation; women's reservation) | Passed by both Houses in December 2026; State ratification and assent awaited | 2026-12-03 | 2027-03-31 | Lok Sabha Secretariat |
+| `gs2-gov-elections-in-india` | **(P)** Next census | Population count February 2027; reference date 1 March 2027 | 2026-04-01 | 2027-04-30 | Registrar General and Census Commissioner |
+| `gs2-gov-governance-transparency-accountability` | **(P)** India in the Corruption Perceptions Index 2025 (released February 2026) | Rank 91 of 182; score 39 | 2026-02-10 | 2027-03-31 | Transparency International (non-official; cite with attribution) |
+| `gs2-gov-governance-transparency-accountability` | **(P)** Amendment of Section 8(1)(j), RTI Act by the Digital Personal Data Protection Act, 2023 | In force with the Rules notified in November 2025 | 2025-11-14 | 2027-06-01 | Ministry of Electronics and Information Technology |
+| `gs2-gov-local-government-and-governance` | Municipal revenue as a share of GDP | About 1%, flat for over a decade | 2022-11-10 | 2027-06-01 | Reserve Bank of India, Report on Municipal Finances |
+| `gs2-gov-political-parties-in-india` | **(P)** Recognised national parties | Six: BJP, Indian National Congress, CPI(M), Bahujan Samaj Party, National People's Party, Aam Aadmi Party | 2023-04-10 | 2027-06-01 | Election Commission of India |
+| `gs2-gov-poverty-hunger-and-health-governance` | Out-of-pocket share of total health expenditure (National Health Accounts 2021-22) | 39.4%; government health expenditure 1.84% of GDP | 2024-09-25 | 2027-06-01 | National Health Systems Resource Centre, Ministry of Health and Family Welfare |
+| `gs2-gov-poverty-hunger-and-health-governance` | **(P)** India in the Global Hunger Index 2026 | Rank 100 of 122; score 24.1 ('serious'); the Government disputes the method | 2026-10-14 | 2027-06-01 | Concern Worldwide and Welthungerhilfe (non-official) |
 
 
 
@@ -77,6 +118,14 @@ Notes that need John's neutrality read (guide 9.6).
 | `gs2-inst-governor-cm-state-legislature` | Governor's discretion, assent to Bills and Centre-State conflict. |
 | `gs2-inst-the-judiciary` | Collegium versus NJAC; judicial activism. |
 | `gs2-inst-constitutional-bodies-ec-upsc-fc` | Appointment of Election Commissioners; conduct of the Commission. |
+| `gs2-inst-political-dynamics` | Party politics, defection episodes in States, role of Governors and Speakers. |
+| `gs2-gov-civil-society-impact-on-public-policy` | Legitimacy of activist influence; State regulation of advocacy groups. |
+| `gs2-gov-elections-in-india` | Simultaneous elections; delimitation; conduct of the Election Commission; roll revision. |
+| `gs2-gov-government-intervention` | Freebies versus welfare; scope of State intervention. |
+| `gs2-gov-ngos` | FCRA regulation and cancellation of licences; advocacy NGOs and development projects. |
+| `gs2-gov-political-parties-in-india` | Political finance; dynastic leadership; RTI and parties. |
+| `gs2-gov-pressure-groups` | Farm-law agitation; caste-based quota agitations; lobbying. |
+| `gs2-gov-vulnerable-sections-governance` | Alleged misuse of protective laws; adequacy of the 2019 transgender law. |
 
 ## Overlaps
 
@@ -108,6 +157,16 @@ Notes that need John's neutrality read (guide 9.6).
 | `gs2-inst-constitutional-bodies-ec-upsc-fc` | `pre-pol-election-and-representation` | Independence debates for three bodies; the Prelims note tabulates appointment, tenure and removal for all. |
 | `gs2-inst-constitutional-bodies-cag-ag-commissions` | `pre-pol-constitutional-bodies` | Effectiveness of audit, law officers and safeguard commissions; the Prelims note tabulates all bodies. |
 | `gs2-inst-statutory-regulatory-quasi-judicial-bodies` | `pre-pol-statutory-and-regulatory-bodies` | Independence and accountability; the Prelims note lists each body's Act and composition. |
+| `gs2-inst-local-government` | `pre-pol-local-governments` | Devolution deficit; the Prelims note holds the articles and schedules. |
+| `gs2-inst-political-dynamics` | `pre-pol-political-parties-and-anti-defection` | Party-system change and defection in practice; the Prelims note holds the Tenth Schedule text. |
+| `gs2-inst-representation-of-peoples-act` | `pre-pol-election-and-representation` | Disqualification and reform debates; the Prelims note holds Part XV and the Acts' outline. |
+| `gs2-inst-various-constitutional-dimensions` | `pre-pol-emergency-provisions` | Cross-organ friction points; the Prelims notes hold the provisions. |
+| `gs2-inst-various-constitutional-dimensions` | `pre-pol-presiding-officers-privileges-office-of-profit` | Cross-organ friction points; the Prelims notes hold the provisions. |
+| `gs2-gov-citizens-charters` | `gs2-sj-citizens-charter-and-rti-act` | This note is the exemplar text, on charters alone; the Social Justice unit takes the RTI Act and treats charters in one row. |
+| `gs2-gov-elections-in-india` | `pre-pol-election-and-representation` | System-level reform debates; the Prelims note holds Part XV and the Acts. |
+| `gs2-gov-governance-transparency-accountability` | `pre-pol-governance-transparency-and-accountability` | Concepts and gaps; the Prelims note holds the provisions of RTI and service rules. |
+| `gs2-gov-political-parties-in-india` | `pre-pol-political-parties-and-anti-defection` | Regulation and finance of parties; the Prelims note holds recognition criteria and the Tenth Schedule. |
+| `gs2-gov-role-of-civil-services-in-a-democracy` | `pre-pol-governance-transparency-and-accountability` | Neutrality and reform of the services; the Prelims note holds service rules and RTI provisions. |
 
 ## Catalogue defects handled (guide 9.7)
 
@@ -115,29 +174,13 @@ Notes that need John's neutrality read (guide 9.6).
 |---|---|
 | `gs2-inst-constitutional-bodies-ec-upsc-fc` | Catalogue has two units with the same name; this one (a2c93b38) covers the Election Commission, UPSC and State PSCs, and the Finance Commission. |
 | `gs2-inst-constitutional-bodies-cag-ag-commissions` | Second of the two same-named units (e957f7b7): CAG, Attorney General and Advocate-General, National Commissions for SCs, STs and Backward Classes, GST Council. |
+| `gs2-inst-various-constitutional-dimensions` | Unit name is open-ended; written on emergency, ordinances, privileges, office of profit and review as the cross-cutting constitutional dimensions of the three organs. |
 
 ## Not written
 
-- Citizens' Charters (d6ff40b9-272f-444a-9e60-d384838b263c): not reached in this run.
-- Civil-society organisations' impact on public policy formulation (7f28b657-f93d-46f9-95a5-6d24a527b8e7): not reached in this run.
-- Development process and industry (bacbe426-6d8e-404e-9fe8-ebfbf658908a): not reached in this run.
-- Digital Public Infrastructure (868b701a-e26f-4f03-9e46-827af0c3ea4e): not reached in this run.
-- e-Governance (5b9d10c3-2e41-4dfb-858c-87fcc8003436): not reached in this run.
-- Effective implementation (fc8d8e93-5816-4ea6-85b5-0071708cd692): not reached in this run.
-- Elections in India (fd4be87b-b725-45b9-b6f1-aef0037001f7): not reached in this run.
-- Government intervention (0cb65f4f-7b06-49f0-9101-dd6aee6fa9ff): not reached in this run.
-- Important aspects of governance, transparency and accountability (31af056f-6b68-465a-a7d4-457779f961fb): not reached in this run.
-- Local government and governance (42676e0a-cfef-4a7d-99eb-106cdc037eea): not reached in this run.
-- Need and importance of government policies (3ae95ca7-5883-4a49-aa03-b245b9b6500a): not reached in this run.
-- NGOs (193d656c-b542-4f7d-a950-96bd80b389be): not reached in this run.
-- Political parties in India (4f0aa90b-bb3e-4e5c-abfa-70a39be2cca7): not reached in this run.
-- Poverty, hunger and health governance (55b8a5a7-5842-4572-a518-ab91a3841a16): not reached in this run.
-- Pressure groups and formal/informal associations (12162135-681a-4e58-87f3-31cf403b3cfb): not reached in this run.
 - Recent developments: delivery mechanisms & sectoral missions (b44a1adf-7f6e-4bf6-829b-4c25b6ab9cc5): not reached in this run.
 - Recent developments: digital governance & information regimes (f0eca3c5-d9c3-4667-b9ee-05f9b2b4333e): not reached in this run.
 - Recent developments: governance indices & accountability (dcd328bc-5dab-41b3-887d-74e4b6e878fa): not reached in this run.
-- Role of civil services in a democracy (9e99f300-81e6-42e9-8acf-0061160feb6c): not reached in this run.
-- Vulnerable-sections governance (db13324d-5fe6-4343-956d-716d9a769fb1): not reached in this run.
 - Evolution and key principles of Indian foreign policy (c5596c08-4ed2-4fc7-9809-3749d1d42e1d): not reached in this run.
 - Global institutions (974077d9-8ad9-46bb-8d6d-6291436c76c3): not reached in this run.
 - Important key concepts (7601505e-390d-45cb-af61-3fb992d2b7be): not reached in this run.
@@ -174,11 +217,6 @@ Notes that need John's neutrality read (guide 9.6).
 - Recent developments: marginalised-community & rights-based welfare (ef75955e-b8c2-4243-929e-22d91c8568f7): not reached in this run.
 - The Scheduled and Tribal Areas (f02bd5b5-6727-4646-a808-52706b98c296): not reached in this run.
 - Welfare schemes by constitutional arrangement (486d9558-b45c-4b18-bd76-313104277b4a): not reached in this run.
-- Local government (aed2b8f0-5d07-43b8-8d16-9d72b34efc31): not reached in this run.
-- Ministries/Departments of government (aa599a74-9435-4fdd-a3dd-31010ff63507): not reached in this run.
-- Political dynamics (7b31789a-f9ea-4044-bb4e-d8bed7defa2f): not reached in this run.
 - Recent developments: electoral & political-process reform (8741ea6c-6ddd-4cf5-8ea2-931a4915b1ea): not reached in this run.
 - Recent developments: federalism, reservation & constitutional status (4c1a049f-93d8-44e1-ad99-ea91ebbd6fce): not reached in this run.
 - Recent developments: judiciary, rights & rule of law (83499214-66c6-447c-81dc-24f619b81279): not reached in this run.
-- Representation of People's Act (f4efc600-4ddf-41b4-91a2-e9f4642f1f95): not reached in this run.
-- Various constitutional dimensions (cc3500be-2ae9-487b-a489-1987d400414f): not reached in this run.

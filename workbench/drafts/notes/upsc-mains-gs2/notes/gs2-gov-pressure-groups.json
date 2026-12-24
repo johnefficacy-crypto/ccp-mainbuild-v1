@@ -1,0 +1,337 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-gov-pressure-groups",
+  "title": "Pressure groups: types, methods and their place in Indian democracy",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Governance, Government Policies and Development Processes",
+    "topic_id": "15d17127-122d-4580-9728-8e53e91438d1",
+    "microtopic_id": "12162135-681a-4e58-87f3-31cf403b3cfb",
+    "microtopic_name": "Pressure groups and formal/informal associations"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Article 19(1)(a), (b) and (c)",
+    "Trade Unions Act, 1926 (now the Industrial Relations Code, 2020)",
+    "NCERT Class X, Democratic Politics II, chapter on popular struggles and movements",
+    "Second Administrative Reforms Commission, 9th Report: Social Capital, A Shared Destiny (2008)"
+  ],
+  "one_line": "Pressure groups seek to influence policy without contesting for office; they widen participation between elections, but unequal resources, party links and unregulated lobbying can skew policy towards the organised.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "define",
+      "prompt": "How does a pressure group differ from a political party?",
+      "answer": "It seeks to influence government, not to form it; it represents a specific interest or cause and does not contest elections in its own name.",
+      "section_key": "core"
+    },
+    {
+      "key": "almond",
+      "prompt": "What are Almond's four types of interest groups?",
+      "answer": "Institutional, associational, non-associational and anomic.",
+      "section_key": "core"
+    },
+    {
+      "key": "business",
+      "prompt": "Name the main business associations.",
+      "answer": "FICCI (1927), ASSOCHAM (1920), CII (1895 origin; present name 1992), NASSCOM (1988).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "unions",
+      "prompt": "Name the major central trade unions and their affiliations.",
+      "answer": "INTUC (Congress), AITUC (CPI), CITU (CPI(M)), BMS (RSS-affiliated), HMS (independent socialist).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "farm",
+      "prompt": "Which recent agitation shows pressure-group power?",
+      "answer": "The farmers' protest of 2020-21 led by the Samyukta Kisan Morcha; the three farm laws were repealed in November 2021.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "lobby",
+      "prompt": "Is lobbying regulated in India?",
+      "answer": "No specific law; unlike the United States (Lobbying Disclosure Act, 1995), there is no registration or disclosure.",
+      "section_key": "issues"
+    },
+    {
+      "key": "methods",
+      "prompt": "List their methods.",
+      "answer": "Lobbying ministers and officials, representations to committees, media campaigns, strikes and bandhs, litigation, funding parties.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A pressure group is an organised body that tries to shape public policy in its members' interest or for a cause. **Formal associations** have membership and offices (chambers, unions); **informal** ones are caste, community or kinship networks and factions that act without formal structure."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constitutional basis",
+              "text": "Freedoms of speech, assembly and association, subject to reasonable restrictions."
+            },
+            {
+              "label": "Interest groups",
+              "text": "Sectional (business, labour, farmers, professions)."
+            },
+            {
+              "label": "Cause or promotional groups",
+              "text": "Environment, civil liberties, consumer rights."
+            },
+            {
+              "label": "Movements",
+              "text": "Looser, mass-based, may become groups or parties (Assam movement to AGP)."
+            },
+            {
+              "label": "Role",
+              "text": "Interest articulation; parties aggregate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Business",
+              "Access to ministries and pre-budget consultation",
+              "FICCI, CII, ASSOCHAM"
+            ],
+            [
+              "Labour",
+              "Party-affiliated federations; influence falling with informalisation",
+              "Joint strikes against labour codes"
+            ],
+            [
+              "Agrarian",
+              "Regional unions with mobilising power",
+              "BKU, Shetkari Sanghatana, AIKS, SKM"
+            ],
+            [
+              "Professional",
+              "Self-regulation plus lobbying",
+              "Indian Medical Association; Bar Council"
+            ],
+            [
+              "Identity-based",
+              "Caste and community associations seek reservation and recognition",
+              "Jat, Maratha, Patidar agitations"
+            ],
+            [
+              "Cause groups",
+              "Use courts and media",
+              "PUCL, CSE, Narmada Bachao Andolan"
+            ],
+            [
+              "Anomic",
+              "Spontaneous, sometimes violent outbursts",
+              "Riots, blockades"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Gabriel Almond",
+              "1960",
+              "Typology of interest groups"
+            ],
+            [
+              "Rajni Kothari",
+              "1960s",
+              "Groups operate within the dominant party as factions"
+            ],
+            [
+              "Rudolph and Rudolph",
+              "1987",
+              "'Demand groups' and the weak organised sector"
+            ],
+            [
+              "Chipko",
+              "1973",
+              "Cause group to policy change"
+            ],
+            [
+              "Mandal agitations",
+              "1990",
+              "Identity mobilisation for and against reservation"
+            ],
+            [
+              "Vishaka petition",
+              "1997",
+              "Women's groups using litigation"
+            ],
+            [
+              "Farm laws repeal",
+              "2021",
+              "Sustained agitation reversing legislation"
+            ],
+            [
+              "Second ARC, 9th Report",
+              "2008",
+              "Self-regulatory authorities for professions"
+            ],
+            [
+              "Niira Radia tapes",
+              "2010",
+              "Exposed informal lobbying; no law followed"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Unequal voice",
+              "text": "Organised business and salaried employees are heard; informal workers, tenants and consumers are not."
+            },
+            {
+              "label": "Party capture",
+              "text": "Unions and student bodies act as party wings; group autonomy is low."
+            },
+            {
+              "label": "Opaque lobbying",
+              "text": "No register of lobbyists or record of meetings; influence shades into corruption."
+            },
+            {
+              "label": "Coercive methods",
+              "text": "Bandhs, rail and road blockades impose costs on the public; courts have held bandhs illegal (1997)."
+            },
+            {
+              "label": "Identity pressure",
+              "text": "Demands for quotas by dominant castes strain the reservation framework."
+            },
+            {
+              "label": "Narrow interest",
+              "text": "Gains for a group may cost the wider public (subsidies, protection)."
+            },
+            {
+              "label": "Fragmentation",
+              "text": "Many small groups with overlapping claims."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Pre-budget and pre-legislative consultations; standing committees invite evidence."
+            },
+            {
+              "label": "Proposal",
+              "text": "A lobbying disclosure law with a public register; a private member's Bill was introduced in 2013."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Statutory self-regulatory bodies with lay members for professions."
+            },
+            {
+              "label": "Parliament",
+              "text": "Publish submissions to committees; declare interests."
+            },
+            {
+              "label": "Groups",
+              "text": "Internal democracy and audited accounts."
+            },
+            {
+              "label": "Inclusion",
+              "text": "Help organise informal workers and consumers (labour codes' social-security boards; consumer councils)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Pressure groups are both a sign of democratic health and a source of democratic distortion.\" Discuss in the Indian context. (15 marks)",
+          "steps": [
+            "Intro: define; distinguish from parties.",
+            "Health: participation between elections, information for policy, check on government; examples (RTI campaign, farm protest).",
+            "Distortion: unequal resources, opaque lobbying, coercion, sectional gains.",
+            "Indian features: party-affiliated unions, caste associations, weak consumer voice.",
+            "Remedies: lobbying disclosure, committee transparency, organising the unorganised.",
+            "Conclusion: regulate methods, not the right to associate.",
+            "For 10 marks: two examples each side, two remedies."
+          ],
+          "answer": "Pressure groups make democracy continuous rather than episodic; transparency of access and help for the unorganised keep that influence from becoming privilege."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: role of pressure groups in policy-making; wants methods and examples."
+            },
+            {
+              "angle": "Distinguish: pressure groups and political parties; wants aims, methods, accountability."
+            },
+            {
+              "angle": "Critically examine: need to regulate lobbying; wants comparative practice and the transparency case."
+            },
+            {
+              "angle": "Analyse: changing nature of farmers' and trade union movements; wants organisation and outcomes."
+            },
+            {
+              "angle": "Comment: informal associations such as caste groups in politics; wants reservation agitations."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,332 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-gov-citizens-charters",
+  "title": "Citizens' Charters",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Governance, Government Policies and Development Processes",
+    "topic_id": "15d17127-122d-4580-9728-8e53e91438d1",
+    "microtopic_id": "d6ff40b9-272f-444a-9e60-d384838b263c",
+    "microtopic_name": "Citizens' Charters"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Department of Administrative Reforms and Public Grievances: Citizen's Charters, A Handbook",
+    "Second Administrative Reforms Commission, 12th Report: Citizen Centric Administration (2009)",
+    "Indian Institute of Public Administration: evaluation of Citizens' Charters (2008)",
+    "Right of Citizens for Time Bound Delivery of Goods and Services and Redressal of their Grievances Bill, 2011",
+    "Bureau of Indian Standards: IS 15700:2005, Service Quality by Public Service Organisations"
+  ],
+  "one_line": "A Citizens' Charter is a public, non-justiciable promise of service standards; in India it has stayed weak because it lacks consultation, enforcement and review.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "origin",
+      "prompt": "Where and when did the Citizens' Charter idea begin?",
+      "answer": "United Kingdom, 1991, under Prime Minister John Major.",
+      "section_key": "core"
+    },
+    {
+      "key": "india",
+      "prompt": "When did India adopt Citizens' Charters?",
+      "answer": "At the Conference of Chief Ministers on 24 May 1997; DARPG coordinates them.",
+      "section_key": "core"
+    },
+    {
+      "key": "legal",
+      "prompt": "Is a Citizens' Charter legally enforceable?",
+      "answer": "No. It is a voluntary commitment, not justiciable in court.",
+      "section_key": "core"
+    },
+    {
+      "key": "sevottam",
+      "prompt": "What are the three modules of Sevottam?",
+      "answer": "Citizens' Charter, public grievance redress, and service delivery capability.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "arc",
+      "prompt": "Which report set out the seven-step model for citizen centricity?",
+      "answer": "Second ARC, 12th Report, Citizen Centric Administration (2009).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "bill",
+      "prompt": "What happened to the 2011 Citizens' Charter Bill?",
+      "answer": "It lapsed in 2014 with the dissolution of the 15th Lok Sabha.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "rtps",
+      "prompt": "Which State passed the first Right to Public Services Act?",
+      "answer": "Madhya Pradesh, in 2010.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **Citizens' Charter** is a document in which a public agency states the services it offers, the **standard and time limit** for each, and the **remedy** when it fails. It treats the citizen as a client with entitlements, not a petitioner."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Origin",
+              "text": "United Kingdom, **1991**; relaunched as 'Service First' in 1998."
+            },
+            {
+              "label": "India",
+              "text": "Adopted at the **Conference of Chief Ministers, 24 May 1997**; coordinated by **DARPG**."
+            },
+            {
+              "label": "Legal status",
+              "text": "**Not justiciable**: a moral commitment, unlike a Right to Public Services Act."
+            },
+            {
+              "label": "Six original principles",
+              "text": "Quality, choice, standards, value, accountability, transparency."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Governance",
+              "Moves administration from rule-bound to citizen-centric",
+              "Second ARC 12th Report (2009)"
+            ],
+            [
+              "Accountability",
+              "Creates a published benchmark to judge an office against",
+              "Named officer and time limit per service"
+            ],
+            [
+              "Transparency",
+              "Complements the RTI Act: proactive disclosure of standards",
+              "RTI Act 2005, Section 4"
+            ],
+            [
+              "Ethical",
+              "Expresses public service values: responsiveness, courtesy, integrity",
+              "GS4 link: probity in governance"
+            ],
+            [
+              "Legal",
+              "No enforceability, so compliance depends on leadership",
+              "States filled the gap with service-guarantee Acts"
+            ],
+            [
+              "Technological",
+              "Online delivery makes time limits measurable",
+              "CPGRAMS; State e-district portals"
+            ]
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "cycle",
+          "svg": "<svg viewBox=\"0 0 520 120\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Charter cycle\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker></defs><rect x=\"10\" y=\"30\" width=\"110\" height=\"44\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"65\" y=\"50\" font-size=\"12\" text-anchor=\"middle\">Standards</text><text x=\"65\" y=\"66\" font-size=\"11\" text-anchor=\"middle\" fill=\"#555\">what, by when</text><rect x=\"138\" y=\"30\" width=\"110\" height=\"44\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"193\" y=\"50\" font-size=\"12\" text-anchor=\"middle\">Delivery</text><text x=\"193\" y=\"66\" font-size=\"11\" text-anchor=\"middle\" fill=\"#555\">service given</text><rect x=\"266\" y=\"30\" width=\"110\" height=\"44\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"321\" y=\"50\" font-size=\"12\" text-anchor=\"middle\">Redress</text><text x=\"321\" y=\"66\" font-size=\"11\" text-anchor=\"middle\" fill=\"#555\">if it fails</text><rect x=\"394\" y=\"30\" width=\"110\" height=\"44\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"449\" y=\"50\" font-size=\"12\" text-anchor=\"middle\">Review</text><text x=\"449\" y=\"66\" font-size=\"11\" text-anchor=\"middle\" fill=\"#555\">revise charter</text><line x1=\"120\" y1=\"52\" x2=\"136\" y2=\"52\" stroke=\"#555\" marker-end=\"url(#a)\"/><line x1=\"248\" y1=\"52\" x2=\"264\" y2=\"52\" stroke=\"#555\" marker-end=\"url(#a)\"/><line x1=\"376\" y1=\"52\" x2=\"392\" y2=\"52\" stroke=\"#555\" marker-end=\"url(#a)\"/><path d=\"M449,76 L449,100 L65,100 L65,78\" fill=\"none\" stroke=\"#555\" stroke-dasharray=\"4 3\" marker-end=\"url(#a)\"/><text x=\"257\" y=\"114\" font-size=\"11\" text-anchor=\"middle\" fill=\"#555\">feedback loop most Indian charters lack</text></svg>",
+          "alt": "Four boxes in a row: standards, delivery, redress, review, with a dashed arrow from review back to standards.",
+          "caption": "A charter works only as a cycle; the review-and-revise step is the one usually missing."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "UK Citizen's Charter",
+              "1991",
+              "Origin; six principles"
+            ],
+            [
+              "Conference of Chief Ministers",
+              "1997",
+              "Adoption in India"
+            ],
+            [
+              "IS 15700 (BIS)",
+              "2005",
+              "Standard for service quality in public organisations"
+            ],
+            [
+              "Sevottam model (DARPG)",
+              "2006",
+              "Charter + grievance redress + delivery capability"
+            ],
+            [
+              "IIPA evaluation",
+              "2008",
+              "Finding: poorly drafted, no consultation, low awareness"
+            ],
+            [
+              "Second ARC, 12th Report",
+              "2009",
+              "Seven-step model; 'one size does not fit all'"
+            ],
+            [
+              "Madhya Pradesh Public Services Guarantee Act",
+              "2010",
+              "First State law with time limits and penalties"
+            ],
+            [
+              "Right of Citizens for Time Bound Delivery Bill",
+              "2011",
+              "Proposed statutory charters; lapsed 2014"
+            ],
+            [
+              "CPGRAMS",
+              "2007",
+              "Online central grievance portal"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "No enforcement",
+              "text": "Breach carries no penalty or compensation."
+            },
+            {
+              "label": "Top-down drafting",
+              "text": "Written without consulting users or front-line staff."
+            },
+            {
+              "label": "Vague standards",
+              "text": "Promises like 'prompt service' cannot be measured."
+            },
+            {
+              "label": "Low awareness",
+              "text": "Charters are rarely displayed or publicised; vulnerable groups are missed."
+            },
+            {
+              "label": "Static documents",
+              "text": "Seldom reviewed or updated after issue."
+            },
+            {
+              "label": "Capacity gap",
+              "text": "Staff untrained; no funds or process change behind the promise."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Sevottam assessment framework; CPGRAMS; over twenty States have Right to Public Services Acts."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Internal restructuring should come **before** the charter is written."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Decentralise: each office writes its own charter within broad guidelines."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Firm, measurable commitments with a stated remedy for default."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Periodic external evaluation and consultation with citizens."
+            },
+            {
+              "label": "Legislative",
+              "text": "Statutory backing on the lines of the 2011 Bill: designated officer, appeal, penalty."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Citizens' Charters in India have remained a statement of intent rather than an instrument of accountability.\" Examine. (15 marks)",
+          "steps": [
+            "Intro: define the charter; adopted 1997; non-justiciable.",
+            "Intent: standards, time limits, redress; Sevottam (2006) as the framework.",
+            "Why it fell short: IIPA 2008 findings (no consultation, vague standards, low awareness, no review).",
+            "Structural cause: no enforceability; contrast with State service-guarantee Acts from 2010.",
+            "Way forward: Second ARC seven-step model; statutory backing as in the 2011 Bill.",
+            "Conclusion: charter plus enforcement plus process reform makes the citizen a rights-holder.",
+            "For 10 marks: drop the Sevottam detail and merge the two 'why' heads."
+          ],
+          "answer": "Charters failed less for want of intent than for want of consultation, enforcement and review; law and process reform must back them."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: why charters have not improved service delivery; wants causes with evidence (IIPA, ARC)."
+            },
+            {
+              "angle": "Discuss: charter as a tool of accountability and transparency; wants linkage with RTI and grievance redress."
+            },
+            {
+              "angle": "Critically analyse: need for a statutory charter; wants the 2011 Bill, State Acts, and the federal objection."
+            },
+            {
+              "angle": "Suggest measures: making charters effective; wants the Second ARC steps, not generic reform."
+            },
+            {
+              "angle": "GS4 crossover: charters and public service values; wants responsiveness and integrity illustrated."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
