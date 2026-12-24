@@ -1,0 +1,11 @@
+gs1-anc-ancient-centres-of-learning
+gs1-anc-imperial-guptas
+gs1-anc-india-contacts-with-the-rest-of-asia
+gs1-anc-indus-valley-civilization
+gs1-anc-post-mauryan-india
+gs1-anc-rise-of-jainism-and-buddhism
+gs1-anc-the-mauryan-empire
+gs1-med-cholas-and-other-south-indian-kingdoms
+gs1-med-rise-of-the-marathas
+gs1-med-the-delhi-sultanate-1206-1526
+gs1-med-vijayanagar-empire
