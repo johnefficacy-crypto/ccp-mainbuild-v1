@@ -2,6 +2,7 @@ import { useMemo } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { api } from "../../../lib/api";
 import { useToast } from "../../../shared/ui/core";
+import { UNREAD_COUNT_KEY } from "./useUnreadCount";
 
 function toQuery(filters) {
   const query = new URLSearchParams();
@@ -30,6 +31,8 @@ export default function useNotifications(filters) {
     refetchOnReconnect: true,
   });
 
+  const refreshUnreadCount = () => { queryClient.invalidateQueries({ queryKey: UNREAD_COUNT_KEY }); };
+
   const markReadMutation = useMutation({
     mutationFn: async (id) => api.post("/api/notifications/me/read", { alert_ids: [id] }),
     onMutate: async (id) => {
@@ -42,6 +45,7 @@ export default function useNotifications(filters) {
       if (context?.previous) queryClient.setQueryData(queryKey, context.previous);
       toast.error("Could not mark notification as read.");
     },
+    onSettled: refreshUnreadCount,
   });
 
   const markAllReadMutation = useMutation({
@@ -56,6 +60,7 @@ export default function useNotifications(filters) {
       if (context?.previous) queryClient.setQueryData(queryKey, context.previous);
       toast.error("Could not mark all notifications as read.");
     },
+    onSettled: refreshUnreadCount,
   });
 
   return {

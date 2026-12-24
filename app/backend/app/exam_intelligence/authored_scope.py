@@ -489,6 +489,7 @@ def authored_rows_for_exam(
     tag_other_tier: bool = False,
     include_configured_subjects: bool = False,
     strict: bool = False,
+    scope: ExamAuthoredScope | None = None,
 ) -> list[dict]:
     """Authored rows eligible for ``exam_id``, from a caller-built read.
 
@@ -516,10 +517,14 @@ def authored_rows_for_exam(
     ``strict`` (the generated-mock pool): any failed read — the scope reads,
     ``fetch()``, the topics read — raises ``DatabaseError`` instead of
     returning ``[]``. Otherwise (topic practice) each fails closed.
+
+    ``scope``: the exam's already-resolved scope (it must have been resolved
+    with the same ``include_configured_subjects``); ``None`` reads it here.
     """
-    scope = resolve_exam_scope(
-        sb, exam_id, include_configured_subjects=include_configured_subjects, strict=strict
-    )
+    if scope is None:
+        scope = resolve_exam_scope(
+            sb, exam_id, include_configured_subjects=include_configured_subjects, strict=strict
+        )
     if scope.empty:
         return []
     rows = _scope_read(

@@ -21,6 +21,7 @@ from app.exam_eligibility.evaluator import summarize_user_eligibility
 from app.exam_intelligence.coverage import locked_topic_coverage_summary
 from app.exam_intelligence.priority_scale import attach_comparable_priority
 from app.exam_intelligence.status import exam_intelligence_status, invalidate_summary_cache
+from app.study_os import learner_cache
 from app.study_os.competition_context import competition_context
 from app.study_os.update_context import (
     empty_policy_update_context,
@@ -75,6 +76,7 @@ def invalidate_per_exam_intelligence(target: str | None = None) -> None:
     # The exam summary (/api/exam-intelligence/exams/{slug}) caches the same
     # tables for the same TTL; the writers that call this hook mean it too.
     invalidate_summary_cache(target)
+    learner_cache.invalidate_exams()
     with _per_exam_intel_lock:
         if target is None:
             _per_exam_intel_cache.clear()

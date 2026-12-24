@@ -166,8 +166,12 @@ def server():
 def test_registered_innermost_with_the_locked_threshold(server):
     from fastapi.middleware.cors import CORSMiddleware
 
+    from app.core.request_timing import ServerTimingMiddleware
+
     stack = server.app.user_middleware
-    assert [m.cls for m in stack] == [SecurityHeadersMiddleware, CORSMiddleware, SelectiveGZipMiddleware]
+    assert [m.cls for m in stack] == [
+        SecurityHeadersMiddleware, ServerTimingMiddleware, CORSMiddleware, SelectiveGZipMiddleware,
+    ]
     assert stack[-1].kwargs == {"minimum_size": 1024}
 
 

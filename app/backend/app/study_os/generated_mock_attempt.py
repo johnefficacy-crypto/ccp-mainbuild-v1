@@ -31,13 +31,14 @@ from __future__ import annotations
 import logging
 import uuid
 from datetime import datetime, timedelta, timezone
+from typing import Any
 
 from app.common.pagination import paginate
 from app.db.utils import execute_or_raise
 from app.exam_intelligence import topic_tree
 from app.exam_intelligence.authored_scope import topic_carries_key, topic_key_for_exam_slug
 from app.exam_intelligence.diagnostics import section_subject_ids
-from app.study_os import adaptive_signals, mock_exposure, mock_modes
+from app.study_os import adaptive_signals, learner_cache, mock_exposure, mock_modes
 from app.study_os.mock_blueprint import PERSONALIZED
 from app.study_os.mock_blueprint_selection import build_blueprint_with_selection
 from app.study_os import stimulus_media
@@ -83,14 +84,25 @@ def _chunks(items: list, n: int) -> list[list]:
     return [items[i : i + n] for i in range(0, len(items), n)]
 
 
+def _read_page(build, from_n: int, to_n: int, *, op: str) -> Any:
+    """One page: the response (its exact count, when the query asked for one,
+    ends the walk without a trailing empty page), or ``None`` on failure."""
+    held: list[Any] = []
+
+    def _run() -> Any:
+        held.append(build(from_n, to_n).execute())
+        return held[0]
+
+    rows = safe_required(_run, op=op, log=logger, allow_empty=True)
+    return None if rows is None else held[0]
+
+
 def _read_paged(build, *, op: str) -> list[dict] | None:
     """Range-paginate one PostgREST read. ``None`` on read failure — never a
     partial page set. ``build(from_n, to_n)`` must carry a stable ``.order(...)``.
     """
     walk = paginate(
-        lambda a, b: safe_required(
-            lambda: build(a, b).execute(), op=op, log=logger, allow_empty=True
-        ),
+        lambda a, b: _read_page(build, a, b, op=op),
         page_size=_PAGE,
         operation=op,
     )
@@ -139,63 +151,74 @@ def _load_questions(sb, question_ids: list[str]) -> dict[str, dict]:
     """
     if not question_ids:
         return {}
-    q_rows: list[dict] = []
-    for chunk in _chunks(list(question_ids), _ID_BATCH):
-        rows = safe_required(
-            lambda c=chunk: sb.table("mock_question_bank")
-            .select("*")
-            .in_("id", c)
-            .execute(),
-            op="generated_mock_attempt.load_questions",
-            log=logger,
-            allow_empty=True,
-        )
-        if rows is None:
-            raise RuntimeError(
-                "generated attempt: mock_question_bank read failed; refusing to "
-                "freeze or report readiness from a partial question set"
+    chunks = _chunks(list(question_ids), _ID_BATCH)
+
+    def _bank_rows() -> list[dict]:
+        out: list[dict] = []
+        for chunk in chunks:
+            rows = safe_required(
+                lambda c=chunk: sb.table("mock_question_bank")
+                .select("*")
+                .in_("id", c)
+                .execute(),
+                op="generated_mock_attempt.load_questions",
+                log=logger,
+                allow_empty=True,
             )
-        q_rows.extend(rows)
-    opt_rows: list[dict] = []
-    for chunk in _chunks(list(question_ids), _ID_BATCH):
-        page = _read_paged(
-            lambda f, t, c=chunk: sb.table("mock_question_options")
-            .select("*")
-            .in_("question_id", c)
-            .order("option_index")
-            .order("id")
-            .range(f, t),
-            op="generated_mock_attempt.load_options",
-        )
-        if page is None:
-            raise RuntimeError(
-                "generated attempt: mock_question_options read failed; refusing to "
-                "freeze or report readiness from a partial option set"
+            if rows is None:
+                raise RuntimeError(
+                    "generated attempt: mock_question_bank read failed; refusing to "
+                    "freeze or report readiness from a partial question set"
+                )
+            out.extend(rows)
+        return out
+
+    def _option_rows() -> list[dict]:
+        out: list[dict] = []
+        for chunk in chunks:
+            page = _read_paged(
+                lambda f, t, c=chunk: sb.table("mock_question_options")
+                .select("*", count="exact")
+                .in_("question_id", c)
+                .order("option_index")
+                .order("id")
+                .range(f, t),
+                op="generated_mock_attempt.load_options",
             )
-        opt_rows.extend(page)
-    opts_by_q: dict[str, list[dict]] = {}
-    for o in opt_rows:
-        opts_by_q.setdefault(o["question_id"], []).append(o)
+            if page is None:
+                raise RuntimeError(
+                    "generated attempt: mock_question_options read failed; refusing to "
+                    "freeze or report readiness from a partial option set"
+                )
+            out.extend(page)
+        return out
+
     # PR-5/6 render fidelity: attach the projected shared-passage/stimulus
     # snapshot (migration 229) so a generated attempt over a projected PYQ freezes
     # its passage into question_snapshot alongside options.
-    stim_data: list[dict] | None = []
-    for chunk in _chunks(list(question_ids), _ID_BATCH):
-        page = _read_paged(
-            lambda f, t, c=chunk: sb.table("mock_question_stimuli")
-            .select("*")
-            .in_("mock_question_id", c)
-            .order("display_order")
-            .order("id")
-            .range(f, t),
-            op="generated_mock_attempt.load_stimuli",
-        )
-        if page is None:
-            # Preserve the original posture: a stimulus read failure is fatal only
-            # for a projected PYQ (checked below), not for an authored-only set.
-            stim_data = None
-            break
-        stim_data.extend(page)
+    def _stimulus_rows() -> list[dict] | None:
+        out: list[dict] = []
+        for chunk in chunks:
+            page = _read_paged(
+                lambda f, t, c=chunk: sb.table("mock_question_stimuli")
+                .select("*", count="exact")
+                .in_("mock_question_id", c)
+                .order("display_order")
+                .order("id")
+                .range(f, t),
+                op="generated_mock_attempt.load_stimuli",
+            )
+            if page is None:
+                # A stimulus read failure is fatal only for a projected PYQ
+                # (checked below), not for an authored-only set.
+                return None
+            out.extend(page)
+        return out
+
+    q_rows, opt_rows, stim_data = learner_cache.run_reads(_bank_rows, _option_rows, _stimulus_rows)
+    opts_by_q: dict[str, list[dict]] = {}
+    for o in opt_rows:
+        opts_by_q.setdefault(o["question_id"], []).append(o)
     # Fail closed: safe_required returns None only on read failure (empty success
     # is []). A projected comprehension PYQ must not freeze without its passage.
     # An authored case-set row (metadata.stimulus_group, REG-CORPUS-02) is held
@@ -213,14 +236,16 @@ def _load_questions(sb, question_ids: list[str]) -> dict[str, dict]:
     stim_by_q: dict[str, list[dict]] = {}
     for s in (stim_data or []):
         stim_by_q.setdefault(s["mock_question_id"], []).append(s)
-    pyq_meta = _load_pyq_metadata(sb, [r.get("pyq_question_id") for r in q_rows])
-    seq_by_pyq = _metadata_records(pyq_meta, SEQUENCE_METADATA_KEY)
-    interaction_by_pyq = _metadata_records(pyq_meta, INTERACTION_METADATA_KEY)
-    paper_source = _load_paper_source_types(sb, [r.get("pyq_paper_id") for r in q_rows])
     # MEDIA-1: one batched, fail-soft read attaches a media reference to each
     # stimulus whose source row is a verified image/chart/diagram. Every freeze
     # through this loader (generated mock, paper replay, practice) inherits it.
-    stimulus_media.attach(sb, [{"stimuli": rows} for rows in stim_by_q.values()])
+    pyq_meta, paper_source, _ = learner_cache.run_reads(
+        lambda: _load_pyq_metadata(sb, [r.get("pyq_question_id") for r in q_rows]),
+        lambda: _load_paper_source_types(sb, [r.get("pyq_paper_id") for r in q_rows]),
+        lambda: stimulus_media.attach(sb, [{"stimuli": rows} for rows in stim_by_q.values()]),
+    )
+    seq_by_pyq = _metadata_records(pyq_meta, SEQUENCE_METADATA_KEY)
+    interaction_by_pyq = _metadata_records(pyq_meta, INTERACTION_METADATA_KEY)
     return {
         r["id"]: {
             **r,

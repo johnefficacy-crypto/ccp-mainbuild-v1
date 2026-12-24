@@ -669,10 +669,10 @@ def test_palette_reads_do_not_scale_with_topic_count():
     assert len(out["items"]) == 4
     assert len({i["topic_id"] for i in out["items"]}) == 4
     # `topics` is read by two logical callers: the coverage loader for the rows
-    # themselves, and the parent-name read the loader could not carry. Each is a
-    # paginated walk, so each costs its pages plus the request that proves it
-    # reached the end — the guarantee is that neither scales with topic count.
-    assert reads["topics"] == 3
+    # themselves, and the parent-name read the loader could not carry. Each is one
+    # request: the loader's exact count ends its walk without a second page
+    # (PERF-1). The guarantee is that neither scales with topic count.
+    assert reads["topics"] == 2
     assert reads["exam_phase_sections"] == 1
 
 
@@ -694,10 +694,9 @@ def test_parent_name_read_failure_leaves_the_palette_usable():
             return super().table(name)
 
     seeded = _seed_with_syllabus()
-    # One paginated read of `topics` is two requests against a stub that
-    # ignores .range(): the page, then the one that proves there is no more.
-    # Blocking after those two is what leaves the parent-name read failing.
-    sb = _NoTopicNames(seeded.db, block_after=2)
+    # The coverage loader reads `topics` in one request (its exact count ends the
+    # walk). Blocking after it is what leaves the parent-name read failing.
+    sb = _NoTopicNames(seeded.db, block_after=1)
     out = board.list_candidates(sb, "u-1")
     by_topic = {i["topic_id"]: i for i in out["items"]}
 

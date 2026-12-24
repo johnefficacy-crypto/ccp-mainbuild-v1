@@ -18,6 +18,7 @@ from typing import Any
 from app.common.pagination import in_chunks
 from app.study_os.mock_trend_mode import attempt_mode
 from app.study_os import interaction_meta
+from app.study_os import learner_cache
 from app.study_os import stimulus_media
 from app.study_os.hint_ladders import ladders_for_questions
 from app.study_os.sequence_order import (
@@ -1378,6 +1379,8 @@ def save_answer(
             f"answer update affected 0 rows: attempt={attempt_id} question={question_id}"
         )
 
+    learner_cache.invalidate_user(user_id)
+
     # INVARIANT: events are telemetry, not source of truth.
     # mock_attempt_responses.selected_option_id is the only authority for scoring.
     # Never record QUESTION_ANSWERED before the response row update is confirmed.
@@ -1599,6 +1602,8 @@ def _finalize_submission(
         raise AttemptFinalizationError(
             f"attempt finalization write failed: attempt={attempt_id}"
         )
+
+    learner_cache.invalidate_user(user_id)
 
     # Server-authoritative event — written immediately after the status flip.
     record_server_event(

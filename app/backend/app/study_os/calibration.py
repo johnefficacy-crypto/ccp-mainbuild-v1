@@ -190,7 +190,7 @@ def resolve_required_subjects(
     # a fail-closed safety property, and the graceful wrapper would report a
     # failed read as an empty-but-healthy one — i.e. "nothing to calibrate".
     cov_rows, cov_ok = _read(
-        lambda: load_scoped_coverage_checked(supabase, user_id, exam_id)
+        lambda: load_scoped_coverage_checked(supabase, user_id, exam_id, cached=False)
     )
     if not cov_ok or not cov_rows or not cov_rows[1]:
         return [], False

@@ -135,6 +135,7 @@ logging.basicConfig(
 # so the root handler exists.
 from app.core.logging_filters import install_log_redaction
 from app.core.compression import SelectiveGZipMiddleware
+from app.core.request_timing import ServerTimingMiddleware
 from app.core.security_headers import SecurityHeadersMiddleware
 
 install_log_redaction()
@@ -263,7 +264,11 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
     expose_headers=["*"],
+    # PERF-1: one preflight per route per two hours (Chrome's cap), not per 10 min.
+    max_age=7200,
 )
+# PERF-1: Server-Timing on the slow learner reads.
+app.add_middleware(ServerTimingMiddleware)
 # SEC-HDR-1: added after CORS so it is the outermost layer and also covers
 # preflight and CORS-rejected responses.
 app.add_middleware(SecurityHeadersMiddleware)

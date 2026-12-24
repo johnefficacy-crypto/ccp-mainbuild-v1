@@ -28,6 +28,7 @@ import logging
 from datetime import date, datetime, timedelta, timezone
 from typing import Any
 
+from app.study_os import learner_cache
 from app.study_os.plan_preferences import get_plan_preferences
 from app.study_os.planner import (
     _is_study_choice_elective,
@@ -617,6 +618,7 @@ def move_task(
     )
     if not updated:
         raise BoardError("task_not_found", "Task not found.", 404)
+    learner_cache.invalidate_user(user_id)
 
     # Rebuild the destination day with the moved task at `position`. Reading the
     # day back from the server (rather than trusting a client-sent order) is what
@@ -764,6 +766,7 @@ def delete_task(supabase: Any, user_id: str, task_id: str) -> dict[str, Any]:
     )
     if deleted is None:
         raise BoardError("delete_failed", "Couldn't remove that task.", 503)
+    learner_cache.invalidate_user(user_id)
 
     if plan_id and origin_date:
         _renumber(

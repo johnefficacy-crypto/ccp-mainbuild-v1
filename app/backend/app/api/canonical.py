@@ -43,6 +43,7 @@ from app.db.supabase_client import get_supabase_admin
 from app.payments.entitlement import get_entitlement
 from app.db.utils import execute_or_raise
 from app.utils.safe import SchemaDriftError, detect_schema_drift, safe_required
+from app.study_os import learner_cache
 from app.eligibility.recompute_queue import enqueue_eligibility_recompute
 from app.profile.eligibility_mapper import build_user_eligibility_profile
 from app.profile.consent import record_consent
@@ -2588,6 +2589,7 @@ async def toggle_task(body: PlanToggle, user: dict = Depends(get_current_user)):
     new_status = "completed" if rows[0].get("status") != "completed" else "pending"
     patch = {"status": new_status, "completed_at": _now_iso() if new_status == "completed" else None}
     supabase.table("study_tasks").update(patch).eq("id", body.task_id).eq("user_id", user["id"]).execute()
+    learner_cache.invalidate_user(user["id"])
     return {"id": body.task_id, "done": new_status == "completed"}
 
 
@@ -2611,6 +2613,7 @@ async def update_task(task_id: str, body: TaskPatch, user: dict = Depends(get_cu
     rows = supabase.table("study_tasks").update(patch).eq("id", task_id).eq("user_id", user["id"]).execute().data or []
     if not rows:
         raise HTTPException(status_code=404, detail="Task not found")
+    learner_cache.invalidate_user(user["id"])
     return rows[0]
 
 
@@ -3048,6 +3051,7 @@ async def review_mock(
             _safe(
                 lambda: supabase.table("mock_topic_breakdowns").insert(rows).execute()
             )  # safe-write-ok: analytics cache; recomputed on next breakdown request
+        learner_cache.invalidate_user(user["id"])
         from app.study_os.mastery import recompute_topic_error_patterns
         from app.study_os.mastery_writer import (
             MasteryWriter,

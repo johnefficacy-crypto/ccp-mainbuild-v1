@@ -26,17 +26,20 @@ import logging
 import math
 import threading
 import uuid as _uuid
-from concurrent.futures import Future, ThreadPoolExecutor
+from concurrent.futures import Future
 from typing import Any, Callable
 from datetime import datetime, timedelta, timezone
 
 from cachetools import TTLCache
 
+from app.core.request_timing import ContextThreadPoolExecutor as ThreadPoolExecutor
+from app.core.errors import DatabaseError
 from app.exam_intelligence.authored_scope import (
     apply_authored_filters,
     authored_rows_for_exam,
+    resolve_exam_scope,
 )
-from app.study_os import interaction_meta, mock_exposure
+from app.study_os import interaction_meta, learner_cache, mock_exposure
 from app.study_os.generated_mock_attempt import _load_questions
 from app.study_os.mock_engine import _numeric_answer_spec, _question_snapshot
 from app.study_os.topic_leaf import resolve_leaf_topic_id
@@ -174,6 +177,26 @@ def _gather(futures: list[Future]) -> list[Any]:
     return results
 
 
+def exam_authored_scope(sb, exam_id: str | None, *, strict: bool = False):
+    """Topic practice's :func:`resolve_exam_scope` for an exam, from the shared
+    exam cache (PERF-1: five chained reads that are the same for every learner).
+
+    Only a scope whose every read succeeded is cached. On a failure ``strict``
+    raises and otherwise the scope is resolved live, failing closed as before."""
+    if not exam_id:
+        return resolve_exam_scope(sb, exam_id, include_configured_subjects=True, strict=strict)
+
+    def _load():
+        return resolve_exam_scope(sb, exam_id, include_configured_subjects=True, strict=True), True
+
+    try:
+        return learner_cache.exam_value(exam_id, "authored_scope", sb, _load)
+    except DatabaseError:
+        if strict:
+            raise
+        return resolve_exam_scope(sb, exam_id, include_configured_subjects=True)
+
+
 def _active_projection_ids(sb, candidate_ids: list[str]) -> frozenset[str]:
     """The subset of ``candidate_ids`` whose PYQ projection is currently active.
 
@@ -190,8 +213,10 @@ def _active_projection_ids(sb, candidate_ids: list[str]) -> frozenset[str]:
     if not candidate_ids:
         return frozenset()
     found: set[str] = set()
-    for chunk in _chunks(list(candidate_ids), _ID_BATCH):
-        found.update(_active_projection_chunk(sb, chunk))
+    for part in learner_cache.run_reads(
+        *(lambda c=c: _active_projection_chunk(sb, c) for c in _chunks(list(candidate_ids), _ID_BATCH))
+    ):
+        found.update(part)
     return frozenset(found)
 
 
@@ -513,6 +538,7 @@ def _authored_rows_for_targets(
                 # REG-CORPUS-05: topic practice also serves the exam's configured
                 # shared subjects (authored_scope.EXAM_AGNOSTIC_SUBJECTS).
                 include_configured_subjects=True, strict=strict,
+                scope=exam_authored_scope(sb, exam_id, strict=strict),
             ),
             now_iso
         )
@@ -576,7 +602,8 @@ def _pyq_first_stimuli(sb, pyq_ids: list[str], *, executor: ThreadPoolExecutor |
     """``bank row id -> pyq_stimulus_id`` of its first lineage stimulus in
     display order. Raises on a read failure."""
     reads = [(lambda c=c: _pyq_stimuli_chunk(sb, c)) for c in _chunks(pyq_ids, _ID_BATCH)]
-    return _first_stimuli([st for part in _run_reads(reads, executor) for st in part])
+    parts = _run_reads(reads, executor) if executor else learner_cache.run_reads(*reads)
+    return _first_stimuli([st for part in parts for st in part])
 
 
 def _pyq_stimuli_chunk(sb, chunk: list[str]) -> list[dict]:
@@ -853,34 +880,41 @@ def select_practice_rows(
     if exam_id:
         q = q.eq("exam_id", exam_id)
     q = q.or_(f"valid_until.is.null,valid_until.gt.{now_iso}")
-    res = safe_required(
-        lambda: q.execute(),
-        op="pyq_practice.select_rows",
-        log=logger,
-        allow_empty=True,
-    )
-    if res is None:
-        raise RuntimeError("pyq_practice: could not read the practice question pool")
 
-    candidates = [
-        r for r in res
-        if r.get("pyq_question_id")
-        and (not r.get("valid_until") or str(r["valid_until"]) > now_iso)
-        and (mode != "topic" or _row_matches_topic_target(r, target_id))
-    ]
-    pool: list[dict] = []
-    if candidates:
+    def _pyq_pool() -> list[dict]:
+        res = safe_required(
+            lambda: q.execute(),
+            op="pyq_practice.select_rows",
+            log=logger,
+            allow_empty=True,
+        )
+        if res is None:
+            raise RuntimeError("pyq_practice: could not read the practice question pool")
+        candidates = [
+            r for r in res
+            if r.get("pyq_question_id")
+            and (not r.get("valid_until") or str(r["valid_until"]) > now_iso)
+            and (mode != "topic" or _row_matches_topic_target(r, target_id))
+        ]
+        if not candidates:
+            return []
         active = _active_projection_ids(sb, [r["id"] for r in candidates])
-        pool = [r for r in candidates if r["id"] in active]
+        return [r for r in candidates if r["id"] in active]
 
-    if mode == "topic":
+    if mode != "topic":
+        pool = _pyq_pool()
+    else:
         # REG-CORPUS-02: multi-exam authored rows join the topic pool when the
         # exam has a topic-exam key and the target topic carries it. An unkeyed
         # exam (every non-regulatory exam) adds nothing and reads no bank rows.
-        pool = pool + _authored_rows_for_targets(
-            sb, exam_id=exam_id, target_ids=[target_id], now_iso=now_iso,
-            same_tier_only=not include_other_tier,
+        pyq, authored = learner_cache.run_reads(
+            _pyq_pool,
+            lambda: _authored_rows_for_targets(
+                sb, exam_id=exam_id, target_ids=[target_id], now_iso=now_iso,
+                same_tier_only=not include_other_tier,
+            ),
         )
+        pool = pyq + authored
         if band is not None:
             pool = [r for r in pool if _row_band(r) == band]
     if not pool:
@@ -1420,9 +1454,9 @@ def rollup_target_sets(sb, parent_ids: list[str]) -> dict[str, list[str]]:
         return {}
     roots: list[str] = []
     for chunk in _chunks(ids, _ID_BATCH):
-        rows = _read_paged(
+        rows = _read_paged_exact(
             lambda f, t, c=chunk: sb.table("topics")
-            .select("id,level")
+            .select("id,level", count="exact")
             .in_("id", c)
             .order("id")
             .range(f, t),
@@ -1442,9 +1476,9 @@ def rollup_target_sets(sb, parent_ids: list[str]) -> dict[str, list[str]]:
             break
         children: list[dict] = []
         for chunk in _chunks(frontier, _ID_BATCH):
-            rows = _read_paged(
+            rows = _read_paged_exact(
                 lambda f, t, c=chunk: sb.table("topics")
-                .select("id,parent_topic_id,is_active")
+                .select("id,parent_topic_id,is_active", count="exact")
                 .in_("parent_topic_id", c)
                 .eq("is_active", True)
                 .order("id")
@@ -1477,49 +1511,59 @@ def _target_set_pool(
     wanted = set(target_ids)
     now_iso = _now_iso()
 
-    found: dict[str, dict] = {}
-    for chunk in _chunks(target_ids, _ID_BATCH):
+    def _read(chunk: list[str], col: str) -> list[dict] | None:
+        return _read_paged_exact(
+            lambda f, t: sb.table("mock_question_bank")
+            .select(
+                "id,pyq_question_id,pyq_paper_id,section_id,topic_id,microtopic_id,"
+                "exam_id,reviewer_status,valid_until,pyq_year",
+                count="exact",
+            )
+            .in_("reviewer_status", list(_SELECTABLE))
+            .in_(col, chunk)
+            .not_.is_("pyq_question_id", "null")
+            .eq("exam_id", exam_id)
+            .or_(f"valid_until.is.null,valid_until.gt.{now_iso}")
+            .order("id")
+            .range(f, t),
+            op="pyq_practice.select_rollup_rows",
+        )
+
+    def _pyq_pool() -> list[dict]:
+        found: dict[str, dict] = {}
         # A target sits in `topic_id` or `microtopic_id` (see
         # _topic_target_or_filter); read each column per chunk and union by id.
-        for col in ("topic_id", "microtopic_id"):
-            rows = _read_paged(
-                lambda f, t, c=chunk, k=col: sb.table("mock_question_bank")
-                .select(
-                    "id,pyq_question_id,pyq_paper_id,section_id,topic_id,microtopic_id,"
-                    "exam_id,reviewer_status,valid_until,pyq_year"
-                )
-                .in_("reviewer_status", list(_SELECTABLE))
-                .in_(k, c)
-                .not_.is_("pyq_question_id", "null")
-                .eq("exam_id", exam_id)
-                .or_(f"valid_until.is.null,valid_until.gt.{now_iso}")
-                .order("id")
-                .range(f, t),
-                op="pyq_practice.select_rollup_rows",
-            )
+        for rows in learner_cache.run_reads(*(
+            lambda c=chunk, k=col: _read(c, k)
+            for chunk in _chunks(target_ids, _ID_BATCH)
+            for col in ("topic_id", "microtopic_id")
+        )):
             if rows is None:
                 raise RuntimeError("pyq_practice: could not read the practice question pool")
             found.update({r["id"]: r for r in rows if r.get("id")})
-
-    # The superset read above matches a column; the level rule narrows it. A
-    # re-synced child row carries its parent in `topic_id`, and is kept here only
-    # because its own level id (the microtopic) is in the target set.
-    candidates = [
-        r for r in found.values()
-        if r.get("pyq_question_id")
-        and (not r.get("valid_until") or str(r["valid_until"]) > now_iso)
-        and (_row_level_id(r) or "") in wanted
-    ]
-    pool: list[dict] = []
-    if candidates:
+        # The superset read above matches a column; the level rule narrows it. A
+        # re-synced child row carries its parent in `topic_id`, and is kept here only
+        # because its own level id (the microtopic) is in the target set.
+        candidates = [
+            r for r in found.values()
+            if r.get("pyq_question_id")
+            and (not r.get("valid_until") or str(r["valid_until"]) > now_iso)
+            and (_row_level_id(r) or "") in wanted
+        ]
+        if not candidates:
+            return []
         active = _active_projection_ids(sb, [r["id"] for r in candidates])
-        pool = [r for r in candidates if r["id"] in active]
+        return [r for r in candidates if r["id"] in active]
 
+    pool, authored = learner_cache.run_reads(
+        _pyq_pool,
+        lambda: _authored_rows_for_targets(
+            sb, exam_id=exam_id, target_ids=target_ids, now_iso=now_iso,
+            same_tier_only=not include_other_tier,
+        ),
+    )
     seen = {r["id"] for r in pool}
-    for r in _authored_rows_for_targets(
-        sb, exam_id=exam_id, target_ids=target_ids, now_iso=now_iso,
-        same_tier_only=not include_other_tier,
-    ):
+    for r in authored:
         if r["id"] not in seen:
             seen.add(r["id"])
             pool.append(r)
@@ -1639,7 +1683,11 @@ def practiceable_rollup_topic_ids(
     if not exam_id:
         return set()
     try:
-        sets = rollup_target_sets(sb, parent_ids)
+        # The tree is the exam's, not the learner's, and readiness over it is
+        # already cached for as long (PERF-1). Launch expands it live.
+        sets = learner_cache.exam_value(
+            exam_id, ("rollup", *parent_ids), sb, lambda: (rollup_target_sets(sb, parent_ids), True)
+        )
     except Exception:  # noqa: BLE001 — fail-closed: an unreadable tree => no availability
         logger.warning("practiceable_rollup_topic_ids: topic tree read failed", exc_info=True)
         return set()
@@ -2006,10 +2054,10 @@ def _start_from_rows(
     # wins if both are passed.
     if duration_sec is None and seconds_per_question and seconds_per_question > 0:
         duration_sec = int(seconds_per_question) * len(ids)
-    exam_phase_id = _resolve_exam_phase(sb, mode, target_id, rows)
-
     # _load_questions fails closed if the projected passage read fails.
-    questions_by_id = _load_questions(sb, ids)
+    exam_phase_id, questions_by_id = learner_cache.run_reads(
+        lambda: _resolve_exam_phase(sb, mode, target_id, rows), lambda: _load_questions(sb, ids)
+    )
     subject_names = _load_subject_names(
         sb, [q.get("subject_id") for q in questions_by_id.values()]
     )

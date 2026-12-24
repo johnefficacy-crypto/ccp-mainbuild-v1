@@ -26,6 +26,8 @@ from __future__ import annotations
 import datetime as dt
 from typing import Any, Iterable
 
+from app.study_os import learner_cache
+
 _CARDS = "content_cards"
 _CONTENT_TYPE = "topic_note"
 _CARD_COLUMNS = "id,card_code,topic_id,microtopic_id,name,body"
@@ -79,20 +81,27 @@ def _chunks(items: list[str]) -> Iterable[list[str]]:
 
 def _eligible_cards(supabase: Any, topic_ids: list[str]) -> list[dict]:
     """Verified, active topic_note cards on any of ``topic_ids`` (D7 in the query)."""
+
+    def _read(column: str, chunk: list[str]) -> list[dict]:
+        return _rows(
+            supabase.table(_CARDS)
+            .select(_CARD_COLUMNS)
+            .in_(column, chunk)
+            .eq("content_type", _CONTENT_TYPE)
+            .eq("reviewer_status", "verified")
+            .eq("is_active", True)
+            .execute()
+        )
+
     found: dict[str, dict] = {}
-    for column in ("topic_id", "microtopic_id"):
-        for chunk in _chunks(topic_ids):
-            for row in _rows(
-                supabase.table(_CARDS)
-                .select(_CARD_COLUMNS)
-                .in_(column, chunk)
-                .eq("content_type", _CONTENT_TYPE)
-                .eq("reviewer_status", "verified")
-                .eq("is_active", True)
-                .execute()
-            ):
-                if row.get("id"):
-                    found.setdefault(str(row["id"]), row)
+    for rows in learner_cache.run_reads(*(
+        lambda column=column, chunk=chunk: _read(column, chunk)
+        for column in ("topic_id", "microtopic_id")
+        for chunk in _chunks(topic_ids)
+    )):
+        for row in rows:
+            if row.get("id"):
+                found.setdefault(str(row["id"]), row)
     return list(found.values())
 
 
@@ -213,9 +222,17 @@ def notes_for_topic(
     today: dt.date,
 ) -> list[dict]:
     """Learner DTOs of the eligible notes on ``topic_ids``, in N4-g order."""
+    return note_dtos(eligible_cards(supabase, topic_ids), heat, today)
+
+
+def eligible_cards(supabase: Any, topic_ids: Iterable[str]) -> list[dict]:
+    """The cards behind :func:`notes_for_topic`, unordered (the D7 gate)."""
     ids = sorted({str(t) for t in topic_ids if t})
-    if not ids:
-        return []
-    cards = _eligible_cards(supabase, ids)
+    return _eligible_cards(supabase, ids) if ids else []
+
+
+def note_dtos(cards: list[dict], heat: dict[str, int], today: dt.date) -> list[dict]:
+    """Learner DTOs of ``cards`` in N4-g order. Pure."""
+    cards = list(cards)
     cards.sort(key=lambda c: (-_card_heat(c, heat), str(c.get("card_code") or "")))
     return [_dto(c, heat, today) for c in cards]
