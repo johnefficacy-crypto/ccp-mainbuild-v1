@@ -725,7 +725,9 @@ def build_blueprint_with_selection(
     ``mock_fixed_tests.select``: exactly the test's count with its fixed
     difficulty mix, or nothing when fewer are available. Cooldown and tier
     order are as above; source-mix ratios do not apply to a fixed test. The
-    section records it under ``fixed_test``. Without it nothing changes.
+    section records it under ``fixed_test``. Without it nothing changes. For a
+    topic test the caller passes the topic's whole subtree as ``topic_ids``
+    (MOCK-SIZE-2).
     """
     from datetime import datetime, timezone
 

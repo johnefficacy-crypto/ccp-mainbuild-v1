@@ -271,16 +271,51 @@ def test_fixed_tests_rows_measure_each_topic_and_section_against_the_fixed_sizes
     assert (eng["section_short_by"], eng["section_mix_short"], eng["topic"]) == (0, "", "")
 
 
-def test_fixed_tests_summary_counts_short_topics_and_the_questions_to_fill_them():
+def test_fixed_tests_summary_counts_short_listed_topics_and_the_questions_to_fill_them():
     rows = mrc.run_fixed_tests(FixedApi(), slugs=["national-nabard-grade-a"], every=False, log=lambda *_: None)
     txt = "\n".join(mrc.fixed_summary_lines(rows))
-    # Short: Ratio (3 to reach 10; easy 2 + hard 1 = 3) and Time (10). Percentages
+    # Short and listed: Ratio (3 to reach 10; easy 2 + hard 1 = 3). Time is covered
+    # but not listed, so it is only counted as such (MOCK-SIZE-2, T4). Percentages
     # has 12, so it is offered; it only misses the mix, by 1 hard.
-    assert "topics short: 2 / 3 (not in the picker yet: 1)" in txt
-    assert "questions needed to fill every short topic to 10 at 3/4/3: 13" in txt
+    assert "listed topics short: 1 / 2 (not listed on their own: 1)" in txt
+    assert "questions needed to fill every short listed topic to 10 at 3/4/3: 3" in txt
     assert "topics with 10+ that miss the 3/4/3 mix: 1 (questions needed: 1)" in txt
     assert "section Phase I · Quantitative Aptitude: 22 usable, short by 3 · mix medium:4" in txt
     assert "English" not in txt
+
+
+def test_fixed_tests_rows_follow_the_picker_grain():
+    # MOCK-SIZE-2 (T4): Arithmetic is the parent aggregate, Percentages is listed
+    # on its own, Ratio (7) is not; an id outside the active tree is no row.
+    options = {"phases": [{"phase_id": "p1", "phase_name": "Phase I", "topic_sections": [{
+        "section_id": "s-q", "label": "Quant", "subject_test": {"available": 19},
+        "topics": [{"id": "t-arith", "name": "Arithmetic"}, {"id": "t-pct", "name": "Percentages"}],
+    }]}]}
+    bands = {"easy": 3, "medium": 4, "hard": 3}
+    readiness = {
+        "fixed_test_topics": {
+            "t-arith": {"name": "Arithmetic", "level": "topic"},
+            "t-pct": {"name": "Percentages", "level": "microtopic"},
+            "t-ratio": {"name": "Ratio", "level": "microtopic"},
+        },
+        "phases": [{"exam_phase_id": "p1", "fixed_tests": [{
+            "section_id": "s-q", "subject_25": {"available": 19, "by_band": {}},
+            "topic_10": [
+                {"topic_id": "t-arith", "available": 19, "by_band": bands},
+                {"topic_id": "t-pct", "available": 12, "by_band": bands},
+                {"topic_id": "t-ratio", "available": 7, "by_band": {"easy": 1, "medium": 4, "hard": 2}},
+                {"topic_id": "t-retired", "available": 2, "by_band": {}},
+            ],
+        }]}],
+    }
+    rows = mrc.fixed_test_rows({"slug": "x"}, options, readiness, [])
+    assert [(r["topic"], r["level"], r["in_picker"], r["usable_total"], r["topic_short_by"]) for r in rows] == [
+        ("Arithmetic", "topic", "yes", 19, 0),
+        ("Percentages", "microtopic", "yes", 12, 0),
+        ("Ratio", "microtopic", "no", 7, 3),
+    ]
+    txt = "\n".join(mrc.fixed_summary_lines(rows))
+    assert "listed topics short: 0 / 2 (not listed on their own: 1)" in txt
 
 
 def test_fill_needed_takes_the_larger_of_the_size_and_mix_gaps():

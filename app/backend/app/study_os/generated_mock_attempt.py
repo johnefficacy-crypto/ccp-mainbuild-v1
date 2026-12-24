@@ -34,6 +34,8 @@ from datetime import datetime, timedelta, timezone
 
 from app.common.pagination import paginate
 from app.db.utils import execute_or_raise
+from app.exam_intelligence import topic_tree
+from app.exam_intelligence.authored_scope import topic_carries_key, topic_key_for_exam_slug
 from app.exam_intelligence.diagnostics import section_subject_ids
 from app.study_os import adaptive_signals, mock_exposure, mock_modes
 from app.study_os.mock_blueprint import PERSONALIZED
@@ -490,15 +492,19 @@ def _freeze_block_plan(plan: dict, snapshot_sections: list[dict]) -> dict:
     }
 
 
-def _exam_is_retired(sb, exam_id: str) -> bool:
+def _exam_row(sb, exam_id: str) -> dict | None:
+    rows = execute_or_raise(
+        "exams.select_is_active",
+        lambda: sb.table("exams").select("id, slug, is_active").eq("id", exam_id).execute().data or [],
+    )
+    return rows[0] if rows else None
+
+
+def _is_retired(exam_row: dict | None) -> bool:
     """``exams.is_active = false`` hides an exam from aspirants (Retire ≠ Archive):
     no generated mock is offered or started for it. An exam row that is absent
     or carries no flag is not treated as retired."""
-    rows = execute_or_raise(
-        "exams.select_is_active",
-        lambda: sb.table("exams").select("id, is_active").eq("id", exam_id).execute().data or [],
-    )
-    return bool(rows) and rows[0].get("is_active") is False
+    return bool(exam_row) and exam_row.get("is_active") is False
 
 
 def _validate_topic_ids(sb, section: dict, topic_ids: list[str]) -> None:
@@ -516,6 +522,25 @@ def _validate_topic_ids(sb, section: dict, topic_ids: list[str]) -> None:
             "topic_ids must belong to the section's subjects "
             f"({len(outside)} do not)"
         )
+
+
+def _topic_test_scope(sb, topic_id: str) -> list[str]:
+    """MOCK-SIZE-2 (T1): the topic a topic test names, then its descendants.
+
+    An unknown topic scopes to itself; ``_validate_topic_ids`` answers it.
+    """
+    rows = execute_or_raise(
+        "topics.select_for_topic_test",
+        lambda: sb.table("topics").select("id, subject_id").eq("id", topic_id).execute().data or [],
+    )
+    subject_id = rows[0].get("subject_id") if rows else None
+    if not subject_id:
+        return [topic_id]
+    tree = execute_or_raise(
+        "topics.select_tree_for_topic_test",
+        lambda: topic_tree.read_active_topics(sb, [subject_id]),
+    )
+    return topic_tree.with_descendants(topic_id, topic_tree.parent_map(tree))
 
 
 def _coverage_topic_order(sb, *, exam_id: str, exam_phase_id: str, section_id) -> list[str]:
@@ -791,7 +816,7 @@ def persist_and_start(
     """
     if mode not in mock_modes.MODES:
         raise mock_modes.ModeRequestInvalid(f"unknown mode {mode!r}")
-    if _exam_is_retired(sb, exam_id):
+    if _is_retired(_exam_row(sb, exam_id)):
         raise mock_modes.ModeRequestInvalid("this exam is retired; no generated mock can start")
     # ADAPT-1: the adaptive mock is the only 'personalized' blueprint; the
     # source is set here, never taken from the caller for any other mode.
@@ -876,7 +901,8 @@ def persist_and_start(
         min_per_section=_MIN_PER_SECTION,
         min_locked_coverage=_MIN_LOCKED_COVERAGE,
         targets_for=None if mode == mock_modes.MODE_FULL else _targets_for,
-        topic_ids=topic_ids or None,
+        # T1 / T5: the pool is the topic's subtree; the attempt stores the topic.
+        topic_ids=_topic_test_scope(sb, topic_ids[0]) if topic_ids else None,
         seen=seen,
         seed=blueprint_id,
         adaptive=signals,
@@ -1237,6 +1263,28 @@ def _adaptive_option(short_option: dict, *, signals, section_pools: dict) -> dic
     return opt
 
 
+_EMPTY_TOPIC_POOL = {
+    "available": 0, "ready": False, "reasons": [mock_modes.TEST_NEEDS_REASON[mock_modes.TEST_TOPIC]],
+}
+
+
+def _in_picker(topic: dict, pool: dict | None, exam_key: str | None) -> bool:
+    """MOCK-SIZE-2 (T1): is this topic a row of the topic-test picker?
+
+    Every topic-level topic of the section's subjects is, except one with no
+    questions that ``metadata.exams`` reserves for other exams (the subject is
+    shared; the topic is not this exam's). A microtopic is only when it can
+    fill a test on its own.
+    """
+    if not topic_tree.is_topic_level(topic):
+        return bool(pool and pool.get("ready"))
+    if pool:
+        return True
+    meta = topic.get("metadata")
+    reserved = isinstance(meta, dict) and "exams" in meta
+    return not reserved or topic_carries_key(meta, exam_key)
+
+
 def legacy_section_keys(subject_test: dict, topics: list[dict]) -> dict:
     """The old ``topic_sections`` keys (usable, question_counts,
     time_limit_mins_by_count) derived from the fixed tests (MOCK-SIZE-1-FIX1)."""
@@ -1268,8 +1316,9 @@ def build_mode_options(sb, *, exam_id: str, user_id: str | None = None) -> dict:
     independent of the number of phases and sections (no per-section loops).
 
     MOCK-SIZE-1: ``topic_sections`` carries, per objective section, the
-    ``subject_test`` (25 questions) and one entry per topic that has questions
-    (the 10-question topic test), each ``{kind, question_count,
+    ``subject_test`` (25 questions) and one entry per row
+    of the picker (the 10-question topic test: every topic, over its whole
+    subtree, and each microtopic that alone has 10 — MOCK-SIZE-2), each ``{kind, question_count,
     time_limit_mins, available, ready, reasons, recent_scores}`` — reasons
     ``needs_25`` / ``needs_10`` below the size, ``recent_scores`` the user's
     last three results for that test.
@@ -1310,7 +1359,8 @@ def build_mode_options(sb, *, exam_id: str, user_id: str | None = None) -> dict:
         "cycle_id": (cycle or {}).get("id"),
         "phases": [],
     }
-    if _exam_is_retired(sb, exam_id):
+    exam_row = _exam_row(sb, exam_id)
+    if _is_retired(exam_row):
         # Retire ≠ Archive: a retired exam offers no mocks at all.
         out["retired"] = True
         return out
@@ -1330,10 +1380,6 @@ def build_mode_options(sb, *, exam_id: str, user_id: str | None = None) -> dict:
         ),
     )
     sort_order = {r.get("id"): r.get("sort_order") for r in order_rows}
-    mcq_depth = execute_or_raise(
-        "selectable_mcq_depth",
-        lambda: selectable_mcq_depth(sb, exam_id, _SELECTABLE_STATUSES),
-    )
     coverage_rows = execute_or_raise(
         "exam_topic_coverage.select_for_mock_options",
         lambda: _fetch_all(
@@ -1345,21 +1391,18 @@ def build_mode_options(sb, *, exam_id: str, user_id: str | None = None) -> dict:
     coverage = _coverage_by_phase(coverage_rows)
     subjects = section_subject_ids(sb, all_sections) if all_sections else {}
     subject_ids = sorted({str(sid) for ids in subjects.values() for sid in ids if sid})
-    topic_rows = (
-        execute_or_raise(
-            "topics.select_for_mock_options",
-            lambda: _fetch_all(
-                lambda: sb.table("topics")
-                .select("id, subject_id, parent_topic_id, name, level, is_active")
-                .in_("subject_id", subject_ids)
-                .eq("is_active", True)
-            ),
-        )
-        if subject_ids
-        else []
+    topic_rows = execute_or_raise(
+        "topics.select_for_mock_options",
+        lambda: topic_tree.read_active_topics(sb, subject_ids),
     )
-    # MOCK-SIZE-1: the picker lists every topic and microtopic, each topic
-    # followed by its microtopics, by name.
+    mcq_depth = execute_or_raise(
+        "selectable_mcq_depth",
+        lambda: selectable_mcq_depth(
+            sb, exam_id, _SELECTABLE_STATUSES, topic_parents=topic_tree.parent_map(topic_rows)
+        ),
+    )
+    exam_key = topic_key_for_exam_slug((exam_row or {}).get("slug"))
+    # The picker's order: each topic followed by its microtopics, by name.
     topic_names = {str(t.get("id")): str(t.get("name") or "") for t in topic_rows}
 
     def _topic_sort(t: dict):
@@ -1369,9 +1412,7 @@ def build_mode_options(sb, *, exam_id: str, user_id: str | None = None) -> dict:
 
     topics_by_subject: dict = {}
     for t in sorted(topic_rows, key=_topic_sort):
-        topics_by_subject.setdefault(str(t.get("subject_id")), []).append(
-            {"id": t.get("id"), "name": t.get("name")}
-        )
+        topics_by_subject.setdefault(str(t.get("subject_id")), []).append(t)
     recent = recent_test_scores(sb, user_id=user_id, exam_id=exam_id)
 
     # ADAPT-1: the user's signals (no roadmap: options only needs the answered
@@ -1477,7 +1518,7 @@ def build_mode_options(sb, *, exam_id: str, user_id: str | None = None) -> dict:
             modes = _modes(objective)
 
         # MOCK-SIZE-1: per objective section, the subject test (25) and the
-        # topic test (10) for each topic that has questions.
+        # topic test (10) for each topic of the picker.
         fixed_by_section = {
             f["section_id"]: f
             for f in fixed_test_readiness(
@@ -1535,10 +1576,16 @@ def build_mode_options(sb, *, exam_id: str, user_id: str | None = None) -> dict:
                 or {"available": 0, "reasons": [mock_modes.TEST_NEEDS_REASON[mock_modes.TEST_SUBJECT]]},
             )
             topics = [
-                {**t, **_offer(mock_modes.TEST_TOPIC, node_pool[str(t["id"])], topic_id=t["id"])}
+                {
+                    "id": t["id"], "name": t.get("name"),
+                    **_offer(
+                        mock_modes.TEST_TOPIC, node_pool.get(str(t["id"])) or _EMPTY_TOPIC_POOL,
+                        topic_id=t["id"],
+                    ),
+                }
                 for subj in subject_ids_s
                 for t in topics_by_subject.get(str(subj), [])
-                if str(t["id"]) in node_pool
+                if _in_picker(t, node_pool.get(str(t["id"])), exam_key)
             ]
             topic_sections.append({
                 "section_id": sid,

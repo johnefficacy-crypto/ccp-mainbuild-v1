@@ -207,7 +207,8 @@ def test_cooldown_never_makes_a_test_unavailable():
 # ── tier (TIER-1) ───────────────────────────────────────────────────────────
 
 def test_other_tier_rows_are_not_touched_while_the_same_tier_covers_the_test():
-    same = _rows({"medium": 10}, prefix="same")
+    # MOCK-SIZE-2 (T2): "covers" includes the easy band; medium and hard never borrow.
+    same = _rows({"easy": 3, "medium": 7}, prefix="same")
     other = _rows({"easy": 10, "hard": 10}, prefix="other")
     ids, rungs, record, _ = _pick(same, other, seed="s")
     assert set(ids) == {r["id"] for r in same}
@@ -309,6 +310,9 @@ def _banded(topics=("top-a", "top-b", "top-c"), micro="t-pct", micro_every=3):
             row["microtopic_id"] = micro
         return row
     return {"subj-quant": over}
+
+
+TOP_A = {"id": "top-a", "subject_id": "subj-quant", "name": "Arithmetic", "level": "topic", "is_active": True}
 
 
 def _snap(sb, attempt_id):
@@ -449,7 +453,8 @@ def test_options_offer_the_subject_test_and_each_topic_with_questions():
         {"id": "top-a", "subject_id": "subj-quant", "name": "Arithmetic", "level": "topic", "is_active": True},
         {"id": "top-b", "subject_id": "subj-quant", "name": "Algebra", "level": "topic", "is_active": True},
     ]
-    next(t for t in sb.db["topics"] if t["id"] == "t-pct")["parent_topic_id"] = "top-a"
+    # Copies: the fixture's topic dicts are shared between tests.
+    sb.db["topics"] = [{**t, "parent_topic_id": "top-a"} if t["id"] == "t-pct" else t for t in sb.db["topics"]]
     quant = _quant(sb)
     assert quant["subject_test"] == {
         "kind": "subject_25", "question_count": 25, "time_limit_mins": 15,
@@ -458,7 +463,8 @@ def test_options_offer_the_subject_test_and_each_topic_with_questions():
     # A topic, then its microtopic; Ratio has no questions and is not listed.
     assert [(t["id"], t["name"], t["available"], t["ready"]) for t in quant["topics"]] == [
         ("top-b", "Algebra", 30, True),
-        ("top-a", "Arithmetic", 30, True),
+        # MOCK-SIZE-2 (T1): its own 30 plus the 20 other Percentages questions.
+        ("top-a", "Arithmetic", 50, True),
         ("t-pct", "Percentages", 30, True),
     ]
     assert all((t["kind"], t["question_count"], t["time_limit_mins"]) == ("topic_10", 10, 6)
@@ -468,11 +474,14 @@ def test_options_offer_the_subject_test_and_each_topic_with_questions():
 
 def test_options_say_how_many_are_available_when_a_test_is_not_offered():
     sb = _sb(per_subject=24, bank_over=_banded())
+    sb.db["topics"].append(TOP_A)
     quant = _quant(sb)
     subject = quant["subject_test"]
     assert (subject["ready"], subject["reasons"], subject["available"]) == (False, ["needs_25"], 24)
-    pct = next(t for t in quant["topics"] if t["id"] == "t-pct")
-    assert (pct["ready"], pct["reasons"], pct["available"]) == (False, ["needs_10"], 8)
+    # MOCK-SIZE-2 (T1): a topic says so too; Percentages (8, a microtopic) is not a row.
+    top = next(t for t in quant["topics"] if t["id"] == "top-a")
+    assert (top["ready"], top["reasons"], top["available"]) == (False, ["needs_10"], 6)
+    assert [t["id"] for t in quant["topics"]] == ["top-a"]
     assert quant["ready"] is False
 
 
@@ -613,9 +622,11 @@ def test_options_keep_the_old_topic_section_keys():
     assert quant["question_counts"] == [10, 25]
     assert quant["time_limit_mins_by_count"] == {"10": 6, "25": 15}
     assert all({"id", "name"} <= set(t) for t in quant["topics"])
-    thin = _quant(_sb(per_subject=24, bank_over=_banded()))
+    thin_sb = _sb(per_subject=24, bank_over=_banded())
+    thin_sb.db["topics"].append(TOP_A)
+    thin = _quant(thin_sb)
     assert thin["usable"] == 24
-    # Neither the subject test (24 of 25) nor Percentages (8 of 10) can start.
+    # Neither the subject test (24 of 25) nor Arithmetic (6 of 10) can start.
     assert thin["question_counts"] == []
     assert thin["time_limit_mins_by_count"] == {"10": 6, "25": 15}
 

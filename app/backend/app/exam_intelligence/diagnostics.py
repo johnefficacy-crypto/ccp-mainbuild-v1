@@ -37,6 +37,7 @@ from datetime import datetime, timedelta, timezone
 
 from app.common.pagination import IN_CHUNK, in_chunks
 from app.db.utils import execute_or_raise
+from app.exam_intelligence.topic_tree import parent_map, read_active_topics, with_ancestors
 from app.exam_intelligence.authored_scope import (
     apply_authored_filters,
     authored_rows_for_exam,
@@ -531,7 +532,8 @@ def section_structure_completeness(
 
 
 def selectable_mcq_depth(
-    sb, exam_id: str, selectable_statuses, *, now: datetime | None = None
+    sb, exam_id: str, selectable_statuses, *, now: datetime | None = None,
+    topic_parents: dict | None = None,
 ) -> dict:
     """Selectable mock-question depth for one exam, base pool vs current pool.
 
@@ -553,6 +555,11 @@ def selectable_mcq_depth(
     pool is the depth of the subject_ids that belong to that phase's
     exam_phase_sections. ``readiness_verdict`` performs that section→subject→
     bank attribution; ``pool_scope`` records that the pool is subject-level.
+
+    ``topic_parents`` (``topic_tree.parent_map``, MOCK-SIZE-2): the per-node
+    counts then also credit each row once to every ancestor of its topics, so a
+    topic's count is the whole subtree a test on it draws from. Nothing else in
+    the result reads it.
     """
     statuses = list(selectable_statuses or [])
     now_iso = (now or datetime.now(timezone.utc)).isoformat()
@@ -628,7 +635,10 @@ def selectable_mcq_depth(
         if not is_current:
             tier = 1 if is_other_tier_row(r) else 0
             row_band = r.get("difficulty") if r.get("difficulty") in _BANDS else "medium"
-            for node in {r.get("topic_id"), r.get("microtopic_id")} - {None}:
+            nodes = {r.get("topic_id"), r.get("microtopic_id")} - {None}
+            if topic_parents:
+                nodes = with_ancestors(nodes, topic_parents)
+            for node in nodes:
                 node_groups[(r.get("subject_id"), node)][tier] += 1
                 node_band_groups[(r.get("subject_id"), node, row_band)][tier] += 1
         if is_current:
@@ -1090,13 +1100,16 @@ def fixed_test_readiness(
     Pure, over the same depth the verdict reads. Per section:
     ``subject_25`` — ``{needs, available, ready, reasons}`` over the section's
     whole pool; ``topic_10`` — one such entry per topic node that has at least
-    one question (``topic_id`` is a topic or a microtopic id). ``available`` is
+    one question (``topic_id`` is a topic or a microtopic id; a topic's entry
+    covers its descendants when the depth was read with ``topic_parents``).
+    ``available`` is
     ``usable_pool`` (same tier, then the other tier up to the shortfall).
     Below the size the reason is ``needs_25`` / ``needs_10``. Structure,
     coverage and marking are judged by ``readiness_verdict``, not here.
     """
     from app.study_os.marking import is_descriptive
     from app.study_os.mock_modes import (
+        TEST_DIFFICULTY_MIX,
         TEST_NEEDS_REASON,
         TEST_QUESTION_COUNT,
         TEST_SUBJECT,
@@ -1136,11 +1149,15 @@ def fixed_test_readiness(
         if bands is not None:
             # Rows per band the draw may choose from after TIER-1: the same
             # tier only while it covers the size, else both tiers (the other
-            # tier then fills up to the size, picked by the mix). Before
+            # tier then fills up to the size, picked by the mix). MOCK-SIZE-2
+            # (T2): the easy band also opens to the other tier whenever the
+            # same tier's easy rows alone miss the easy target. Before
             # cooldown, which never removes a row from the pool.
             use_other = same < needs
+            easy_short = bands.get("easy", [0, 0])[0] < TEST_DIFFICULTY_MIX[kind]["easy"]
             out["by_band"] = {
-                b: bands.get(b, [0, 0])[0] + (bands.get(b, [0, 0])[1] if use_other else 0)
+                b: bands.get(b, [0, 0])[0]
+                + (bands.get(b, [0, 0])[1] if use_other or (b == "easy" and easy_short) else 0)
                 for b in _BANDS
             }
         return out
@@ -1195,6 +1212,7 @@ def assemble_mock_readiness_report(
     verified_status: str | None = None,
     min_per_section: int | None = None,
     min_locked_coverage: int | None = None,
+    include_fixed_tests: bool = True,
 ) -> dict:
     """Assemble the content-readiness report, GROUPED BY PHASE.
 
@@ -1210,6 +1228,10 @@ def assemble_mock_readiness_report(
     Status-dependent blocks are only computed when the caller supplies the
     discovered vocabulary / thresholds; otherwise they are reported as skipped
     so nothing is silently assumed.
+
+    ``include_fixed_tests=False`` leaves out each phase's ``fixed_tests`` and
+    the topic-tree reads behind them; the mock blueprint uses it, because it
+    reads the verdict only.
     """
     report: dict = {
         "exam_id": exam_id,
@@ -1220,9 +1242,30 @@ def assemble_mock_readiness_report(
         "skipped": [],
     }
 
+    want_fixed = bool(
+        include_fixed_tests
+        and selectable_statuses
+        and min_per_section is not None
+        and min_locked_coverage is not None
+    )
+    topic_rows: list[dict] = []
+    if want_fixed:
+        exam_sections = section_structure_completeness(
+            sb, exam_id, exam_phase_id=exam_phase_id
+        ).get("sections") or []
+        mapped = section_subject_ids(sb, exam_sections) if exam_sections else {}
+        topic_rows = read_active_topics(sb, (sid for ids in mapped.values() for sid in ids))
+        # MOCK-SIZE-2 (T4): what the fixed-test topic ids below stand for.
+        if topic_rows:
+            report["fixed_test_topics"] = {
+                str(t["id"]): {"name": t.get("name"), "level": t.get("level")} for t in topic_rows
+            }
+
     mcq_depth = None
     if selectable_statuses:
-        mcq_depth = selectable_mcq_depth(sb, exam_id, selectable_statuses)
+        mcq_depth = selectable_mcq_depth(
+            sb, exam_id, selectable_statuses, topic_parents=parent_map(topic_rows)
+        )
         report["selectable_mcq_depth"] = mcq_depth
         report["source_distribution"] = source_distribution(
             sb, exam_id, selectable_statuses
@@ -1281,10 +1324,11 @@ def assemble_mock_readiness_report(
                 section_subjects=subjects_by_section,
             )
             # MOCK-SIZE-1: the fixed topic (10) / subject (25) tests.
-            block["fixed_tests"] = fixed_test_readiness(
-                block["section_structure"], mcq_depth,
-                section_subjects=subjects_by_section,
-            )
+            if want_fixed:
+                block["fixed_tests"] = fixed_test_readiness(
+                    block["section_structure"], mcq_depth,
+                    section_subjects=subjects_by_section,
+                )
         report["phases"].append(block)
 
     return report
