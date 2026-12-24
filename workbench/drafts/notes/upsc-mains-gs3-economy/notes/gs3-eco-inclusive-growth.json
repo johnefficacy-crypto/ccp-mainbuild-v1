@@ -220,7 +220,7 @@
               "claim": "Average monthly per capita consumption expenditure, 2023-24",
               "value": "₹4,122 rural and ₹6,996 urban (without imputing free items)",
               "as_of": "2024-12-27",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "MoSPI, HCES"
             },
@@ -229,7 +229,7 @@
               "claim": "India below the World Bank extreme-poverty line",
               "value": "2.6% in 2023 at $3.00 a day (2021 PPP)",
               "as_of": "2026-10-31",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "World Bank"
             },
@@ -238,7 +238,7 @@
               "claim": "PMJDY accounts",
               "value": "Over 57 crore; more than half held by women (2025-26)",
               "as_of": "2026-03-31",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Department of Financial Services"
             }

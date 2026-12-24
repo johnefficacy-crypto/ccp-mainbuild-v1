@@ -221,7 +221,7 @@
               "claim": "Average monthly per capita consumption, 2023-24",
               "value": "₹4,122 rural and ₹6,996 urban (without imputing free items)",
               "as_of": "2024-12-27",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "MoSPI, HCES"
             },
@@ -230,7 +230,7 @@
               "claim": "India below the World Bank lines",
               "value": "Extreme poverty 2.6% in 2023 at $3.00 a day; 16.1% below the $4.20 line",
               "as_of": "2026-10-31",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "World Bank"
             },
@@ -239,7 +239,7 @@
               "claim": "India in the Human Development Report 2026",
               "value": "Rank 127 of 193; HDI 0.700",
               "as_of": "2026-12-01",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "UNDP"
             },
@@ -248,7 +248,7 @@
               "claim": "Income-tax relief in the new regime",
               "value": "No tax on income up to ₹12 lakh (₹12.75 lakh for salaried taxpayers), from 2025-26",
               "as_of": "2025-02-01",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Ministry of Finance"
             },
@@ -257,7 +257,7 @@
               "claim": "Unified Pension Scheme enrolment",
               "value": "About 1.18 lakh central employees had opted in by 19 July 2026",
               "as_of": "2026-07-19",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Ministry of Finance; PFRDA"
             },
@@ -266,7 +266,7 @@
               "claim": "Free foodgrain allocation, Budget 2026-27",
               "value": "₹2,27,429 crore for PMGKAY",
               "as_of": "2026-02-01",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Ministry of Finance"
             }

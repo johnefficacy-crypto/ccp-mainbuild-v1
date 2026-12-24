@@ -226,7 +226,7 @@
               "claim": "Ground-level agricultural credit, 2025-26 (provisional)",
               "value": "About ₹30 lakh crore",
               "as_of": "2026-03-31",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "NABARD; Department of Financial Services"
             },
@@ -235,7 +235,7 @@
               "claim": "Operative KCC accounts",
               "value": "7.72 crore accounts with over ₹10 lakh crore outstanding",
               "as_of": "2024-12-31",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Department of Financial Services"
             },
@@ -244,7 +244,7 @@
               "claim": "Number of regional rural banks",
               "value": "28, after 'One State, One RRB' consolidation effective 1 May 2025",
               "as_of": "2025-05-01",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Department of Financial Services"
             }

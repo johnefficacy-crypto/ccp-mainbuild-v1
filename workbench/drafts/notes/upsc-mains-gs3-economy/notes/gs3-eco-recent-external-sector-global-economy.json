@@ -31,8 +31,8 @@
     },
     {
       "key": "us",
-      "prompt": "What tariff did the United States impose on Indian goods in August 2025?",
-      "answer": "A 25% 'reciprocal' tariff from 7 August and a further 25% from 27 August 2025 linked to purchases of Russian oil: 50% on most goods.",
+      "prompt": "How did US tariffs on Indian goods move in 2025-26?",
+      "answer": "50% from 27 August 2025; 18% from February 2026; 17% under the December 2026 interim agreement.",
       "section_key": "value-adds"
     },
     {
@@ -117,12 +117,12 @@
             [
               "Tariff shock",
               "Unilateral US tariffs hit labour-intensive exports; India pursued a bilateral deal while supporting exporters",
-              "50% tariff from 27 August 2025"
+              "50%, then 18%, then 17% (see figures)"
             ],
             [
               "FTA push",
               "Agreements with developed partners concluded in quick succession",
-              "UK (2025), EFTA (in force 2025), EU (talks concluded 2026), New Zealand (2026)"
+              "UK (2025), EFTA (in force 2025), EU (concluded 2026), New Zealand (signed 2026)"
             ],
             [
               "Climate-trade link",
@@ -191,9 +191,9 @@
               "Goods, services and mobility with a developed partner"
             ],
             [
-              "US tariff actions",
-              "2025",
-              "External demand shock"
+              "US tariff actions and interim deal",
+              "2025-26",
+              "External demand shock, then bilateral relief"
             ],
             [
               "S&P upgrade to BBB",
@@ -215,7 +215,7 @@
               "claim": "Current account deficit, 2025-26",
               "value": "US$25.2 billion, 0.6% of GDP",
               "as_of": "2026-06-30",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Reserve Bank of India"
             },
@@ -224,25 +224,25 @@
               "claim": "Foreign exchange reserves",
               "value": "About US$698.6 billion (week ended 4 December 2026)",
               "as_of": "2026-12-04",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Reserve Bank of India"
             },
             {
               "key": "debt",
-              "claim": "External debt, end-March 2026",
-              "value": "US$762.8 billion; 20.8% of GDP",
-              "as_of": "2026-06-30",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "claim": "External debt, end-June 2026",
+              "value": "US$778.2 billion; 20.8% of GDP",
+              "as_of": "2026-09-30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Reserve Bank of India; Ministry of Finance"
             },
             {
               "key": "ftas",
               "claim": "Trade agreements, 2026",
-              "value": "EU FTA talks concluded January 2026; New Zealand FTA signed 27 April 2026; US talks continuing",
-              "as_of": "2026-09-11",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "value": "EU FTA concluded 27 January 2026; New Zealand FTA signed 27 April 2026; US interim deal concluded 14 December 2026",
+              "as_of": "2026-12-15",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Department of Commerce"
             },
@@ -251,7 +251,7 @@
               "claim": "WTO MC14 and e-commerce",
               "value": "Moratorium on customs duties on electronic transmissions lapsed on 30 March 2026",
               "as_of": "2026-03-30",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "World Trade Organization"
             },
@@ -260,16 +260,16 @@
               "claim": "Rupee against the US dollar",
               "value": "Crossed ₹90 a dollar for the first time in December 2025",
               "as_of": "2025-12-03",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Reserve Bank of India; FBIL"
             },
             {
               "key": "us-tariff",
-              "claim": "US additional tariff on Indian goods",
-              "value": "50% on most goods from 27 August 2025 (25% reciprocal plus 25% penalty)",
-              "as_of": "2025-08-27",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "claim": "US reciprocal tariff on Indian goods",
+              "value": "50% from August 2025; 18% from February 2026; 17% agreed 14 December 2026",
+              "as_of": "2026-12-15",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Office of the US Trade Representative; Department of Commerce"
             }

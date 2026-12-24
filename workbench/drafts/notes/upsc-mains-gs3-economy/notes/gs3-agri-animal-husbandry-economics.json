@@ -221,7 +221,7 @@
               "claim": "Milk production, 2024-25",
               "value": "247.87 million tonnes; 485 g a person a day",
               "as_of": "2025-11-26",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Department of Animal Husbandry and Dairying"
             },
@@ -230,7 +230,7 @@
               "claim": "Egg and meat production, 2024-25",
               "value": "149.11 billion eggs; 10.50 million tonnes of meat",
               "as_of": "2025-11-26",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Department of Animal Husbandry and Dairying"
             },
@@ -239,7 +239,7 @@
               "claim": "21st Livestock Census",
               "value": "Enumeration began 25 October 2024",
               "as_of": "2024-10-25",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Department of Animal Husbandry and Dairying"
             }

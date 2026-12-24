@@ -225,7 +225,7 @@
               "claim": "PLFS 2025 (calendar year), age 15 and above, usual status",
               "value": "LFPR 59.3%; WPR 57.4%; unemployment rate 3.1%; female LFPR 40.0%",
               "as_of": "2026-03-26",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "MoSPI, PLFS"
             },
@@ -234,7 +234,7 @@
               "claim": "Central rules under the labour codes",
               "value": "Final rules notified 8 May 2026; several States' rules pending",
               "as_of": "2026-05-08",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Ministry of Labour and Employment"
             },
@@ -243,7 +243,7 @@
               "claim": "EPF wage ceiling for mandatory coverage",
               "value": "₹25,000 a month from 17 September 2026 (₹15,000 since 2014)",
               "as_of": "2026-09-17",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "EPFO; Ministry of Labour and Employment"
             },
@@ -252,7 +252,7 @@
               "claim": "Rural employment guarantee",
               "value": "VB-G RAM G Act, 2025 in force from 1 July 2026: 125 days a rural household a year",
               "as_of": "2026-07-01",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Ministry of Rural Development"
             },
@@ -261,7 +261,7 @@
               "claim": "Census 2027 schedule",
               "value": "Houselisting April-September 2026; enumeration February 2027; reference date 1 March 2027",
               "as_of": "2026-01-07",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Registrar General of India"
             },
@@ -270,7 +270,7 @@
               "claim": "Sample Registration System 2023",
               "value": "TFR 1.9; crude birth rate 18.4; infant mortality rate 25",
               "as_of": "2025-09-03",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Registrar General of India"
             }

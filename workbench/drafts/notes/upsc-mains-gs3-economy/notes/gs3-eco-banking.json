@@ -223,9 +223,9 @@
             {
               "key": "gnpa",
               "claim": "Gross NPA ratio of scheduled commercial banks",
-              "value": "About 2.2% in September 2025, a multi-decade low",
-              "as_of": "2025-12-31",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "value": "1.8% at end-March 2026, a multi-decade low (2.1% in September 2025)",
+              "as_of": "2026-06-30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "RBI, Financial Stability Report"
             },
@@ -234,7 +234,7 @@
               "claim": "Number of public sector banks",
               "value": "12",
               "as_of": "2026-02-23",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Department of Financial Services"
             },
@@ -243,7 +243,7 @@
               "claim": "Expected credit loss provisioning",
               "value": "RBI directions provide for ECL-based provisioning from 1 April 2027, with a transition path",
               "as_of": "2025-10-07",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Reserve Bank of India"
             }

@@ -213,9 +213,9 @@
             {
               "key": "niti-vc",
               "claim": "Vice-Chairperson of NITI Aayog",
-              "value": "Suman Bery, since 1 May 2022",
-              "as_of": "2022-05-01",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "value": "Ashok Kumar Lahiri, appointed 24 April 2026 (succeeded Suman Bery)",
+              "as_of": "2026-04-24",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "NITI Aayog"
             },
@@ -224,7 +224,7 @@
               "claim": "States' share in the divisible pool, 2026-31",
               "value": "41%, as recommended by the Sixteenth Finance Commission",
               "as_of": "2026-02-01",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Finance Commission; Ministry of Finance"
             }

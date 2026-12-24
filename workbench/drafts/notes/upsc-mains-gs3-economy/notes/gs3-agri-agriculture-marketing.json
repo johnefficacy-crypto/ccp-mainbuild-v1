@@ -232,7 +232,7 @@
               "claim": "MSP of paddy (common), kharif marketing season 2026-27",
               "value": "₹2,441 a quintal",
               "as_of": "2026-05-13",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Cabinet Committee on Economic Affairs"
             },
@@ -241,7 +241,7 @@
               "claim": "MSP of wheat, rabi marketing season 2027-28",
               "value": "₹2,610 a quintal",
               "as_of": "2026-09-30",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Cabinet Committee on Economic Affairs"
             },
@@ -250,7 +250,7 @@
               "claim": "Mandis integrated with e-NAM",
               "value": "1,656 mandis in 23 States and 4 Union Territories",
               "as_of": "2026-03-31",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Department of Agriculture and Farmers Welfare"
             }

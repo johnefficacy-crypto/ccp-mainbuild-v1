@@ -217,7 +217,7 @@
               "claim": "Policy rates after the December 2026 review",
               "value": "Repo 6.00%; SDF 5.75%; MSF and Bank Rate 6.25%",
               "as_of": "2026-12-04",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Reserve Bank of India"
             },
@@ -226,7 +226,7 @@
               "claim": "Reserve ratios",
               "value": "CRR 3.00% and SLR 18.00% of net demand and time liabilities",
               "as_of": "2025-11-29",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Reserve Bank of India"
             },
@@ -235,7 +235,7 @@
               "claim": "Next MPC meeting",
               "value": "3-5 February 2027",
               "as_of": "2026-12-04",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Reserve Bank of India"
             },
@@ -244,7 +244,7 @@
               "claim": "Governor of the RBI",
               "value": "Sanjay Malhotra, 26th Governor, since 11 December 2024",
               "as_of": "2024-12-11",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Reserve Bank of India"
             }

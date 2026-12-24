@@ -211,7 +211,7 @@
               "claim": "Share of workers in agriculture",
               "value": "46.1% in PLFS 2023-24 (July-June)",
               "as_of": "2024-09-23",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "MoSPI, PLFS"
             },
@@ -220,7 +220,7 @@
               "claim": "Share of services in gross value added",
               "value": "About 55% in recent years (2011-12 series)",
               "as_of": "2026-01-29",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Economic Survey; NSO"
             },
@@ -229,7 +229,7 @@
               "claim": "PLFS 2025 (calendar year), age 15 and above, usual status",
               "value": "LFPR 59.3%; unemployment rate 3.1%; female LFPR 40.0%",
               "as_of": "2026-03-26",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "MoSPI, PLFS"
             }

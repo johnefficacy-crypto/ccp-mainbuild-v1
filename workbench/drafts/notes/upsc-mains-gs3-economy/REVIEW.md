@@ -50,6 +50,26 @@
 
 Drawn figures: 6 (all simple box-and-arrow flows built by `common.flow`). Requested photos or maps: 0 (`visuals.csv` has the header only).
 
+## Verification pass (2026-12-24, web search)
+
+Checked against PIB, RBI, MoSPI, PRS, WTO, UNDP, WIPO, AMFI and news reports. About 60 distinct dated claims checked; every figure block now carries revised_at 2026-12-24.
+
+**Corrected in the notes:**
+
+- NITI Aayog Vice-Chairperson: **Ashok Kumar Lahiri**, appointed 24 April 2026 (was Suman Bery). `gs3-eco-planning-in-india`.
+- UPI volume, 2025-26: **about 241.6 billion** transactions worth about ₹314 lakh crore (218.6 billion was April-February only). `gs3-eco-recent-monetary-financial-sector-policy`.
+- US tariffs: 50% from August 2025, **18% under the February 2026 framework, 17% in the interim agreement concluded 14 December 2026** (notes said 50% and "talks continuing"). Recall item, dimensions row, value-add row and two figures in `gs3-eco-recent-external-sector-global-economy`; the trade-agreements figure in three notes.
+- Gross NPA ratio: **1.8% at end-March 2026** (was 2.2%, September 2025). `gs3-eco-banking`.
+- External debt: end-June 2026, US$778.2 billion, 20.8% of GDP (was the end-March figure).
+- FDI 2025-26: gross inflow about US$94.8 billion (was 94.5). DPIIT-recognised start-ups: over 2.35 lakh, June 2026 (was 1.59 lakh, January 2025).
+- GDP Provisional Estimates 2025-26: release date 5 June 2026 (figure date was 29 May); value 7.7% unchanged.
+
+**Confirmed as drafted:** Union Budget 2026-27 numbers (expenditure ₹53.5 lakh crore, capex ₹12.2 lakh crore, fiscal deficit 4.3%, debt 55.6%); base year 2022-23 from 27 February 2026; forex reserves US$698.6 billion (week ended 4 December 2026); current account deficit US$25.2 billion, 0.6% of GDP; MSP paddy ₹2,441 and wheat ₹2,610; foodgrain Final Estimates 2025-26 (3,785.38 lakh tonnes; pulses 272.40; oilseeds 432.55); VB-G RAM G Act in force 1 July 2026 (125 days; 60:40); PLFS 2025; EPF ceiling ₹25,000 from 17 September 2026; central labour-code rules 8 May 2026; NMP 2.0 and NMP 1.0 results; Securities Markets Code status; mutual fund AUM and SIP, November 2026; HDR 2026 (rank 127, HDI 0.700); GII 2026 (rank 38 of 139); World Bank poverty lines; WTO MC14 moratorium lapse; EU and New Zealand FTAs; Sixteenth Finance Commission 41%; risk-based deposit insurance premium from 1 April 2026; 100% FDI in insurance from 5 February 2026; AgriStack 11.64 crore; PMFBY coverage; UPS enrolment; 12 public sector banks; S&P BBB.
+
+**Not re-checked (older, slow-moving or carried from verified neighbour notes):** livestock and fisheries output, KCC accounts, e-NAM mandis, fair price shops, Ramsar count, insurance penetration, MSME shares, PLI outlay, SRS 2023, Census schedule, horticulture Third Advance Estimates, REIT classification, borrowing programme.
+
+**Same errors in live Prelims notes (not in this PR; verified cards cannot be reloaded):** `pre-eco-economic-planning-and-niti-aayog` (Suman Bery), `pre-eco-digital-payments-and-payment-systems` (218.6 billion), `pre-eco-international-trade-and-wto` (US talks continuing). Fix by operator SQL, as for the NBFC note.
+
 ## Facts to verify
 
 Every dated value below sits in a `figures` block. I had no web access. Values dated after mid-2025 were taken from the reviewed neighbour folders `upsc-prelims-economy` and `agriculture-rural-development` (so the Mains notes agree with them), from the standing flags in AUTHORING-GUIDE section 5, or from memory of official releases. All need a check against the named source before publication.

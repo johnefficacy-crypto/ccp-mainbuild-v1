@@ -225,16 +225,16 @@
               "claim": "Current account deficit, 2025-26",
               "value": "US$25.2 billion, 0.6% of GDP",
               "as_of": "2026-06-30",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Reserve Bank of India"
             },
             {
               "key": "ftas",
               "claim": "Recent trade agreements",
-              "value": "EU FTA talks concluded January 2026; New Zealand FTA signed 27 April 2026; US talks continuing",
-              "as_of": "2026-09-11",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "value": "EU FTA concluded 27 January 2026; New Zealand FTA signed 27 April 2026; US interim deal concluded 14 December 2026",
+              "as_of": "2026-12-15",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Department of Commerce"
             },
@@ -243,7 +243,7 @@
               "claim": "WTO MC14 outcome on e-commerce",
               "value": "Moratorium on customs duties on electronic transmissions lapsed on 30 March 2026",
               "as_of": "2026-03-30",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "World Trade Organization"
             },
@@ -252,7 +252,7 @@
               "claim": "India's services exports",
               "value": "About US$387.5 billion in 2024-25",
               "as_of": "2025-06-27",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Reserve Bank of India"
             }

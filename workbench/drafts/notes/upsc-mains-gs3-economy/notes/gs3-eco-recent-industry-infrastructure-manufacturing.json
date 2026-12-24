@@ -220,8 +220,8 @@
               "key": "gdp",
               "claim": "Real GDP growth, 2025-26",
               "value": "7.7% (Provisional Estimates, 2022-23 base series)",
-              "as_of": "2026-05-29",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "as_of": "2026-06-05",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "NSO, MoSPI"
             },
@@ -230,7 +230,7 @@
               "claim": "Central capital expenditure, Budget 2026-27",
               "value": "₹12.2 lakh crore, about 3.1% of GDP; effective capital expenditure 4.4%",
               "as_of": "2026-02-01",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Ministry of Finance"
             },
@@ -239,7 +239,7 @@
               "claim": "Non-fossil installed power capacity",
               "value": "300.5 GW of about 552 GW on 31 July 2026 (over 54%)",
               "as_of": "2026-07-31",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Central Electricity Authority; MNRE"
             },
@@ -248,7 +248,7 @@
               "claim": "GST rate structure",
               "value": "Mainly 5% and 18%, with 40% on sin and luxury goods, from 22 September 2025",
               "as_of": "2025-09-22",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "GST Council"
             },
@@ -257,7 +257,7 @@
               "claim": "National Monetisation Pipeline 2.0",
               "value": "Launched 23 February 2026; potential about ₹16.72 lakh crore over 2025-26 to 2029-30",
               "as_of": "2026-02-23",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "NITI Aayog"
             },
@@ -266,7 +266,7 @@
               "claim": "Labour codes",
               "value": "In force from 21 November 2025; central rules notified 8 May 2026",
               "as_of": "2026-05-08",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Ministry of Labour and Employment"
             }
