@@ -305,3 +305,161 @@ def test_main_fixed_tests_flag_picks_the_fixed_census(tmp_path, monkeypatch):
     monkeypatch.setattr(mrc, "ReadOnlyApi", lambda base, token: FixedApi())
     assert mrc.main(["--fixed-tests", "--exam", "national-nabard-grade-a", "--out-dir", str(tmp_path)]) == 0
     assert (tmp_path / "fixed_tests.csv").exists() and not (tmp_path / "census.csv").exists()
+
+
+# ── CENSUS-FIX-1: retries, per-exam failure, incremental CSV ──────────────
+
+import io  # noqa: E402
+import json  # noqa: E402
+import socket  # noqa: E402
+import urllib.error  # noqa: E402
+import urllib.parse  # noqa: E402
+
+WIRE_EXAMS = [{"id": "e-nab", "slug": "national-nabard-grade-a"},
+              {"id": "e-rbi", "slug": "rbi-grade-b"}]
+
+
+def _http_error(code: int, body: str = "upstream said no") -> urllib.error.HTTPError:
+    return urllib.error.HTTPError("http://x", code, "err", {}, io.BytesIO(body.encode()))
+
+
+class Wire(mrc.ReadOnlyApi):
+    """The real client (retry included) over a stubbed transport. ``faults``
+    maps (path, exam_id) to a list of outcomes served before the real answer:
+    an int is that HTTP status, "timeout" a socket timeout, Exception raised."""
+
+    def __init__(self, faults=None):
+        self.slept, self.lines, self.sent = [], [], []
+        super().__init__("http://x", "t", sleep=self.slept.append, log=self.lines.append)
+        self.faults = {k: list(v) for k, v in (faults or {}).items()}
+
+    def _send(self, req):
+        url = urllib.parse.urlsplit(req.full_url)
+        q = dict(urllib.parse.parse_qsl(url.query))
+        path = url.path
+        self.sent.append((req.get_method(), path, q))
+        key = (path, q.get("exam_id") or ("e-nab" if "e-nab" in path else "e-rbi" if "e-rbi" in path else None))
+        queue = self.faults.get(key) or []
+        if queue:
+            f = queue.pop(0)
+            if f == "timeout":
+                raise socket.timeout("timed out")
+            if isinstance(f, BaseException):
+                raise f
+            raise _http_error(f)
+        if path == "/api/health":
+            body = {"ok": True}
+        elif path.endswith("/exams"):
+            body = {"items": WIRE_EXAMS, "total": len(WIRE_EXAMS)}
+        elif path.endswith("/exam-topic-coverage"):
+            # limit=1 is the locked-count probe; a paged read returns no rows.
+            body = {"items": [], "total": 3 if q.get("limit") == "1" else 0}
+        elif path == mrc.OPTIONS:
+            body = {"e-nab": NABARD_OPTIONS, "e-rbi": RBI_OPTIONS}[q["exam_id"]]
+        elif path.endswith("/mock-readiness"):
+            body = NABARD_READINESS if "e-nab" in path else {"phases": []}
+        else:
+            raise AssertionError(path)
+        return json.dumps(body).encode()
+
+
+OPT_RBI = (mrc.OPTIONS, "e-rbi")
+READY_NAB = (f"{mrc.EI}/exams/e-nab/mock-readiness", "e-nab")
+
+
+def _main(monkeypatch, tmp_path, api, *extra):
+    monkeypatch.setenv("CCP_ADMIN_JWT", "t")
+    monkeypatch.setattr(mrc, "ReadOnlyApi", lambda base, token: api)
+    return mrc.main(["--out-dir", str(tmp_path), *extra])
+
+
+def _csv(path):
+    with path.open() as f:
+        return list(csv.DictReader(f))
+
+
+def test_502_then_200_succeeds_after_one_5s_wait():
+    api = Wire({OPT_RBI: [502]})
+    assert api.get(mrc.OPTIONS, {"exam_id": "e-rbi"}) == RBI_OPTIONS
+    assert api.slept == [5]
+    assert api.lines == [f"  · GET {mrc.OPTIONS}: 502, retry 1/3 in 5s"]
+
+
+def test_timeouts_and_503_504_are_retried_with_5_15_30():
+    api = Wire({OPT_RBI: ["timeout", 503, 504]})
+    assert api.get(mrc.OPTIONS, {"exam_id": "e-rbi"}) == RBI_OPTIONS
+    assert api.slept == [5, 15, 30]
+
+
+def test_other_statuses_are_not_retried():
+    api = Wire({OPT_RBI: [500]})
+    with pytest.raises(mrc.CallFailed) as exc:
+        api.get(mrc.OPTIONS, {"exam_id": "e-rbi"})
+    assert (exc.value.status, exc.value.body, api.slept) == (500, "upstream said no", [])
+
+
+def test_502_on_every_try_is_an_error_row_the_run_continues_and_exits_3(tmp_path, monkeypatch, capsys):
+    # The first call and its 3 retries all 502: the exam fails, the next one runs.
+    api = Wire({READY_NAB: [502, 502, 502, 502]})
+    assert _main(monkeypatch, tmp_path, api) == 3
+    assert api.slept == [5, 15, 30]
+    err = capsys.readouterr()
+    assert "exam national-nabard-grade-a FAILED: 502" in err.out
+    assert re.search(r"  national-nabard-grade-a: \d+\.\ds", err.out)   # R4 elapsed per exam
+    assert re.search(r"  rbi-grade-b: \d+\.\ds", err.out)
+    errors = _csv(tmp_path / "census_errors.csv")
+    assert errors == [{"exam_slug": "national-nabard-grade-a", "exam_id": "e-nab", "phase_id": "p1",
+                       "endpoint": f"GET {mrc.EI}/exams/e-nab/mock-readiness", "status": "502",
+                       "body": "upstream said no"}]
+    rows = _csv(tmp_path / "census.csv")
+    assert rows and {r["exam_slug"] for r in rows} == {"rbi-grade-b"}
+    txt = (tmp_path / "census.txt").read_text()
+    assert "== rbi-grade-b" in txt and "== national-nabard-grade-a" not in txt
+    assert "FAILED exams (1)" in txt and "national-nabard-grade-a: 502 on GET" in txt
+    assert all(m == "GET" for m, _, _ in api.sent)
+
+
+def test_error_body_is_cut_to_200_chars():
+    assert len(mrc.CallFailed("GET /x", 502, "x" * 500).body) == 200
+
+
+def test_a_failing_coverage_count_fails_only_that_exam(tmp_path, monkeypatch):
+    api = Wire({(f"{mrc.CMS}/exam-topic-coverage", "e-rbi"): [500]})
+    assert _main(monkeypatch, tmp_path, api) == 3
+    errors = _csv(tmp_path / "census_errors.csv")
+    assert [(e["exam_slug"], e["phase_id"], e["status"]) for e in errors] == [("rbi-grade-b", "", "500")]
+    assert {r["exam_slug"] for r in _csv(tmp_path / "census.csv")} == {"national-nabard-grade-a"}
+
+
+def test_401_is_not_retried_and_stops_the_run(tmp_path, monkeypatch, capsys):
+    api = Wire({READY_NAB: [401]})
+    assert _main(monkeypatch, tmp_path, api) == 1
+    assert api.slept == []
+    assert "token expired — rerun Set-CcpToken" in capsys.readouterr().err
+    assert not any(q.get("exam_id") == "e-rbi" and p == mrc.OPTIONS for _, p, q in api.sent)
+    assert _csv(tmp_path / "census.csv") == []          # header only: nothing finished
+
+
+def test_401_while_waking_stops_without_polling():
+    api = Wire({("/api/health", None): [401]})
+    with pytest.raises(mrc.TokenExpired):
+        api.wake(log=lambda *_: None)
+    assert api.slept == [] and api.retry is True
+
+
+def test_clean_run_exits_0_with_an_empty_error_file(tmp_path, monkeypatch):
+    assert _main(monkeypatch, tmp_path, Wire(), "--fixed-tests") == 0
+    assert (tmp_path / "fixed_tests.csv").exists() and (tmp_path / "fixed_tests.txt").exists()
+    assert _csv(tmp_path / "census_errors.csv") == []
+    assert "FAILED exams" not in (tmp_path / "fixed_tests.txt").read_text()
+
+
+@pytest.mark.parametrize("fixed", [False, True])
+def test_a_crash_mid_run_leaves_every_finished_exam_on_disk(tmp_path, monkeypatch, fixed):
+    api = Wire({OPT_RBI: [RuntimeError("boom")]})
+    with pytest.raises(RuntimeError, match="boom"):
+        _main(monkeypatch, tmp_path, api, *(["--fixed-tests"] if fixed else []))
+    name = "fixed_tests.csv" if fixed else "census.csv"
+    rows = _csv(tmp_path / name)
+    assert rows and {r["exam_slug"] for r in rows} == {"national-nabard-grade-a"}
+    assert list(rows[0]) == (mrc.FIXED_FIELDS if fixed else mrc.CSV_FIELDS)
