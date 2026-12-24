@@ -33,6 +33,7 @@ def _rows(s, n):
 def _bul(s):
     items = []
     for ln in _lines(s):
+        assert ": " in ln, f"bullet needs 'Label: text': {ln}"
         label, text = ln.split(": ", 1)
         items.append((label, text))
     return B(*items)

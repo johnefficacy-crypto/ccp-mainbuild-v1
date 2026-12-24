@@ -1,0 +1,347 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-sj-health-education-and-human-resource-services",
+  "title": "Social sector management: health, education and human resources",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Social Justice: Welfare, Health, Education and Poverty",
+    "topic_id": "86b1ca12-453f-4328-b55d-4f64a3cc7fc2",
+    "microtopic_id": "435af0f4-9815-4df8-8fd7-4e97c563eaf4",
+    "microtopic_name": "Health, education and human-resource services"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Economic Survey 2023-24, chapter on social sector",
+    "National Education Policy, 2020; National Health Policy, 2017",
+    "Human Development Report (United Nations Development Programme)",
+    "NITI Aayog: State Health Index and School Education Quality Index"
+  ],
+  "one_line": "Human capital is India's main development asset and its weakest link: public spending is low, regulation is uneven and outcomes vary by State. Managing the social sector means fixing finance, people, regulation and accountability together.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "syllabus",
+      "prompt": "What does the syllabus line say?",
+      "answer": "'Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.'",
+      "section_key": "core"
+    },
+    {
+      "key": "hc",
+      "prompt": "What is human capital?",
+      "answer": "The stock of knowledge, skills and health that makes people productive; Schultz and Becker treated spending on it as investment.",
+      "section_key": "core"
+    },
+    {
+      "key": "targets",
+      "prompt": "What are the two spending norms?",
+      "answer": "Education: 6% of GDP (Kothari Commission; NEP 2020). Health: 2.5% of GDP (National Health Policy 2017).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "hci",
+      "prompt": "What does the World Bank's Human Capital Index measure?",
+      "answer": "The productivity of a child born today relative to full health and complete education; India scored 0.49 in 2020.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "dividend",
+      "prompt": "When is India's demographic dividend window?",
+      "answer": "Roughly 2005 to 2055, when the working-age share is high; it differs across States.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "regulators",
+      "prompt": "Who regulates medical and technical education?",
+      "answer": "National Medical Commission (2019 Act); UGC and AICTE, which the NEP would fold into one higher-education regulator.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sen",
+      "prompt": "What is the capability approach?",
+      "answer": "Amartya Sen: development is the expansion of people's real freedoms to be healthy, educated and to participate.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'Development and management' has four parts: **financing** (how much, who pays), **provision** (public, private, mixed), **regulation** (standards, fees, quality) and **human resources** (teachers, doctors, front-line workers)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constitutional split",
+              "text": "Health is a State subject; education and labour are Concurrent."
+            },
+            {
+              "label": "Mixed provision",
+              "text": "Private providers dominate outpatient care and are growing in schooling and higher education."
+            },
+            {
+              "label": "Human resources",
+              "text": "Covers both the workers who deliver services and the population's skills and employability."
+            },
+            {
+              "label": "Measurement",
+              "text": "Human Development Index; NFHS; UDISE+; AISHE; PLFS."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Financing",
+              "Public spending below policy norms; households fill the gap",
+              "Health and education targets unmet"
+            ],
+            [
+              "Equity",
+              "Outcomes differ by State, caste, gender, rural-urban",
+              "NITI State indices"
+            ],
+            [
+              "Quality",
+              "Access improved faster than learning or quality of care",
+              "Learning surveys; hospital accreditation gaps"
+            ],
+            [
+              "Regulation",
+              "Old inspector-style regulators; fee and quality disputes with private providers",
+              "NMC Act 2019; proposed higher-education commission"
+            ],
+            [
+              "Workforce",
+              "Shortages and uneven distribution of teachers, doctors, nurses",
+              "Vacancies in rural postings"
+            ],
+            [
+              "Employability",
+              "Degrees without skills; educated unemployment",
+              "Youth unemployment highest among graduates"
+            ],
+            [
+              "Demography",
+              "Young north, ageing south",
+              "Different service needs by State"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Theodore Schultz",
+              "1961",
+              "'Investment in Human Capital'"
+            ],
+            [
+              "Mahbub ul Haq and Amartya Sen",
+              "1990",
+              "Human Development Index"
+            ],
+            [
+              "Kothari Commission",
+              "1964-66",
+              "6% norm"
+            ],
+            [
+              "National Health Policy",
+              "2017",
+              "2.5% norm"
+            ],
+            [
+              "World Bank Human Capital Index",
+              "2020",
+              "India 0.49"
+            ],
+            [
+              "NEP",
+              "2020",
+              "Structural reform of education and regulation"
+            ],
+            [
+              "Fifteenth Finance Commission",
+              "2020",
+              "Sector grants for health; performance grants for education"
+            ],
+            [
+              "National Commission for Allied and Healthcare Professions Act",
+              "2021",
+              "Standards for allied health workers"
+            ],
+            [
+              "Mission Karmayogi",
+              "2020",
+              "Human-resource reform inside government"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-hdi",
+              "claim": "India in the Human Development Report 2026",
+              "value": "Rank 127 of 193; HDI 0.700",
+              "as_of": "2026-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "United Nations Development Programme"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Under-investment",
+              "text": "Spending targets set decades ago are still unmet."
+            },
+            {
+              "label": "Centralised design",
+              "text": "Uniform schemes for States at very different stages."
+            },
+            {
+              "label": "Weak accountability",
+              "text": "Teacher and doctor absence; inputs monitored, outcomes not."
+            },
+            {
+              "label": "Commercialisation",
+              "text": "High fees in private medical and professional education; debate between access through private expansion and equity."
+            },
+            {
+              "label": "Migration",
+              "text": "Doctors, nurses and graduates move abroad or to cities."
+            },
+            {
+              "label": "Data gaps",
+              "text": "Delayed census; irregular outcome surveys."
+            },
+            {
+              "label": "Silos",
+              "text": "Health, nutrition, education and skilling planned separately though they act on the same child."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Increase in medical seats; NEP implementation; digital platforms (DIKSHA, ABDM); outcome indices for States."
+            },
+            {
+              "label": "NHP and NEP",
+              "text": "Reach the spending norms with a medium-term path shared by Union and States."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Outcome-based transfers; competitive ranking with support for laggards."
+            },
+            {
+              "label": "Regulation",
+              "text": "Light but tight: disclosure, accreditation and graded autonomy."
+            },
+            {
+              "label": "Workforce",
+              "text": "Rural service incentives; teacher and health cadres with career paths."
+            },
+            {
+              "label": "Convergence",
+              "text": "Plan around the life cycle, from early childhood to skills."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"India's demographic dividend will be realised only if the management of health and education improves.\" Analyse. (15 marks)",
+          "steps": [
+            "Intro: human capital; demographic window.",
+            "State of play: HDI and Human Capital Index position; spending against norms.",
+            "Management problems: finance, workforce, regulation, accountability, each with one fact.",
+            "Why it matters for the dividend: employability, female participation, productivity.",
+            "Reforms: spending path, outcome focus, regulatory change, convergence, State-specific strategy.",
+            "Conclusion: a dividend is earned, not inherited.",
+            "For 10 marks: three problems, three reforms."
+          ],
+          "answer": "Numbers alone do not yield a dividend; health, learning and skills do, and they depend on how well the social sector is financed, staffed and held to outcomes."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Analyse: issues in management of the social sector; wants the four-part frame."
+            },
+            {
+              "angle": "Discuss: human capital and the demographic dividend; wants window, risks, measures."
+            },
+            {
+              "angle": "Critically examine: private sector in health and education; wants role, regulation, equity."
+            },
+            {
+              "angle": "Evaluate: public expenditure on health and education; wants norms and actuals."
+            },
+            {
+              "angle": "Comment: regional variation in human development; wants data and policy response."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

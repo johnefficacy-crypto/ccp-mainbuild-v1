@@ -1,6 +1,6 @@
 # REVIEW: UPSC Mains GS2 revision notes (run MAINS-GS2)
 
-Built 2026-12-24. 51 of 84 units written. No web access in this run: every fact is from memory or carried from the Prelims neighbour notes, as marked below.
+Built 2026-12-24. 60 of 84 units written. No web access in this run: every fact is from memory or carried from the Prelims neighbour notes, as marked below.
 
 ## Notes
 
@@ -50,19 +50,28 @@ Built 2026-12-24. 51 of 84 units written. No web access in this run: every fact 
 | `gs2-gov-vulnerable-sections-governance` | Vulnerable-sections governance | 866 | 6 | 0 |
 | `gs2-sj-health-for-all-vs-infrastructure-gaps` | 'Health for All' target vs structural health-infrastructure gaps | 919 | 7 | 0 |
 | `gs2-sj-citizens-charter-and-rti-act` | Citizen's Charter and RTI Act | 944 | 7 | 0 |
-| `gs2-sj-commissions-for-vulnerable-groups` | Commissions for vulnerable groups | 808 | 6 | 0 |
+| `gs2-sj-commissions-for-vulnerable-groups` | Commissions for vulnerable groups | 807 | 6 | 0 |
 | `gs2-sj-flagship-schemes-disability-welfare` | Flagship schemes: disability welfare | 859 | 6 | 0 |
 | `gs2-sj-flagship-schemes-education` | Flagship schemes: education | 888 | 6 | 0 |
 | `gs2-sj-flagship-schemes-health` | Flagship schemes: health | 840 | 6 | 0 |
 | `gs2-sj-flagship-schemes-minorities-welfare` | Flagship schemes: minorities welfare | 893 | 6 | 0 |
 | `gs2-sj-flagship-schemes-rural-urban-development` | Flagship schemes: rural/urban development | 873 | 6 | 0 |
 | `gs2-sj-flagship-schemes-sc-st-welfare` | Flagship schemes: SC/ST welfare | 910 | 7 | 0 |
+| `gs2-sj-flagship-schemes-social-security` | Flagship schemes: social security | 921 | 7 | 0 |
+| `gs2-sj-flagship-schemes-start-up-skill-development` | Flagship schemes: start-up & skill development | 846 | 6 | 0 |
+| `gs2-sj-flagship-schemes-women-and-child-welfare` | Flagship schemes: women-and-child welfare | 889 | 6 | 0 |
+| `gs2-sj-health-education-and-human-resource-services` | Health, education and human-resource services | 796 | 6 | 0 |
+| `gs2-sj-inclusive-growth` | Inclusive growth | 800 | 6 | 0 |
+| `gs2-sj-performance-of-major-welfare-programmes` | Performance of major welfare programmes | 820 | 6 | 0 |
+| `gs2-sj-poverty-and-hunger` | Poverty and hunger | 861 | 6 | 0 |
+| `gs2-sj-the-scheduled-and-tribal-areas` | The Scheduled and Tribal Areas | 967 | 7 | 0 |
+| `gs2-sj-welfare-schemes-by-constitutional-arrangement` | Welfare schemes by constitutional arrangement | 888 | 6 | 0 |
 
 ## Facts to verify
 
 ### A. Figure blocks
 
-55 entries, each with `as_of` and `stale_by`. Rows marked **(P)** repeat a value already asserted in a Prelims neighbour note and need the same check; they were not independently confirmed here.
+64 entries, each with `as_of` and `stale_by`. Rows marked **(P)** repeat a value already asserted in a Prelims neighbour note and need the same check; they were not independently confirmed here.
 
 | note | claim | value written | as_of | stale_by | check with |
 |---|---|---|---|---|---|
@@ -121,6 +130,15 @@ Built 2026-12-24. 51 of 84 units written. No web access in this run: every fact 
 | `gs2-sj-flagship-schemes-minorities-welfare` | Waqf (Amendment) Act, 2025 | In force from April 2025; Supreme Court interim order of September 2025 stayed some provisions | 2025-09-15 | 2027-03-31 | Ministry of Minority Affairs; Supreme Court of India |
 | `gs2-sj-flagship-schemes-rural-urban-development` | **(P)** Rural employment guarantee now in force | VB-G RAM G Act, 2025: 125 days; replaced MGNREGA from 1 July 2026 | 2026-07-01 | 2027-06-01 | Ministry of Rural Development |
 | `gs2-sj-flagship-schemes-rural-urban-development` | Rural households with tap water under Jal Jeevan Mission | About 15.6 crore of 19.4 crore (around 80%); mission period extended to 2028 | 2025-03-31 | 2027-03-31 | Ministry of Jal Shakti (JJM dashboard) |
+| `gs2-sj-flagship-schemes-social-security` | **(P)** Commencement of the four labour codes, including the Code on Social Security, 2020 | Brought into force in November 2025 | 2025-11-21 | 2027-06-01 | Ministry of Labour and Employment |
+| `gs2-sj-flagship-schemes-social-security` | Workers registered on e-Shram | More than 30 crore | 2024-12-31 | 2027-04-30 | Ministry of Labour and Employment |
+| `gs2-sj-flagship-schemes-start-up-skill-development` | Start-ups recognised by DPIIT | More than 1.5 lakh | 2025-01-16 | 2027-03-31 | Department for Promotion of Industry and Internal Trade |
+| `gs2-sj-flagship-schemes-women-and-child-welfare` | Female labour force participation rate, age 15 and above (PLFS 2023-24, usual status) | 41.7%, up from 23.3% in 2017-18 | 2024-09-23 | 2027-03-31 | Ministry of Statistics and Programme Implementation |
+| `gs2-sj-health-education-and-human-resource-services` | **(P)** India in the Human Development Report 2026 | Rank 127 of 193; HDI 0.700 | 2026-12-01 | 2027-06-01 | United Nations Development Programme |
+| `gs2-sj-poverty-and-hunger` | Extreme poverty in India at the World Bank's $3-a-day line (2021 PPP), 2022-23 | 5.3%, down from 27.1% in 2011-12 | 2025-06-07 | 2027-03-31 | World Bank, Poverty and Inequality Platform |
+| `gs2-sj-poverty-and-hunger` | **(P)** India in the Global Hunger Index 2026 | Rank 100 of 122; score 24.1 ('serious') | 2026-10-14 | 2027-06-01 | Concern Worldwide and Welthungerhilfe (non-official) |
+| `gs2-sj-the-scheduled-and-tribal-areas` | **(P)** Autonomous councils under the Sixth Schedule | Ten: three each in Assam, Meghalaya and Mizoram, one in Tripura | 2003-02-10 | 2027-06-01 | Ministry of Home Affairs |
+| `gs2-sj-the-scheduled-and-tribal-areas` | **(P)** Ladakh's demand for Sixth Schedule status or statehood | Not granted; talks with the Union continuing | 2026-10-31 | 2027-03-31 | Ministry of Home Affairs |
 
 
 
@@ -150,6 +168,10 @@ Notes that need John's neutrality read (guide 9.6).
 | `gs2-sj-flagship-schemes-education` | Three-language formula; conditions on central education funds; common entrance tests. |
 | `gs2-sj-flagship-schemes-minorities-welfare` | Targeted welfare for religious minorities; Waqf (Amendment) Act, 2025; scheme closures; Scheduled Caste status for converts. |
 | `gs2-sj-flagship-schemes-sc-st-welfare` | Sub-classification and creamy layer for SCs and STs; reservation policy. |
+| `gs2-sj-flagship-schemes-women-and-child-welfare` | Marital rape exception; personal-law reform. |
+| `gs2-sj-inclusive-growth` | Whether inequality has risen or fallen; trickle-down versus redistribution. |
+| `gs2-sj-poverty-and-hunger` | Poverty and hunger measurement; Global Hunger Index. |
+| `gs2-sj-the-scheduled-and-tribal-areas` | Autonomy and statehood demands (Ladakh and the North-East); mining in Scheduled Areas. |
 
 ## Overlaps
 
@@ -193,6 +215,7 @@ Notes that need John's neutrality read (guide 9.6).
 | `gs2-gov-role-of-civil-services-in-a-democracy` | `pre-pol-governance-transparency-and-accountability` | Neutrality and reform of the services; the Prelims note holds service rules and RTI provisions. |
 | `gs2-sj-citizens-charter-and-rti-act` | `pre-pol-governance-transparency-and-accountability` | RTI as an instrument for claiming entitlements; the Prelims note holds provisions; charters are in 'gs2-gov-citizens-charters'. |
 | `gs2-sj-flagship-schemes-sc-st-welfare` | `pre-pol-reservation-of-seats-and-representation` | Welfare schemes and reservation debates; the Prelims note covers reserved seats in legislatures. |
+| `gs2-sj-the-scheduled-and-tribal-areas` | `pre-pol-special-provisions-for-states-and-areas` | Working and reform of the two Schedules; the Prelims note holds the provisions and Article 371 series. |
 
 ## Catalogue defects handled (guide 9.7)
 
@@ -221,19 +244,10 @@ Notes that need John's neutrality read (guide 9.6).
 - Recent developments: india's neighbourhood & regional diplomacy (eb9512da-20be-4f9a-ba53-22b93a6f176d): not reached in this run.
 - Recent developments: strategic partnerships & major-power relations (086fcfd4-93cf-4440-967d-5af19b5cdad4): not reached in this run.
 - Security challenges in the Indian Ocean Region (7f4f03e7-1290-42be-b31f-075d0dcfef49): not reached in this run.
-- Flagship schemes: social security (dbf9a16f-478a-44da-b964-e0263038a356): not reached in this run.
-- Flagship schemes: start-up & skill development (9cb31537-3a8c-4f8c-91b4-ad2aa5857e68): not reached in this run.
-- Flagship schemes: women-and-child welfare (0c96b38b-4e87-4438-ac6f-2ec755dcdf36): not reached in this run.
-- Health, education and human-resource services (435af0f4-9815-4df8-8fd7-4e97c563eaf4): not reached in this run.
-- Inclusive growth (b23fb7b4-e3ee-46bd-be5e-6973dc95f363): not reached in this run.
-- Performance of major welfare programmes (d0aef2ad-4b7d-4f1d-b6f9-15501c29e2ab): not reached in this run.
-- Poverty and hunger (3162e4b3-2e3b-4032-9aae-fd72895470f2): not reached in this run.
 - Recent developments: digital-economy & platform regulation (77b22ac6-87d4-4d8b-a8f9-2d35cbc80206): not reached in this run.
 - Recent developments: governance, infrastructure & consumer welfare (2872c823-a067-4f07-98a6-2cafca7bc16c): not reached in this run.
 - Recent developments: health & nutrition welfare (c7fe32a5-b647-47a2-bfd6-b35571412589): not reached in this run.
 - Recent developments: marginalised-community & rights-based welfare (ef75955e-b8c2-4243-929e-22d91c8568f7): not reached in this run.
-- The Scheduled and Tribal Areas (f02bd5b5-6727-4646-a808-52706b98c296): not reached in this run.
-- Welfare schemes by constitutional arrangement (486d9558-b45c-4b18-bd76-313104277b4a): not reached in this run.
 - Recent developments: electoral & political-process reform (8741ea6c-6ddd-4cf5-8ea2-931a4915b1ea): not reached in this run.
 - Recent developments: federalism, reservation & constitutional status (4c1a049f-93d8-44e1-ad99-ea91ebbd6fce): not reached in this run.
 - Recent developments: judiciary, rights & rule of law (83499214-66c6-447c-81dc-24f619b81279): not reached in this run.
