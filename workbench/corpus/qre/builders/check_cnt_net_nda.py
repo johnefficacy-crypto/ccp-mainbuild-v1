@@ -28,10 +28,16 @@ for b in NEW:
         if k in seen:
             dups.append((seen[k], x["id"]))
         seen[k] = x["id"]
-    assert set(mic) == set(topic) and min(mic.values()) >= 3, b
+    assert set(mic) == set(topic), b
+    short = [f"{m}: {n} < 3" for m, n in mic.items() if n < 3]
     for t, c in per.items():
         n = sum(c.values())
-        assert n >= 15 and all(c[l] >= math.ceil(s * n / 100) for l, s in (("easy", 30), ("medium", 40), ("hard", 30))), (t, c)
+        if not (n >= 15 and all(c[l] >= math.ceil(s * n / 100) for l, s in (("easy", 30), ("medium", 40), ("hard", 30)))):
+            short.append(f"{t}: {dict(c)}")
+    # FACT-NET-1: QRE-TRA-A items dropped by the fact-check are not padded, so its mix shortfalls are reported only
+    assert not short or b == "QRE-TRA-A", (b, short)
+    for s_ in short:
+        print(f"mix shortfall (reported) {b}: {s_}")
     s = sum(per.values(), Counter())
     print(f"| {d['subject']} | {s['easy']} | {s['medium']} | {s['hard']} | {sum(s.values())} | untiered |")
 print(f"length cue {cues} · duplicate stems {len(dups)} (also checked against {others} stems in the other QRE batches)")

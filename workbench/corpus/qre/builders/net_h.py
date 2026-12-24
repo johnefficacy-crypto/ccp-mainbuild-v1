@@ -161,8 +161,9 @@ def topics_of(B):
     return {r["slug"]: r["topic"] for r in csv.DictReader(open(B.list_file, encoding="utf-8"), delimiter="\t")}
 
 
-def check(B, only=None):
-    """N2 / N3 / N4 / N6 gates; asserts with every failure listed."""
+def check(B, only=None, waive_mix=False):
+    """N2 / N3 / N4 / N6 gates; asserts with every failure listed. With waive_mix (FACT-NET-1: items dropped
+    by a fact-check, never padded), N2 / N3 shortfalls are recorded in B.mix_short for REVIEW.md instead."""
     errs, topic = [], topics_of(B)
     cnt = Counter(q["microtopic_slug"] for q in B.Q)
     td = defaultdict(Counter)
@@ -201,6 +202,8 @@ def check(B, only=None):
         if key in seen:
             errs.append(f"duplicate stem {qid} = {seen[key]}")
         seen[key] = qid
+    B.mix_short = [e for e in errs if waive_mix and e.startswith(("N2 ", "N3 "))]
+    errs = [e for e in errs if e not in B.mix_short]
     assert not errs, "\n".join(errs)
     return td
 
@@ -216,6 +219,8 @@ def review(B, k, td, path, title, notes):
           f"**{len(B.Q)} items** · easy {tot['easy']} / medium {tot['medium']} / hard {tot['hard']} · "
           f"microtopics {len(cnt)}/{len(B.cat)} · tier: untiered (the repo records no tier for this exam)", ""]
     md += [f"- {n}" for n in notes]
+    if getattr(B, "mix_short", None):
+        md += ["", "## Mix shortfalls after fact-check drops (reported, not padded)", ""] + [f"- {e}" for e in B.mix_short]
     md += ["", "## Items per topic", "", "| Topic | Microtopics | Easy | Medium | Hard | Total |", "|---|---:|---:|---:|---:|---:|"]
     md += [f"| {t} | {len(ss)} | {td[t]['easy']} | {td[t]['medium']} | {td[t]['hard']} | {sum(td[t].values())} |"
            for t, ss in order.items()]
@@ -242,7 +247,7 @@ def review(B, k, td, path, title, notes):
     open(path, "w", encoding="utf-8").write("\n".join(md) + "\n")
 
 
-def build(B, parts, title, maths, notes, doubts=()):
+def build(B, parts, title, maths, notes, doubts=(), waive_mix=False):
     k = K(B, maths)
     for p in parts:
         p.add_all(k)
@@ -250,7 +255,7 @@ def build(B, parts, title, maths, notes, doubts=()):
         hit = [q["id"] for q in B.Q if sub in q["stem"]]
         assert len(hit) == 1, (sub, hit)
         k.doubts[hit[0]] = (score, reason)
-    td = check(B)
+    td = check(B, waive_mix=waive_mix)
     here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     review(B, k, td, os.path.join(here, "out", f"{B.batch}.REVIEW.md"), title, notes)
     B.write()

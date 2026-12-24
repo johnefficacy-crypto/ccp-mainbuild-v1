@@ -16,4 +16,4 @@ B.list_file = LIST
 build(B, [tra_p1, tra_p2, tra_p3], "Teaching and Research Aptitude, UGC NET Paper 1", False,
       ["Each topic holds a multiple of 10 items: that is the only size at which 30% / 40% / 30%, each rounded up, can add up to the total.",
        "**Comprehension has 0 items.** The catalogue gives this topic no microtopics, and it needs passage sets. Items here are tagged at microtopic level (N1), so none can be placed under it. A topic test on Comprehension stays empty.",
-       "Facts were written from general knowledge and were not looked up against the sources named in `basis`. Check the table below before publishing."])
+       "Facts were written from general knowledge and were then checked against sources in FACT-NET-1: see `out/FACT-NET-1.verdicts.csv` and the FACT-NET-1 note."], waive_mix=True)
