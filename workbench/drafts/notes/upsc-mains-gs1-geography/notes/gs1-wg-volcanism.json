@@ -1,0 +1,344 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wg-volcanism",
+  "title": "Volcanism: types, landforms, distribution and effects",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Geography (World Physical Geography)",
+    "topic_id": "1036fb9f-4bd6-4dd4-90a5-f1ac61902896",
+    "microtopic_id": "2a7ac40c-4ad1-4abc-9496-79984ee6ddf1",
+    "microtopic_name": "Volcanism"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 3 (Interior of the Earth: volcanoes and volcanic landforms)",
+    "United States Geological Survey, Volcano Hazards Program: types of volcanic hazards",
+    "Geological Survey of India, reports on Barren Island and Narcondam",
+    "World Meteorological Organization and International Civil Aviation Organization, International Airways Volcano Watch"
+  ],
+  "one_line": "Magma chemistry decides whether a volcano flows or explodes; volcanoes cluster on plate boundaries, and they both endanger and enrich the regions around them.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "magma",
+      "prompt": "How does magma type control eruption style?",
+      "answer": "Basaltic magma is fluid and low in silica, so it flows quietly; andesitic and rhyolitic magma is viscous and gas-rich, so it explodes.",
+      "section_key": "core"
+    },
+    {
+      "key": "shield",
+      "prompt": "Give an example of a shield volcano and a composite volcano.",
+      "answer": "Shield: Mauna Loa, Hawaii. Composite: Fuji, Vesuvius, Mayon.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "flood",
+      "prompt": "What are flood basalt provinces?",
+      "answer": "Vast sheets of fluid lava from fissures; the Deccan Traps are India's example.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "intrusive",
+      "prompt": "Name the intrusive forms.",
+      "answer": "Batholith, laccolith, lopolith, phacolith, sill and dyke.",
+      "section_key": "core"
+    },
+    {
+      "key": "ring",
+      "prompt": "Where are most active volcanoes?",
+      "answer": "On the Pacific Ring of Fire, with about three-quarters of the world's active and dormant volcanoes.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "india",
+      "prompt": "Which is India's only active volcano?",
+      "answer": "Barren Island in the Andaman Sea, active again since 1991; Narcondam nearby is dormant.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "tambora",
+      "prompt": "Which eruption caused the 'year without a summer'?",
+      "answer": "Tambora, Indonesia, in 1815; global cooling and crop failure followed in 1816.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Definition",
+              "text": "Volcanism covers the movement of magma toward the surface and its eruption as lava, ash, gas and pyroclasts."
+            },
+            {
+              "label": "Source",
+              "text": "Magma from the **asthenosphere**; melting is caused by pressure release (ridges), water from subducting slabs, or plumes."
+            },
+            {
+              "label": "Magma types",
+              "text": "**Basaltic** (fluid, effusive) and **andesitic to rhyolitic** (viscous, explosive)."
+            },
+            {
+              "label": "Extrusive landforms",
+              "text": "Shield, composite cone, cinder cone, caldera, lava plateau."
+            },
+            {
+              "label": "Intrusive landforms",
+              "text": "**Batholith, laccolith, lopolith, phacolith, sill, dyke**."
+            },
+            {
+              "label": "Status",
+              "text": "Active, dormant, extinct; a long repose does not mean safety."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Volcanism: volcano types, intrusive forms and world distribution\" holds the type-by-type facts and volcano list; this sheet keeps only what an answer needs."
+        },
+        {
+          "type": "svg_figure",
+          "key": "volcano",
+          "svg": "<svg viewBox=\"0 0 580 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Volcano and intrusive forms\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker><marker id=\"b\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2b6cb0\"/></marker><marker id=\"c\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#c05621\"/></marker></defs><rect x=\"20\" y=\"110\" width=\"540\" height=\"100\" fill=\"#fbeadf\" stroke=\"none\" opacity=\"1\"/><line x1=\"20\" y1=\"110\" x2=\"560\" y2=\"110\" stroke=\"#555\" stroke-width=\"2\"/><polygon points=\"200,110 280,30 300,30 380,110\" fill=\"#eeeeee\" stroke=\"#555\"/><ellipse cx=\"290\" cy=\"185\" rx=\"90\" ry=\"20\" fill=\"#c05621\" stroke=\"#555\"/><line x1=\"290\" y1=\"165\" x2=\"290\" y2=\"32\" stroke=\"#c05621\" stroke-width=\"4\"/><rect x=\"400\" y=\"140\" width=\"120\" height=\"8\" fill=\"#c05621\" stroke=\"#555\" opacity=\"1\"/><rect x=\"150\" y=\"112\" width=\"8\" height=\"70\" fill=\"#c05621\" stroke=\"#555\" opacity=\"1\"/><path d=\"M60,160 Q100,125 140,160 Z\" fill=\"#c05621\" stroke=\"#555\" stroke-width=\"1.5\" opacity=\"1\"/><text x=\"290\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">Crater</text><text x=\"395\" y=\"70\" font-size=\"11\" text-anchor=\"start\" fill=\"#222\">Cone of lava and ash</text><text x=\"302\" y=\"90\" font-size=\"10\" text-anchor=\"start\" fill=\"#222\">Vent</text><text x=\"290\" y=\"189\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">Magma chamber</text><text x=\"460\" y=\"134\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">Sill (horizontal)</text><text x=\"165\" y=\"200\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">Dyke (vertical)</text><text x=\"100\" y=\"176\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">Laccolith (dome)</text><text x=\"470\" y=\"200\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">Batholith: large, deep mass</text></svg>",
+          "alt": "Section through a volcano showing crater, vent and magma chamber, with a sill, a dyke and a laccolith intruded in the surrounding rock.",
+          "caption": "Extrusive forms above the surface, intrusive forms below; sills lie along beds, dykes cut across them."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Divergent boundary",
+              "Basaltic fissure eruptions build ridges",
+              "Iceland; Mid-Atlantic Ridge"
+            ],
+            [
+              "Subduction zone",
+              "Explosive composite cones in arcs",
+              "Andes, Japan, Indonesia, Cascades; Barren Island"
+            ],
+            [
+              "Hotspot",
+              "Shield volcanoes in a chain",
+              "Hawaii; Réunion and the Deccan Traps"
+            ],
+            [
+              "Continental rift",
+              "Mixed styles in a widening rift",
+              "Kilimanjaro, Nyiragongo in the East African Rift"
+            ],
+            [
+              "Hazards",
+              "Lava, pyroclastic flow, lahar, ash, gas, tsunami",
+              "Nevado del Ruiz lahar, 1985, about 23,000 deaths"
+            ],
+            [
+              "Benefits",
+              "Fertile soil, geothermal power, minerals, new land, tourism",
+              "Java's rice terraces; Iceland's heating; Deccan regur"
+            ],
+            [
+              "Climate",
+              "Sulphate aerosols cool the surface for one to three years",
+              "Pinatubo, 1991, cooled the globe by about 0.5°C"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Deccan Traps",
+              "about 66 million years ago",
+              "Flood basalt; black soil; mass-extinction debate"
+            ],
+            [
+              "Tambora",
+              "1815",
+              "Largest eruption in recorded history; 1816 famine"
+            ],
+            [
+              "Krakatoa",
+              "1883",
+              "Caldera collapse and tsunami"
+            ],
+            [
+              "Nevado del Ruiz",
+              "1985",
+              "Lahars; failure to act on warnings"
+            ],
+            [
+              "Pinatubo",
+              "1991",
+              "Successful evacuation; global cooling measured"
+            ],
+            [
+              "Barren Island",
+              "1991",
+              "Renewed activity after about two centuries"
+            ],
+            [
+              "Eyjafjallajokull, Iceland",
+              "2010",
+              "Ash closed European airspace for days"
+            ],
+            [
+              "Hunga Tonga-Hunga Ha'apai",
+              "2022",
+              "Submarine blast; tsunami and stratospheric water vapour"
+            ],
+            [
+              "Volcanic Explosivity Index",
+              "1982",
+              "Scale 0 to 8 for comparing eruptions"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Dense settlement",
+              "text": "Fertile slopes attract farmers; cities such as Naples lie beside active cones."
+            },
+            {
+              "label": "Uncertain forecasts",
+              "text": "Eruptions can be anticipated from tremors, swelling and gas, but timing and size remain uncertain."
+            },
+            {
+              "label": "Cascading hazards",
+              "text": "Lahars, tsunamis and ash travel far beyond the volcano."
+            },
+            {
+              "label": "Aviation",
+              "text": "Ash damages jet engines; closures disrupt global travel and trade."
+            },
+            {
+              "label": "Monitoring gaps",
+              "text": "Many volcanoes in developing countries and under the sea have no instruments."
+            },
+            {
+              "label": "India",
+              "text": "Low direct risk, but Indonesian eruptions can send tsunami and ash toward the Andaman and Nicobar Islands."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Geological Survey of India and the Navy observe Barren Island; INCOIS watches for volcanic tsunamis."
+            },
+            {
+              "label": "Done",
+              "text": "Volcanic Ash Advisory Centres under the International Airways Volcano Watch route aircraft away from plumes."
+            },
+            {
+              "label": "USGS practice",
+              "text": "Hazard-zone maps and alert levels around each volcano, with rehearsed evacuation, as at Pinatubo."
+            },
+            {
+              "label": "Sendai Framework",
+              "text": "Multi-hazard early warning that includes volcanic and cascading events."
+            },
+            {
+              "label": "Use of benefits",
+              "text": "Geothermal energy from volcanic and rift regions; India is studying Puga and the Andaman arc."
+            },
+            {
+              "label": "Research",
+              "text": "Satellite radar and gas sensing to watch unmonitored volcanoes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Discuss the global distribution of volcanoes in relation to plate boundaries, and examine the effects of volcanic eruptions on regional environment and economy. (15 marks)",
+          "steps": [
+            "Intro: volcanism defined; magma type decides eruption style.",
+            "Distribution: Ring of Fire at subduction zones; ridges and Iceland; East African Rift; hotspots as the intraplate exception.",
+            "Landforms: shield, composite cone, caldera, flood basalt; intrusive forms; draw the section.",
+            "Harmful effects: lava, pyroclastic flows, lahars, ash, tsunami; Nevado del Ruiz 1985, Hunga Tonga 2022.",
+            "Climate and economy: Tambora 1815, Pinatubo 1991; aviation shutdown of 2010.",
+            "Benefits: soils of Java and the Deccan, geothermal power, minerals, tourism.",
+            "Conclusion: living with volcanoes needs monitoring and zoning. For 10 marks: distribution plus a two-column effects table."
+          ],
+          "answer": "Volcanoes trace plate boundaries and hotspots; their eruptions destroy locally and can cool the globe, yet their soils and heat sustain dense populations."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: distribution of volcanoes; wants boundary types, belts, hotspot exception."
+            },
+            {
+              "angle": "Explain: types of volcanoes or intrusive landforms; wants magma viscosity as the organising idea."
+            },
+            {
+              "angle": "Examine: effects of eruptions on climate and economy; wants dated examples."
+            },
+            {
+              "angle": "Account for: fertility and dense population of volcanic regions; wants Java, Deccan, Italy."
+            },
+            {
+              "angle": "Comment: relevance of volcanism to India; wants Barren Island, Deccan Traps, tsunami link."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

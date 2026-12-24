@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-ig-urbanization-in-india",
+  "title": "Urbanisation in India: pattern, problems and remedies",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Physical Geography of India, Human Geography, and Economic Geography",
+    "topic_id": "8be4831e-7647-4927-bc24-11040d38e4df",
+    "microtopic_id": "9a0d8ac5-41c0-4970-b9d2-4fbf9efa7f9f",
+    "microtopic_name": "Urbanization in India"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Census of India 2011, Primary Census Abstract (rural-urban)",
+    "Constitution (Seventy-fourth Amendment) Act, 1992: Articles 243P to 243ZG and the Twelfth Schedule",
+    "High Powered Expert Committee (Isher Judge Ahluwalia), Report on Indian Urban Infrastructure and Services (2011)",
+    "NITI Aayog, Reforms in Urban Planning Capacity in India (2021)"
+  ],
+  "one_line": "India is urbanising slowly but in large numbers: 31 per cent urban in 2011, concentrated in big cities and unrecognised census towns, with planning, finance and governance lagging behind growth.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "level",
+      "prompt": "What was the level of urbanisation in 2011?",
+      "answer": "31.2 per cent, 37.7 crore people, up from 27.8 per cent in 2001.",
+      "section_key": "core"
+    },
+    {
+      "key": "towns",
+      "prompt": "How many towns did Census 2011 record?",
+      "answer": "7,935: 4,041 statutory towns and 3,894 census towns; census towns nearly trebled in a decade.",
+      "section_key": "core"
+    },
+    {
+      "key": "million",
+      "prompt": "How many million-plus cities were there in 2011?",
+      "answer": "53 urban agglomerations, holding over 40 per cent of the urban population.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "caa",
+      "prompt": "What did the 74th Amendment provide?",
+      "answer": "Constitutional status for municipalities, a Twelfth Schedule of 18 functions, State Finance Commissions, and district and metropolitan planning committees.",
+      "section_key": "core"
+    },
+    {
+      "key": "hpec",
+      "prompt": "What investment did the Ahluwalia Committee estimate?",
+      "answer": "₹39.2 lakh crore over twenty years (2012 to 2031) for urban infrastructure.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "plan",
+      "prompt": "What did NITI Aayog find about master plans in 2021?",
+      "answer": "About 65 per cent of the 7,933 urban settlements had no master plan.",
+      "section_key": "issues"
+    },
+    {
+      "key": "slum",
+      "prompt": "How large was the slum population in 2011?",
+      "answer": "About 6.5 crore people; roughly 17 per cent of urban households.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Definition",
+              "text": "Urbanisation is the rising share of population in urban areas; the census counts **statutory towns** and **census towns**."
+            },
+            {
+              "label": "Level and pace",
+              "text": "**31.2 per cent** in 2011; in 2001 to 2011 the urban population grew by more than the rural for the first time."
+            },
+            {
+              "label": "Pattern",
+              "text": "Top-heavy: Class I cities hold about 70 per cent of urban people; high in the west and south, low in Bihar, Assam, Odisha and Himachal Pradesh."
+            },
+            {
+              "label": "Drivers",
+              "text": "Natural increase, rural-urban migration, and reclassification of villages."
+            },
+            {
+              "label": "Constitutional anchor",
+              "text": "**74th Amendment, 1992**; urban development is a State subject."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"the Prelims Economy note on population and demography\" holds census definitions of urban areas; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Economic",
+              "Cities generate most output",
+              "About 60 per cent of GDP from urban areas"
+            ],
+            [
+              "Spatial",
+              "Metropolitan concentration and sprawl",
+              "Delhi, Mumbai, Bengaluru regions; peri-urban growth outside city limits"
+            ],
+            [
+              "Hidden urbanisation",
+              "Census towns governed as villages",
+              "3,894 in 2011; no urban services or planning"
+            ],
+            [
+              "Housing",
+              "Slums and informal settlements",
+              "6.5 crore slum residents; Dharavi"
+            ],
+            [
+              "Environment",
+              "Heat islands, flooding, air pollution, waste",
+              "Chennai 2015 and Bengaluru 2022 floods; Delhi's winter smog"
+            ],
+            [
+              "Governance",
+              "Many agencies, weak municipalities",
+              "Parastatals hold functions listed in the Twelfth Schedule"
+            ],
+            [
+              "Finance",
+              "Low own revenue",
+              "Municipal revenue about 1 per cent of GDP (RBI, 2022)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "74th Constitutional Amendment",
+              "1992",
+              "Third tier for cities"
+            ],
+            [
+              "JNNURM",
+              "2005",
+              "First national urban mission; reform-linked grants"
+            ],
+            [
+              "Ahluwalia Committee",
+              "2011",
+              "Investment need; empower urban local bodies"
+            ],
+            [
+              "Smart Cities Mission",
+              "2015",
+              "100 cities; area-based development and command centres"
+            ],
+            [
+              "AMRUT",
+              "2015",
+              "Water, sewerage and green spaces in 500 cities; AMRUT 2.0 in 2021"
+            ],
+            [
+              "PM Awas Yojana (Urban)",
+              "2015",
+              "Housing for all; second phase in 2024"
+            ],
+            [
+              "Real Estate (Regulation and Development) Act",
+              "2016",
+              "Regulator for housing projects"
+            ],
+            [
+              "NITI Aayog planning report",
+              "2021",
+              "Planner shortage; 500 Healthy Cities programme"
+            ],
+            [
+              "RBI report on municipal finances",
+              "2022",
+              "Dependence on transfers; case for municipal bonds"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Planning deficit",
+              "text": "Most towns lack a master plan; plans that exist are outdated and unenforced."
+            },
+            {
+              "label": "Weak municipalities",
+              "text": "Functions, funds and functionaries are not devolved as the 74th Amendment intended."
+            },
+            {
+              "label": "Infrastructure gap",
+              "text": "Water, sewerage, drainage and public transport trail population."
+            },
+            {
+              "label": "Housing and slums",
+              "text": "High land prices push the poor to hazardous sites."
+            },
+            {
+              "label": "Environmental risk",
+              "text": "Lakes and floodplains built over; heat and flood extremes rise."
+            },
+            {
+              "label": "Peri-urban and census towns",
+              "text": "Growth outside municipal limits escapes regulation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Smart Cities, AMRUT, Swachh Bharat (Urban), PMAY (Urban), metro rail in over twenty cities under the 2017 policy."
+            },
+            {
+              "label": "Done",
+              "text": "Urban Challenge Fund of ₹1 lakh crore announced in the Union Budget 2025-26."
+            },
+            {
+              "label": "Ahluwalia Committee (2011)",
+              "text": "Assign revenue sources to cities; unified metropolitan authorities; user charges."
+            },
+            {
+              "label": "NITI Aayog (2021)",
+              "text": "Statutory town planners, updated planning Acts, and citizen-readable plans."
+            },
+            {
+              "label": "Fifteenth Finance Commission",
+              "text": "Grants tied to property-tax reform and published accounts."
+            },
+            {
+              "label": "National Urban Policy Framework (2018)",
+              "text": "City-specific strategies; compact, transit-oriented growth."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Urbanisation in India has outpaced urban planning and governance.\" Examine, and suggest measures. (15 marks)",
+          "steps": [
+            "Intro: 31.2 per cent urban (2011); 7,935 towns; fastest growth in census towns and peripheries.",
+            "Evidence of the gap: 65 per cent of settlements without a master plan (NITI 2021); slums; floods in Chennai and Bengaluru.",
+            "Governance: incomplete devolution under the 74th Amendment; parastatals; weak mayors.",
+            "Finance: municipal revenue about 1 per cent of GDP; ₹39.2 lakh crore need (Ahluwalia).",
+            "What has been done: JNNURM, Smart Cities, AMRUT, PMAY; results uneven across cities.",
+            "Measures: empower and finance municipalities, plan regions not just cities, protect water bodies, public transport.",
+            "Conclusion: cities can drive growth only if governed as a third tier in fact. For 10 marks: evidence, two causes, three measures."
+          ],
+          "answer": "Indian cities grow faster than their plans, finances and powers; real devolution under the 74th Amendment, with planning and municipal revenue reform, is the core remedy."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: problems of urbanisation; wants planning, governance, finance, environment with data."
+            },
+            {
+              "angle": "Discuss: growth of census towns and peri-urban areas; wants definition and consequences."
+            },
+            {
+              "angle": "Evaluate: Smart Cities Mission or AMRUT; wants aims, outcomes, criticisms."
+            },
+            {
+              "angle": "Analyse: urban floods or heat islands as planning failures; wants land use and drainage."
+            },
+            {
+              "angle": "Suggest measures: strengthening urban local bodies; wants 74th Amendment gaps and committee recommendations."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wg-oceanography",
+  "title": "Oceanography: ocean relief, temperature, salinity, currents and tides",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Geography (World Physical Geography)",
+    "topic_id": "1036fb9f-4bd6-4dd4-90a5-f1ac61902896",
+    "microtopic_id": "8429938b-9911-4a70-b5ad-49e0eb336017",
+    "microtopic_name": "Oceanography"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapters 12 and 13 (Water (Oceans); Movements of Ocean Water)",
+    "United Nations Convention on the Law of the Sea (1982), Parts II, V and VI",
+    "IPCC Special Report on the Ocean and Cryosphere in a Changing Climate (2019)",
+    "Ministry of Earth Sciences, Deep Ocean Mission (2021) and Blue Economy policy framework (draft, 2021)"
+  ],
+  "one_line": "Oceans move heat through currents, feed fisheries where waters mix or upwell, and hold seabed resources; warming, acidification and overuse now threaten each of these services.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "relief",
+      "prompt": "Name the four major divisions of the ocean floor.",
+      "answer": "Continental shelf, continental slope, deep-sea (abyssal) plain and oceanic deeps or trenches.",
+      "section_key": "core"
+    },
+    {
+      "key": "salinity",
+      "prompt": "What is average ocean salinity, and where is it highest in the open ocean?",
+      "answer": "About 35 parts per thousand; highest near the tropics of Cancer and Capricorn, where evaporation is high and rain low.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "thermocline",
+      "prompt": "What is the thermocline?",
+      "answer": "The layer, roughly 100 to 1,000 m deep, where temperature falls rapidly; it separates warm surface water from cold deep water.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "gyre",
+      "prompt": "Which way do the ocean gyres turn?",
+      "answer": "Clockwise in the northern hemisphere, anticlockwise in the southern, because of the Coriolis force.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "fish",
+      "prompt": "Why are the Grand Banks and the seas off Japan rich fishing grounds?",
+      "answer": "Warm and cold currents meet there (Gulf Stream with Labrador; Kuroshio with Oyashio), mixing nutrients and feeding plankton.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "tides",
+      "prompt": "When do spring and neap tides occur?",
+      "answer": "Spring tides at new and full moon (sun, earth, moon in line); neap tides at the quarters.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "eez",
+      "prompt": "What limits does UNCLOS set?",
+      "answer": "Territorial sea 12 nautical miles, contiguous zone 24, exclusive economic zone 200, continental shelf up to 350 in defined cases.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Extent",
+              "text": "Oceans cover about **71 per cent** of the surface and hold about **97 per cent** of the earth's water."
+            },
+            {
+              "label": "Relief",
+              "text": "Shelf (to about 200 m), slope, abyssal plain (3,000 to 6,000 m), trenches; ridges, seamounts, guyots, canyons."
+            },
+            {
+              "label": "Temperature",
+              "text": "Falls from equator to pole and with depth; three layers with the **thermocline** in between."
+            },
+            {
+              "label": "Salinity",
+              "text": "Average **35 parts per thousand**; controlled by evaporation, rain, river inflow, ice and mixing."
+            },
+            {
+              "label": "Movements",
+              "text": "Waves (wind), tides (moon and sun), currents (wind, density, Coriolis, coast shape)."
+            },
+            {
+              "label": "Legal anchor",
+              "text": "**UNCLOS, 1982**; in India, the Maritime Zones Act, 1976."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Movements of ocean water: waves, tides and currents\" holds the current-by-current lists and tide types; this sheet keeps only what an answer needs."
+        },
+        {
+          "type": "svg_figure",
+          "key": "floor",
+          "svg": "<svg viewBox=\"0 0 580 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ocean floor profile\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker><marker id=\"b\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2b6cb0\"/></marker><marker id=\"c\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#c05621\"/></marker></defs><rect x=\"20\" y=\"40\" width=\"545\" height=\"130\" fill=\"#e6eef7\" stroke=\"none\" opacity=\"1\"/><path d=\"M20,40 L20,170 L565,170 L565,150 L520,150 L500,172 L480,150 L420,148 L380,95 L360,110 L340,95 L300,148 L200,148 L150,95 L60,52 L20,40 Z\" fill=\"#fbeadf\" stroke=\"#555\" stroke-width=\"1.5\" opacity=\"1\"/><line x1=\"20\" y1=\"40\" x2=\"565\" y2=\"40\" stroke=\"#2b6cb0\" stroke-width=\"2\"/><text x=\"40\" y=\"34\" font-size=\"11\" text-anchor=\"start\" fill=\"#222\">Shelf</text><text x=\"118\" y=\"66\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">Slope</text><text x=\"180\" y=\"130\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">Rise</text><text x=\"250\" y=\"140\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">Abyssal plain</text><text x=\"360\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">Mid-oceanic ridge</text><text x=\"500\" y=\"142\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">Trench</text><text x=\"300\" y=\"34\" font-size=\"10\" text-anchor=\"middle\" fill=\"#2b6cb0\">sea level</text><text x=\"35\" y=\"186\" font-size=\"10\" text-anchor=\"start\" fill=\"#555\">0 to 200 m</text><text x=\"250\" y=\"186\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">3,000 to 6,000 m</text><text x=\"500\" y=\"186\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">below 6,000 m</text></svg>",
+          "alt": "Profile of the ocean floor from the continental shelf through slope, rise, abyssal plain and mid-oceanic ridge to a trench.",
+          "caption": "Shelf for fish and oil, abyssal plain for nodules, ridge for new crust, trench for subduction."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Currents and climate",
+              "Warm currents heat and moisten east coasts and high-latitude west coasts; cold currents dry western margins",
+              "North Atlantic Drift keeps north-west European ports ice-free; Humboldt and the Atacama"
+            ],
+            [
+              "Fisheries",
+              "Mixing zones and upwelling raise nutrients",
+              "Grand Banks; Peru coast; Japan"
+            ],
+            [
+              "Indian Ocean",
+              "Landlocked in the north; currents reverse with the monsoon",
+              "Somali Current flows north in summer, south in winter"
+            ],
+            [
+              "Tides",
+              "Navigation, fishing, tidal energy",
+              "Bay of Fundy has the highest range; Gulfs of Khambhat and Kachchh have India's highest"
+            ],
+            [
+              "Thermohaline circulation",
+              "Density-driven global conveyor",
+              "Deep water forms in the North Atlantic and around Antarctica"
+            ],
+            [
+              "Resources",
+              "Shelf oil and gas, placers, nodules, salt, energy",
+              "Mumbai High; polymetallic nodules of the Central Indian Ocean Basin"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "UNCLOS",
+              "1982",
+              "Maritime zones; 'common heritage of mankind' for the deep seabed"
+            ],
+            [
+              "International Seabed Authority",
+              "1994",
+              "Regulates mining in the Area beyond national jurisdiction"
+            ],
+            [
+              "INCOIS, Hyderabad",
+              "1999",
+              "Potential fishing zone advisories, ocean state forecasts, tsunami warning"
+            ],
+            [
+              "IPCC ocean and cryosphere report",
+              "2019",
+              "Ocean has taken up over 90 per cent of excess heat since 1970"
+            ],
+            [
+              "UN Decade of Ocean Science",
+              "2021 to 2030",
+              "Science for SDG 14"
+            ],
+            [
+              "Deep Ocean Mission",
+              "2021",
+              "About ₹4,077 crore over five years; Samudrayaan and Matsya 6000"
+            ],
+            [
+              "Kunming-Montreal Framework",
+              "2022",
+              "30 per cent of marine areas protected by 2030"
+            ],
+            [
+              "High Seas (BBNJ) Agreement",
+              "2023",
+              "Marine protected areas and benefit sharing beyond national jurisdiction"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Warming",
+              "text": "Heat uptake raises sea level, fuels marine heatwaves and intensifies cyclones."
+            },
+            {
+              "label": "Acidification",
+              "text": "Absorbed carbon dioxide has lowered surface pH by about 0.1, weakening corals and shell-forming plankton."
+            },
+            {
+              "label": "Overfishing",
+              "text": "About a third of assessed stocks are fished beyond biologically sustainable levels (FAO)."
+            },
+            {
+              "label": "Governance gaps",
+              "text": "The high seas have had weak conservation rules."
+            },
+            {
+              "label": "Pollution",
+              "text": "Plastic, oil and nutrient run-off concentrate in gyres and coastal seas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "O-SMART scheme (2018) for ocean services and research; Deep Ocean Mission (2021); PM Matsya Sampada Yojana (2020) for fisheries."
+            },
+            {
+              "label": "Done",
+              "text": "Coastal Regulation Zone Notification, 2019; marine protected areas in the Gulf of Kachchh, Gulf of Mannar and the islands."
+            },
+            {
+              "label": "Draft Blue Economy policy (2021)",
+              "text": "National accounting for ocean sectors, marine spatial planning, a national blue economy council."
+            },
+            {
+              "label": "UNCLOS and BBNJ",
+              "text": "Environmental impact assessment and protected areas on the high seas."
+            },
+            {
+              "label": "SDG 14",
+              "text": "End overfishing and harmful subsidies; cut marine pollution."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Explain the factors controlling the origin and direction of ocean currents. How do currents influence regional climate, fishing and navigation? (15 marks)",
+          "steps": [
+            "Intro: currents as rivers in the sea; primary forces start them, secondary forces steer them.",
+            "Causes: insolation and density, planetary winds, Coriolis, gravity; coast shape and bottom relief; monsoon reversal in the north Indian Ocean.",
+            "Pattern: gyres clockwise in the north; warm on western sides of oceans, cold on eastern sides. Mark five on a sketch map.",
+            "Climate: North Atlantic Drift and north-west Europe; cold currents and coastal deserts; fog off Newfoundland.",
+            "Fishing and navigation: mixing zones and upwelling; fuel saved with currents; fog and icebergs as hazards.",
+            "Change: slowing overturning circulation and marine heatwaves under warming (IPCC, 2019).",
+            "Conclusion: currents redistribute heat and nutrients. For 10 marks: drop the 'change' head."
+          ],
+          "answer": "Winds, density and the Coriolis force organise currents into gyres that warm or dry adjoining coasts, feed the great fisheries and shape sea routes."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: factors behind ocean currents, salinity or temperature distribution; wants controls with a map or section."
+            },
+            {
+              "angle": "Discuss: influence of currents on climate and fisheries; wants named pairs of currents and regions."
+            },
+            {
+              "angle": "Account for: reversal of currents in the north Indian Ocean; wants monsoon winds and the landlocked north."
+            },
+            {
+              "angle": "Examine: ocean as a resource base for India; wants EEZ, nodules, energy, Deep Ocean Mission."
+            },
+            {
+              "angle": "Critically examine: threats to ocean health; wants warming, acidification, overfishing and governance."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

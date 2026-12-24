@@ -1,0 +1,335 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wg-tropical-cyclones",
+  "title": "Tropical cyclones: formation, structure, distribution and India's response",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Geography (World Physical Geography)",
+    "topic_id": "1036fb9f-4bd6-4dd4-90a5-f1ac61902896",
+    "microtopic_id": "445b315b-6161-494f-a586-7499b580f1ef",
+    "microtopic_name": "Tropical cyclones"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 9 (Atmospheric Circulation and Weather Systems)",
+    "India Meteorological Department, Cyclone Warning Services: Standard Operating Procedure and FAQ on tropical cyclones",
+    "National Disaster Management Authority, Guidelines on Management of Cyclones (2008)",
+    "World Meteorological Organization, Tropical Cyclone Programme and the WMO/ESCAP Panel on Tropical Cyclones"
+  ],
+  "one_line": "Tropical cyclones are heat engines fed by warm seas; India's east coast is the most exposed, and early warning with evacuation has cut deaths from thousands to dozens since 1999.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "conditions",
+      "prompt": "List the conditions for a tropical cyclone to form.",
+      "answer": "Sea surface above 27°C, Coriolis force (so not within about 5° of the equator), low vertical wind shear, a pre-existing low and upper-level divergence.",
+      "section_key": "core"
+    },
+    {
+      "key": "energy",
+      "prompt": "What is the energy source?",
+      "answer": "Latent heat released when moist air rising over a warm sea condenses in cumulonimbus towers.",
+      "section_key": "core"
+    },
+    {
+      "key": "eye",
+      "prompt": "Where are the strongest winds?",
+      "answer": "In the eyewall around the calm, clear eye.",
+      "section_key": "core"
+    },
+    {
+      "key": "names",
+      "prompt": "What are these storms called elsewhere?",
+      "answer": "Hurricanes (Atlantic, north-east Pacific), typhoons (north-west Pacific), willy-willies (Australia).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ratio",
+      "prompt": "How do the Bay of Bengal and Arabian Sea compare?",
+      "answer": "Roughly four storms form in the Bay for every one in the Arabian Sea.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "season",
+      "prompt": "When do cyclones strike India?",
+      "answer": "Pre-monsoon (April to June) and post-monsoon (October to December), with a peak in November.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "super",
+      "prompt": "At what wind speed does IMD call a storm 'cyclonic' and 'super cyclonic'?",
+      "answer": "Cyclonic storm from 62 km per hour; super cyclonic storm at 222 km per hour and above.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Definition",
+              "text": "Intense low-pressure system over tropical oceans with closed isobars, violent winds spiralling inward (anticlockwise in the north) and heavy rain."
+            },
+            {
+              "label": "Conditions",
+              "text": "Warm sea (**above 27°C**) to depth, **Coriolis force**, weak vertical wind shear, an initial disturbance, divergence aloft."
+            },
+            {
+              "label": "Structure",
+              "text": "**Eye** (calm, 30 to 60 km), **eyewall** (maximum wind and rain), spiral **rain bands**."
+            },
+            {
+              "label": "Life",
+              "text": "Forms over sea, moves west then recurves poleward, and decays on landfall when the moisture supply is cut."
+            },
+            {
+              "label": "Three hazards",
+              "text": "Storm surge, wind, and flood from rain."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Weather systems: air masses, fronts, cyclones, jet streams and ENSO\" holds the IMD scale and naming rules; this sheet keeps only what an answer needs."
+        },
+        {
+          "type": "svg_figure",
+          "key": "structure",
+          "svg": "<svg viewBox=\"0 0 580 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Structure of a tropical cyclone\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker><marker id=\"b\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2b6cb0\"/></marker><marker id=\"c\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#c05621\"/></marker></defs><rect x=\"20\" y=\"160\" width=\"540\" height=\"24\" fill=\"#e6eef7\" stroke=\"none\" opacity=\"1\"/><line x1=\"20\" y1=\"160\" x2=\"560\" y2=\"160\" stroke=\"#2b6cb0\" stroke-width=\"2\"/><rect x=\"225\" y=\"30\" width=\"40\" height=\"130\" fill=\"#eeeeee\" stroke=\"#555\" opacity=\"1\"/><rect x=\"315\" y=\"30\" width=\"40\" height=\"130\" fill=\"#eeeeee\" stroke=\"#555\" opacity=\"1\"/><rect x=\"110\" y=\"90\" width=\"50\" height=\"70\" fill=\"#eeeeee\" stroke=\"#555\" opacity=\"1\"/><rect x=\"420\" y=\"90\" width=\"50\" height=\"70\" fill=\"#eeeeee\" stroke=\"#555\" opacity=\"1\"/><line x1=\"290\" y1=\"45\" x2=\"290\" y2=\"150\" stroke=\"#2b6cb0\" stroke-width=\"2\" marker-end=\"url(#b)\"/><text x=\"290\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">Eye: calm, sinking air</text><text x=\"200\" y=\"60\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">Eyewall:</text><text x=\"200\" y=\"74\" font-size=\"10\" text-anchor=\"end\" fill=\"#555\">strongest wind and rain</text><line x1=\"40\" y1=\"150\" x2=\"215\" y2=\"150\" stroke=\"#c05621\" stroke-width=\"2\" marker-end=\"url(#c)\"/><line x1=\"540\" y1=\"150\" x2=\"365\" y2=\"150\" stroke=\"#c05621\" stroke-width=\"2\" marker-end=\"url(#c)\"/><text x=\"70\" y=\"140\" font-size=\"10\" text-anchor=\"start\" fill=\"#c05621\">warm moist inflow</text><line x1=\"225\" y1=\"26\" x2=\"120\" y2=\"26\" stroke=\"#555\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><line x1=\"355\" y1=\"26\" x2=\"460\" y2=\"26\" stroke=\"#555\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"470\" y=\"22\" font-size=\"10\" text-anchor=\"start\" fill=\"#555\">outflow aloft</text><text x=\"445\" y=\"82\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">Spiral rain bands</text><text x=\"290\" y=\"177\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">Sea above 27°C: latent heat</text></svg>",
+          "alt": "Cross-section of a tropical cyclone with a clear central eye, tall eyewall clouds, outer rain bands, inflow at the surface and outflow at the top.",
+          "caption": "Label eye, eyewall and rain bands; the surge under the eyewall, not the wind, causes most deaths."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Bay of Bengal",
+              "Warm, fresh surface layer; receives remnants of Pacific typhoons",
+              "1999 Odisha super cyclone; Amphan, 2020"
+            ],
+            [
+              "Arabian Sea",
+              "Cooler, more wind shear; now warming",
+              "Tauktae, 2021; Biparjoy, 2023, at Jakhau"
+            ],
+            [
+              "Season",
+              "Absent in the monsoon months, when shear is strong",
+              "Two peaks: May and November"
+            ],
+            [
+              "Storm surge",
+              "Shallow shelf and funnel-shaped coast amplify it",
+              "Head of the Bay: Sundarbans, Bangladesh; Bhola, 1970"
+            ],
+            [
+              "World regions",
+              "Western margins of tropical oceans, 8° to 20° latitude",
+              "Caribbean, Philippines, Madagascar; none in the South Atlantic as a rule"
+            ],
+            [
+              "Contrast with temperate cyclone",
+              "Thermal origin, no fronts, smaller, moves east to west",
+              "Winds far stronger; life about a week"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Bhola cyclone, East Pakistan",
+              "1970",
+              "Deadliest on record; surge at the head of the Bay"
+            ],
+            [
+              "Odisha super cyclone",
+              "1999",
+              "About 10,000 deaths; led to Odisha's disaster authority, the first in a State"
+            ],
+            [
+              "NDMA cyclone guidelines",
+              "2008",
+              "Early warning, shelters, coastal zone management"
+            ],
+            [
+              "National Cyclone Risk Mitigation Project",
+              "2011",
+              "World Bank-aided shelters, evacuation roads, embankments"
+            ],
+            [
+              "Cyclone Phailin",
+              "2013",
+              "About one million evacuated; deaths held to double digits"
+            ],
+            [
+              "Cyclone Fani",
+              "2019",
+              "Rare April storm; UN praised Odisha's 'zero casualty' approach"
+            ],
+            [
+              "Naming list",
+              "2020",
+              "169 names from 13 member countries; RSMC New Delhi assigns"
+            ],
+            [
+              "Cyclone Amphan",
+              "2020",
+              "Super cyclone; heavy damage in the Sundarbans and Kolkata"
+            ],
+            [
+              "IPCC AR6",
+              "2021",
+              "Share of intense (category 4 to 5) storms is likely rising"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rapid intensification",
+              "text": "Storms strengthen faster over warmer seas, shortening warning time; Arabian Sea activity is rising."
+            },
+            {
+              "label": "Surge exposure",
+              "text": "Dense population on low deltas; embankments and mangroves are degraded."
+            },
+            {
+              "label": "Compound events",
+              "text": "Landfall with high tide and river flood, as in the Sundarbans, multiplies damage."
+            },
+            {
+              "label": "Livelihood loss",
+              "text": "Deaths have fallen but losses to crops, boats, housing and power networks keep rising."
+            },
+            {
+              "label": "Last-mile gaps",
+              "text": "Warnings do not always reach fishers at sea or migrant workers in their language."
+            },
+            {
+              "label": "Shelter upkeep",
+              "text": "Multi-purpose shelters and saline embankments need maintenance budgets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "IMD's four-stage warning with track and intensity forecasts five days ahead; Doppler radars along both coasts."
+            },
+            {
+              "label": "Done",
+              "text": "NCRMP shelters and underground cabling; Odisha model of community evacuation."
+            },
+            {
+              "label": "NDMA (2008)",
+              "text": "Coastal bio-shields of mangrove and shelterbelt; cyclone-resistant housing codes."
+            },
+            {
+              "label": "Coastal Regulation Zone, 2019",
+              "text": "Keep the hazard line and no-development zones free of new building."
+            },
+            {
+              "label": "Fifteenth Finance Commission",
+              "text": "Mitigation funds at national and State level for resilient infrastructure."
+            },
+            {
+              "label": "Sendai Framework",
+              "text": "Impact-based forecasts, risk insurance for fishers, 'build back better' in housing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Why is the eastern coast of India more prone to tropical cyclones than the western coast? Assess the country's cyclone preparedness. (15 marks)",
+          "steps": [
+            "Intro: define; conditions of formation; four-to-one ratio between the two seas.",
+            "Why the Bay: higher sea temperature and humidity, fresh stratified surface from rivers, Pacific remnants, low shear; draw the structure.",
+            "Why more damage: shallow shelf and funnel shape raise the surge; low, crowded deltas.",
+            "Arabian Sea trend: warming, more intense storms (Tauktae, Biparjoy).",
+            "Preparedness: IMD forecasts, NDMA 2008, NCRMP, Odisha model; 1999 against 2013 and 2019.",
+            "Gaps: livelihood and infrastructure loss, last-mile warning, mangrove loss.",
+            "Conclusion: from saving lives to saving livelihoods. For 10 marks: drop the trend head."
+          ],
+          "answer": "The Bay of Bengal's warm, stratified water and funnel-shaped coast explain the east coast's exposure; forecasting and evacuation now save lives, and the next task is to protect livelihoods."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Account for: greater frequency in the Bay of Bengal; wants oceanic and atmospheric reasons."
+            },
+            {
+              "angle": "Explain: formation and structure; wants conditions, energy source, labelled section."
+            },
+            {
+              "angle": "Differentiate: tropical and temperate cyclones; wants origin, fronts, size, track."
+            },
+            {
+              "angle": "Assess: disaster preparedness for cyclones; wants Odisha's record, NDMA, remaining gaps."
+            },
+            {
+              "angle": "Examine: effect of ocean warming on cyclones; wants intensity and rapid intensification, with IPCC confidence."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

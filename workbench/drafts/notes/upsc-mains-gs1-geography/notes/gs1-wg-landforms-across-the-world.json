@@ -1,0 +1,335 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wg-landforms-across-the-world",
+  "title": "Landforms across the world: mountains, plateaus and plains",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Geography (World Physical Geography)",
+    "topic_id": "1036fb9f-4bd6-4dd4-90a5-f1ac61902896",
+    "microtopic_id": "ed7ace53-667c-4047-8ed7-e6b8e9d7a09b",
+    "microtopic_name": "Landforms across the world"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 4 (Distribution of Oceans and Continents) and Chapter 7 (Landforms and their Evolution)",
+    "NCERT Class VI, The Earth: Our Habitat, Chapter 6 (Major Landforms of the Earth)",
+    "Food and Agriculture Organization, Mapping the Vulnerability of Mountain Peoples to Food Insecurity (2015)",
+    "United Nations General Assembly resolution 76/129 (International Year of Sustainable Mountain Development, 2022)"
+  ],
+  "one_line": "Mountains, plateaus and plains are second-order relief built by tectonics and reshaped by erosion; they decide where water, minerals, farming and people concentrate.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "orders",
+      "prompt": "What are the three orders of relief?",
+      "answer": "First: continents and ocean basins. Second: mountains, plateaus, plains. Third: valleys, dunes, deltas carved by agents.",
+      "section_key": "core"
+    },
+    {
+      "key": "fold",
+      "prompt": "Name young and old fold mountains.",
+      "answer": "Young: Himalaya, Alps, Andes, Rockies (Tertiary). Old: Appalachians, Urals, Aravalli.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "block",
+      "prompt": "How do block mountains form?",
+      "answer": "By faulting: uplifted blocks are horsts (Vosges, Black Forest), sunken blocks are grabens or rift valleys (Rhine, East African Rift).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "plateau",
+      "prompt": "Give the types of plateau with examples.",
+      "answer": "Intermontane (Tibet, Altiplano), piedmont (Patagonia, Malwa), continental (Deccan, African), volcanic (Columbia-Snake, north-west Deccan).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "plains",
+      "prompt": "How are plains classified by origin?",
+      "answer": "Structural (Russian Platform), erosional (peneplains) and depositional (Indo-Gangetic, Hwang Ho, Mississippi).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "share",
+      "prompt": "What share of land and people do mountains hold?",
+      "answer": "Roughly a quarter of the land surface and about 15 per cent of the world's people (FAO).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "tower",
+      "prompt": "Why are mountains called water towers?",
+      "answer": "They store snow and ice and feed rivers on which about half of humanity depends.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Orders of relief",
+              "text": "Continents and oceans (first), mountains, plateaus and plains (second), agent-made features (third)."
+            },
+            {
+              "label": "Mountains",
+              "text": "Fold (compression at convergent margins), block (faulting), volcanic (accumulation) and residual (erosion of old uplands)."
+            },
+            {
+              "label": "Plateaus",
+              "text": "Elevated flat-topped land with at least one steep side; often old, stable shields rich in minerals."
+            },
+            {
+              "label": "Plains",
+              "text": "Low, level land; the depositional type carries the densest farming populations."
+            },
+            {
+              "label": "Rule to state",
+              "text": "Young fold mountains and volcanoes follow plate margins; plateaus and shields sit in plate interiors."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"World physical features: peaks, ranges, deserts, plateaus and records\" holds the names, heights and records; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Landform",
+            "Character",
+            "Examples",
+            "Human significance"
+          ],
+          "rows": [
+            [
+              "Young fold mountains",
+              "High, rugged, seismically active, snow-fed rivers",
+              "Himalaya, Andes, Alps, Rockies",
+              "Hydropower, tourism; earthquake and landslide risk"
+            ],
+            [
+              "Old mountains",
+              "Worn down, rounded, mineral-bearing",
+              "Appalachians (coal), Urals (iron), Aravalli",
+              "Mining; low relief eases transport"
+            ],
+            [
+              "Block mountains and rifts",
+              "Horst and graben",
+              "Vosges and Black Forest; East African Rift; Narmada and Tapi troughs",
+              "Lakes, routeways, geothermal heat"
+            ],
+            [
+              "Volcanic mountains",
+              "Cones on plate margins and hotspots",
+              "Fuji, Kilimanjaro, Cotopaxi, Mauna Loa",
+              "Fertile soil; eruption hazard"
+            ],
+            [
+              "Plateaus",
+              "Shields and lava tablelands",
+              "African, Brazilian, Western Australian, Deccan, Chotanagpur",
+              "Gold, diamonds, iron ore, coal; waterfalls for power"
+            ],
+            [
+              "Depositional plains",
+              "Alluvium, loess, glacial drift",
+              "Indo-Gangetic, North China, Mississippi, Prairies",
+              "Granaries; dense population; floods"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Davis' cycle of erosion",
+              "1899",
+              "Mountains wear down to peneplains over time"
+            ],
+            [
+              "Plate tectonics",
+              "1967",
+              "Explains the belted pattern of fold mountains"
+            ],
+            [
+              "Rio Earth Summit, Agenda 21 Chapter 13",
+              "1992",
+              "First global text on fragile mountain ecosystems"
+            ],
+            [
+              "International Year of Mountains",
+              "2002",
+              "International Mountain Day, 11 December, from 2003"
+            ],
+            [
+              "National Mission for Sustaining the Himalayan Ecosystem",
+              "2010",
+              "One of the eight NAPCC missions"
+            ],
+            [
+              "FAO mountain vulnerability study",
+              "2015",
+              "One in three mountain people in developing countries faces food insecurity"
+            ],
+            [
+              "International Year of Sustainable Mountain Development",
+              "2022",
+              "UN General Assembly focus on mountain livelihoods"
+            ],
+            [
+              "International Year of Glaciers' Preservation",
+              "2025",
+              "World Day for Glaciers, 21 March"
+            ],
+            [
+              "Chotanagpur Plateau",
+              "standing example",
+              "'Ruhr of India': coal, iron ore, mica on an old plateau"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fragile mountains",
+              "text": "Steep slopes, thin soils and seismicity; roads, dams and tourism exceed carrying capacity."
+            },
+            {
+              "label": "Glacier loss",
+              "text": "Retreat threatens dry-season flow of rivers that rise in the Hindu Kush Himalaya, Andes and Alps."
+            },
+            {
+              "label": "Plateau mining",
+              "text": "Mineral wealth lies under forest and tribal land; displacement and pollution follow extraction."
+            },
+            {
+              "label": "Plain pressures",
+              "text": "Floods, waterlogging, falling water tables and loss of farmland to cities."
+            },
+            {
+              "label": "Remoteness",
+              "text": "Mountain and plateau regions lag in income and services; out-migration empties villages."
+            },
+            {
+              "label": "Border relief",
+              "text": "Many high ranges are international frontiers, adding strategic pressure to ecological stress."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "National Mission for Sustaining the Himalayan Ecosystem (2010); Hill Area and Border Area development programmes; Vibrant Villages Programme (2023)."
+            },
+            {
+              "label": "Done",
+              "text": "District Mineral Foundation (2015) for mining-affected plateau areas."
+            },
+            {
+              "label": "Agenda 21, Chapter 13",
+              "text": "Integrated watershed development and alternative livelihoods in mountains."
+            },
+            {
+              "label": "NITI Aayog (2018)",
+              "text": "Reports on Himalayan springs, sustainable tourism and shifting cultivation; a Himalayan States Regional Council."
+            },
+            {
+              "label": "Carrying capacity",
+              "text": "Assess hill towns before new construction, as directed by the Supreme Court in 2023 proceedings."
+            },
+            {
+              "label": "Plains",
+              "text": "Floodplain zoning, conjunctive water use and protection of prime farmland in master plans."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Landforms set the stage for human activity.\" Discuss with reference to the major mountains, plateaus and plains of the world. (15 marks)",
+          "steps": [
+            "Intro: three orders of relief; second-order landforms as the frame of settlement and economy.",
+            "Mountains: water towers, hydropower, forests, tourism; barriers and climatic divides; hazards. Himalaya, Alps, Andes.",
+            "Plateaus: mineral storehouses and waterfalls; African gold and copper, Western Australian iron, Chotanagpur coal.",
+            "Plains: alluvial granaries, dense networks and cities; Indo-Gangetic, North China, Mississippi; floods.",
+            "Limits of determinism: technology and trade (Swiss economy, Israeli drylands) loosen the control of relief.",
+            "Conclusion: relief conditions, people decide; sustainability means working within each landform's limits.",
+            "For 10 marks: one line of intro, a three-row table, and the caveat."
+          ],
+          "answer": "Mountains supply water and energy, plateaus minerals and plains food, so the world's economic geography follows its relief, modified by technology."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: significance of a landform type for human activity; wants resources, constraints, examples from three continents."
+            },
+            {
+              "angle": "Classify: mountains or plateaus by origin; wants type, process, example."
+            },
+            {
+              "angle": "Account for: location of the world's fold mountains along continental margins; wants plate convergence."
+            },
+            {
+              "angle": "Examine: why mountain regions remain poor despite rich resources; wants access, fragility, governance."
+            },
+            {
+              "angle": "Compare: economic use of two plateaus or two plains; wants the same factor frame applied twice."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

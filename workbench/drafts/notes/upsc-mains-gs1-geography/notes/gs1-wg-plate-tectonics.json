@@ -1,0 +1,335 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wg-plate-tectonics",
+  "title": "Plate tectonics: plates, boundaries, forces and the Indian plate",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Geography (World Physical Geography)",
+    "topic_id": "1036fb9f-4bd6-4dd4-90a5-f1ac61902896",
+    "microtopic_id": "9b3782ad-33ba-445e-a503-a41e05e01fd6",
+    "microtopic_name": "Plate tectonics"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 4 (Distribution of Oceans and Continents)",
+    "United States Geological Survey, This Dynamic Earth: The Story of Plate Tectonics",
+    "National Centre for Seismology and Geological Survey of India, Seismotectonic Atlas of India",
+    "NCERT Class XI, India: Physical Environment, Chapter 2 (Structure and Physiography)"
+  ],
+  "one_line": "The lithosphere is broken into plates that move on the asthenosphere; almost all earthquakes, volcanoes and fold mountains, including the Himalaya, occur at their boundaries.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Who put forward plate tectonics, and when?",
+      "answer": "McKenzie and Parker in 1967, and Morgan in 1968, building on Hess's sea-floor spreading (1961).",
+      "section_key": "core"
+    },
+    {
+      "key": "plate",
+      "prompt": "What is a plate?",
+      "answer": "A rigid slab of lithosphere, 5 to 100 km thick under oceans and about 200 km under continents, carrying both continental and oceanic crust.",
+      "section_key": "core"
+    },
+    {
+      "key": "seven",
+      "prompt": "Name the seven major plates.",
+      "answer": "Pacific, North American, South American, Eurasian, African, Indo-Australian and Antarctic.",
+      "section_key": "core"
+    },
+    {
+      "key": "three",
+      "prompt": "What are the three boundary types?",
+      "answer": "Divergent (crust created), convergent (crust destroyed or crumpled) and transform (crust conserved).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "forces",
+      "prompt": "What drives plates?",
+      "answer": "Mantle convection, with slab pull at trenches and ridge push at spreading centres.",
+      "section_key": "core"
+    },
+    {
+      "key": "rates",
+      "prompt": "How fast do plates move?",
+      "answer": "From under 2.5 cm a year at the Arctic Ridge to over 15 cm a year at the East Pacific Rise.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "india",
+      "prompt": "When did India collide with Asia?",
+      "answer": "About 40 to 50 million years ago, after drifting north from about 50°S; the Himalaya is still rising.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Statement",
+              "text": "The lithosphere is divided into **seven major** and several minor plates that move horizontally over the **asthenosphere**."
+            },
+            {
+              "label": "Authors",
+              "text": "**McKenzie and Parker (1967), Morgan (1968)**; it unites continental drift, convection (Holmes) and sea-floor spreading (Hess)."
+            },
+            {
+              "label": "Evidence",
+              "text": "Mid-ocean ridges with young rock, symmetric magnetic stripes, thin sediment on the ocean floor, deep earthquakes along trenches."
+            },
+            {
+              "label": "Forces",
+              "text": "Convection in the mantle; **slab pull** is regarded as the strongest, with **ridge push** adding to it."
+            },
+            {
+              "label": "Minor plates",
+              "text": "Cocos, Nazca, Arabian, Philippine, Caroline, Fiji."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Plate tectonics: drift, sea-floor spreading and plate boundaries\" holds the plate list, rates and boundary facts; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Divergent",
+              "Ridge, rift valley, shallow earthquakes, basaltic volcanism",
+              "Mid-Atlantic Ridge; East African Rift; Red Sea"
+            ],
+            [
+              "Ocean-continent convergence",
+              "Trench, volcanic arc, fold mountains",
+              "Nazca under South America: Peru-Chile Trench and the Andes"
+            ],
+            [
+              "Ocean-ocean convergence",
+              "Trench and island arc",
+              "Mariana Trench; Japan; Andaman-Nicobar arc with Barren Island"
+            ],
+            [
+              "Continent-continent convergence",
+              "No subduction of light crust; high fold mountains",
+              "India and Eurasia: Himalaya and Tibetan Plateau"
+            ],
+            [
+              "Transform",
+              "Strike-slip faults offsetting ridges",
+              "San Andreas Fault; North Anatolian Fault"
+            ],
+            [
+              "Hotspots",
+              "Plume under a moving plate makes a volcanic chain",
+              "Hawaii; Réunion hotspot and the Deccan Traps"
+            ]
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "boundaries",
+          "svg": "<svg viewBox=\"0 0 600 170\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Three plate boundaries\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker><marker id=\"b\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2b6cb0\"/></marker><marker id=\"c\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#c05621\"/></marker></defs><rect x=\"20\" y=\"70\" width=\"70\" height=\"30\" fill=\"#e6eef7\" stroke=\"#555\" opacity=\"1\"/><rect x=\"110\" y=\"70\" width=\"70\" height=\"30\" fill=\"#e6eef7\" stroke=\"#555\" opacity=\"1\"/><line x1=\"60\" y1=\"60\" x2=\"25\" y2=\"60\" stroke=\"#2b6cb0\" stroke-width=\"1.5\" marker-end=\"url(#b)\"/><line x1=\"140\" y1=\"60\" x2=\"175\" y2=\"60\" stroke=\"#2b6cb0\" stroke-width=\"1.5\" marker-end=\"url(#b)\"/><line x1=\"100\" y1=\"125\" x2=\"100\" y2=\"72\" stroke=\"#c05621\" stroke-width=\"2\" marker-end=\"url(#c)\"/><text x=\"100\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">Divergent</text><text x=\"100\" y=\"38\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">new crust at ridge</text><text x=\"100\" y=\"150\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">Mid-Atlantic Ridge</text><rect x=\"300\" y=\"70\" width=\"80\" height=\"30\" fill=\"#e6eef7\" stroke=\"#555\" opacity=\"1\"/><polygon points=\"220,74 300,74 345,130 330,140 290,100 220,100\" fill=\"#fbeadf\" stroke=\"#555\"/><line x1=\"235\" y1=\"60\" x2=\"280\" y2=\"60\" stroke=\"#2b6cb0\" stroke-width=\"1.5\" marker-end=\"url(#b)\"/><line x1=\"370\" y1=\"60\" x2=\"325\" y2=\"60\" stroke=\"#2b6cb0\" stroke-width=\"1.5\" marker-end=\"url(#b)\"/><polygon points=\"330,70 340,50 350,70\" fill=\"#c05621\" stroke=\"#555\"/><text x=\"300\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">Convergent</text><text x=\"300\" y=\"38\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">subduction; trench, volcano</text><text x=\"300\" y=\"158\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">Andes; Japan; Himalaya</text><rect x=\"430\" y=\"55\" width=\"140\" height=\"26\" fill=\"#e6eef7\" stroke=\"#555\" opacity=\"1\"/><rect x=\"430\" y=\"85\" width=\"140\" height=\"26\" fill=\"#fbeadf\" stroke=\"#555\" opacity=\"1\"/><line x1=\"460\" y1=\"68\" x2=\"540\" y2=\"68\" stroke=\"#2b6cb0\" stroke-width=\"1.5\" marker-end=\"url(#b)\"/><line x1=\"540\" y1=\"98\" x2=\"460\" y2=\"98\" stroke=\"#c05621\" stroke-width=\"1.5\" marker-end=\"url(#c)\"/><text x=\"500\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">Transform</text><text x=\"500\" y=\"38\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">crust neither made nor lost</text><text x=\"500\" y=\"135\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">San Andreas Fault</text></svg>",
+          "alt": "Three panels: plates moving apart with rising magma, one plate sinking beneath another with a volcano, and two plates sliding past each other.",
+          "caption": "Draw all three in one row; write one landform and one example under each."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Holmes, mantle convection",
+              "1930s",
+              "Driving mechanism"
+            ],
+            [
+              "Hess, sea-floor spreading",
+              "1961",
+              "Ocean floor is created and consumed"
+            ],
+            [
+              "Vine and Matthews",
+              "1963",
+              "Magnetic stripes prove spreading"
+            ],
+            [
+              "Tuzo Wilson",
+              "1965",
+              "Transform faults; the Wilson cycle of opening and closing oceans"
+            ],
+            [
+              "McKenzie, Parker, Morgan",
+              "1967-68",
+              "Formal theory of plates"
+            ],
+            [
+              "Indian plate boundaries",
+              "standing fact",
+              "Himalaya (north), Arakan Yoma and Java Trench (east), Kirthar and Makran (west), spreading ridges (south)"
+            ],
+            [
+              "Deccan Traps",
+              "about 66 million years ago",
+              "Indian plate over the Réunion hotspot"
+            ],
+            [
+              "Sumatra-Andaman rupture",
+              "2004",
+              "About 1,300 km of the plate boundary slipped; magnitude 9.1"
+            ],
+            [
+              "Satellite geodesy",
+              "since 1990s",
+              "Direct measurement: India converges with Eurasia at about 4 to 5 cm a year"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Driving force",
+              "text": "The relative roles of slab pull, ridge push and mantle drag are not settled."
+            },
+            {
+              "label": "Intraplate events",
+              "text": "Earthquakes at Latur and Bhuj, and hotspot volcanoes, lie away from boundaries and need extra explanation."
+            },
+            {
+              "label": "Start date",
+              "text": "When plate tectonics began on the early earth is debated."
+            },
+            {
+              "label": "Diffuse boundaries",
+              "text": "Some zones, such as the Indian Ocean between India and Australia, deform over wide areas, not along one line."
+            },
+            {
+              "label": "Hazard concentration",
+              "text": "The Himalayan front, the Andaman arc and the Pacific rim put hundreds of millions of people on active boundaries."
+            },
+            {
+              "label": "Prediction limit",
+              "text": "Plate rates give long-term probability, not the date of the next rupture."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "National Centre for Seismology network and GPS stations measure strain across the Himalaya and the North-East."
+            },
+            {
+              "label": "Done",
+              "text": "Indian Tsunami Early Warning Centre (2007) watches the Andaman-Sumatra and Makran subduction zones."
+            },
+            {
+              "label": "NDMA guidelines",
+              "text": "Seismic zoning, building codes and microzonation follow the plate-boundary map."
+            },
+            {
+              "label": "Ministry of Earth Sciences",
+              "text": "Ocean-bottom seismometers and deep drilling (Koyna) to study boundary and intraplate faults."
+            },
+            {
+              "label": "Resource use",
+              "text": "Spreading ridges host polymetallic sulphides; India holds exploration contracts in the Indian Ocean."
+            },
+            {
+              "label": "Planning",
+              "text": "Site dams, tunnels and nuclear plants with active-fault mapping."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Explain the theory of plate tectonics. How does it account for the formation of the Himalaya and the distribution of earthquakes and volcanoes? (15 marks)",
+          "steps": [
+            "Intro: McKenzie, Parker and Morgan (1967-68); rigid plates on a plastic asthenosphere; draw the three boundaries.",
+            "Mechanism: convection, slab pull, ridge push; creation at ridges balanced by destruction at trenches.",
+            "Himalaya: Tethys sediments squeezed as India moved north; collision 40 to 50 million years ago; still converging at about 5 cm a year.",
+            "Earthquakes: shallow at ridges and transforms; shallow to deep along subduction zones; circum-Pacific and Alpine-Himalayan belts.",
+            "Volcanoes: Pacific Ring of Fire at subduction zones; basaltic at ridges; hotspots as the exception.",
+            "Conclusion: one theory explains mountains, hazards and ocean basins; intraplate events mark its limits.",
+            "For 10 marks: mechanism in two lines, then Himalaya and the two belts."
+          ],
+          "answer": "Plate motion concentrates crust-building and crust-destroying activity at boundaries, which is why the Himalaya, the Ring of Fire and the great earthquake belts lie where they do."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: plate tectonics and the types of boundary; wants the sketch, a landform and an example for each."
+            },
+            {
+              "angle": "Account for: origin of the Himalaya or of island arcs; wants the specific convergence type."
+            },
+            {
+              "angle": "Discuss: distribution of earthquakes and volcanoes; wants belts tied to boundary types, with exceptions."
+            },
+            {
+              "angle": "Compare: plate tectonics with continental drift; wants unit, force and evidence."
+            },
+            {
+              "angle": "Examine: why the Indian plate interior is not free of earthquakes; wants intraplate stress and old rifts."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

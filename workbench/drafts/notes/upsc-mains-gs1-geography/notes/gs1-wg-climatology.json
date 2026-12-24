@@ -1,0 +1,322 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wg-climatology",
+  "title": "Climatology: heat budget, pressure belts and general circulation",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Geography (World Physical Geography)",
+    "topic_id": "1036fb9f-4bd6-4dd4-90a5-f1ac61902896",
+    "microtopic_id": "35fbd86b-e1cf-4c28-b0d9-ac22e4a5a7dc",
+    "microtopic_name": "Climatology"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapters 8 to 10 (Solar Radiation, Atmospheric Circulation, Water in the Atmosphere)",
+    "IPCC Sixth Assessment Report, Working Group I (2021) and Synthesis Report (2023)",
+    "World Meteorological Organization, State of the Global Climate 2024",
+    "India Meteorological Department, glossary and climatological normals"
+  ],
+  "one_line": "Unequal heating plus rotation produces three circulation cells, pressure belts and planetary winds; their seasonal shift and long-term warming explain most climate questions.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "budget",
+      "prompt": "In the heat budget, how many units of incoming radiation are reflected back?",
+      "answer": "35 of 100 units (the albedo of the earth); 65 are absorbed and later re-radiated.",
+      "section_key": "core"
+    },
+    {
+      "key": "lapse",
+      "prompt": "What is the normal lapse rate?",
+      "answer": "Temperature falls about 6.5°C per kilometre of ascent in the troposphere.",
+      "section_key": "core"
+    },
+    {
+      "key": "cells",
+      "prompt": "Name the three cells of the general circulation.",
+      "answer": "Hadley (0 to 30°), Ferrel (30 to 60°) and Polar (60 to 90°).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "coriolis",
+      "prompt": "What does the Coriolis force do?",
+      "answer": "Deflects winds to the right in the northern hemisphere and to the left in the southern; zero at the equator, maximum at the poles.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "itcz",
+      "prompt": "What is the ITCZ?",
+      "answer": "The Inter-Tropical Convergence Zone: the low-pressure belt where trade winds meet; it shifts north and south with the sun.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "inversion",
+      "prompt": "Where does temperature inversion commonly occur?",
+      "answer": "In valleys and on calm, clear winter nights; it traps fog and pollutants near the ground.",
+      "section_key": "issues"
+    },
+    {
+      "key": "ar6",
+      "prompt": "By how much has the world warmed, per IPCC AR6?",
+      "answer": "About 1.1°C in 2011 to 2020 over 1850 to 1900.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Definition",
+              "text": "Climatology studies the long-term state of the atmosphere, conventionally averaged over **30 years** (WMO normal)."
+            },
+            {
+              "label": "Heat budget",
+              "text": "Of 100 units of insolation, **35** are reflected (albedo) and **65** absorbed; outgoing terrestrial radiation balances the account."
+            },
+            {
+              "label": "Latitudinal imbalance",
+              "text": "Surplus between about 40°N and 40°S, deficit poleward; winds and ocean currents carry the surplus."
+            },
+            {
+              "label": "Vertical structure",
+              "text": "Troposphere (weather; lapse rate **6.5°C per km**), stratosphere (ozone), mesosphere, thermosphere."
+            },
+            {
+              "label": "Controls of temperature",
+              "text": "Latitude, altitude, distance from sea, ocean currents, prevailing winds, cloud and slope aspect."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Planetary winds, pressure belts and the Coriolis effect\" holds the belt-by-belt facts and local winds; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Pressure belts",
+              "Seven belts: equatorial low, two subtropical highs, two subpolar lows, two polar highs",
+              "Thermal at equator and poles; dynamic at 30° and 60°"
+            ],
+            [
+              "Planetary winds",
+              "Trades, westerlies, polar easterlies blow from highs to lows, deflected by Coriolis",
+              "Roaring Forties in the southern ocean, where land is scarce"
+            ],
+            [
+              "Tri-cellular model",
+              "Hadley, Ferrel and Polar cells move heat poleward",
+              "Descending Hadley limb explains the Sahara, Arabian and Thar deserts"
+            ],
+            [
+              "Seasonal shift",
+              "Belts move about 5 to 10° with the sun",
+              "Mediterranean climate: westerlies in winter, subtropical high in summer"
+            ],
+            [
+              "Air masses and fronts",
+              "Contrasting air masses meet at the polar front",
+              "Temperate cyclones form along it"
+            ],
+            [
+              "Moisture",
+              "Convectional, orographic and cyclonic rainfall",
+              "Mawsynram (orographic); equatorial 4 p.m. showers (convectional)"
+            ]
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "tricell",
+          "svg": "<svg viewBox=\"0 0 580 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tri-cellular circulation\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker><marker id=\"b\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2b6cb0\"/></marker><marker id=\"c\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#c05621\"/></marker></defs><line x1=\"40\" y1=\"150\" x2=\"545\" y2=\"150\" stroke=\"#555\" stroke-width=\"2\"/><ellipse cx=\"130\" cy=\"95\" rx=\"68\" ry=\"38\" fill=\"none\" stroke=\"#c05621\"/><text x=\"130\" y=\"99\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">Hadley cell</text><ellipse cx=\"290\" cy=\"95\" rx=\"68\" ry=\"38\" fill=\"none\" stroke=\"#555\"/><text x=\"290\" y=\"99\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">Ferrel cell</text><ellipse cx=\"450\" cy=\"95\" rx=\"68\" ry=\"38\" fill=\"none\" stroke=\"#2b6cb0\"/><text x=\"450\" y=\"99\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">Polar cell</text><line x1=\"50\" y1=\"145\" x2=\"50\" y2=\"58\" stroke=\"#c05621\" stroke-width=\"2\" marker-end=\"url(#c)\"/><line x1=\"210\" y1=\"58\" x2=\"210\" y2=\"145\" stroke=\"#2b6cb0\" stroke-width=\"2\" marker-end=\"url(#b)\"/><line x1=\"370\" y1=\"145\" x2=\"370\" y2=\"58\" stroke=\"#c05621\" stroke-width=\"2\" marker-end=\"url(#c)\"/><line x1=\"530\" y1=\"58\" x2=\"530\" y2=\"145\" stroke=\"#2b6cb0\" stroke-width=\"2\" marker-end=\"url(#b)\"/><text x=\"50\" y=\"168\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">Equatorial low</text><text x=\"210\" y=\"168\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">Subtropical high 30°</text><text x=\"370\" y=\"168\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">Subpolar low 60°</text><text x=\"525\" y=\"168\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">Polar high</text><text x=\"130\" y=\"188\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">Trade winds</text><text x=\"290\" y=\"188\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">Westerlies</text><text x=\"450\" y=\"188\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">Polar easterlies</text></svg>",
+          "alt": "Cross-section from equator to pole with three circulation cells, rising air at the equator and 60 degrees, sinking air at 30 degrees and the pole.",
+          "caption": "Draw this for any question on pressure belts or planetary winds: air rises at lows, sinks at highs; deserts sit under the 30° high."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Ferrel, mid-latitude cell",
+              "1856",
+              "Completes the three-cell scheme"
+            ],
+            [
+              "Koeppen classification",
+              "1918",
+              "Climate types from temperature and rainfall (see the world climate types sheet)"
+            ],
+            [
+              "National Action Plan on Climate Change",
+              "2008",
+              "Eight national missions"
+            ],
+            [
+              "Paris Agreement",
+              "2015",
+              "Hold warming well below 2°C, pursue 1.5°C"
+            ],
+            [
+              "IPCC AR6",
+              "2021-23",
+              "1.1°C warming; each increment raises extremes"
+            ],
+            [
+              "India's updated NDC",
+              "2022",
+              "45 per cent cut in emissions intensity by 2030 over 2005; 50 per cent non-fossil power capacity"
+            ],
+            [
+              "WMO State of the Global Climate",
+              "2024",
+              "2024 the warmest year on record, about 1.55°C above 1850 to 1900"
+            ],
+            [
+              "Mission Mausam",
+              "2024",
+              "₹2,000 crore for radars, profilers and better forecasts"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Warming trend",
+              "text": "Each of the last four decades has been warmer than the one before it (IPCC AR6)."
+            },
+            {
+              "label": "Hadley cell widening",
+              "text": "The subtropical dry zone is observed to be moving poleward, with drying risk for Mediterranean-type regions."
+            },
+            {
+              "label": "Extremes",
+              "text": "Heatwaves, intense rainfall and drought are rising in frequency and intensity with every increment of warming."
+            },
+            {
+              "label": "Urban heat island",
+              "text": "Concrete, waste heat and loss of green cover raise city night temperatures by several degrees."
+            },
+            {
+              "label": "Inversion and smog",
+              "text": "Winter inversion over the Indo-Gangetic Plain traps particulates; a climatology cause behind an air-quality problem."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "National Monsoon Mission (2012) and Mission Mausam (2024) for coupled models, Doppler radars and supercomputing."
+            },
+            {
+              "label": "Done",
+              "text": "NAPCC (2008) with State Action Plans; net zero by 2070 announced at Glasgow (2021)."
+            },
+            {
+              "label": "IPCC AR6",
+              "text": "Deep, rapid and sustained emission cuts this decade; adaptation limits are being reached in some ecosystems."
+            },
+            {
+              "label": "NDMA heat guidelines (2019)",
+              "text": "Heat Action Plans with thresholds, early warning and cool roofs, on the Ahmedabad model (2013)."
+            },
+            {
+              "label": "WMO Early Warnings for All (2022)",
+              "text": "Multi-hazard early warning for every person by 2027."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Explain the tri-cellular model of atmospheric circulation and show how it accounts for the world distribution of deserts and rainfall belts. (15 marks)",
+          "steps": [
+            "Intro: unequal heating and rotation; the atmosphere moves surplus heat poleward through three cells.",
+            "Model: Hadley, Ferrel, Polar cells; rising at 0° and 60°, sinking at 30° and 90°; draw the cross-section.",
+            "Rainfall belts: equatorial low gives convectional rain all year; subpolar low gives frontal rain.",
+            "Deserts: descending Hadley limb at 20 to 30° on western margins, reinforced by cold currents (Atacama, Namib).",
+            "Seasonal shift: monsoon lands, Mediterranean winters, savanna summers.",
+            "Limits: model ignores land-sea contrast, jet streams and Walker circulation; observed poleward widening.",
+            "Conclusion: a first-order frame that links pressure, wind and rain. For 10 marks: drop the limits head."
+          ],
+          "answer": "Three cells create alternating lows and highs; lows bring rain, highs bring deserts, and their seasonal shift explains the transitional climates."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: tri-cellular circulation or heat budget; wants a labelled diagram and cause-effect chain."
+            },
+            {
+              "angle": "Account for: location of hot deserts on western margins at 20 to 30°; wants subsidence, offshore trades, cold currents."
+            },
+            {
+              "angle": "Discuss: temperature inversion and its effects; wants fog, frost, pollution trapping, with Indian winter example."
+            },
+            {
+              "angle": "Examine: evidence and consequences of a shifting general circulation; wants Hadley widening and extremes from AR6."
+            },
+            {
+              "angle": "Differentiate: weather and climate, or thermal and dynamic pressure belts; wants crisp contrast with examples."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

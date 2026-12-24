@@ -1,0 +1,356 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-ig-water-resources",
+  "title": "Water resources of India: availability, use and management",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Physical Geography of India, Human Geography, and Economic Geography",
+    "topic_id": "8be4831e-7647-4927-bc24-11040d38e4df",
+    "microtopic_id": "a1983b76-2b14-4659-8a8b-0cc2f98c8b41",
+    "microtopic_name": "Water resources"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, India: People and Economy, Chapter 6 (Water Resources)",
+    "National Water Policy, 2012",
+    "Central Ground Water Board, Dynamic Ground Water Resources of India (2024); Central Water Commission, Reassessment of Water Availability (2019)",
+    "Committee on Restructuring the CWC and CGWB (Mihir Shah), A 21st Century Institutional Architecture for India's Water Reforms (2016)"
+  ],
+  "one_line": "India has about 4 per cent of the world's fresh water for about 18 per cent of its people; the stress comes less from absolute shortage than from uneven distribution and inefficient, groundwater-heavy use.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "share",
+      "prompt": "What is India's share of world fresh water and population?",
+      "answer": "About 4 per cent of the water for about 18 per cent of the people.",
+      "section_key": "core"
+    },
+    {
+      "key": "avail",
+      "prompt": "How much water is available and usable each year?",
+      "answer": "About 1,999 billion cubic metres (BCM) of average annual availability; about 1,123 BCM is utilisable: 690 surface and 433 ground.",
+      "section_key": "core"
+    },
+    {
+      "key": "stress",
+      "prompt": "What per-capita levels mark water stress and scarcity?",
+      "answer": "Below 1,700 cubic metres a year is stress; below 1,000 is scarcity (Falkenmark index).",
+      "section_key": "core"
+    },
+    {
+      "key": "use",
+      "prompt": "Which sector uses most water?",
+      "answer": "Agriculture, at about 80 per cent or more; nearly 90 per cent of extracted groundwater goes to irrigation.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "gw",
+      "prompt": "What is India's position in groundwater use?",
+      "answer": "The largest user in the world, drawing about a quarter of global groundwater extraction.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "list",
+      "prompt": "Where does water sit in the Constitution?",
+      "answer": "State List, Entry 17, subject to Union List, Entry 56 (inter-State rivers) and Article 262.",
+      "section_key": "core"
+    },
+    {
+      "key": "shah",
+      "prompt": "What did the Mihir Shah Committee recommend?",
+      "answer": "Merge the CWC and CGWB into a National Water Commission; manage surface and groundwater together by river basin.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Endowment",
+              "text": "Rainfall of about 4,000 BCM a year; **1,999 BCM** average availability; **1,123 BCM** utilisable."
+            },
+            {
+              "label": "Distribution",
+              "text": "Ganga-Brahmaputra-Meghna basins hold about 60 per cent of the water; the west and south are short."
+            },
+            {
+              "label": "Per capita",
+              "text": "Falling with population; national average is in the **stress** band and moving toward scarcity."
+            },
+            {
+              "label": "Sources",
+              "text": "Surface (rivers, reservoirs, tanks) and groundwater, which supplies most irrigation and most rural drinking water."
+            },
+            {
+              "label": "Policy anchor",
+              "text": "**National Water Policy, 2012**: water as a common pool resource held in public trust."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Drainage system of India: Himalayan and peninsular rivers\" holds the river and basin facts; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Irrigation",
+              "Canals in the north, tanks in the south, wells and tubewells everywhere",
+              "Over 60 per cent of irrigated area is groundwater-fed"
+            ],
+            [
+              "Groundwater",
+              "Alluvial aquifers rich, hard-rock aquifers poor",
+              "Over-exploited blocks in Punjab, Haryana, Rajasthan, Tamil Nadu"
+            ],
+            [
+              "Crops and water",
+              "Paddy and sugarcane dominate use",
+              "Virtual-water export through rice and sugar"
+            ],
+            [
+              "Quality",
+              "Arsenic, fluoride, nitrate, salinity",
+              "Arsenic in the Ganga-Brahmaputra plain; fluoride in Rajasthan and Telangana"
+            ],
+            [
+              "Urban supply",
+              "Distant sources and leakage",
+              "Chennai's 'Day Zero' in 2019; Bengaluru shortage in 2024"
+            ],
+            [
+              "Traditional systems",
+              "Local storage suited to region",
+              "Johads and tankas (Rajasthan), eris (Tamil Nadu), ahar-pyne (Bihar), zabo (Nagaland)"
+            ],
+            [
+              "Disputes",
+              "Inter-State and transboundary sharing",
+              "Cauvery, Krishna; Indus Waters Treaty"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "National Water Policy",
+              "1987, 2002, 2012",
+              "Priorities: drinking, irrigation, hydropower, ecology"
+            ],
+            [
+              "Mihir Shah Committee",
+              "2016",
+              "Basin-level, participatory management"
+            ],
+            [
+              "Model Groundwater Bill",
+              "2017",
+              "Groundwater as a common resource, not tied to land"
+            ],
+            [
+              "NITI Aayog Composite Water Management Index",
+              "2018",
+              "About 600 million people face high to extreme water stress"
+            ],
+            [
+              "Ministry of Jal Shakti",
+              "2019",
+              "Merger of water resources and drinking water ministries"
+            ],
+            [
+              "Jal Jeevan Mission",
+              "2019",
+              "Tap connection to every rural household"
+            ],
+            [
+              "Atal Bhujal Yojana",
+              "2019",
+              "Community groundwater management in seven States"
+            ],
+            [
+              "Catch the Rain",
+              "2021",
+              "Rainwater harvesting before the monsoon"
+            ],
+            [
+              "Dynamic groundwater assessment",
+              "2024",
+              "National stage of extraction about 60 per cent"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gw",
+              "claim": "Groundwater: annual recharge, extraction and stage of extraction (2024 assessment)",
+              "value": "Recharge about 447 BCM; extraction about 246 BCM; stage about 60.5 per cent",
+              "as_of": "2024-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Central Ground Water Board"
+            },
+            {
+              "key": "jjm",
+              "claim": "Jal Jeevan Mission period",
+              "value": "Extended to 2028 in the Union Budget 2025-26",
+              "as_of": "2025-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Ministry of Jal Shakti"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Groundwater depletion",
+              "text": "Free or cheap power and assured paddy procurement drive over-extraction."
+            },
+            {
+              "label": "Low efficiency",
+              "text": "Flood irrigation; canal systems deliver well under half of what they divert."
+            },
+            {
+              "label": "Pollution",
+              "text": "Untreated sewage and industrial effluent make surface water unusable."
+            },
+            {
+              "label": "Fragmented governance",
+              "text": "Surface and groundwater, quantity and quality sit with different agencies."
+            },
+            {
+              "label": "Climate variability",
+              "text": "Fewer rainy days and more intense spells reduce recharge and raise flood loss."
+            },
+            {
+              "label": "Legal gap",
+              "text": "Groundwater rights follow land ownership under the Easements Act, 1882, which favours large landholders."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Jal Jeevan Mission; Atal Bhujal Yojana; PM Krishi Sinchayee Yojana ('per drop more crop'); Namami Gange; Amrit Sarovar (2022)."
+            },
+            {
+              "label": "Done",
+              "text": "Aquifer mapping (NAQUIM) by the Central Ground Water Board."
+            },
+            {
+              "label": "National Water Policy (2012)",
+              "text": "Basin as the unit of planning; pricing that reflects scarcity; a framework law."
+            },
+            {
+              "label": "Mihir Shah Committee (2016)",
+              "text": "National Water Commission; participatory irrigation and groundwater management."
+            },
+            {
+              "label": "Crop and power reform",
+              "text": "Shift paddy from over-exploited blocks; metered or solar-feeder supply (PM-KUSUM)."
+            },
+            {
+              "label": "Demand side",
+              "text": "Reuse of treated wastewater in cities; revive tanks and traditional harvesting structures."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"India's water crisis is more a crisis of management than of availability.\" Discuss. (15 marks)",
+          "steps": [
+            "Intro: 4 per cent of water, 18 per cent of people; 1,123 BCM utilisable against rising demand.",
+            "Availability side: monsoon concentration, uneven basins, falling per-capita figure.",
+            "Management side: agriculture uses about 80 per cent; groundwater mining; flood irrigation; pollution; leakage.",
+            "Institutional side: State subject, split agencies, land-linked groundwater rights.",
+            "Evidence: over-exploited north-west (CGWB 2024); 600 million under stress (NITI 2018); urban 'Day Zero' episodes.",
+            "Reforms: National Water Policy 2012, Mihir Shah 2016, Atal Bhujal, micro-irrigation, wastewater reuse.",
+            "Conclusion: manage demand and aquifers, not only supply. For 10 marks: merge the first two heads and give three reforms."
+          ],
+          "answer": "India's water is unevenly spread but broadly sufficient; over-extraction, inefficient irrigation, pollution and split institutions create the crisis, so the remedy is demand and aquifer management."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: water crisis as a management problem; wants availability data against use and institutions."
+            },
+            {
+              "angle": "Examine: groundwater depletion in north-west India; wants crops, power, procurement, law."
+            },
+            {
+              "angle": "Evaluate: Jal Jeevan Mission or Atal Bhujal Yojana; wants coverage and sustainability of source."
+            },
+            {
+              "angle": "Describe: traditional water-harvesting systems and their relevance; wants region-wise examples."
+            },
+            {
+              "angle": "Analyse: need for a national framework law on water; wants federal objections and the case for it."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

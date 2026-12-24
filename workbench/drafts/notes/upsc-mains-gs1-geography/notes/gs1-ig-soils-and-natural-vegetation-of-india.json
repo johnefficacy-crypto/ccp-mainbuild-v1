@@ -1,0 +1,340 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-ig-soils-and-natural-vegetation-of-india",
+  "title": "Soils and natural vegetation of India: types, degradation and conservation",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Physical Geography of India, Human Geography, and Economic Geography",
+    "topic_id": "8be4831e-7647-4927-bc24-11040d38e4df",
+    "microtopic_id": "3c4cd1e1-15ca-4fee-b1f2-0303ac14dc17",
+    "microtopic_name": "Soils and natural vegetation of India"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, India: Physical Environment, Chapters 5 and 6 (Natural Vegetation; Soils)",
+    "Forest Survey of India, India State of Forest Report 2023",
+    "Space Applications Centre (ISRO), Desertification and Land Degradation Atlas of India (2021)",
+    "National Forest Policy, 1988; Forest (Conservation) Act, 1980 as amended in 2023"
+  ],
+  "one_line": "Soil and forest types follow parent rock and rainfall; nearly 30 per cent of India's land is degrading and forest gains are mostly outside natural forest, so quality, not just area, is the test.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "icar",
+      "prompt": "How many soil types does ICAR recognise, and which is most extensive?",
+      "answer": "Eight; alluvial soil covers about 40 per cent of the area.",
+      "section_key": "core"
+    },
+    {
+      "key": "black",
+      "prompt": "Where is black soil found and what are its traits?",
+      "answer": "On the Deccan lava of Maharashtra, Malwa and Gujarat; clayey, moisture-retentive, self-ploughing, rich in lime and potash; suits cotton.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "laterite",
+      "prompt": "Where does laterite occur?",
+      "answer": "On high-rainfall plateau tops of the Western Ghats, Kerala, Odisha and Meghalaya; leached, acidic, used for tea, coffee, cashew.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "groups",
+      "prompt": "Name the five vegetation groups in NCERT.",
+      "answer": "Tropical evergreen, tropical deciduous, tropical thorn, montane, and littoral and swamp forests.",
+      "section_key": "core"
+    },
+    {
+      "key": "policy",
+      "prompt": "What cover does the National Forest Policy, 1988 aim at?",
+      "answer": "One-third of the country under forest or tree cover: two-thirds in hills, one-fifth in plains.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "degraded",
+      "prompt": "How much land is degrading?",
+      "answer": "97.85 million hectares, 29.77 per cent of the area, in 2018-19 (ISRO atlas, 2021).",
+      "section_key": "issues"
+    },
+    {
+      "key": "cs",
+      "prompt": "Who classified India's forests into sixteen type groups?",
+      "answer": "Champion and Seth, in 1968.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Soil",
+              "text": "Product of parent rock, climate, relief, organisms and time; **ICAR's eight types**: alluvial, black, red and yellow, laterite, arid, saline, peaty, forest."
+            },
+            {
+              "label": "Vegetation",
+              "text": "**Champion and Seth (1968)**, sixteen type groups; NCERT's five broad groups by rainfall and altitude."
+            },
+            {
+              "label": "Link",
+              "text": "Rainfall above 200 cm gives evergreen forest and leached soils; 70 to 200 cm gives deciduous forest; below 70 cm thorn scrub on arid soils."
+            },
+            {
+              "label": "Legal anchors",
+              "text": "Forests on the Concurrent List since the **42nd Amendment (1976)**; Indian Forest Act, 1927; Forest (Conservation) Act, 1980; Forest Rights Act, 2006."
+            },
+            {
+              "label": "Terms",
+              "text": "**Forest cover** is canopy of 10 per cent or more on a hectare, whatever the ownership; **recorded forest area** is a legal category."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Soils of India: ICAR types, properties and conservation\" holds soil properties in full; the natural vegetation note holds the forest tables; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Soil",
+            "Character",
+            "Where",
+            "Vegetation and crops"
+          ],
+          "rows": [
+            [
+              "Alluvial",
+              "Khadar and bhangar; rich in potash, poor in nitrogen",
+              "Northern Plains, deltas",
+              "Moist deciduous forest largely cleared; rice, wheat, sugarcane"
+            ],
+            [
+              "Black (regur)",
+              "Weathered basalt; swells and cracks",
+              "Deccan Trap region",
+              "Dry deciduous; cotton, soybean, jowar"
+            ],
+            [
+              "Red and yellow",
+              "Crystalline rocks; iron oxides; poor in nitrogen and humus",
+              "Tamil Nadu, Karnataka, Odisha, Chhattisgarh",
+              "Dry deciduous; millets, pulses, groundnut"
+            ],
+            [
+              "Laterite",
+              "Intense leaching",
+              "Western Ghats, Kerala, Odisha, North-East hills",
+              "Evergreen and semi-evergreen; plantations"
+            ],
+            [
+              "Arid and saline",
+              "Sandy, low humus; salt crusts",
+              "Rajasthan, Kachchh; coastal and canal tracts",
+              "Thorn scrub; bajra; halophytes and mangroves on coasts"
+            ],
+            [
+              "Forest and mountain",
+              "Thin, acidic, humus-rich under conifers",
+              "Himalaya, Western and Eastern Ghats",
+              "Montane: sal, oak, deodar, alpine meadow"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Forest (Conservation) Act",
+              "1980",
+              "Central approval to divert forest land; amended 2023"
+            ],
+            [
+              "National Forest Policy",
+              "1988",
+              "One-third cover; ecological security first; Joint Forest Management followed in 1990"
+            ],
+            [
+              "T. N. Godavarman judgment",
+              "1996",
+              "'Forest' by dictionary meaning, whatever the ownership"
+            ],
+            [
+              "Forest Rights Act",
+              "2006",
+              "Individual and community rights of forest dwellers"
+            ],
+            [
+              "Soil Health Card scheme",
+              "2015",
+              "Plot-level nutrient advice"
+            ],
+            [
+              "Compensatory Afforestation Fund Act",
+              "2016",
+              "Funds from diversion ploughed into afforestation"
+            ],
+            [
+              "Bonn Challenge pledge",
+              "2019",
+              "Restore 26 million hectares by 2030"
+            ],
+            [
+              "Desertification Atlas",
+              "2021",
+              "29.77 per cent of land degrading; water erosion the main process"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "isfr",
+              "claim": "Forest and tree cover of India (ISFR 2023)",
+              "value": "8,27,357 sq km, 25.17 per cent of area: forest cover 21.76, tree cover 3.41 per cent",
+              "as_of": "2024-12-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Forest Survey of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Erosion",
+              "text": "Water erosion is the largest cause of degradation; gullies and ravines along the Chambal and Yamuna."
+            },
+            {
+              "label": "Nutrient imbalance",
+              "text": "Urea-heavy fertiliser use and low organic carbon in the Green Revolution belt."
+            },
+            {
+              "label": "Salinity and waterlogging",
+              "text": "Canal commands of Punjab, Haryana and Rajasthan."
+            },
+            {
+              "label": "Forest quality",
+              "text": "Gains come largely from plantations and trees outside forests; dense natural forest is lost in the North-East and mineral belts."
+            },
+            {
+              "label": "Rights and conservation",
+              "text": "Diversion for projects, and recognition of forest rights, are both contested in implementation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Green India Mission (2014); CAMPA funds; National Agroforestry Policy (2014); MISHTI for mangroves (2023)."
+            },
+            {
+              "label": "Done",
+              "text": "Soil Health Cards; neem-coated urea; watershed component of PM Krishi Sinchayee Yojana."
+            },
+            {
+              "label": "National Forest Policy (1988)",
+              "text": "People's participation; forest-based needs of tribal communities first."
+            },
+            {
+              "label": "India's NDC",
+              "text": "Additional carbon sink of 2.5 to 3 billion tonnes of carbon dioxide equivalent by 2030."
+            },
+            {
+              "label": "UNCCD (COP14, New Delhi, 2019)",
+              "text": "Land degradation neutrality; restoration of 26 million hectares."
+            },
+            {
+              "label": "Practice",
+              "text": "Contour bunds, shelterbelts and cover crops by soil type; assisted natural regeneration in place of monoculture plantations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Discuss the relationship between rainfall, soil and natural vegetation in India. Examine the extent and causes of land degradation and the response to it. (15 marks)",
+          "steps": [
+            "Intro: soil and vegetation as joint products of climate and parent rock.",
+            "Relationship: over 200 cm, evergreen forest on laterite; 70 to 200 cm, deciduous on alluvial, black and red soils; under 70 cm, thorn on arid soil; altitude zoning in the Himalaya.",
+            "Regional examples: Western Ghats, Deccan Trap, Thar, Sundarbans.",
+            "Degradation: 29.77 per cent of land (ISRO 2021); water erosion, vegetation loss, salinity, wind erosion.",
+            "Causes: deforestation, overgrazing, faulty irrigation, mining, fertiliser imbalance.",
+            "Response: Forest Policy 1988, Green India Mission, Soil Health Cards, 26 million hectare pledge.",
+            "Conclusion: restore by soil type and native vegetation. For 10 marks: one table for the relationship, three causes, two responses."
+          ],
+          "answer": "Rainfall sorts India's forests and, with parent rock, its soils; degradation of both now affects nearly a third of the land, and recovery depends on restoring natural cover and soil health."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: link between climate, soil and vegetation; wants rainfall classes mapped to types and regions."
+            },
+            {
+              "angle": "Describe: characteristics and distribution of a soil (black, laterite, alluvial); wants origin, properties, crops."
+            },
+            {
+              "angle": "Examine: causes and extent of land degradation or desertification; wants atlas data and processes."
+            },
+            {
+              "angle": "Critically examine: forest cover statistics; wants the cover-versus-recorded-area distinction and quality."
+            },
+            {
+              "angle": "Evaluate: forest policy and forest rights; wants conservation and livelihood arguments."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

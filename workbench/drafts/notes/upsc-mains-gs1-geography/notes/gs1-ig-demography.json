@@ -1,0 +1,363 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-ig-demography",
+  "title": "Demography of India: transition, dividend and ageing",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Physical Geography of India, Human Geography, and Economic Geography",
+    "topic_id": "8be4831e-7647-4927-bc24-11040d38e4df",
+    "microtopic_id": "c78bf170-9afd-47db-938c-61da2f40d7f3",
+    "microtopic_name": "Demography"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Population Policy, 2000",
+    "International Institute for Population Sciences, National Family Health Survey 5 (2019-21)",
+    "Office of the Registrar General, Sample Registration System Statistical Report 2023",
+    "UNFPA and IIPS, India Ageing Report 2023; United Nations, World Population Prospects 2024"
+  ],
+  "one_line": "India is late in the demographic transition: fertility is at or below replacement nationally, the working-age share is near its peak, and the dividend depends on jobs, skills and health before ageing sets in.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "dtt",
+      "prompt": "Who proposed demographic transition theory?",
+      "answer": "Warren Thompson (1929), developed by Frank Notestein (1945): societies move from high birth and death rates to low ones.",
+      "section_key": "core"
+    },
+    {
+      "key": "tfr",
+      "prompt": "What is replacement-level fertility, and where is India?",
+      "answer": "A total fertility rate of 2.1; NFHS-5 (2019-21) recorded 2.0 for India.",
+      "section_key": "core"
+    },
+    {
+      "key": "high",
+      "prompt": "Which States remain above replacement in NFHS-5?",
+      "answer": "Bihar (3.0), Meghalaya (2.9), Uttar Pradesh (2.4), Jharkhand (2.3) and Manipur (2.2).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "npp",
+      "prompt": "What did the National Population Policy, 2000 aim at?",
+      "answer": "Replacement fertility by 2010 and a stable population by 2045, through voluntary, target-free reproductive health services.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "dividend",
+      "prompt": "What is the demographic dividend?",
+      "answer": "Growth potential when the working-age share rises and the dependency ratio falls; India's window is put at about 2005 to 2055.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ageing",
+      "prompt": "How fast is India ageing?",
+      "answer": "People aged 60 and above were 8.6 per cent in 2011; the India Ageing Report projects about 20 per cent by 2050.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "first",
+      "prompt": "When did India launch its family planning programme?",
+      "answer": "In 1952, the first national programme of its kind in the world.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Definition",
+              "text": "Demography is the statistical study of population: size, structure, distribution and change through births, deaths and migration."
+            },
+            {
+              "label": "Theories",
+              "text": "**Malthus (1798)**, population outruns food; **demographic transition** (Thompson, Notestein); optimum population."
+            },
+            {
+              "label": "India's phases",
+              "text": "Stagnant (1901 to 1921), steady growth (1921 to 1951), rapid growth (1951 to 1981), high growth with definite slowing (after 1981)."
+            },
+            {
+              "label": "Position now",
+              "text": "**TFR 2.0** (NFHS-5); late third stage; momentum keeps numbers rising because of a young age structure."
+            },
+            {
+              "label": "Policy anchor",
+              "text": "**National Population Policy, 2000**; Concurrent List Entry 20A, population control and family planning."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"the Prelims Economy note on population and demography\" holds indicator definitions and the latest SRS values; this sheet keeps only what an answer needs."
+        },
+        {
+          "type": "svg_figure",
+          "key": "dtm",
+          "svg": "<svg viewBox=\"0 0 580 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Demographic transition model\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker><marker id=\"b\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2b6cb0\"/></marker><marker id=\"c\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#c05621\"/></marker></defs><rect x=\"20\" y=\"30\" width=\"135\" height=\"130\" fill=\"#e6eef7\" stroke=\"none\" opacity=\"1\"/><text x=\"87\" y=\"180\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">Stage 1</text><rect x=\"155\" y=\"30\" width=\"135\" height=\"130\" fill=\"#eeeeee\" stroke=\"none\" opacity=\"1\"/><text x=\"222\" y=\"180\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">Stage 2</text><rect x=\"290\" y=\"30\" width=\"135\" height=\"130\" fill=\"#e6eef7\" stroke=\"none\" opacity=\"1\"/><text x=\"357\" y=\"180\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">Stage 3</text><rect x=\"425\" y=\"30\" width=\"135\" height=\"130\" fill=\"#eeeeee\" stroke=\"none\" opacity=\"1\"/><text x=\"492\" y=\"180\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">Stage 4</text><path d=\"M20,55 L155,55 L290,60 C340,65 380,120 425,128 L560,132\" fill=\"none\" stroke=\"#2b6cb0\" stroke-width=\"2.5\" opacity=\"1\"/><path d=\"M20,62 L155,64 C200,70 240,120 290,130 L425,138 L560,138\" fill=\"none\" stroke=\"#c05621\" stroke-width=\"2.5\" opacity=\"1\"/><text x=\"90\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"#2b6cb0\">Birth rate</text><text x=\"240\" y=\"148\" font-size=\"11\" text-anchor=\"middle\" fill=\"#c05621\">Death rate</text><text x=\"290\" y=\"98\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">widest gap:</text><text x=\"290\" y=\"111\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">population explosion</text><text x=\"425\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">India: late Stage 3</text></svg>",
+          "alt": "Birth-rate and death-rate curves across four stages: both high, then deaths fall first, then births fall, then both low.",
+          "caption": "Growth is the gap between the curves; it peaks in Stage 2 and closes in Stage 4."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Fertility",
+              "At replacement nationally; wide State gap",
+              "Bihar 3.0 against Sikkim 1.1 (NFHS-5)"
+            ],
+            [
+              "Mortality",
+              "Infant and maternal deaths falling",
+              "Institutional births 89 per cent in NFHS-5"
+            ],
+            [
+              "Age structure",
+              "Median age about 28; working-age bulge",
+              "Dividend window to about 2055"
+            ],
+            [
+              "Regional divergence",
+              "South and west ageing; north and east still young",
+              "Internal migration links the two"
+            ],
+            [
+              "Sex ratio",
+              "1,020 females per 1,000 males in NFHS-5; 929 at birth",
+              "Son preference persists"
+            ],
+            [
+              "Ageing",
+              "Share of elderly doubling by 2050",
+              "Feminisation of old age; pension and care gaps"
+            ],
+            [
+              "World position",
+              "Most populous country since 2023",
+              "Projected to peak in the early 2060s at about 1.7 billion (UN, 2024)"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "srs",
+              "claim": "Sample Registration System 2023",
+              "value": "TFR 1.9; crude birth rate 18.4; crude death rate 6.4; infant mortality rate 25",
+              "as_of": "2025-09-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Office of the Registrar General of India"
+            },
+            {
+              "key": "wpp",
+              "claim": "India's population, mid-2024",
+              "value": "About 1.45 billion",
+              "as_of": "2024-07-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "United Nations, World Population Prospects 2024"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Malthus, Essay on Population",
+              "1798",
+              "Checks on population; critique by later data"
+            ],
+            [
+              "Family planning programme",
+              "1952",
+              "First national programme"
+            ],
+            [
+              "National Population Policy",
+              "1976",
+              "Targets; excesses of the Emergency years discredited coercion"
+            ],
+            [
+              "Cairo Conference (ICPD)",
+              "1994",
+              "Shift to reproductive rights and choice"
+            ],
+            [
+              "National Population Policy",
+              "2000",
+              "Voluntary, target-free approach"
+            ],
+            [
+              "PCPNDT Act",
+              "1994",
+              "Bans sex determination"
+            ],
+            [
+              "NFHS-5",
+              "2019-21",
+              "TFR 2.0; contraceptive prevalence 67 per cent; unmet need 9 per cent"
+            ],
+            [
+              "India Ageing Report",
+              "2023",
+              "Elderly about 20 per cent by 2050"
+            ],
+            [
+              "World Population Prospects",
+              "2024",
+              "Peak in the early 2060s"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Jobs for the bulge",
+              "text": "The dividend turns into a liability without enough productive, formal work; female labour participation is low."
+            },
+            {
+              "label": "Human capital",
+              "text": "Stunting, learning gaps and skill shortages lower the quality of the workforce."
+            },
+            {
+              "label": "Regional imbalance",
+              "text": "Fertility differences shift population shares between States, with fiscal and political consequences."
+            },
+            {
+              "label": "Ageing before affluence",
+              "text": "Southern States face rising old-age dependency with thin pension coverage."
+            },
+            {
+              "label": "Son preference",
+              "text": "Skewed sex ratio at birth in parts of the north and west."
+            },
+            {
+              "label": "Coercion debate",
+              "text": "Some States tie benefits or local-body eligibility to a two-child norm; critics cite NFHS data and Cairo principles against it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Mission Parivar Vikas (2016) in high-fertility districts; expanded contraceptive basket; Beti Bachao Beti Padhao (2015)."
+            },
+            {
+              "label": "Done",
+              "text": "Skill India, National Education Policy 2020, Ayushman Bharat; Maintenance and Welfare of Parents and Senior Citizens Act, 2007."
+            },
+            {
+              "label": "NPP 2000",
+              "text": "Meet unmet need, raise age at marriage, keep girls in school; no coercion."
+            },
+            {
+              "label": "Economic Survey 2018-19",
+              "text": "Plan for ageing: merge schools where child numbers fall, raise retirement age over time."
+            },
+            {
+              "label": "India Ageing Report 2023",
+              "text": "Community-based elder care, social pension, age-friendly health services."
+            },
+            {
+              "label": "Finance Commissions",
+              "text": "Weight for demographic performance alongside population in devolution."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"India's demographic dividend is a window, not a guarantee.\" Discuss with reference to regional variation in the demographic transition. (15 marks)",
+          "steps": [
+            "Intro: dividend defined; TFR 2.0; median age about 28; draw the transition curves and place India.",
+            "Regional variation: south and west below replacement and ageing; Bihar and Uttar Pradesh still young.",
+            "Opportunity: large workforce, savings, consumption; migration from young to ageing States.",
+            "Conditions: jobs, skills, women's work participation, health and nutrition.",
+            "Risks: jobless growth, ageing before affluence, sex-ratio imbalance.",
+            "Policy: NPP 2000, skilling, health, elder care; avoid coercive norms.",
+            "Conclusion: the window closes around mid-century; investment in people decides the outcome. For 10 marks: merge opportunity and conditions."
+          ],
+          "answer": "With fertility at replacement and a working-age bulge, India has about three decades to convert numbers into income through jobs, skills and health, before ageing reverses the ratio."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: demographic dividend and conditions for realising it; wants data, regional contrast, policy."
+            },
+            {
+              "angle": "Examine: regional variation in fertility and its implications; wants NFHS-5 State figures."
+            },
+            {
+              "angle": "Critically examine: need for a population control law; wants both positions and the NPP 2000 approach."
+            },
+            {
+              "angle": "Analyse: challenges of an ageing population; wants numbers, care, pensions."
+            },
+            {
+              "angle": "Explain: demographic transition theory and India's stage; wants the diagram and evidence."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wg-landform-evolution-by-agent",
+  "title": "Landform evolution by agent: rivers, glaciers, wind, waves and groundwater",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Geography (World Physical Geography)",
+    "topic_id": "1036fb9f-4bd6-4dd4-90a5-f1ac61902896",
+    "microtopic_id": "bcaa8337-227a-4c25-910b-971863bbc8fe",
+    "microtopic_name": "Landform evolution by agent"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 7 (Landforms and their Evolution)",
+    "W. M. Davis, The Geographical Cycle (Geographical Journal, 1899)",
+    "Ministry of Environment, Forest and Climate Change: Coastal Regulation Zone Notification (2019); Sustainable Sand Mining Management Guidelines (2016)",
+    "National Disaster Management Authority, Guidelines on Management of Glacial Lake Outburst Floods (2020)"
+  ],
+  "one_line": "Each agent of erosion leaves a signature set of erosional and depositional landforms; reading them explains floodplains, deltas, karst and coasts, and the hazards of living on them.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "davis",
+      "prompt": "What three controls did Davis give for landforms?",
+      "answer": "Structure, process and stage (youth, maturity, old age), ending in a peneplain.",
+      "section_key": "core"
+    },
+    {
+      "key": "river-e",
+      "prompt": "Name three erosional landforms of a river's upper course.",
+      "answer": "V-shaped valley, gorge or canyon, and waterfall with plunge pool; potholes too.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "glacier",
+      "prompt": "Which glacial landforms mark erosion and which deposition?",
+      "answer": "Erosion: cirque, arete, horn, U-valley, hanging valley, fjord. Deposition: moraines, drumlins, eskers, outwash plain.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "karst",
+      "prompt": "What are the typical karst features?",
+      "answer": "Sinkholes, lapies, uvalas, poljes and caves with stalactites, stalagmites and pillars, formed in limestone by solution.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "wind",
+      "prompt": "Name two dune types and their wind setting.",
+      "answer": "Barchan, crescent-shaped with horns downwind under one steady wind; seif, a long ridge parallel to the wind.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "coast",
+      "prompt": "Which features show an emergent and a submergent coast?",
+      "answer": "Emergent: raised beaches, wave-cut platforms above sea level. Submergent: rias, fjords, drowned valleys.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "king",
+      "prompt": "Who proposed pediplanation?",
+      "answer": "L. C. King (1953): slopes retreat parallel to themselves, leaving pediments and inselbergs.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Idea",
+              "text": "A landform is the product of an **agent** working on a rock **structure** over **time**; each agent both erodes and deposits."
+            },
+            {
+              "label": "Agents",
+              "text": "Running water (humid regions), groundwater (limestone), glaciers (high latitude and altitude), wind (arid), waves and currents (coasts)."
+            },
+            {
+              "label": "Davis (1899)",
+              "text": "Cycle of erosion through **youth, maturity and old age** to a **peneplain**; uplift first, erosion after."
+            },
+            {
+              "label": "Alternatives",
+              "text": "Penck (1924), uplift and erosion together; King (1953), parallel slope retreat; Hack (1960), dynamic equilibrium."
+            },
+            {
+              "label": "Base level",
+              "text": "Sea level is the ultimate limit of river erosion; a fall in base level causes **rejuvenation** (terraces, incised meanders)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Geomorphic processes and landforms: agents, erosional and depositional features\" holds definitions of each landform; this sheet keeps only what an answer needs."
+        },
+        {
+          "type": "svg_figure",
+          "key": "profile",
+          "svg": "<svg viewBox=\"0 0 580 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Long profile of a river\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker><marker id=\"b\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2b6cb0\"/></marker><marker id=\"c\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#c05621\"/></marker></defs><path d=\"M30,30 C120,120 260,150 550,160 L550,175 L30,175 Z\" fill=\"#fbeadf\" stroke=\"#555\" stroke-width=\"1.5\" opacity=\"1\"/><line x1=\"215\" y1=\"20\" x2=\"215\" y2=\"175\" stroke=\"#555\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><line x1=\"385\" y1=\"20\" x2=\"385\" y2=\"175\" stroke=\"#555\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"120\" y=\"18\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">Upper course</text><text x=\"300\" y=\"18\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">Middle course</text><text x=\"470\" y=\"18\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">Lower course</text><text x=\"128\" y=\"40\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">V-valley, gorge,</text><text x=\"128\" y=\"53\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">waterfall, rapids</text><text x=\"300\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">meanders, fans,</text><text x=\"300\" y=\"93\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">terraces</text><text x=\"470\" y=\"110\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">floodplain, levee,</text><text x=\"470\" y=\"123\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">oxbow lake, delta</text><line x1=\"60\" y1=\"192\" x2=\"520\" y2=\"192\" stroke=\"#2b6cb0\" stroke-width=\"1.5\" marker-end=\"url(#b)\"/><text x=\"290\" y=\"188\" font-size=\"10\" text-anchor=\"middle\" fill=\"#2b6cb0\">erosion dominant            deposition dominant</text><text x=\"34\" y=\"28\" font-size=\"10\" text-anchor=\"start\" fill=\"#222\">Source</text><text x=\"552\" y=\"152\" font-size=\"10\" text-anchor=\"end\" fill=\"#222\">Base level</text></svg>",
+          "alt": "Concave long profile of a river from source to mouth divided into upper, middle and lower courses with the landforms of each.",
+          "caption": "A graded river: vertical erosion upstream, lateral erosion mid-way, deposition near base level."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Agent",
+            "Erosional forms",
+            "Depositional forms",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Running water",
+              "V-valley, gorge, waterfall, pothole, incised meander",
+              "Alluvial fan, floodplain, levee, oxbow lake, delta",
+              "Marble Rocks gorge on the Narmada; Kosi fan; Sundarbans delta"
+            ],
+            [
+              "Groundwater",
+              "Sinkhole, lapies, uvala, polje, cave",
+              "Stalactite, stalagmite, pillar",
+              "Meghalaya caves; Borra Caves, Andhra Pradesh"
+            ],
+            [
+              "Glacier",
+              "Cirque, arete, horn, U-valley, hanging valley",
+              "Moraine, drumlin, esker, outwash plain",
+              "Gangotri and Siachen valleys; moraine-dammed lakes in Sikkim"
+            ],
+            [
+              "Wind",
+              "Deflation hollow, mushroom rock, yardang, inselberg, pediment",
+              "Barchan, seif, loess",
+              "Thar dunes near Jaisalmer; loess of northern China"
+            ],
+            [
+              "Waves",
+              "Cliff, wave-cut platform, cave, arch, stack",
+              "Beach, spit, bar, lagoon, tombolo",
+              "Chilika and Pulicat lagoons; Kerala backwaters"
+            ],
+            [
+              "Rejuvenation",
+              "Knick point, terraces, entrenched meanders",
+              "Paired terraces",
+              "Chambal ravines; Himalayan river terraces"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Davis, cycle of erosion",
+              "1899",
+              "Structure, process, stage; peneplain"
+            ],
+            [
+              "Penck, Die Morphologische Analyse",
+              "1924",
+              "Slope form reflects the rate of uplift"
+            ],
+            [
+              "King, pediplanation",
+              "1953",
+              "Semi-arid landscapes; inselbergs of the Deccan and Africa"
+            ],
+            [
+              "Hack, dynamic equilibrium",
+              "1960",
+              "Landforms adjust to process, with no fixed stages"
+            ],
+            [
+              "Model Flood Plain Zoning Bill",
+              "1975",
+              "Regulate building on active floodplains; few States have enacted it"
+            ],
+            [
+              "Sand mining guidelines",
+              "2016, 2020",
+              "District survey reports; monitoring of riverbed mining"
+            ],
+            [
+              "Coastal Regulation Zone Notification",
+              "2019",
+              "No-development zones based on the hazard line and tidal influence"
+            ],
+            [
+              "NDMA GLOF guidelines",
+              "2020",
+              "Inventory and monitoring of moraine-dammed lakes"
+            ],
+            [
+              "Majuli, Assam",
+              "2016",
+              "River-island district shrinking through bank erosion by the Brahmaputra"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Floodplain occupation",
+              "text": "Levees and encroachment put people on land the river periodically reclaims."
+            },
+            {
+              "label": "Sinking deltas",
+              "text": "Upstream dams trap sediment; the Ganga-Brahmaputra, Krishna and Godavari deltas are subsiding and eroding."
+            },
+            {
+              "label": "Sand mining",
+              "text": "Excess riverbed mining lowers beds, undermines bridges and starves beaches."
+            },
+            {
+              "label": "Glacial retreat",
+              "text": "Growing moraine-dammed lakes raise outburst-flood risk in Sikkim, Uttarakhand and Ladakh."
+            },
+            {
+              "label": "Coastal erosion",
+              "text": "Ports, seawalls and groynes interrupt longshore drift and shift erosion down-coast."
+            },
+            {
+              "label": "Ravines and desertification",
+              "text": "Gully erosion along the Chambal and Yamuna and dune advance degrade farmland."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "National Centre for Coastal Research shoreline-change atlas; CRZ 2019; MISHTI mangrove plantation (2023)."
+            },
+            {
+              "label": "Done",
+              "text": "NDMA inventory and monitoring of high-risk glacial lakes under the national GLOF mitigation programme."
+            },
+            {
+              "label": "Floodplain zoning",
+              "text": "Enact the 1975 Model Bill; map and keep the active floodplain free of permanent building."
+            },
+            {
+              "label": "Sediment management",
+              "text": "Environmental flows and sediment passes at dams so deltas receive silt."
+            },
+            {
+              "label": "Sand",
+              "text": "District survey reports, manufactured sand and satellite monitoring under the 2020 enforcement guidelines."
+            },
+            {
+              "label": "Ravine reclamation",
+              "text": "Check dams, afforestation and levelling on a watershed basis in the Chambal belt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Describe the landforms produced by running water in its erosional and depositional phases, and explain why river-built landforms are both the most productive and the most hazardous. (15 marks)",
+          "steps": [
+            "Intro: rivers are the dominant agent in humid lands; draw the long profile with three courses.",
+            "Erosional: V-valley, gorge, waterfall, potholes, incised meanders, terraces; Narmada at Bhedaghat.",
+            "Depositional: alluvial fan, floodplain, levee, oxbow, delta; Kosi fan, Ganga plain, Sundarbans.",
+            "Productive: fresh silt, flat land, groundwater; the Northern Plains feed a large share of India.",
+            "Hazardous: floods, channel shifts (Kosi), bank erosion (Majuli), delta subsidence.",
+            "Conclusion: live with the river through zoning and sediment continuity. For 10 marks: one table of landforms, then productive and hazardous in two lines each.",
+            "Diagram tip: label at least six landforms on the profile."
+          ],
+          "answer": "Rivers cut valleys upstream and build fans, plains and deltas downstream; the same deposition that makes these lands fertile keeps them flood-prone."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Describe: landforms of an agent (river, glacier, wind, waves, karst); wants erosional and depositional sets with examples and a sketch."
+            },
+            {
+              "angle": "Compare: Davis and Penck, or humid and arid landscape evolution; wants assumptions and outcomes."
+            },
+            {
+              "angle": "Explain: formation of deltas or karst topography; wants conditions required and Indian cases."
+            },
+            {
+              "angle": "Examine: human interference with fluvial or coastal processes; wants dams, sand mining, seawalls."
+            },
+            {
+              "angle": "Account for: ravines of the Chambal or lagoons of the east coast; wants process and consequence."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

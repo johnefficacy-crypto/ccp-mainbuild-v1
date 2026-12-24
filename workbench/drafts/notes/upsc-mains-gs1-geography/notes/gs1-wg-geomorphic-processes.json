@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wg-geomorphic-processes",
+  "title": "Geomorphic processes: endogenic and exogenic forces and mass movements",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Geography (World Physical Geography)",
+    "topic_id": "1036fb9f-4bd6-4dd4-90a5-f1ac61902896",
+    "microtopic_id": "cee46f59-a51f-4413-81d5-d1e1bb9e8f4a",
+    "microtopic_name": "Geomorphic processes"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 6 (Geomorphic Processes)",
+    "National Disaster Management Authority, Guidelines on Management of Landslides and Snow Avalanches (2009)",
+    "NDMA, National Landslide Risk Management Strategy (2019)",
+    "National Remote Sensing Centre (ISRO), Landslide Atlas of India (2023)"
+  ],
+  "one_line": "Endogenic forces build relief and exogenic forces wear it down; mass movements are where this contest turns into hazard, as on the Himalayan and Western Ghats slopes.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "two",
+      "prompt": "What are the two groups of geomorphic processes?",
+      "answer": "Endogenic (diastrophism and volcanism, from internal heat) and exogenic (weathering, mass wasting, erosion and deposition, driven by the sun and gravity).",
+      "section_key": "core"
+    },
+    {
+      "key": "diastrophism",
+      "prompt": "What does diastrophism include?",
+      "answer": "Orogenic (mountain building), epeirogenic (continental uplift), earthquakes and plate tectonics.",
+      "section_key": "core"
+    },
+    {
+      "key": "denudation",
+      "prompt": "What is denudation?",
+      "answer": "The combined stripping of the surface by weathering, mass wasting, erosion and transportation.",
+      "section_key": "core"
+    },
+    {
+      "key": "agents",
+      "prompt": "What separates an agent from a process?",
+      "answer": "A process is the force at work; an agent is the mobile medium (running water, glacier, wind, waves, groundwater) that removes and deposits material.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "mass",
+      "prompt": "What defines a mass movement?",
+      "answer": "Downslope transfer of debris under gravity alone; no agent carries it, though water lubricates it.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "area",
+      "prompt": "How much of India is landslide-prone?",
+      "answer": "About 0.42 million sq km, 12.6 per cent of the land area excluding snow cover (Geological Survey of India).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "atlas",
+      "prompt": "Which district tops ISRO's landslide exposure ranking?",
+      "answer": "Rudraprayag, Uttarakhand, followed by Tehri Garhwal (Landslide Atlas of India, 2023).",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Definition",
+              "text": "Geomorphic processes are the physical and chemical actions, from inside and outside the earth, that change the configuration of its surface."
+            },
+            {
+              "label": "Endogenic",
+              "text": "Driven by radioactivity, primordial heat and tidal friction; **diastrophism** and **volcanism**; they create unevenness."
+            },
+            {
+              "label": "Exogenic",
+              "text": "Driven by solar energy and gravity; **weathering, mass wasting, erosion, deposition**; together called **denudation**; they level."
+            },
+            {
+              "label": "Gradation",
+              "text": "Wearing down of relief is degradation; filling of basins is aggradation; the surface is always between the two."
+            },
+            {
+              "label": "Rule to state",
+              "text": "Relief at any place is the net result of both sets of forces acting at different rates."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Geomorphic processes and landforms: agents, erosional and depositional features\" holds the landform lists by agent; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Orogenic",
+              "Folding and faulting along narrow belts",
+              "Himalaya, Alps, Andes"
+            ],
+            [
+              "Epeirogenic",
+              "Broad vertical uplift or warping",
+              "Raised beaches of the Kathiawar and Coromandel coasts"
+            ],
+            [
+              "Weathering",
+              "In-place breakdown; prepares material",
+              "Deep red soils on peninsular granite"
+            ],
+            [
+              "Slow mass movement",
+              "Creep and solifluction, imperceptible",
+              "Tilted poles and fences on hill slopes"
+            ],
+            [
+              "Rapid mass movement",
+              "Earthflow, mudflow, debris avalanche, landslide, rockfall",
+              "Wayanad, July 2024; Malin, Pune, 2014"
+            ],
+            [
+              "Erosion and deposition",
+              "Agents with kinetic energy carry debris",
+              "Kosi fan; Sundarbans delta; Thar dunes"
+            ],
+            [
+              "Soil formation",
+              "Parent material, relief, climate, organisms, time",
+              "Laterite under alternate wet and dry tropics"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Davis, geographical cycle",
+              "1899",
+              "Landform as a function of structure, process and stage"
+            ],
+            [
+              "Penck, slope development",
+              "1924",
+              "Uplift and erosion act together, not in sequence"
+            ],
+            [
+              "Malpa landslide, Pithoragarh",
+              "1998",
+              "Early case for hazard zonation on pilgrim routes"
+            ],
+            [
+              "NDMA landslide guidelines",
+              "2009",
+              "Zonation maps, early warning, slope-safe construction"
+            ],
+            [
+              "Kedarnath disaster",
+              "2013",
+              "Cloudburst, lake breach and debris flow together"
+            ],
+            [
+              "Malin, Pune",
+              "2014",
+              "Slope cutting and land-use change on the Western Ghats"
+            ],
+            [
+              "National Landslide Risk Management Strategy",
+              "2019",
+              "Mapping, monitoring, awareness, mountain-zone regulations"
+            ],
+            [
+              "Landslide Atlas of India (ISRO)",
+              "2023",
+              "About 80,000 landslides mapped for 1998 to 2022; 147 districts ranked"
+            ],
+            [
+              "Wayanad, Kerala",
+              "2024",
+              "Debris flow at Mundakkai and Chooralmala after extreme rain"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Young, steep terrain",
+              "text": "The Himalaya is still rising; sheared rock and steep gradients make slopes inherently unstable."
+            },
+            {
+              "label": "Rainfall extremes",
+              "text": "Short, intense spells trigger debris flows; their frequency is increasing with warming."
+            },
+            {
+              "label": "Slope cutting",
+              "text": "Roads, tunnels and hydropower works remove toe support and dump muck on slopes."
+            },
+            {
+              "label": "Land-use change",
+              "text": "Plantations, quarrying and building on old slide debris, as in the Western Ghats."
+            },
+            {
+              "label": "Erosion losses",
+              "text": "Deforested catchments silt reservoirs and raise river beds downstream."
+            },
+            {
+              "label": "Warning gap",
+              "text": "Rainfall-threshold landslide forecasts are operational in only a few districts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Geological Survey of India is the nodal agency; national landslide susceptibility mapping at 1:50,000 completed for hill States."
+            },
+            {
+              "label": "Done",
+              "text": "Experimental regional landslide forecasts in the Nilgiris and Darjeeling; National Landslide Forecasting Centre at Kolkata (2024)."
+            },
+            {
+              "label": "NDMA guidelines (2009)",
+              "text": "Hazard zonation at macro and site scale before any hill project."
+            },
+            {
+              "label": "National strategy (2019)",
+              "text": "Mountain-zone regulations, carrying-capacity studies for hill towns."
+            },
+            {
+              "label": "Gadgil panel (2011)",
+              "text": "No new quarrying or construction in the most sensitive Western Ghats zones."
+            },
+            {
+              "label": "Bio-engineering",
+              "text": "Vetiver, drainage and retaining structures on cut slopes; catchment treatment to slow erosion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The earth's surface is a product of the interplay between endogenic and exogenic forces.\" Explain, and show how human action alters exogenic processes. (15 marks)",
+          "steps": [
+            "Intro: define both sets; internal heat builds, solar energy and gravity level.",
+            "Endogenic: diastrophism (Himalaya), volcanism (Deccan Traps); creates relief and potential energy.",
+            "Exogenic: weathering, mass wasting, erosion, deposition; denudation and gradation with Indian landforms.",
+            "Interplay: rising Himalaya against rapid erosion feeds the Northern Plains and Bengal fan.",
+            "Human alteration: slope cutting, deforestation, dams and sand mining speed up or starve natural processes; Malin 2014, Wayanad 2024.",
+            "Conclusion: landscapes are in dynamic balance; development must respect process rates.",
+            "For 10 marks: drop the fourth head and give two examples of human alteration."
+          ],
+          "answer": "Relief is the running balance between uplift and denudation; where humans steepen, strip or load slopes, natural processes turn into disasters."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: endogenic and exogenic forces; wants classification with landform examples."
+            },
+            {
+              "angle": "Differentiate: weathering, mass wasting and erosion; wants the role of gravity and of an agent."
+            },
+            {
+              "angle": "Examine: causes of rising landslides in the Himalaya and Western Ghats; wants natural and human triggers apart."
+            },
+            {
+              "angle": "Discuss: mass movements as hazards; wants types, examples and NDMA framework."
+            },
+            {
+              "angle": "Suggest measures: landslide risk reduction; wants zonation, warning, mountain-zone regulation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

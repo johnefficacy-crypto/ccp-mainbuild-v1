@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-ig-drainage-system-of-india",
+  "title": "Drainage system of India: Himalayan and peninsular rivers and their management",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Physical Geography of India, Human Geography, and Economic Geography",
+    "topic_id": "8be4831e-7647-4927-bc24-11040d38e4df",
+    "microtopic_id": "e8b0714d-cf85-4cbf-a859-0bcc64c820fc",
+    "microtopic_name": "Drainage system of India"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, India: Physical Environment, Chapter 3 (Drainage System)",
+    "Central Water Commission and ISRO, River Basin Atlas of India (2012)",
+    "Constitution of India, Article 262; Inter-State River Water Disputes Act, 1956; River Boards Act, 1956",
+    "National Water Development Agency, National Perspective Plan (1980)"
+  ],
+  "one_line": "Himalayan rivers are young, perennial and flood-prone; peninsular rivers are old, seasonal and stable. That contrast underlies India's floods, water disputes, pollution and the river-linking debate.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "contrast",
+      "prompt": "Give three contrasts between Himalayan and peninsular rivers.",
+      "answer": "Himalayan: antecedent, perennial (snow and rain), long with gorges and shifting courses. Peninsular: consequent, rain-fed and seasonal, in shallow fixed valleys.",
+      "section_key": "core"
+    },
+    {
+      "key": "west",
+      "prompt": "Which large peninsular rivers flow west, and why?",
+      "answer": "The Narmada and Tapi, in rift valleys between the Vindhya and Satpura; they form estuaries, not deltas.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ganga",
+      "prompt": "How large is the Ganga basin?",
+      "answer": "About 26 per cent of India's area, the largest basin, home to over 40 per cent of the population.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "a262",
+      "prompt": "What does Article 262 provide?",
+      "answer": "Parliament may provide for adjudication of inter-State river disputes and bar the jurisdiction of courts.",
+      "section_key": "core"
+    },
+    {
+      "key": "ilr",
+      "prompt": "How many links does the National Perspective Plan propose?",
+      "answer": "Thirty: 14 Himalayan and 16 peninsular; Ken-Betwa is the first under implementation.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "flood",
+      "prompt": "How much of India is flood-prone?",
+      "answer": "About 40 million hectares (Rashtriya Barh Ayog, 1980).",
+      "section_key": "issues"
+    },
+    {
+      "key": "nw",
+      "prompt": "How many national waterways are declared?",
+      "answer": "111, under the National Waterways Act, 2016; National Waterway 1 runs from Prayagraj to Haldia.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Two systems",
+              "text": "**Himalayan** (Indus, Ganga, Brahmaputra) and **Peninsular** (east-flowing Mahanadi, Godavari, Krishna, Cauvery; west-flowing Narmada, Tapi)."
+            },
+            {
+              "label": "Water divides",
+              "text": "Delhi ridge and Aravalli between the Indus and Ganga; the **Western Ghats**, the main peninsular divide."
+            },
+            {
+              "label": "Evolution",
+              "text": "Himalayan rivers predate the ranges (antecedent) and cut gorges; peninsular drainage reflects the eastward tilt of the old block."
+            },
+            {
+              "label": "Patterns",
+              "text": "Dendritic (Ganga plain), trellis (folded hills), radial (Amarkantak), centripetal (Loktak)."
+            },
+            {
+              "label": "Law",
+              "text": "Water is a **State subject** (List II, Entry 17), subject to Union power over inter-State rivers (List I, Entry 56) and **Article 262**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Drainage system of India: Himalayan and peninsular rivers\" holds river lengths, tributaries and origins; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Regime",
+              "Himalayan rivers peak in summer and monsoon; peninsular rivers shrink after October",
+              "Hydropower and irrigation need storage in the peninsula"
+            ],
+            [
+              "Floods",
+              "Aggrading, shifting channels in the plains",
+              "Kosi ('sorrow of Bihar') shifted over 100 km in two centuries; Brahmaputra in Assam"
+            ],
+            [
+              "Deltas and estuaries",
+              "East coast deltas; west coast estuaries",
+              "Sundarbans, Godavari-Krishna deltas; Narmada estuary"
+            ],
+            [
+              "Inter-State disputes",
+              "Peninsular rivers are fully allocated",
+              "Cauvery (Supreme Court, 2018), Krishna, Mahadayi, Ravi-Beas"
+            ],
+            [
+              "Transboundary",
+              "Upper or lower riparian by basin",
+              "Indus Waters Treaty, 1960; Ganga Treaty, 1996; no treaty on the Brahmaputra"
+            ],
+            [
+              "Pollution",
+              "Sewage and industrial load in middle reaches",
+              "CPCB (2022) lists 311 polluted stretches on 279 rivers"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Rashtriya Barh Ayog",
+              "1980",
+              "40 million hectares flood-prone"
+            ],
+            [
+              "National Perspective Plan",
+              "1980",
+              "Inter-basin transfer; National Water Development Agency set up in 1982"
+            ],
+            [
+              "Ganga Action Plan",
+              "1985",
+              "First river-cleaning programme"
+            ],
+            [
+              "Cauvery judgment",
+              "2018",
+              "Drinking water first; river is a national asset"
+            ],
+            [
+              "Namami Gange",
+              "2014",
+              "Integrated mission; sewage treatment, riverfront, biodiversity"
+            ],
+            [
+              "National Waterways Act",
+              "2016",
+              "111 waterways"
+            ],
+            [
+              "Dam Safety Act",
+              "2021",
+              "National and State dam safety bodies"
+            ],
+            [
+              "Ken-Betwa Link",
+              "2021",
+              "Cabinet approval; first project of the Perspective Plan"
+            ],
+            [
+              "Mihir Shah Committee",
+              "2016",
+              "River-basin approach; a National Water Commission"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Flood-drought duality",
+              "text": "North-eastern and Ganga basins flood while peninsular basins run short in the same year."
+            },
+            {
+              "label": "Sediment and embankments",
+              "text": "Embankments raise river beds and worsen breaches, as on the Kosi in 2008."
+            },
+            {
+              "label": "Slow tribunals",
+              "text": "Awards take decades and are contested; no permanent mechanism exists."
+            },
+            {
+              "label": "Pollution and low flow",
+              "text": "Abstraction leaves too little water to dilute waste; environmental flows are not secured."
+            },
+            {
+              "label": "River-linking concerns",
+              "text": "Critics cite displacement, forest loss and doubtful surplus; supporters cite flood moderation and irrigation."
+            },
+            {
+              "label": "Data secrecy",
+              "text": "Hydrological data of Himalayan rivers is classified, limiting basin planning."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Namami Gange; National River Conservation Plan; flood forecasting by the Central Water Commission at over 300 stations."
+            },
+            {
+              "label": "Done",
+              "text": "Jal Marg Vikas on National Waterway 1; Ken-Betwa Link under construction."
+            },
+            {
+              "label": "Inter-State River Water Disputes (Amendment) Bill, 2019",
+              "text": "A single permanent tribunal with fixed timelines; pending."
+            },
+            {
+              "label": "Mihir Shah Committee (2016)",
+              "text": "Manage by river basin; merge surface and groundwater agencies."
+            },
+            {
+              "label": "Flood management",
+              "text": "Floodplain zoning, wetland storage and embankment review in place of structural works alone."
+            },
+            {
+              "label": "Draft River Basin Management Bill (2018)",
+              "text": "Basin authorities for inter-State rivers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Compare the Himalayan and peninsular river systems. Critically examine the proposal to link them. (15 marks)",
+          "steps": [
+            "Intro: two systems defined by origin and regime.",
+            "Comparison (table): origin, regime, course, valley, basin size, deltas, navigability.",
+            "Why link: 'surplus' Ganga-Brahmaputra and 'deficit' peninsula; National Perspective Plan of 1980 with 30 links.",
+            "For: irrigation of about 35 million hectares, flood moderation, hydropower, navigation (NWDA).",
+            "Against: cost, displacement, forests (Panna in Ken-Betwa), changing monsoon patterns, inter-State and neighbour consent.",
+            "Alternatives: demand management, local storage, intra-basin efficiency (Mihir Shah).",
+            "Conclusion: proceed link by link on hydrological and ecological evidence. For 10 marks: comparison table plus for and against in two lines each."
+          ],
+          "answer": "Himalayan and peninsular rivers differ in age, regime and behaviour; linking them promises irrigation and flood relief but carries ecological, social and federal costs that require case-by-case appraisal."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Compare: Himalayan and peninsular rivers; wants a table and a sketch map."
+            },
+            {
+              "angle": "Critically examine: interlinking of rivers; wants benefits claimed, objections, alternatives."
+            },
+            {
+              "angle": "Account for: west-flowing rivers forming estuaries, or the shifting Kosi; wants structure and sediment."
+            },
+            {
+              "angle": "Discuss: inter-State river disputes and their resolution; wants Article 262, the 1956 Act, tribunal delays."
+            },
+            {
+              "angle": "Evaluate: river-cleaning programmes; wants Ganga Action Plan against Namami Gange."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

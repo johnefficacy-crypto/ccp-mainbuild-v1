@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wg-biogeography",
+  "title": "Biogeography: realms, biomes, hotspots and India's zones",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Geography (World Physical Geography)",
+    "topic_id": "1036fb9f-4bd6-4dd4-90a5-f1ac61902896",
+    "microtopic_id": "783a870d-9175-439d-9b4e-5dd4ff1bd6eb",
+    "microtopic_name": "Biogeography"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 16 (Biodiversity and Conservation)",
+    "Rodgers and Panwar, Planning a Wildlife Protected Area Network in India (Wildlife Institute of India, 1988)",
+    "Forest Survey of India, India State of Forest Report 2023",
+    "Convention on Biological Diversity: Kunming-Montreal Global Biodiversity Framework (2022)"
+  ],
+  "one_line": "Climate, relief and isolation decide where life occurs; India holds 7 to 8 per cent of recorded species on 2.4 per cent of land, so habitat loss here has global cost.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "realms",
+      "prompt": "Who divided the land into six zoogeographic realms?",
+      "answer": "Alfred Russel Wallace (1876), building on Sclater (1858): Palaearctic, Nearctic, Neotropical, Ethiopian, Oriental, Australian.",
+      "section_key": "core"
+    },
+    {
+      "key": "zones",
+      "prompt": "How many biogeographic zones does India have, and who classified them?",
+      "answer": "Ten zones, by Rodgers and Panwar (Wildlife Institute of India, 1988).",
+      "section_key": "core"
+    },
+    {
+      "key": "hotspot",
+      "prompt": "What are the two criteria for a biodiversity hotspot?",
+      "answer": "At least 1,500 endemic vascular plant species, and at least 70 per cent of original habitat lost (Norman Myers).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "india-hot",
+      "prompt": "Which four global hotspots touch India?",
+      "answer": "Himalaya, Indo-Burma, Western Ghats and Sri Lanka, and Sundaland (Nicobar Islands).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "gradient",
+      "prompt": "What is the latitudinal diversity gradient?",
+      "answer": "Species richness falls from the tropics to the poles: more solar energy, stable climate and longer evolutionary time near the equator.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "island",
+      "prompt": "What does island biogeography theory predict?",
+      "answer": "Species number on an island balances immigration and extinction; larger and nearer islands hold more species (MacArthur and Wilson, 1967).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "gbf",
+      "prompt": "What is the 30 by 30 target?",
+      "answer": "Kunming-Montreal Framework (2022), Target 3: conserve 30 per cent of land, inland waters and seas by 2030.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Definition",
+              "text": "Biogeography studies the distribution of plants (phytogeography) and animals (zoogeography) over space and time, and the reasons for it."
+            },
+            {
+              "label": "Controls",
+              "text": "Temperature and moisture set the biome; altitude repeats latitude; barriers (oceans, mountains) and plate movement explain isolation and endemism."
+            },
+            {
+              "label": "World frame",
+              "text": "**Six realms** (Wallace, 1876); **Wallace's Line** between Bali and Lombok separates Oriental from Australian fauna."
+            },
+            {
+              "label": "India frame",
+              "text": "**Ten biogeographic zones** (Rodgers and Panwar, 1988); one of **17 megadiverse countries**; four of **36** global hotspots."
+            },
+            {
+              "label": "Legal anchor",
+              "text": "Wild Life (Protection) Act, 1972; Biological Diversity Act, 2002 (amended 2023); Article 48A and Article 51A(g)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"World fauna and biogeography\" holds the realms, biome lists and species tables; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Latitude",
+              "Richness falls poleward",
+              "Tropical rainforest covers about 6 per cent of land but holds over half of known species"
+            ],
+            [
+              "Altitude",
+              "Zonation on a mountain mirrors latitude",
+              "Himalaya: sal forest, oak, conifer, alpine meadow, snow within 6 km of height"
+            ],
+            [
+              "Moisture",
+              "Rainfall gradient sorts forest into grassland and desert",
+              "West to east across the Deccan: thorn scrub to moist deciduous"
+            ],
+            [
+              "Isolation",
+              "Islands and old plateaus breed endemics",
+              "Western Ghats amphibians; Andaman and Nicobar endemic birds"
+            ],
+            [
+              "Plate history",
+              "Gondwana origin explains shared taxa",
+              "Indian links with Madagascar and Africa; Himalayan mixing of Palaearctic and Oriental forms"
+            ],
+            [
+              "Human",
+              "Land-use change now outweighs climate as the control",
+              "IPBES (2019): about one million species face extinction"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Wallace, The Geographical Distribution of Animals",
+              "1876",
+              "Six realms; Wallace's Line"
+            ],
+            [
+              "MacArthur and Wilson, island biogeography",
+              "1967",
+              "Why small, isolated reserves lose species; case for corridors"
+            ],
+            [
+              "Champion and Seth forest classification",
+              "1968",
+              "Sixteen forest type groups of India"
+            ],
+            [
+              "Rodgers and Panwar (WII)",
+              "1988",
+              "Ten zones, from Trans-Himalaya to Islands; basis of the protected-area network"
+            ],
+            [
+              "Myers, biodiversity hotspots",
+              "1988",
+              "1,500 endemics and 70 per cent loss; 36 hotspots today"
+            ],
+            [
+              "Gadgil panel (WGEEP)",
+              "2011",
+              "Whole Western Ghats as ecologically sensitive, in three grades"
+            ],
+            [
+              "Kasturirangan group",
+              "2013",
+              "About 37 per cent of the Western Ghats as ecologically sensitive area"
+            ],
+            [
+              "IPBES Global Assessment",
+              "2019",
+              "One million species at risk; five direct drivers of loss"
+            ],
+            [
+              "Kunming-Montreal Framework",
+              "2022",
+              "23 targets for 2030, including 30 by 30"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Habitat loss",
+              "text": "Conversion and fragmentation of forest, grassland and wetland is the first driver named by IPBES."
+            },
+            {
+              "label": "Range shifts",
+              "text": "Warming pushes species upslope and poleward; alpine and island species have nowhere to go."
+            },
+            {
+              "label": "Invasive species",
+              "text": "Lantana, Prosopis juliflora and water hyacinth displace native flora across zones."
+            },
+            {
+              "label": "Neglected biomes",
+              "text": "Grasslands, deserts and wetlands are recorded as 'wasteland' and carry little protection."
+            },
+            {
+              "label": "Islands of protection",
+              "text": "Reserves are small and unconnected, which island biogeography predicts will lose species."
+            },
+            {
+              "label": "Data gaps",
+              "text": "Many taxa, especially invertebrates and marine life, are poorly surveyed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "About 5 per cent of India's area is under national parks and sanctuaries; 18 biosphere reserves; Project Tiger (1973) and Project Elephant (1992)."
+            },
+            {
+              "label": "Done",
+              "text": "Biological Diversity Act, 2002: National Biodiversity Authority, State boards, Biodiversity Management Committees and People's Biodiversity Registers."
+            },
+            {
+              "label": "Gadgil and Kasturirangan panels",
+              "text": "Notify ecologically sensitive areas in the Western Ghats with graded land-use limits."
+            },
+            {
+              "label": "National Wildlife Action Plan 2017-2031",
+              "text": "Landscape-level planning and climate change built into wildlife management."
+            },
+            {
+              "label": "Kunming-Montreal Framework",
+              "text": "Count other effective area-based conservation measures and community reserves toward 30 by 30."
+            },
+            {
+              "label": "Corridors",
+              "text": "Secure elephant and tiger corridors so that reserves work as a network, not as islands."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The distribution of biodiversity in India is a product of its geography.\" Elaborate, and examine the threats to this pattern. (15 marks)",
+          "steps": [
+            "Intro: 2.4 per cent of world land, 7 to 8 per cent of recorded species; ten biogeographic zones (Rodgers and Panwar, 1988).",
+            "Geography as cause: latitude and monsoon gradient; Himalayan altitude zonation; peninsular isolation; islands; Gondwana history.",
+            "Pattern: four hotspots; endemism in Western Ghats, North-East and the islands; desert and Trans-Himalaya low in number but distinct.",
+            "Threats: habitat fragmentation, invasives, range shifts with warming, neglect of grassland and wetland.",
+            "Response: protected-area network, Biological Diversity Act 2002, ecologically sensitive areas, corridors, 30 by 30.",
+            "Conclusion: conservation planned by zone and landscape protects the pattern, not just single species.",
+            "For 10 marks: merge 'cause' and 'pattern' into one table-style head and give three threats."
+          ],
+          "answer": "India's relief, climate gradients and isolation created its zones and hotspots; fragmentation and warming now threaten that pattern, so conservation must work at landscape scale."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Elaborate: how physical geography explains biodiversity distribution; wants controls matched to Indian regions."
+            },
+            {
+              "angle": "Examine: why hotspots are concentrated in the tropics and on mountains; wants gradient, endemism, Myers' criteria."
+            },
+            {
+              "angle": "Discuss: impact of climate change on biomes and species ranges; wants upslope shift, coral and alpine examples."
+            },
+            {
+              "angle": "Compare: Gadgil and Kasturirangan approaches to the Western Ghats; wants both positions stated without verdict."
+            },
+            {
+              "angle": "Suggest measures: conserving beyond protected areas; wants corridors, community reserves, 30 by 30."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

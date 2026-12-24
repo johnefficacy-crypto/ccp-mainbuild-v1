@@ -1,0 +1,339 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wg-geology",
+  "title": "Geology: rocks, the geological time scale and India's rock systems",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Geography (World Physical Geography)",
+    "topic_id": "1036fb9f-4bd6-4dd4-90a5-f1ac61902896",
+    "microtopic_id": "40521038-bf2f-4cc8-93b5-6c94e4bd3999",
+    "microtopic_name": "Geology"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 5 (Minerals and Rocks) and Chapter 2 (Origin and Evolution of the Earth)",
+    "NCERT Class XI, India: Physical Environment, Chapter 2 (Structure and Physiography)",
+    "Geological Survey of India, Geology and Mineral Resources of India",
+    "International Commission on Stratigraphy, International Chronostratigraphic Chart"
+  ],
+  "one_line": "Rock type and age decide relief, soil and minerals: India's Dharwar rocks hold metals, Gondwana holds coal, the Deccan Traps give black soil and the Tertiary holds oil.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "families",
+      "prompt": "Name the three rock families by origin.",
+      "answer": "Igneous (cooled magma), sedimentary (deposited and lithified) and metamorphic (changed by heat and pressure).",
+      "section_key": "core"
+    },
+    {
+      "key": "dharwar",
+      "prompt": "Which rock system holds most of India's metallic minerals?",
+      "answer": "The Dharwar system (iron ore, manganese, gold, copper), with the Archaean gneisses.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "gondwana",
+      "prompt": "Which system holds about 98 per cent of India's coal?",
+      "answer": "The Gondwana system, in the Damodar, Son, Mahanadi and Godavari valleys.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "deccan",
+      "prompt": "When did the Deccan Traps form, and what soil do they give?",
+      "answer": "Fissure eruptions at the end of the Cretaceous, about 66 million years ago; basalt weathers to black cotton soil (regur).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "tertiary",
+      "prompt": "Where is India's petroleum found, geologically?",
+      "answer": "In Tertiary sedimentary basins: Assam, Gujarat, Mumbai offshore, Krishna-Godavari and Cauvery.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "meghalayan",
+      "prompt": "What is the Meghalayan Age?",
+      "answer": "The latest age of the Holocene, from 4,200 years ago, defined in a stalagmite from Mawmluh Cave, Meghalaya (ratified 2018).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "gsi",
+      "prompt": "When was the Geological Survey of India founded?",
+      "answer": "In 1851, first to find coal for the railways.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rocks",
+              "text": "**Igneous** (intrusive granite, extrusive basalt), **sedimentary** (sandstone, limestone, coal) and **metamorphic** (gneiss, schist, marble, slate)."
+            },
+            {
+              "label": "Rock cycle",
+              "text": "Each family converts to the others through weathering, burial, heat, pressure and melting."
+            },
+            {
+              "label": "Time scale",
+              "text": "Eons, eras, periods, epochs; earth about **4.6 billion** years old; we live in the Holocene epoch of the Quaternary."
+            },
+            {
+              "label": "Indian classification",
+              "text": "Archaean, Purana (Cuddapah, Vindhyan), Dravidian (Palaeozoic) and Aryan (Gondwana to Recent) groups."
+            },
+            {
+              "label": "Three units",
+              "text": "Old stable Peninsular block, young folded Himalaya, and the Indo-Ganga-Brahmaputra alluvial trough between them."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Minerals and rocks: rock families, the rock cycle and India's rock systems\" holds rock and mineral properties and the full system table; this sheet keeps only what an answer needs."
+        },
+        {
+          "type": "svg_figure",
+          "key": "rockcycle",
+          "svg": "<svg viewBox=\"0 0 520 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rock cycle\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker><marker id=\"b\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2b6cb0\"/></marker><marker id=\"c\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#c05621\"/></marker></defs><rect x=\"200\" y=\"14\" width=\"120\" height=\"40\" rx=\"5\" fill=\"#fbeadf\" stroke=\"#555\"/><text x=\"260.0\" y=\"32.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">Igneous</text><text x=\"260.0\" y=\"47.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">from magma</text><rect x=\"380\" y=\"150\" width=\"126\" height=\"40\" rx=\"5\" fill=\"#e6eef7\" stroke=\"#555\"/><text x=\"443.0\" y=\"168.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">Sedimentary</text><text x=\"443.0\" y=\"183.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">layered</text><rect x=\"14\" y=\"150\" width=\"126\" height=\"40\" rx=\"5\" fill=\"#eeeeee\" stroke=\"#555\"/><text x=\"77.0\" y=\"168.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">Metamorphic</text><text x=\"77.0\" y=\"183.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">recrystallised</text><rect x=\"210\" y=\"100\" width=\"100\" height=\"34\" rx=\"5\" fill=\"#fbeadf\" stroke=\"#555\"/><text x=\"260.0\" y=\"121.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">Magma</text><line x1=\"320\" y1=\"40\" x2=\"440\" y2=\"148\" stroke=\"#2b6cb0\" stroke-width=\"1.5\" marker-end=\"url(#b)\"/><text x=\"448\" y=\"90\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">weathering, erosion,</text><text x=\"448\" y=\"103\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">lithification</text><line x1=\"378\" y1=\"172\" x2=\"144\" y2=\"172\" stroke=\"#555\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"260\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">heat and pressure</text><line x1=\"80\" y1=\"148\" x2=\"208\" y2=\"122\" stroke=\"#c05621\" stroke-width=\"1.5\" marker-end=\"url(#c)\"/><text x=\"92\" y=\"118\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">melting</text><line x1=\"260\" y1=\"100\" x2=\"260\" y2=\"56\" stroke=\"#c05621\" stroke-width=\"1.5\" marker-end=\"url(#c)\"/><text x=\"232\" y=\"82\" font-size=\"10\" text-anchor=\"end\" fill=\"#222\">cooling</text></svg>",
+          "alt": "Igneous, sedimentary and metamorphic rock boxes linked by arrows through weathering, heat and pressure, melting and cooling.",
+          "caption": "Any rock can become any other; draw the cycle when asked how rocks or minerals form."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Rock system",
+            "Nature",
+            "Where",
+            "Resource"
+          ],
+          "rows": [
+            [
+              "Archaean gneiss",
+              "Oldest basement, the 'fundamental complex'",
+              "Bundelkhand and Bengal gneiss; foundation of the shield",
+              "Building stone"
+            ],
+            [
+              "Dharwar",
+              "First metamorphosed sediments",
+              "Karnataka, Jharkhand, Odisha, Aravalli",
+              "Iron ore, manganese, gold, copper"
+            ],
+            [
+              "Cuddapah and Vindhyan",
+              "Unfossiliferous to early-fossil sediments",
+              "Andhra Pradesh; Malwa to Bihar",
+              "Limestone, sandstone, Panna diamonds"
+            ],
+            [
+              "Gondwana",
+              "River deposits in rift troughs",
+              "Damodar, Mahanadi, Godavari valleys",
+              "About 98 per cent of coal"
+            ],
+            [
+              "Deccan Traps",
+              "Flood basalt, stepped plateau",
+              "Maharashtra, Malwa, Kathiawar",
+              "Black soil; basalt for construction"
+            ],
+            [
+              "Tertiary",
+              "Himalayan uplift and marine basins",
+              "Assam, Gujarat, offshore basins",
+              "Petroleum, natural gas, lignite"
+            ],
+            [
+              "Quaternary",
+              "Alluvium and recent deposits",
+              "Northern Plains, deltas, Thar",
+              "Fertile soil, groundwater, placer sands"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Geological Survey of India",
+              "1851",
+              "Second oldest survey organisation in the country; national mapping agency for geology"
+            ],
+            [
+              "Mines and Minerals (Development and Regulation) Act",
+              "1957",
+              "Legal frame; amended 2015 (auctions) and 2023 (critical minerals)"
+            ],
+            [
+              "Deccan Traps eruption",
+              "about 66 million years ago",
+              "Link to the end-Cretaceous extinction debate; Réunion hotspot"
+            ],
+            [
+              "Lonar crater",
+              "about 50,000 years old",
+              "Meteorite impact in basalt; Ramsar site since 2020"
+            ],
+            [
+              "National Mineral Exploration Policy",
+              "2016",
+              "Baseline geoscience data and private exploration"
+            ],
+            [
+              "Meghalayan Age",
+              "2018",
+              "Indian site in the global time scale; marks a 4,200-year drought event"
+            ],
+            [
+              "National Geoscience Data Repository",
+              "2023",
+              "Single portal for exploration data"
+            ],
+            [
+              "Anthropocene proposal",
+              "2024",
+              "Formal epoch status not approved by the International Union of Geological Sciences"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Mineral-forest overlap",
+              "text": "Dharwar and Gondwana belts coincide with dense forest and Scheduled Areas, so mining meets ecological and social limits."
+            },
+            {
+              "label": "Uneven endowment",
+              "text": "The alluvial plains and the Himalaya are poor in metallic minerals; the eastern plateau holds most."
+            },
+            {
+              "label": "Exploration deficit",
+              "text": "Only a part of the obvious geological potential area has been explored in detail, mostly to shallow depth."
+            },
+            {
+              "label": "Fragile young rocks",
+              "text": "Himalayan sedimentary and metamorphic rocks are sheared and landslide-prone; projects often ignore this."
+            },
+            {
+              "label": "Geoheritage at risk",
+              "text": "Fossil parks, columnar basalts and caves lack a specific protection law."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "GSI baseline mapping at 1:50,000 scale; National Mineral Exploration Trust funded by a levy on royalty (2015)."
+            },
+            {
+              "label": "Done",
+              "text": "MMDR Amendment Act, 2023 opened exploration licences for deep-seated and critical minerals."
+            },
+            {
+              "label": "National Mineral Policy (2019)",
+              "text": "Exclusive mining zones, inter-generational equity and a long-term export-import policy for minerals."
+            },
+            {
+              "label": "Draft Geo-heritage Sites and Geo-relics Bill (2022)",
+              "text": "Statutory protection for geological monuments; yet to be enacted."
+            },
+            {
+              "label": "Hazard-informed planning",
+              "text": "Use geological and slope maps before siting Himalayan roads, tunnels and dams."
+            },
+            {
+              "label": "District Mineral Foundation (2015)",
+              "text": "Share of royalty for mining-affected people and areas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Explain how the geological structure of India has influenced the distribution of its mineral resources and soils. (15 marks)",
+          "steps": [
+            "Intro: three geological units; rock systems from Archaean to Quaternary.",
+            "Metallic minerals: Dharwar and Archaean rocks of the Chotanagpur, Odisha and Karnataka plateaus (iron ore, manganese, gold).",
+            "Fuel minerals: Gondwana troughs, about 98 per cent of coal; Tertiary basins, petroleum and lignite.",
+            "Soils: Deccan basalt to black soil; old crystalline rocks to red soil; Quaternary alluvium in the plains; laterite on leached plateaus.",
+            "Consequences: mineral-rich east and poor plains; industry follows the mineral belt; overlap with forest and tribal areas.",
+            "Conclusion: geology sets the resource map; policy decides how fairly and sustainably it is used.",
+            "For 10 marks: one table of rock system, region and resource, then two lines of consequence."
+          ],
+          "answer": "India's old peninsular rocks carry its metals and coal, its young basins carry oil and its alluvium carries farming, so geology underlies the regional pattern of resources."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: link between rock systems and minerals; wants system, region, mineral in order."
+            },
+            {
+              "angle": "Discuss: significance of the Gondwana system or the Deccan Traps; wants origin, extent, economic value."
+            },
+            {
+              "angle": "Account for: mineral poverty of the Northern Plains and Himalaya; wants alluvial cover and young, disturbed rocks."
+            },
+            {
+              "angle": "Examine: need to protect geoheritage; wants named sites and the pending Bill."
+            },
+            {
+              "angle": "Comment: geology and hazard in the Himalaya; wants fragile lithology linked to landslides."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

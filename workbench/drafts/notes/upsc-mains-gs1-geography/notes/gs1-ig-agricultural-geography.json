@@ -1,0 +1,347 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-ig-agricultural-geography",
+  "title": "Agricultural geography of India: regions, cropping patterns and change",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Physical Geography of India, Human Geography, and Economic Geography",
+    "topic_id": "8be4831e-7647-4927-bc24-11040d38e4df",
+    "microtopic_id": "c5a88fcd-8bda-41a1-8ab7-f8c3d7ea8037",
+    "microtopic_name": "Agricultural geography"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, India: People and Economy, Chapter 5 (Land Resources and Agriculture)",
+    "Planning Commission, Agro-Climatic Regional Planning: An Overview (1989)",
+    "Department of Agriculture and Farmers Welfare, Agricultural Statistics at a Glance; Agriculture Census 2015-16",
+    "National Commission on Farmers (M. S. Swaminathan), Fifth Report (2006); Committee on Doubling Farmers' Income (Ashok Dalwai), 2018"
+  ],
+  "one_line": "India's cropping pattern follows rainfall, soil and irrigation, but price support and assured procurement have pulled rice and wheat into water-short regions; diversification by agro-climatic zone is the standing remedy.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "seasons",
+      "prompt": "Name the three cropping seasons with one crop each.",
+      "answer": "Kharif (June to September: rice, cotton), rabi (October to March: wheat, gram, mustard), zaid (April to June: fodder, melons).",
+      "section_key": "core"
+    },
+    {
+      "key": "zones",
+      "prompt": "How many agro-climatic zones did the Planning Commission identify?",
+      "answer": "Fifteen, in 1989; ICAR's National Bureau of Soil Survey maps twenty agro-ecological regions.",
+      "section_key": "core"
+    },
+    {
+      "key": "holding",
+      "prompt": "What is the average size of an operational holding?",
+      "answer": "1.08 hectares (Agriculture Census 2015-16); about 86 per cent of holdings are small and marginal, under 2 hectares.",
+      "section_key": "issues"
+    },
+    {
+      "key": "gr",
+      "prompt": "Where and when did the Green Revolution begin?",
+      "answer": "In 1966-67 with high-yielding wheat, then rice, in Punjab, Haryana and western Uttar Pradesh, on assured irrigation.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "intensity",
+      "prompt": "What is cropping intensity?",
+      "answer": "Gross cropped area divided by net sown area, times 100; about 155 per cent for India.",
+      "section_key": "core"
+    },
+    {
+      "key": "msp",
+      "prompt": "What did the Swaminathan Commission recommend on prices?",
+      "answer": "A minimum support price at least 50 per cent above the weighted average cost of production (C2).",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "rainfed",
+      "prompt": "How much of the net sown area is rain-fed?",
+      "answer": "Roughly half; it grows most of the country's pulses, oilseeds and coarse cereals.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Scope",
+              "text": "Agricultural geography explains what is grown where, and why, from physical factors (rain, temperature, soil, relief) and human ones (irrigation, holdings, prices, markets)."
+            },
+            {
+              "label": "Land",
+              "text": "Net sown area about **140 million hectares**, close to its limit; growth must come from yield and cropping intensity."
+            },
+            {
+              "label": "Types of farming",
+              "text": "Subsistence and commercial; wet and dry; intensive, extensive, plantation, mixed and shifting (jhum)."
+            },
+            {
+              "label": "Regionalisation",
+              "text": "**Fifteen agro-climatic zones** (1989) for planning; crop regions by the first-ranking crop."
+            },
+            {
+              "label": "Models",
+              "text": "Von Thuenen's rings (distance from market) and Whittlesey's thirteen world agricultural regions (1936)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Land resources and agriculture: land use, seasons and crops\" holds land-use categories and crop-by-crop conditions; this sheet keeps only what an answer needs."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "foodgrain",
+              "claim": "Total foodgrain production, 2024-25",
+              "value": "About 354 million tonnes (third advance estimate), a record",
+              "as_of": "2025-05-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "agri-work",
+              "claim": "Share of workers in agriculture (usual status)",
+              "value": "About 46 per cent in 2023-24",
+              "as_of": "2024-09-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Periodic Labour Force Survey, Ministry of Statistics and Programme Implementation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Crop",
+            "Conditions",
+            "Leading regions"
+          ],
+          "rows": [
+            [
+              "Rice",
+              "Over 100 cm rain or irrigation; alluvial and deltaic soils",
+              "West Bengal, Uttar Pradesh, Punjab, Andhra Pradesh, Tamil Nadu deltas"
+            ],
+            [
+              "Wheat",
+              "Cool winter, 50 to 75 cm or irrigation",
+              "Uttar Pradesh, Madhya Pradesh, Punjab, Haryana, Rajasthan"
+            ],
+            [
+              "Millets and pulses",
+              "Dry farming under 75 cm; red and black soils",
+              "Rajasthan (bajra), Karnataka (ragi), Madhya Pradesh and Maharashtra (pulses)"
+            ],
+            [
+              "Cotton",
+              "Black soil, 50 to 100 cm, 210 frost-free days",
+              "Gujarat, Maharashtra, Telangana"
+            ],
+            [
+              "Sugarcane",
+              "Hot, irrigated; long season",
+              "Uttar Pradesh by area; Maharashtra and Karnataka by yield and recovery"
+            ],
+            [
+              "Plantation crops",
+              "Hill slopes, heavy rain",
+              "Tea in Assam and Darjeeling; coffee in Karnataka; rubber in Kerala"
+            ],
+            [
+              "Oilseeds",
+              "Rain-fed, mostly rabi and kharif margins",
+              "Mustard in Rajasthan; soybean in Madhya Pradesh; groundnut in Gujarat"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Green Revolution",
+              "1966-67",
+              "Yield gains concentrated in irrigated north-west"
+            ],
+            [
+              "Agro-climatic regional planning",
+              "1989",
+              "Fifteen zones; plan by resource base, not State line"
+            ],
+            [
+              "National Commission on Farmers",
+              "2004 to 2006",
+              "C2 plus 50 per cent; farmer-centred policy"
+            ],
+            [
+              "Bringing Green Revolution to Eastern India",
+              "2010",
+              "Rice in the water-rich east"
+            ],
+            [
+              "Shanta Kumar Committee",
+              "2015",
+              "Only about 6 per cent of farmers sold to procurement agencies"
+            ],
+            [
+              "Dalwai Committee",
+              "2018",
+              "Diversify to horticulture, livestock; post-harvest value"
+            ],
+            [
+              "International Year of Millets",
+              "2023",
+              "'Shree Anna'; climate-resilient cereals for dry zones"
+            ],
+            [
+              "National Mission on Natural Farming",
+              "2024",
+              "Chemical-free clusters with ₹2,481 crore outlay"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Crop-water mismatch",
+              "text": "Paddy in Punjab and sugarcane in Maharashtra draw down aquifers; price and procurement signals outweigh ecology."
+            },
+            {
+              "label": "Small holdings",
+              "text": "Fragmentation limits mechanisation and bargaining power."
+            },
+            {
+              "label": "Rain dependence",
+              "text": "Half the sown area has no assured irrigation; yields swing with the monsoon."
+            },
+            {
+              "label": "Regional imbalance",
+              "text": "Eastern India has water and fertile soil but low productivity; the north-west has plateaued."
+            },
+            {
+              "label": "Import gaps",
+              "text": "India imports over half of its edible oil and some pulses despite large area under both."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "PM Krishi Sinchayee Yojana (2015) for micro-irrigation; Soil Health Cards (2015); e-NAM (2016); PM Fasal Bima Yojana (2016)."
+            },
+            {
+              "label": "Done",
+              "text": "National Mission on Edible Oils (oil palm 2021, oilseeds 2024) and higher support prices for pulses and millets."
+            },
+            {
+              "label": "Swaminathan Commission",
+              "text": "Assured remunerative price, credit and insurance; conserve prime farmland."
+            },
+            {
+              "label": "Dalwai Committee",
+              "text": "Shift from production to income: diversification, farmer producer organisations, storage and processing."
+            },
+            {
+              "label": "Agro-climatic planning",
+              "text": "Move water-intensive crops to the east; millets, pulses and oilseeds in dry zones."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Direct benefit transfer for crop diversification in over-exploited blocks; reform of power and water pricing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The cropping pattern of India is shaped less by agro-climatic suitability than by policy.\" Examine. (15 marks)",
+          "steps": [
+            "Intro: cropping pattern defined; fifteen agro-climatic zones as the natural template.",
+            "Physical basis: rainfall, soil and temperature explain rice in the east, millets on the plateau, cotton on black soil.",
+            "Policy pull: Green Revolution inputs, support prices, procurement, free power; rice-wheat in Punjab, sugarcane in Maharashtra.",
+            "Costs: falling water tables, stubble burning, neglect of pulses and oilseeds, eastern under-use (Shanta Kumar 2015).",
+            "Counter-view: policy secured food self-sufficiency; farmers respond rationally to assured markets.",
+            "Way forward: price and procurement signals aligned to zones; millets, natural farming, micro-irrigation (Dalwai 2018).",
+            "Conclusion: realign incentives with ecology. For 10 marks: merge the cost and counter-view heads."
+          ],
+          "answer": "Nature sets the broad crop map, but input subsidy and procurement have redrawn it in the north-west and west; aligning incentives with agro-climatic zones would restore the fit."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: role of policy against physical factors in cropping patterns; wants both, with regional cases."
+            },
+            {
+              "angle": "Discuss: impact of the Green Revolution on regions and ecology; wants gains and costs with data."
+            },
+            {
+              "angle": "Account for: shift of rice to Punjab or of sugar mills to the south; wants irrigation, price, recovery."
+            },
+            {
+              "angle": "Suggest measures: crop diversification; wants committee recommendations and schemes."
+            },
+            {
+              "angle": "Explain: agro-climatic regional planning and its relevance; wants the 1989 zones and present use."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

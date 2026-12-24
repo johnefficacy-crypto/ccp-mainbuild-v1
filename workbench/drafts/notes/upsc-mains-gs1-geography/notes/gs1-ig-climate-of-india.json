@@ -1,0 +1,330 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-ig-climate-of-india",
+  "title": "Climate of India: monsoon mechanism, variability and change",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Physical Geography of India, Human Geography, and Economic Geography",
+    "topic_id": "8be4831e-7647-4927-bc24-11040d38e4df",
+    "microtopic_id": "8e336c8b-f53d-40ad-9534-1b04929a3d69",
+    "microtopic_name": "Climate of India"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, India: Physical Environment, Chapter 4 (Climate)",
+    "India Meteorological Department, Monsoon FAQ; revised onset and withdrawal dates (2020); long period average (2022)",
+    "Ministry of Earth Sciences, Assessment of Climate Change over the Indian Region (2020)",
+    "National Disaster Management Authority, Guidelines for Preparation of Action Plan: Prevention and Management of Heat Wave (2019)"
+  ],
+  "one_line": "India's climate is monsoonal: about three-quarters of annual rain falls from June to September, and its uneven spread in space and time governs farming, water and disaster risk.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "share",
+      "prompt": "What share of annual rain comes from the south-west monsoon?",
+      "answer": "About 75 per cent, in June to September.",
+      "section_key": "core"
+    },
+    {
+      "key": "lpa",
+      "prompt": "What is the long period average of monsoon rainfall?",
+      "answer": "87 cm for 1971 to 2020; 96 to 104 per cent of it is 'normal'.",
+      "section_key": "core"
+    },
+    {
+      "key": "onset",
+      "prompt": "What are the normal onset and withdrawal dates?",
+      "answer": "Onset over Kerala 1 June; whole country by 8 July; withdrawal from north-west India begins 17 September.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "branches",
+      "prompt": "Name the two branches of the monsoon.",
+      "answer": "The Arabian Sea branch and the Bay of Bengal branch; they meet over the Ganga plain.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "break",
+      "prompt": "What is a break in the monsoon?",
+      "answer": "A dry spell when the trough shifts to the Himalayan foothills; rain there and in Tamil Nadu, none over the plains.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ne",
+      "prompt": "Which region gets most of its rain from the north-east monsoon?",
+      "answer": "Coastal Tamil Nadu, in October to December; nearly half of the State's annual rain.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "warming",
+      "prompt": "How much has India warmed?",
+      "answer": "About 0.7°C between 1901 and 2018 (Ministry of Earth Sciences, 2020).",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Type",
+              "text": "Tropical monsoon climate, unified by the seasonal reversal of winds but with large regional contrast."
+            },
+            {
+              "label": "Controls",
+              "text": "Latitude (Tropic of Cancer), the **Himalaya** as a barrier, distance from the sea, altitude, relief, and upper-air circulation."
+            },
+            {
+              "label": "Four seasons (IMD)",
+              "text": "Cold weather, hot weather, south-west monsoon, retreating monsoon."
+            },
+            {
+              "label": "Mechanism",
+              "text": "Shift of the **ITCZ** to the Ganga plain; heating of **Tibet**; withdrawal of the westerly jet; **Tropical Easterly Jet**; Mascarene High and Somali jet; ENSO and IOD as modulators."
+            },
+            {
+              "label": "Theories",
+              "text": "Thermal (Halley, 1686), dynamic or ITCZ shift (Flohn), and the modern jet-stream and coupled ocean-atmosphere view."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Climate of India: monsoon mechanism, seasons and rainfall\" holds season-wise facts, local winds and IMD terms; this sheet keeps only what an answer needs."
+        },
+        {
+          "type": "svg_figure",
+          "key": "monsoon",
+          "svg": "<svg viewBox=\"0 0 600 210\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Mechanism of the south-west monsoon\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker><marker id=\"b\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2b6cb0\"/></marker><marker id=\"c\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#c05621\"/></marker></defs><line x1=\"20\" y1=\"170\" x2=\"580\" y2=\"170\" stroke=\"#555\" stroke-width=\"2\"/><polygon points=\"430,170 455,95 475,120 500,80 560,80 560,170\" fill=\"#eeeeee\" stroke=\"#555\"/><text x=\"505\" y=\"72\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">Tibetan Plateau: heat source</text><text x=\"442\" y=\"88\" font-size=\"10\" text-anchor=\"end\" fill=\"#222\">Himalaya</text><circle cx=\"70\" cy=\"150\" r=\"16\" fill=\"#e6eef7\" stroke=\"#2b6cb0\"/><text x=\"70\" y=\"154\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">H</text><text x=\"70\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">Mascarene High, 30°S</text><circle cx=\"390\" cy=\"150\" r=\"16\" fill=\"#fbeadf\" stroke=\"#c05621\"/><text x=\"390\" y=\"154\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">L</text><text x=\"385\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">Monsoon trough (ITCZ)</text><line x1=\"215\" y1=\"60\" x2=\"215\" y2=\"170\" stroke=\"#555\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"215\" y=\"200\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">Equator</text><line x1=\"90\" y1=\"140\" x2=\"205\" y2=\"110\" stroke=\"#2b6cb0\" stroke-width=\"2\" marker-end=\"url(#b)\"/><text x=\"140\" y=\"106\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">SE trades</text><line x1=\"225\" y1=\"108\" x2=\"368\" y2=\"140\" stroke=\"#c05621\" stroke-width=\"2\" marker-end=\"url(#c)\"/><text x=\"300\" y=\"106\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">turn right: SW monsoon</text><line x1=\"540\" y1=\"40\" x2=\"250\" y2=\"40\" stroke=\"#555\" stroke-width=\"2\" marker-end=\"url(#a)\"/><text x=\"390\" y=\"30\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">Tropical Easterly Jet aloft</text></svg>",
+          "alt": "Section from the southern Indian Ocean to Tibet: winds leave the Mascarene High, cross the equator, turn south-westerly and flow into the monsoon trough, with an easterly jet aloft.",
+          "caption": "Draw high to low: trades cross the equator, Coriolis turns them south-westerly, the trough and the heated plateau draw them in."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Onset and advance",
+              "Burst over Kerala, then two branches",
+              "1 June to 8 July; delay shortens the sowing window"
+            ],
+            [
+              "Spatial spread",
+              "Orographic control",
+              "Over 250 cm on the Western Ghats and Meghalaya; under 25 cm in west Rajasthan and Ladakh"
+            ],
+            [
+              "Breaks and active spells",
+              "Position of the monsoon trough",
+              "Long breaks in July or August cause drought even in a 'normal' year"
+            ],
+            [
+              "Hot-weather storms",
+              "Local convective rain before the monsoon",
+              "Kalbaisakhi in Bengal; mango showers in Kerala; loo in the north"
+            ],
+            [
+              "Winter",
+              "Western disturbances; north-east monsoon",
+              "Rabi rain in Punjab; snow in the Himalaya; rain on the Coromandel coast"
+            ],
+            [
+              "Variability",
+              "Highest where rain is least",
+              "Coefficient of variation above 50 per cent in west Rajasthan"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Halley's thermal theory",
+              "1686",
+              "Differential heating of land and sea"
+            ],
+            [
+              "Koeppen's types for India",
+              "1918",
+              "Amw, Aw, As, BShw, BWhw, Cwg, Dfc, E"
+            ],
+            [
+              "National Monsoon Mission",
+              "2012",
+              "Dynamical seasonal and extended-range forecasts"
+            ],
+            [
+              "Revised monsoon dates",
+              "2020",
+              "Onset in Kerala unchanged; withdrawal starts 17 September, not 1 September"
+            ],
+            [
+              "Assessment of Climate Change over the Indian Region",
+              "2020",
+              "Monsoon rain fell about 6 per cent from 1951 to 2015; extremes increased"
+            ],
+            [
+              "NDMA heat-wave guidelines",
+              "2019",
+              "Heat Action Plans at State and city level"
+            ],
+            [
+              "Record year",
+              "2024",
+              "Warmest year for India in IMD's series since 1901"
+            ],
+            [
+              "Mission Mausam",
+              "2024",
+              "₹2,000 crore for observation and modelling"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Concentration",
+              "text": "Most rain falls in about a hundred hours spread over a few weeks; run-off is lost without storage."
+            },
+            {
+              "label": "Changing character",
+              "text": "Fewer moderate rain days and more very heavy events, especially over central India."
+            },
+            {
+              "label": "Heat",
+              "text": "Longer and more intense heatwaves in the north-west, centre and east coast; humid heat is rising."
+            },
+            {
+              "label": "Agricultural exposure",
+              "text": "About half of sown area is rain-fed; onset delay and breaks cut kharif output."
+            },
+            {
+              "label": "Regional shifts",
+              "text": "Wetter west Rajasthan and Gujarat, drier parts of the North-East and Ganga plain in recent decades."
+            },
+            {
+              "label": "Forecast use",
+              "text": "Block-level forecasts exist but do not always reach farmers in usable form."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "IMD's two-stage seasonal forecast, block-level agromet advisories and impact-based warnings."
+            },
+            {
+              "label": "Done",
+              "text": "NAPCC (2008) and State plans; National Innovations in Climate Resilient Agriculture (2011)."
+            },
+            {
+              "label": "Mission Mausam (2024)",
+              "text": "Denser radar and upper-air network; better nowcasts of extreme rain."
+            },
+            {
+              "label": "NDMA (2019)",
+              "text": "Heat Action Plans with local thresholds, on the Ahmedabad model of 2013."
+            },
+            {
+              "label": "Water",
+              "text": "Catch the Rain campaign (2021) and watershed works to store concentrated rainfall."
+            },
+            {
+              "label": "Agriculture",
+              "text": "Contingency crop plans, short-duration varieties and insurance tied to weather triggers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Explain the mechanism of the south-west monsoon and account for the spatial and temporal variability of rainfall in India. (15 marks)",
+          "steps": [
+            "Intro: monsoon as seasonal wind reversal; 75 per cent of rain in four months; average 87 cm.",
+            "Mechanism: ITCZ shift, Tibetan heating, jet withdrawal, easterly jet, cross-equatorial flow; draw the section.",
+            "Spatial variability: two branches; orography (Western Ghats, Meghalaya); rain shadow; decline up the Ganga plain; Thar.",
+            "Temporal variability: onset and withdrawal dates, breaks, depressions; ENSO and IOD between years.",
+            "Change: fewer rain days, more extremes, 0.7°C warming (MoES 2020).",
+            "Consequences: kharif risk, floods and droughts in the same season.",
+            "Conclusion: manage variability through forecasts and storage. For 10 marks: drop the change head."
+          ],
+          "answer": "The monsoon results from the seasonal shift of pressure and wind systems; relief and the monsoon trough spread its rain unevenly, and warming is making that rain more erratic."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: monsoon mechanism; wants classical and modern factors with a diagram."
+            },
+            {
+              "angle": "Account for: rainfall distribution or a regional anomaly (Tamil Nadu winter rain, Thar aridity); wants specific causes."
+            },
+            {
+              "angle": "Discuss: breaks in the monsoon and their effect on agriculture; wants trough position and examples."
+            },
+            {
+              "angle": "Examine: changing rainfall and temperature patterns; wants MoES 2020 findings."
+            },
+            {
+              "angle": "Evaluate: heat-wave preparedness; wants NDMA guidelines and gaps."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

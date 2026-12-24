@@ -1,0 +1,336 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wg-industrial-localization-parameters",
+  "title": "Industrial location: factors, theory and shifting patterns",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Geography (World Physical Geography)",
+    "topic_id": "1036fb9f-4bd6-4dd4-90a5-f1ac61902896",
+    "microtopic_id": "fb2ac120-869c-4f06-a14c-f2fc64c1485c",
+    "microtopic_name": "Industrial localization parameters"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Fundamentals of Human Geography, Chapter 6 (Secondary Activities)",
+    "NCERT Class XII, India: People and Economy, Chapter 8 (Manufacturing Industries)",
+    "Alfred Weber, Theory of the Location of Industries (1909)",
+    "Department for Promotion of Industry and Internal Trade: National Industrial Corridor Development Programme; Production Linked Incentive scheme documents"
+  ],
+  "one_line": "Industry locates where total cost is least; the pull has moved from raw material and coal to ports, markets, skills and policy, which explains coastal steel and footloose technology clusters.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "weber",
+      "prompt": "What is Weber's material index?",
+      "answer": "Weight of localised raw material divided by weight of the finished product; above 1 pulls the plant to the raw material.",
+      "section_key": "core"
+    },
+    {
+      "key": "factors",
+      "prompt": "List the classical location factors.",
+      "answer": "Raw material, power, labour, market, transport, capital, water, and government policy; agglomeration economies add to them.",
+      "section_key": "core"
+    },
+    {
+      "key": "footloose",
+      "prompt": "What is a footloose industry?",
+      "answer": "One not tied to raw material or market by weight: light, high-value products, small plants, skilled labour; electronics and software.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "freight",
+      "prompt": "What was the Freight Equalisation Policy?",
+      "answer": "From 1952 to 1993 it equalised rail freight for coal, steel and cement nationwide, cancelling the location advantage of mineral-rich eastern States.",
+      "section_key": "issues"
+    },
+    {
+      "key": "sugar",
+      "prompt": "Why has the sugar industry shifted to peninsular India?",
+      "answer": "Higher sucrose content, longer crushing season, cooperatives and port access in Maharashtra, Karnataka and Tamil Nadu.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "coastal",
+      "prompt": "Why are new steel plants built on coasts?",
+      "answer": "Imported coking coal, export markets and cheap sea transport: Visakhapatnam, Paradip belt, Hazira; Japan and South Korea did the same.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "pli",
+      "prompt": "When was the Production Linked Incentive scheme launched and for how many sectors?",
+      "answer": "In 2020, extended to 14 sectors with an outlay of about ₹1.97 lakh crore.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Principle",
+              "text": "A plant seeks the site of **least cost and highest profit**; location factors change with technology and policy."
+            },
+            {
+              "label": "Weber (1909)",
+              "text": "Least-cost theory; transport cost first, then labour and agglomeration; **material index** above 1 means raw-material orientation."
+            },
+            {
+              "label": "Other theories",
+              "text": "Lösch (1940), profit-maximising market areas; Marshall, agglomeration and industrial districts."
+            },
+            {
+              "label": "Geographical factors",
+              "text": "Raw material, power, water, labour, market, transport, site and climate."
+            },
+            {
+              "label": "Non-geographical factors",
+              "text": "Capital, government policy, banking, industrial inertia and, now, logistics and regulatory ease."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Manufacturing industries: location factors, steel plants and industrial regions\" holds the plant-by-plant and region lists; this sheet keeps only what an answer needs."
+        },
+        {
+          "type": "svg_figure",
+          "key": "weber",
+          "svg": "<svg viewBox=\"0 0 560 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Weber's locational triangle\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker><marker id=\"b\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2b6cb0\"/></marker><marker id=\"c\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#c05621\"/></marker></defs><polygon points=\"90,165 400,165 245,25\" fill=\"#e6eef7\" stroke=\"#555\"/><circle cx=\"90\" cy=\"165\" r=\"6\" fill=\"#c05621\" stroke=\"#555\"/><circle cx=\"400\" cy=\"165\" r=\"6\" fill=\"#c05621\" stroke=\"#555\"/><circle cx=\"245\" cy=\"25\" r=\"6\" fill=\"#2b6cb0\" stroke=\"#555\"/><circle cx=\"225\" cy=\"125\" r=\"6\" fill=\"#222\" stroke=\"#555\"/><line x1=\"225\" y1=\"125\" x2=\"90\" y2=\"165\" stroke=\"#555\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><line x1=\"225\" y1=\"125\" x2=\"400\" y2=\"165\" stroke=\"#555\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><line x1=\"225\" y1=\"125\" x2=\"245\" y2=\"25\" stroke=\"#555\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"90\" y=\"185\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">Raw material 1</text><text x=\"400\" y=\"185\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">Raw material 2</text><text x=\"258\" y=\"22\" font-size=\"11\" text-anchor=\"start\" fill=\"#222\">Market</text><text x=\"236\" y=\"118\" font-size=\"10\" text-anchor=\"start\" fill=\"#222\">P: least total transport cost</text><text x=\"420\" y=\"70\" font-size=\"10\" text-anchor=\"start\" fill=\"#555\">Material index above 1:</text><text x=\"420\" y=\"84\" font-size=\"10\" text-anchor=\"start\" fill=\"#555\">P moves to raw material</text><text x=\"420\" y=\"108\" font-size=\"10\" text-anchor=\"start\" fill=\"#555\">Index below 1:</text><text x=\"420\" y=\"122\" font-size=\"10\" text-anchor=\"start\" fill=\"#555\">P moves to market</text></svg>",
+          "alt": "A triangle with two raw-material corners and a market corner; the plant sits at the point of least total transport cost inside it.",
+          "caption": "Weber's triangle: weight-losing materials pull the plant to the source; weight-gaining products pull it to the market."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Raw material",
+              "Weight-losing, bulky or perishable inputs",
+              "Sugar mills in cane belts; cement near limestone; steel at Jamshedpur and Bhilai"
+            ],
+            [
+              "Power",
+              "Energy-intensive processes",
+              "Aluminium at Hirakud and Renukoot; Canada and Norway on hydropower"
+            ],
+            [
+              "Market",
+              "Weight-gaining, fragile or custom goods",
+              "Soft drinks, bakeries, automobiles near Delhi and Chennai"
+            ],
+            [
+              "Port and break of bulk",
+              "Imported inputs, export output",
+              "Jamnagar refineries; coastal steel in Japan; Visakhapatnam"
+            ],
+            [
+              "Labour and skill",
+              "Cheap or skilled workers",
+              "Garments in Tiruppur and Bangladesh; software in Bengaluru and Hyderabad"
+            ],
+            [
+              "Agglomeration",
+              "Shared suppliers, services, knowledge",
+              "Pune and Chennai auto clusters; Silicon Valley"
+            ],
+            [
+              "Policy",
+              "Incentives, corridors, public investment",
+              "Public-sector steel plants; SEZs; Delhi-Mumbai Industrial Corridor"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Weber's least-cost theory",
+              "1909",
+              "Material index; locational triangle"
+            ],
+            [
+              "Lösch's market-area theory",
+              "1940",
+              "Demand side; hexagonal market areas"
+            ],
+            [
+              "Freight Equalisation Policy",
+              "1952 to 1993",
+              "Why eastern mineral States did not industrialise in proportion"
+            ],
+            [
+              "Bombay Plan and Second Five Year Plan",
+              "1944, 1956",
+              "Heavy industry in the mineral belt by State choice"
+            ],
+            [
+              "Special Economic Zones Act",
+              "2005",
+              "Export enclaves near ports and metros"
+            ],
+            [
+              "PM Gati Shakti National Master Plan",
+              "2021",
+              "Infrastructure planned around economic zones"
+            ],
+            [
+              "National Logistics Policy",
+              "2022",
+              "Cut logistics cost to global benchmarks"
+            ],
+            [
+              "India Semiconductor Mission",
+              "2021",
+              "Fabs at Dholera and Sanand, a test unit at Jagiroad: water, power and policy led"
+            ],
+            [
+              "Twelve industrial smart cities",
+              "2024",
+              "₹28,602 crore under the National Industrial Corridor Development Programme"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Regional concentration",
+              "text": "A few western and southern States hold most factory output; the mineral-rich east lags."
+            },
+            {
+              "label": "Legacy of policy",
+              "text": "Freight equalisation and licensing weakened natural location advantage for four decades."
+            },
+            {
+              "label": "Logistics cost",
+              "text": "High inland freight and port dwell time blunt the competitiveness of interior sites."
+            },
+            {
+              "label": "Land and water",
+              "text": "Acquisition delay and water stress now decide feasibility as much as raw material."
+            },
+            {
+              "label": "Environmental load",
+              "text": "Clusters in river basins and on coasts concentrate pollution; 'critically polluted areas' recur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Eleven industrial corridors under the national programme; dedicated freight corridors; Sagarmala port-led industrial clusters."
+            },
+            {
+              "label": "Done",
+              "text": "PLI (2020) for 14 sectors; PM MITRA textile parks; India Semiconductor Mission."
+            },
+            {
+              "label": "National Manufacturing Policy (2011)",
+              "text": "National Investment and Manufacturing Zones; raise manufacturing share of GDP to 25 per cent."
+            },
+            {
+              "label": "North East Industrial Development Scheme and UNNATI (2024)",
+              "text": "Incentives for industrially backward regions."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Coastal Economic Zones and plug-and-play parks to lower entry cost."
+            },
+            {
+              "label": "Cleaner siting",
+              "text": "Zoning atlases, common effluent plants and circular-economy parks so clusters stay within carrying capacity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Account for the changing locational pattern of the iron and steel industry in the world, and comment on the growing importance of non-raw-material factors in industrial location. (15 marks)",
+          "steps": [
+            "Intro: Weber's least-cost logic; steel is weight-losing, so it first sat on coalfields and ore fields.",
+            "Classical pattern: Ruhr, Pittsburgh, Donbas, Jamshedpur; coal-ore-limestone triangle of Chotanagpur.",
+            "Shift: coastal sites on imported ore and coal (Japan, South Korea, Visakhapatnam, Hazira); scrap-based mini mills near markets.",
+            "Why: bulk shipping, falling coal use per tonne, export orientation, scrap and electric-arc furnaces.",
+            "Wider trend: market, skill, agglomeration, logistics and policy now outweigh raw material; electronics, autos, software.",
+            "Conclusion: location is dynamic; policy should build logistics and skills where natural advantage exists.",
+            "For 10 marks: drop the theory in the intro and merge the last two body heads."
+          ],
+          "answer": "Steel moved from coalfields to coasts as transport and technology changed; across industry, markets, skills, logistics and policy now outweigh raw material."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Account for: shift of an industry (steel, sugar, cotton textile); wants old factors, new factors, examples."
+            },
+            {
+              "angle": "Discuss: factors behind location of footloose or high-technology industry; wants skill, agglomeration, amenities."
+            },
+            {
+              "angle": "Examine: why mineral-rich eastern India is industrially backward; wants freight equalisation, infrastructure, governance views."
+            },
+            {
+              "angle": "Analyse: role of policy in industrial location; wants corridors, SEZs, PLI with what evaluations say."
+            },
+            {
+              "angle": "Compare: location of an industry in India with another country; wants same factor frame applied twice."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

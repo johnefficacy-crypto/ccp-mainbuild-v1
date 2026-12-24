@@ -1,0 +1,342 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-ig-census-themes",
+  "title": "Census themes: what the count shows and why it matters",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Physical Geography of India, Human Geography, and Economic Geography",
+    "topic_id": "8be4831e-7647-4927-bc24-11040d38e4df",
+    "microtopic_id": "c44426e6-7a3a-420a-b903-fc6f9cb236b1",
+    "microtopic_name": "Census themes"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Census Act, 1948; Constitution of India, Seventh Schedule, Union List, Entry 69; Articles 82, 170 and 330",
+    "Office of the Registrar General and Census Commissioner: Census of India 2011, Primary Census Abstract",
+    "Ministry of Home Affairs, Gazette notification of 16 June 2025 on Census 2027",
+    "NCERT Class XII, India: People and Economy, Chapter 1 (Population: Distribution, Density, Growth and Composition)"
+  ],
+  "one_line": "The decennial census under the Census Act, 1948 is the only village-level count of India's people; its themes of growth, density, sex ratio, literacy and urbanisation drive planning, delimitation and reservation.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "law",
+      "prompt": "Under which law and list entry is the census taken?",
+      "answer": "The Census Act, 1948; Entry 69 of the Union List. The Registrar General and Census Commissioner works under the Ministry of Home Affairs.",
+      "section_key": "core"
+    },
+    {
+      "key": "first",
+      "prompt": "When were the first censuses held?",
+      "answer": "A non-synchronous count in 1872 under Lord Mayo; the first synchronous census in 1881; every ten years until 2011.",
+      "section_key": "core"
+    },
+    {
+      "key": "total",
+      "prompt": "What was India's population in 2011?",
+      "answer": "121.09 crore, with decadal growth of 17.7 per cent, down from 21.5 per cent in 1991 to 2001.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "density",
+      "prompt": "What was the density in 2011, and which States were extremes?",
+      "answer": "382 persons per sq km; Bihar highest (1,106), Arunachal Pradesh lowest (17).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sex",
+      "prompt": "Give the overall and child sex ratios of 2011.",
+      "answer": "943 females per 1,000 males overall; 919 for ages 0 to 6, the lowest since Independence.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "literacy",
+      "prompt": "What was the literacy rate in 2011?",
+      "answer": "73.0 per cent: male 80.9, female 64.6; Kerala highest, Bihar lowest.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "divide",
+      "prompt": "Which year is the 'great divide' in India's population history?",
+      "answer": "1921: the only census decade (1911 to 1921) with a fall in population; steady growth followed.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Legal basis",
+              "text": "**Census Act, 1948**; a Union subject; individual returns are confidential and cannot be used as evidence."
+            },
+            {
+              "label": "Method",
+              "text": "Two phases: **house-listing** and housing census, then **population enumeration** with a reference date."
+            },
+            {
+              "label": "2011",
+              "text": "The **15th** census and the seventh after Independence."
+            },
+            {
+              "label": "Next",
+              "text": "The census due in 2021 was postponed; **Census 2027** is notified with reference date **1 March 2027**."
+            },
+            {
+              "label": "Constitutional uses",
+              "text": "Delimitation of seats (**Articles 82 and 170**), reservation for Scheduled Castes and Tribes (**Articles 330 and 332**), and Finance Commission formulas."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"the Prelims Economy note on population and demography\" holds the 2011 tables and SRS indicators; this sheet keeps only what an answer needs."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "census-2027",
+              "claim": "Census 2027 schedule",
+              "value": "House-listing April to September 2026; enumeration February 2027; reference date 1 March 2027",
+              "as_of": "2026-01-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Office of the Registrar General and Census Commissioner"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Size and growth",
+              "121.09 crore; growth 17.7 per cent",
+              "First decade since 1921 to add fewer people than the one before"
+            ],
+            [
+              "Distribution",
+              "Density 382 per sq km",
+              "Uttar Pradesh most populous; Sikkim least among States"
+            ],
+            [
+              "Sex composition",
+              "943 overall; 919 child",
+              "Kerala 1,084; Haryana 879, lowest among States"
+            ],
+            [
+              "Literacy",
+              "73.0 per cent; gender gap about 16 points",
+              "Kerala 94.0; Bihar 61.8"
+            ],
+            [
+              "Urbanisation",
+              "31.2 per cent urban; 7,935 towns",
+              "Urban increase exceeded rural increase for the first time"
+            ],
+            [
+              "Social groups",
+              "Scheduled Castes 16.6 per cent; Scheduled Tribes 8.6 per cent",
+              "Basis of reserved seats and sub-plans"
+            ],
+            [
+              "Work and migration",
+              "Work participation 39.8 per cent; 45.6 crore migrants by last residence",
+              "Marriage the main reason for women, work for men"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Census under Mayo",
+              "1872",
+              "First count, not simultaneous"
+            ],
+            [
+              "First synchronous census",
+              "1881",
+              "Start of the decennial series"
+            ],
+            [
+              "Caste tables",
+              "1931",
+              "Last census to publish caste-wise population beyond SC and ST"
+            ],
+            [
+              "Census Act",
+              "1948",
+              "Statutory basis; penalties for refusal"
+            ],
+            [
+              "84th Constitutional Amendment",
+              "2001",
+              "Froze inter-State seat shares until the first census after 2026"
+            ],
+            [
+              "Socio Economic and Caste Census",
+              "2011",
+              "Separate exercise; caste data not released"
+            ],
+            [
+              "106th Constitutional Amendment",
+              "2023",
+              "Women's reservation to follow the next census and delimitation"
+            ],
+            [
+              "Cabinet decision on caste enumeration",
+              "2025",
+              "Caste to be recorded in the coming census"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Sixteen-year gap",
+              "text": "Policies still rely on 2011 numbers; welfare coverage under food-security law is tied to old counts."
+            },
+            {
+              "label": "Delimitation debate",
+              "text": "Southern States argue that seat shares by population would penalise success in lowering fertility; northern States cite equal value of each vote."
+            },
+            {
+              "label": "Caste enumeration",
+              "text": "Supporters see data for targeted policy; critics fear hardening of identities and classification disputes."
+            },
+            {
+              "label": "Urban definition",
+              "text": "Census towns without municipal status hide the true extent of urbanisation."
+            },
+            {
+              "label": "Data quality",
+              "text": "Undercount of migrants and homeless people; language and religion returns are contested."
+            },
+            {
+              "label": "Digital risks",
+              "text": "A mobile-based count raises questions of connectivity, enumerator training and data security."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Census 2027 notified in June 2025 as a digital census with self-enumeration and caste enumeration."
+            },
+            {
+              "label": "Done",
+              "text": "Civil Registration System amendments (2023) allow a national database of births and deaths."
+            },
+            {
+              "label": "Registrar General",
+              "text": "Post-enumeration survey to measure coverage error; faster release of tables."
+            },
+            {
+              "label": "Sachar Committee (2006)",
+              "text": "Community-wise data in the public domain to inform policy."
+            },
+            {
+              "label": "Delimitation",
+              "text": "The Constitution requires readjustment after the census; formulas that balance population and other criteria are under public discussion."
+            },
+            {
+              "label": "Between censuses",
+              "text": "Use SRS, NFHS and PLFS, and link administrative data, so planning does not wait a decade."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Why is the decennial census important for governance in India? Discuss the implications of the delay in conducting it. (15 marks)",
+          "steps": [
+            "Intro: Census Act, 1948; Union List Entry 69; unbroken series from 1881 until 2011.",
+            "What it gives: village and ward data on population, sex ratio, literacy, workers, migration, SC and ST numbers.",
+            "Uses: delimitation (Articles 82, 170), reservation (330, 332), Finance Commission devolution, sampling frame for all surveys.",
+            "Effects of delay: outdated beneficiary lists, old urban and migration picture, surveys on a 2011 frame.",
+            "Linked decisions: women's reservation (106th Amendment) and the post-2026 delimitation wait on it.",
+            "Census 2027: digital, two phases, caste enumeration; opportunities and cautions.",
+            "Conclusion: timely, credible data is public infrastructure. For 10 marks: uses and effects of delay only."
+          ],
+          "answer": "The census is the base layer of Indian governance; its delay has left welfare, representation and surveys running on 2011 data, which the 2027 count must correct credibly."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: significance of the census for planning and representation; wants constitutional articles and concrete uses."
+            },
+            {
+              "angle": "Examine: implications of the delayed census; wants welfare, surveys, delimitation."
+            },
+            {
+              "angle": "Analyse: spatial pattern of sex ratio or literacy from 2011; wants regional contrast and reasons."
+            },
+            {
+              "angle": "Critically examine: caste enumeration in the census; wants arguments of both sides and the 1931 baseline."
+            },
+            {
+              "angle": "Comment: delimitation after the next census; wants Article 82, the freeze and each side's case."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

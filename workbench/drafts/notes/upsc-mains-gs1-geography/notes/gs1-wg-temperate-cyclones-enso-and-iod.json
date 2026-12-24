@@ -1,0 +1,310 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wg-temperate-cyclones-enso-and-iod",
+  "title": "Temperate cyclones, ENSO and the Indian Ocean Dipole",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Geography (World Physical Geography)",
+    "topic_id": "1036fb9f-4bd6-4dd4-90a5-f1ac61902896",
+    "microtopic_id": "86c6ec10-23f1-4f0c-a956-e86ae1071194",
+    "microtopic_name": "Temperate cyclones, ENSO and the Indian Ocean Dipole"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 9 (Atmospheric Circulation and Weather Systems)",
+    "NCERT Class XI, India: Physical Environment, Chapter 4 (Climate)",
+    "India Meteorological Department, ENSO and IOD bulletins and Monsoon FAQ",
+    "World Meteorological Organization, El Niño/La Niña Update; NOAA Climate Prediction Center, Oceanic Niño Index definition"
+  ],
+  "one_line": "Temperate cyclones are frontal storms of the westerlies; ENSO and the Indian Ocean Dipole are ocean-atmosphere seesaws whose phase strongly conditions, but does not decide, India's monsoon.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "front",
+      "prompt": "Which theory explains temperate cyclones?",
+      "answer": "The polar front theory of Bjerknes and the Bergen school (about 1918): waves develop where polar and tropical air masses meet.",
+      "section_key": "core"
+    },
+    {
+      "key": "path",
+      "prompt": "Where and in which direction do temperate cyclones move?",
+      "answer": "Between about 35° and 65° latitude, from west to east in the westerlies, over land and sea.",
+      "section_key": "core"
+    },
+    {
+      "key": "elnino",
+      "prompt": "What defines El Niño?",
+      "answer": "Abnormal warming of the central and eastern equatorial Pacific with weakened trade winds; NOAA uses a Niño 3.4 anomaly of +0.5°C sustained over five overlapping seasons.",
+      "section_key": "core"
+    },
+    {
+      "key": "soi",
+      "prompt": "What is the Southern Oscillation Index?",
+      "answer": "The pressure difference between Tahiti and Darwin; a sustained negative value goes with El Niño.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "iod",
+      "prompt": "What is a positive Indian Ocean Dipole?",
+      "answer": "Western equatorial Indian Ocean warmer than the east off Sumatra; it tends to favour Indian monsoon rainfall.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "y1997",
+      "prompt": "Which year shows El Niño does not always bring drought to India?",
+      "answer": "1997: a very strong El Niño, yet near-normal monsoon rain, helped by a positive IOD.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Temperate cyclone",
+              "text": "Low-pressure system of the mid-latitudes formed along the **polar front**; has warm and cold fronts and a warm sector; life cycle ends in **occlusion**."
+            },
+            {
+              "label": "ENSO",
+              "text": "El Niño-Southern Oscillation, a 2 to 7 year swing of sea temperature and pressure across the equatorial Pacific; warm phase **El Niño**, cold phase **La Niña**."
+            },
+            {
+              "label": "IOD",
+              "text": "Seesaw of sea temperature between the western and eastern Indian Ocean, described by Saji and others in **1999**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Weather systems: air masses, fronts, cyclones, jet streams and ENSO\" holds definitions, indices and front types; this sheet keeps only what an answer needs."
+        },
+        {
+          "type": "svg_figure",
+          "key": "fronts",
+          "svg": "<svg viewBox=\"0 0 560 170\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Fronts in a temperate cyclone\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker><marker id=\"b\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2b6cb0\"/></marker><marker id=\"c\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#c05621\"/></marker></defs><line x1=\"20\" y1=\"140\" x2=\"540\" y2=\"140\" stroke=\"#555\" stroke-width=\"2\"/><path d=\"M150,140 Q170,70 215,28\" fill=\"none\" stroke=\"#2b6cb0\" stroke-width=\"2.5\" opacity=\"1\"/><path d=\"M330,140 Q420,95 530,58\" fill=\"none\" stroke=\"#c05621\" stroke-width=\"2.5\" opacity=\"1\"/><text x=\"85\" y=\"95\" font-size=\"12\" text-anchor=\"middle\" fill=\"#2b6cb0\">Cold air</text><text x=\"260\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" fill=\"#c05621\">Warm sector</text><text x=\"480\" y=\"120\" font-size=\"12\" text-anchor=\"middle\" fill=\"#2b6cb0\">Cool air</text><text x=\"150\" y=\"158\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">Cold front: steep</text><text x=\"150\" y=\"22\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">cumulonimbus, short heavy rain</text><text x=\"430\" y=\"158\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">Warm front: gentle</text><text x=\"450\" y=\"45\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">nimbostratus, long drizzle</text><line x1=\"230\" y1=\"80\" x2=\"300\" y2=\"80\" stroke=\"#555\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"265\" y=\"72\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">moves east</text></svg>",
+          "alt": "Cross-section of a temperate cyclone with a steep cold front on the left, a warm sector in the middle and a gently sloping warm front on the right.",
+          "caption": "The cold front is steeper and faster; when it overtakes the warm front the cyclone occludes and dies."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Temperate cyclone",
+              "Frontal origin; large (over 1,000 km); moves west to east; weather changes in sequence",
+              "Winter storms of north-west Europe; western disturbances in India"
+            ],
+            [
+              "El Niño",
+              "Weak trades; warm water and rain shift east; upwelling off Peru stops",
+              "Droughts in India in 2002, 2009 and 2015; fishery collapse off Peru"
+            ],
+            [
+              "La Niña",
+              "Strong trades; warm pool pushed west",
+              "Often good Indian monsoon; floods in eastern Australia"
+            ],
+            [
+              "Positive IOD",
+              "Warm west, cool east Indian Ocean",
+              "2019: strong positive IOD, excess late-season rain in India"
+            ],
+            [
+              "Other modulators",
+              "Madden-Julian Oscillation, Eurasian snow cover, El Niño Modoki",
+              "Explain years when ENSO alone fails"
+            ]
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "walker",
+          "svg": "<svg viewBox=\"0 0 600 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Walker circulation: normal and El Nino\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker><marker id=\"b\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2b6cb0\"/></marker><marker id=\"c\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#c05621\"/></marker></defs><rect x=\"15\" y=\"110\" width=\"270\" height=\"50\" fill=\"#e6eef7\" stroke=\"#555\" opacity=\"1\"/><text x=\"150\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">Normal year</text><text x=\"20\" y=\"178\" font-size=\"10\" text-anchor=\"start\" fill=\"#222\">Indonesia</text><text x=\"280\" y=\"178\" font-size=\"10\" text-anchor=\"end\" fill=\"#222\">Peru</text><rect x=\"315\" y=\"110\" width=\"270\" height=\"50\" fill=\"#e6eef7\" stroke=\"#555\" opacity=\"1\"/><text x=\"450\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">El Niño year</text><text x=\"320\" y=\"178\" font-size=\"10\" text-anchor=\"start\" fill=\"#222\">Indonesia</text><text x=\"580\" y=\"178\" font-size=\"10\" text-anchor=\"end\" fill=\"#222\">Peru</text><rect x=\"15\" y=\"110\" width=\"90\" height=\"18\" fill=\"#c05621\" stroke=\"none\" opacity=\"0.55\"/><line x1=\"60\" y1=\"105\" x2=\"60\" y2=\"50\" stroke=\"#c05621\" stroke-width=\"2\" marker-end=\"url(#c)\"/><line x1=\"70\" y1=\"45\" x2=\"240\" y2=\"45\" stroke=\"#555\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><line x1=\"250\" y1=\"50\" x2=\"250\" y2=\"105\" stroke=\"#2b6cb0\" stroke-width=\"2\" marker-end=\"url(#b)\"/><line x1=\"240\" y1=\"100\" x2=\"80\" y2=\"100\" stroke=\"#2b6cb0\" stroke-width=\"2\" marker-end=\"url(#b)\"/><text x=\"160\" y=\"92\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">strong trade winds</text><line x1=\"262\" y1=\"155\" x2=\"262\" y2=\"118\" stroke=\"#2b6cb0\" stroke-width=\"1.5\" marker-end=\"url(#b)\"/><text x=\"200\" y=\"148\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">cold upwelling</text><text x=\"60\" y=\"142\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">warm pool</text><rect x=\"415\" y=\"110\" width=\"170\" height=\"18\" fill=\"#c05621\" stroke=\"none\" opacity=\"0.55\"/><line x1=\"480\" y1=\"105\" x2=\"480\" y2=\"50\" stroke=\"#c05621\" stroke-width=\"2\" marker-end=\"url(#c)\"/><line x1=\"470\" y1=\"45\" x2=\"350\" y2=\"45\" stroke=\"#555\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><line x1=\"340\" y1=\"50\" x2=\"340\" y2=\"105\" stroke=\"#2b6cb0\" stroke-width=\"2\" marker-end=\"url(#b)\"/><line x1=\"560\" y1=\"100\" x2=\"520\" y2=\"100\" stroke=\"#2b6cb0\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" marker-end=\"url(#b)\"/><text x=\"520\" y=\"92\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">weak trades</text><text x=\"500\" y=\"142\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">warm water spreads east</text><text x=\"480\" y=\"38\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">rain shifts east</text></svg>",
+          "alt": "Two panels of the equatorial Pacific: in a normal year air rises over Indonesia and cold water upwells off Peru; in an El Nino year warm water and rain shift east.",
+          "caption": "Draw the two cells side by side: El Niño weakens the trades, moves the rising limb east and leaves sinking air over Indonesia and India."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Bjerknes, polar front theory",
+              "1918",
+              "Life cycle of a temperate cyclone"
+            ],
+            [
+              "Gilbert Walker, Southern Oscillation",
+              "1920s",
+              "Statistical link between Pacific pressure and Indian rainfall"
+            ],
+            [
+              "Jacob Bjerknes, ENSO coupling",
+              "1969",
+              "Ocean and atmosphere reinforce each other"
+            ],
+            [
+              "Tropical cyclone contrast",
+              "standing",
+              "Thermal origin, no fronts, moves east to west"
+            ],
+            [
+              "Strong El Niño events",
+              "1982-83, 1997-98, 2015-16",
+              "Global drought, flood and coral-bleaching years"
+            ],
+            [
+              "Saji and others, IOD",
+              "1999",
+              "Indian Ocean has its own dipole mode"
+            ],
+            [
+              "National Monsoon Mission",
+              "2012",
+              "Coupled ocean-atmosphere model for seasonal forecasts"
+            ],
+            [
+              "El Niño of 2023-24",
+              "2023",
+              "Monsoon at 94 per cent of the long period average, with a positive IOD"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Not one-to-one",
+              "text": "Fewer than half of El Niño years since 1950 gave an all-India drought; the link varies by decade."
+            },
+            {
+              "label": "Forecast barrier",
+              "text": "ENSO forecasts made before the northern spring have low skill, the 'spring predictability barrier'."
+            },
+            {
+              "label": "Farm exposure",
+              "text": "About half of the net sown area is rain-fed; a 10 per cent rainfall deficit cuts kharif output and rural demand."
+            },
+            {
+              "label": "Communication",
+              "text": "Seasonal probabilities are read as certainties by markets and farmers."
+            },
+            {
+              "label": "Warming oceans",
+              "text": "The Indian Ocean is warming fast; models project more frequent extreme El Niño and positive IOD events."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "IMD issues monthly ENSO and IOD bulletins and two-stage monsoon forecasts with probabilities."
+            },
+            {
+              "label": "Done",
+              "text": "Ocean observing system of moored buoys and Argo floats in the Indian Ocean (INCOIS, NIOT)."
+            },
+            {
+              "label": "National Monsoon Mission",
+              "text": "Higher-resolution coupled models; extended-range outlooks for agriculture."
+            },
+            {
+              "label": "Risk cover",
+              "text": "PM Fasal Bima Yojana (2016) and buffer stocks absorb a deficit year."
+            },
+            {
+              "label": "Contingency planning",
+              "text": "District agriculture contingency plans (ICAR-CRIDA) triggered by forecast and by delay in onset."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "What are El Niño and the Indian Ocean Dipole? Examine their influence on the Indian monsoon. (15 marks)",
+          "steps": [
+            "Intro: both are coupled ocean-atmosphere oscillations; define each in a line.",
+            "El Niño mechanism: weak trades, warm water east, Walker cell shifts; draw normal and El Niño panels.",
+            "Effect on India: subsidence over the region, weaker monsoon; 2002, 2009, 2015 droughts; La Niña usually opposite.",
+            "IOD: positive phase strengthens monsoon flow; 1997 and 2019 show it offsetting or adding.",
+            "Caveats: link is statistical; Modoki events, Madden-Julian Oscillation and snow cover matter; spring barrier.",
+            "Conclusion: forecasts must use both oceans and be paired with farm contingency plans.",
+            "For 10 marks: one head each on El Niño and IOD, one line of caveat."
+          ],
+          "answer": "El Niño tends to weaken and a positive IOD to strengthen the monsoon; neither is decisive alone, so forecasting must read the Pacific and Indian Oceans together."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: El Niño, La Niña or IOD and the monsoon; wants mechanism, years, caveats."
+            },
+            {
+              "angle": "Differentiate: temperate and tropical cyclones; wants origin, fronts, size, direction, season."
+            },
+            {
+              "angle": "Describe: life cycle and weather of a temperate cyclone; wants fronts, sequence of weather, occlusion."
+            },
+            {
+              "angle": "Discuss: global effects of ENSO; wants Peru, Australia, East Africa, India."
+            },
+            {
+              "angle": "Examine: why monsoon prediction remains difficult; wants multiple drivers and the spring barrier."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

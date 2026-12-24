@@ -1,0 +1,354 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wg-earthquakes",
+  "title": "Earthquakes: causes, waves, distribution and India's risk",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Geography (World Physical Geography)",
+    "topic_id": "1036fb9f-4bd6-4dd4-90a5-f1ac61902896",
+    "microtopic_id": "210b47e0-e809-475c-bd31-9072fae5ada6",
+    "microtopic_name": "Earthquakes"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 3 (Interior of the Earth)",
+    "Bureau of Indian Standards, IS 1893 (Part 1): Criteria for Earthquake Resistant Design of Structures",
+    "National Disaster Management Authority, Guidelines on Management of Earthquakes (2007)",
+    "National Centre for Seismology, Ministry of Earth Sciences"
+  ],
+  "one_line": "Earthquakes release strain stored along faults, mostly at plate boundaries; in India hazard is high along the Himalaya, and the death toll depends on buildings more than on magnitude.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "rebound",
+      "prompt": "Which theory explains how earthquakes occur?",
+      "answer": "Elastic rebound theory (H. F. Reid, 1910): rocks bend under strain, rupture, and snap back.",
+      "section_key": "core"
+    },
+    {
+      "key": "waves",
+      "prompt": "Which seismic wave arrives first, and which does the most damage?",
+      "answer": "P-waves arrive first; surface waves arrive last and do the most damage.",
+      "section_key": "core"
+    },
+    {
+      "key": "shadow",
+      "prompt": "Where is the P-wave shadow zone?",
+      "answer": "Between 105° and 145° from the epicentre; S-waves are not recorded beyond 105°.",
+      "section_key": "core"
+    },
+    {
+      "key": "scales",
+      "prompt": "How do magnitude and intensity differ?",
+      "answer": "Magnitude (Richter, moment magnitude) measures energy released; intensity (Modified Mercalli, I to XII) measures observed effects at a place.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "zones",
+      "prompt": "How many seismic zones did IS 1893 (2002) mark in India?",
+      "answer": "Four, Zones II to V; about 59 per cent of the land is prone to moderate or severe shaking.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "gap",
+      "prompt": "What is the central Himalayan seismic gap?",
+      "answer": "The stretch between the 1905 Kangra and 1934 Bihar-Nepal ruptures that has not had a great earthquake in centuries.",
+      "section_key": "issues"
+    },
+    {
+      "key": "ris",
+      "prompt": "What is reservoir-induced seismicity?",
+      "answer": "Tremors triggered by the load and seepage of a large reservoir; Koyna, 1967, magnitude 6.3.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Definition",
+              "text": "Sudden release of energy along a fault that sends out seismic waves from the **focus (hypocentre)**; the point above it is the **epicentre**."
+            },
+            {
+              "label": "Cause",
+              "text": "**Elastic rebound** (Reid, 1910) along plate boundaries; also volcanic, collapse, explosion and reservoir-induced events."
+            },
+            {
+              "label": "Waves",
+              "text": "Body waves, **P** (fastest, through all media) and **S** (solids only); surface waves (Love, Rayleigh) are slowest and most destructive."
+            },
+            {
+              "label": "Depth",
+              "text": "Shallow (0 to 70 km), intermediate (70 to 300 km), deep (300 to 700 km, only in subduction zones)."
+            },
+            {
+              "label": "World belts",
+              "text": "Circum-Pacific belt (about two-thirds of events), Alpine-Himalayan belt, mid-oceanic ridges."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Interior of the earth: layers, discontinuities and seismic waves\" holds wave behaviour and shadow zones in detail; this sheet keeps only what an answer needs."
+        },
+        {
+          "type": "svg_figure",
+          "key": "focus",
+          "svg": "<svg viewBox=\"0 0 560 210\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Focus and epicentre\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker><marker id=\"b\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2b6cb0\"/></marker><marker id=\"c\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#c05621\"/></marker></defs><rect x=\"20\" y=\"60\" width=\"520\" height=\"135\" fill=\"#fbeadf\" stroke=\"none\" opacity=\"1\"/><line x1=\"20\" y1=\"60\" x2=\"540\" y2=\"60\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"180\" y1=\"60\" x2=\"330\" y2=\"195\" stroke=\"#c05621\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><ellipse cx=\"258\" cy=\"130\" rx=\"22\" ry=\"17.6\" fill=\"none\" stroke=\"#2b6cb0\" stroke-dasharray=\"4 3\"/><ellipse cx=\"258\" cy=\"130\" rx=\"44\" ry=\"35.2\" fill=\"none\" stroke=\"#2b6cb0\" stroke-dasharray=\"4 3\"/><ellipse cx=\"258\" cy=\"130\" rx=\"66\" ry=\"52.800000000000004\" fill=\"none\" stroke=\"#2b6cb0\" stroke-dasharray=\"4 3\"/><circle cx=\"258\" cy=\"130\" r=\"6\" fill=\"#c05621\" stroke=\"#555\"/><line x1=\"258\" y1=\"124\" x2=\"258\" y2=\"60\" stroke=\"#555\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><circle cx=\"258\" cy=\"60\" r=\"5\" fill=\"#2b6cb0\" stroke=\"#555\"/><text x=\"258\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">Epicentre</text><text x=\"290\" y=\"150\" font-size=\"12\" text-anchor=\"start\" fill=\"#222\">Focus</text><text x=\"352\" y=\"190\" font-size=\"11\" text-anchor=\"start\" fill=\"#c05621\">Fault plane</text><text x=\"120\" y=\"125\" font-size=\"11\" text-anchor=\"middle\" fill=\"#2b6cb0\">P and S waves</text><text x=\"120\" y=\"140\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">travel through the body</text><line x1=\"275\" y1=\"52\" x2=\"420\" y2=\"52\" stroke=\"#2b6cb0\" stroke-width=\"1.5\" marker-end=\"url(#b)\"/><text x=\"430\" y=\"48\" font-size=\"11\" text-anchor=\"start\" fill=\"#222\">Surface waves:</text><text x=\"430\" y=\"76\" font-size=\"10\" text-anchor=\"start\" fill=\"#555\">most damage</text><text x=\"268\" y=\"95\" font-size=\"10\" text-anchor=\"start\" fill=\"#555\">focal depth</text></svg>",
+          "alt": "Cross-section of the crust with a fault, the focus at depth, the epicentre above it and waves spreading out.",
+          "caption": "Draw this with any earthquake answer: shallow focus means stronger shaking at the surface."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Convergent boundary",
+              "Largest and deepest events",
+              "Sumatra 2004 (9.1); Tohoku 2011 (9.0)"
+            ],
+            [
+              "Collision zone",
+              "Shallow, destructive thrust events",
+              "Nepal 2015 (7.8); Kashmir 2005 (7.6)"
+            ],
+            [
+              "Transform boundary",
+              "Shallow strike-slip",
+              "San Andreas; Türkiye-Syria, February 2023 (7.8)"
+            ],
+            [
+              "Intraplate",
+              "Old rifts and faults reactivated",
+              "Bhuj 2001 (7.7); Latur 1993 (6.2)"
+            ],
+            [
+              "Induced",
+              "Reservoirs, mining, fluid injection",
+              "Koyna 1967 (6.3)"
+            ],
+            [
+              "Measurement",
+              "Magnitude for energy, intensity for effect",
+              "One unit of magnitude is about 32 times more energy"
+            ],
+            [
+              "Secondary hazards",
+              "Liquefaction, landslides, tsunami, fire",
+              "Assam 1950 (8.6) dammed rivers by landslides"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Shillong earthquake",
+              "1897",
+              "Great plateau event; early scientific study by R. D. Oldham"
+            ],
+            [
+              "Kangra and Bihar-Nepal",
+              "1905, 1934",
+              "Bracket the central seismic gap"
+            ],
+            [
+              "Assam-Tibet",
+              "1950",
+              "Magnitude 8.6, largest recorded on land in the region"
+            ],
+            [
+              "Koyna",
+              "1967",
+              "Reservoir-induced seismicity in the stable shield"
+            ],
+            [
+              "Latur",
+              "1993",
+              "Intraplate event; stone-and-mud houses caused most deaths"
+            ],
+            [
+              "Bhuj",
+              "2001",
+              "Led to the Gujarat authority and then the Disaster Management Act, 2005"
+            ],
+            [
+              "NDMA earthquake guidelines",
+              "2007",
+              "Six pillars, including retrofitting of lifeline buildings"
+            ],
+            [
+              "Sendai Framework",
+              "2015",
+              "Build back better; reduce mortality by 2030"
+            ],
+            [
+              "National Building Code",
+              "2016",
+              "Earthquake-resistant design norms for all construction"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "zones",
+              "claim": "Seismic zones in the national zoning map used for design",
+              "value": "Four zones, II to V, under IS 1893 (Part 1): 2002 and 2016",
+              "as_of": "2016-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Bureau of Indian Standards"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "No prediction",
+              "text": "Time, place and size cannot be predicted; only probabilistic hazard and seconds of early warning are possible."
+            },
+            {
+              "label": "Seismic gap",
+              "text": "Strain is accumulating in the central Himalaya under dense hill towns."
+            },
+            {
+              "label": "Unsafe stock",
+              "text": "Most houses are non-engineered; codes apply to new formal buildings and are weakly enforced."
+            },
+            {
+              "label": "Urban exposure",
+              "text": "Delhi (Zone IV), Guwahati and Srinagar (Zone V) combine soft soil, density and old buildings."
+            },
+            {
+              "label": "Infrastructure in hazard zones",
+              "text": "Dams, tunnels and roads in the Himalaya raise the stakes of a large event."
+            },
+            {
+              "label": "Preparedness",
+              "text": "Drills, microzonation and hospital safety remain uneven across States."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "National Centre for Seismology runs the national network; microzonation completed for cities including Delhi and Guwahati."
+            },
+            {
+              "label": "Done",
+              "text": "Disaster Management Act, 2005 with NDMA, NDRF; earthquake early warning pilot in Uttarakhand."
+            },
+            {
+              "label": "NDMA guidelines (2007)",
+              "text": "Mandatory compliance for new structures; phased retrofitting of schools and hospitals."
+            },
+            {
+              "label": "BIS codes",
+              "text": "IS 1893 for design, IS 4326 and IS 13920 for construction and ductile detailing; enforce through municipal by-laws."
+            },
+            {
+              "label": "Sendai Framework",
+              "text": "Risk-informed land use and 'build back better' after every event."
+            },
+            {
+              "label": "Community level",
+              "text": "Mason training, school drills and insurance on the model used after Bhuj."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Earthquakes do not kill people, buildings do.\" Discuss with reference to India's seismic vulnerability and preparedness. (15 marks)",
+          "steps": [
+            "Intro: elastic rebound; about 59 per cent of India prone to moderate or severe shaking (IS 1893 zones II to V).",
+            "Why India is exposed: Indian plate pushing under Eurasia; Himalayan arc, North-East, Kachchh; intraplate Latur and Koyna.",
+            "Why buildings decide the toll: Latur 1993 and Bhuj 2001, non-engineered masonry; compare Japan and Chile at similar magnitudes.",
+            "Gaps: no prediction, seismic gap, weak code enforcement, unplanned hill and city growth.",
+            "Preparedness: NDMA 2007 guidelines, BIS codes, National Building Code 2016, NCS network, early warning.",
+            "Conclusion: hazard is fixed by geology, risk by construction; enforcement and retrofitting are the real mitigation.",
+            "For 10 marks: one head on exposure, one on buildings and codes, a two-line conclusion."
+          ],
+          "answer": "India cannot change its seismic hazard, but code-compliant construction, retrofitting and land-use control can cut the risk that turns an earthquake into a disaster."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: vulnerability of India to earthquakes; wants zones, causes by region, recent examples."
+            },
+            {
+              "angle": "Explain: why earthquakes occur in the stable peninsula; wants intraplate stress, old rifts, reservoir loading."
+            },
+            {
+              "angle": "Examine: Himalayan seismic gap and its implications; wants hill-town exposure and infrastructure."
+            },
+            {
+              "angle": "Differentiate: magnitude and intensity, or P and S waves; wants a short table."
+            },
+            {
+              "angle": "Evaluate: India's earthquake preparedness; wants NDMA guidelines, codes, and the enforcement gap."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

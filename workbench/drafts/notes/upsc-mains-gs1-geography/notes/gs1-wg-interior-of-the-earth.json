@@ -1,0 +1,335 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wg-interior-of-the-earth",
+  "title": "Interior of the earth: evidence, layers and why it matters",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Geography (World Physical Geography)",
+    "topic_id": "1036fb9f-4bd6-4dd4-90a5-f1ac61902896",
+    "microtopic_id": "0d347d2a-d679-41d6-8fe5-9b2d0f8c682c",
+    "microtopic_name": "Interior of the Earth"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 3 (Interior of the Earth)",
+    "United States Geological Survey, The Interior of the Earth (general interest publication)",
+    "Ministry of Earth Sciences, Scientific Deep Drilling in the Koyna Intraplate Seismic Zone",
+    "Indian Space Research Organisation, Chandrayaan-3 ILSA results (2023)"
+  ],
+  "one_line": "The interior is known almost entirely from seismic waves; its layered heat engine drives plate motion, volcanism and the magnetic field that makes the surface habitable.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "direct",
+      "prompt": "How deep has drilling reached?",
+      "answer": "About 12 km, at the Kola Superdeep Borehole (Russia); the earth's radius is 6,371 km.",
+      "section_key": "core"
+    },
+    {
+      "key": "moho",
+      "prompt": "What does the Moho separate?",
+      "answer": "Crust from mantle (Mohorovicic, 1909).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "gutenberg",
+      "prompt": "What lies at 2,900 km?",
+      "answer": "The Gutenberg discontinuity, between the mantle and the liquid outer core.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "lehmann",
+      "prompt": "Who showed that the inner core is solid?",
+      "answer": "Inge Lehmann, in 1936, from P-waves reflected within the core.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "shadow",
+      "prompt": "What do the shadow zones prove?",
+      "answer": "S-waves vanish beyond 105° and P-waves between 105° and 145°: the outer core is liquid and bends P-waves.",
+      "section_key": "core"
+    },
+    {
+      "key": "astheno",
+      "prompt": "What is the asthenosphere?",
+      "answer": "The weak, partly molten upper-mantle layer down to about 400 km on which lithospheric plates move; source of magma.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "dynamo",
+      "prompt": "What generates the earth's magnetic field?",
+      "answer": "Convection of liquid iron in the outer core (the geodynamo).",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Direct sources",
+              "text": "Mining (to about 3 to 4 km in South Africa), deep drilling (**Kola, about 12 km**), and volcanic material."
+            },
+            {
+              "label": "Indirect sources",
+              "text": "**Seismic waves** (chief source), gravity anomalies, the magnetic field, meteorites, and the rise of temperature, pressure and density with depth."
+            },
+            {
+              "label": "Seismic logic",
+              "text": "Wave speed changes with density; **S-waves do not pass through liquid**; sudden changes mark discontinuities."
+            },
+            {
+              "label": "Shadow zones",
+              "text": "P-waves absent at **105° to 145°**; S-waves absent beyond **105°**, over 40 per cent of the surface."
+            },
+            {
+              "label": "Chemical layers",
+              "text": "Crust (sial, sima), mantle, core (nife); mechanical layers: lithosphere, asthenosphere, mesosphere, outer and inner core."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Interior of the earth: layers, discontinuities and seismic waves\" holds densities, depths and wave properties in full; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Crust",
+              "Oceanic about 5 km (basalt), continental about 30 km (granite), up to 70 km under the Himalaya",
+              "Density 2.7 to 3.0 g per cubic cm"
+            ],
+            [
+              "Mantle",
+              "From the Moho to 2,900 km; about 83 per cent of volume",
+              "Asthenosphere to 400 km feeds volcanoes"
+            ],
+            [
+              "Outer core",
+              "Liquid nickel-iron, 2,900 to about 5,150 km",
+              "No S-waves; geodynamo"
+            ],
+            [
+              "Inner core",
+              "Solid under pressure, to 6,371 km",
+              "Lehmann, 1936; density about 13 g per cubic cm at the centre"
+            ],
+            [
+              "Heat",
+              "Primordial heat and radioactive decay",
+              "Gradient about 25 to 30°C per km near the surface"
+            ],
+            [
+              "Magnetism",
+              "Field shields the surface from the solar wind; it reverses over geological time",
+              "Magnetic stripes on the ocean floor record reversals"
+            ]
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "layers",
+          "svg": "<svg viewBox=\"0 0 540 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Layers of the earth\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker><marker id=\"b\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2b6cb0\"/></marker><marker id=\"c\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#c05621\"/></marker></defs><rect x=\"20\" y=\"14\" width=\"330\" height=\"26\" fill=\"#eeeeee\" stroke=\"#555\" opacity=\"1\"/><text x=\"185\" y=\"26.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">Crust</text><text x=\"185\" y=\"40.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">5 to 70 km thick; sial over sima</text><rect x=\"20\" y=\"40\" width=\"330\" height=\"62\" fill=\"#e6eef7\" stroke=\"#555\" opacity=\"1\"/><text x=\"185\" y=\"70.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">Mantle</text><text x=\"185\" y=\"84.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">to 2,900 km; asthenosphere in upper part</text><rect x=\"20\" y=\"102\" width=\"330\" height=\"56\" fill=\"#fbeadf\" stroke=\"#555\" opacity=\"1\"/><text x=\"185\" y=\"129.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">Outer core (liquid)</text><text x=\"185\" y=\"143.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">to about 5,150 km; nickel-iron</text><rect x=\"20\" y=\"158\" width=\"330\" height=\"48\" fill=\"#eeeeee\" stroke=\"#555\" opacity=\"1\"/><text x=\"185\" y=\"181.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">Inner core (solid)</text><text x=\"185\" y=\"195.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">to 6,371 km</text><line x1=\"350\" y1=\"40\" x2=\"370\" y2=\"40\" stroke=\"#555\" stroke-width=\"1.5\"/><text x=\"375\" y=\"44\" font-size=\"11\" text-anchor=\"start\" fill=\"#222\">Moho</text><line x1=\"350\" y1=\"102\" x2=\"370\" y2=\"102\" stroke=\"#555\" stroke-width=\"1.5\"/><text x=\"375\" y=\"100\" font-size=\"11\" text-anchor=\"start\" fill=\"#222\">Gutenberg, 2,900 km:</text><text x=\"375\" y=\"114\" font-size=\"10\" text-anchor=\"start\" fill=\"#c05621\">S-waves stop</text><line x1=\"350\" y1=\"158\" x2=\"370\" y2=\"158\" stroke=\"#555\" stroke-width=\"1.5\"/><text x=\"375\" y=\"162\" font-size=\"11\" text-anchor=\"start\" fill=\"#222\">Lehmann</text></svg>",
+          "alt": "Four stacked bands for crust, mantle, liquid outer core and solid inner core, with the Moho, Gutenberg and Lehmann discontinuities marked.",
+          "caption": "Three boundaries to label in any sketch; the S-wave stop at 2,900 km is the proof of a liquid outer core."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Mohorovicic",
+              "1909",
+              "Crust-mantle boundary from a Croatian earthquake"
+            ],
+            [
+              "Gutenberg",
+              "1913",
+              "Core-mantle boundary at 2,900 km"
+            ],
+            [
+              "Lehmann",
+              "1936",
+              "Solid inner core"
+            ],
+            [
+              "Holmes",
+              "1930s",
+              "Mantle convection as the driver of drift"
+            ],
+            [
+              "Kola Superdeep Borehole",
+              "1970 to 1989",
+              "12,262 m; limit of direct observation"
+            ],
+            [
+              "Koyna deep drilling (MoES)",
+              "2017",
+              "3 km pilot borehole to study reservoir-triggered earthquakes"
+            ],
+            [
+              "Puga Valley, Ladakh",
+              "2021",
+              "ONGC pilot for geothermal power"
+            ],
+            [
+              "Chandrayaan-3 ILSA",
+              "2023",
+              "First seismometer recordings at the lunar south polar region"
+            ],
+            [
+              "Seismic tomography",
+              "since 1980s",
+              "Three-dimensional images of slabs and plumes in the mantle"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Inaccessible",
+              "text": "Direct sampling covers under 0.2 per cent of the radius; everything deeper is inferred."
+            },
+            {
+              "label": "Model dependence",
+              "text": "Composition and temperature of the core rest on laboratory analogues and meteorites."
+            },
+            {
+              "label": "Uneven stations",
+              "text": "Few seismometers on the ocean floor and in the southern hemisphere blur the image."
+            },
+            {
+              "label": "Open questions",
+              "text": "The source of mantle plumes and the timing of field reversals are debated."
+            },
+            {
+              "label": "Hazard link",
+              "text": "Poor knowledge of local crustal structure limits earthquake hazard maps and early warning."
+            },
+            {
+              "label": "Untapped heat",
+              "text": "India's geothermal provinces (Himalaya, Cambay, Son-Narmada) remain at pilot stage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "National seismological network under the National Centre for Seismology; borehole observatory at Koyna."
+            },
+            {
+              "label": "Done",
+              "text": "Deep Ocean Mission (2021) for ocean-floor survey and exploration."
+            },
+            {
+              "label": "Ministry of Earth Sciences",
+              "text": "Dense broadband and ocean-bottom seismometers to image the Indian plate and Himalayan thrusts."
+            },
+            {
+              "label": "Geothermal",
+              "text": "Scale up Puga and Cambay pilots within a renewable-energy policy for geothermal power."
+            },
+            {
+              "label": "Planetary comparison",
+              "text": "Use lunar and Martian seismology to test models of the earth's formation."
+            },
+            {
+              "label": "Application",
+              "text": "Feed crustal-structure maps into microzonation, mineral exploration and tunnel design."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "How do we know the interior of the earth when we cannot observe it directly? Discuss the significance of this knowledge. (15 marks)",
+          "steps": [
+            "Intro: radius 6,371 km, deepest hole about 12 km; knowledge is inferential.",
+            "Direct sources and limits: mines, Kola, volcanic material.",
+            "Indirect sources: seismic waves and shadow zones (draw the layers), gravity, magnetism, meteorites.",
+            "The model: crust, mantle, liquid outer core, solid inner core; Moho, Gutenberg, Lehmann.",
+            "Significance: plate tectonics and hazards; geodynamo and habitability; minerals and geothermal energy.",
+            "Conclusion: seismology turned earthquakes into a probe; better networks mean better hazard science.",
+            "For 10 marks: keep sources and the model; give significance in three bullets."
+          ],
+          "answer": "Seismic waves reveal a layered earth with a liquid outer core; that structure drives tectonics and the magnetic field, so it bears directly on hazard and resources."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: sources of information about the interior; wants direct and indirect, with seismic evidence central."
+            },
+            {
+              "angle": "Discuss: how shadow zones reveal the core; wants P and S behaviour with a sketch."
+            },
+            {
+              "angle": "Describe: structure of the earth; wants layers, thickness, state, discontinuities."
+            },
+            {
+              "angle": "Examine: significance of the earth's magnetic field or internal heat; wants geodynamo, shielding, geothermal use."
+            },
+            {
+              "angle": "Link: interior and surface processes; wants asthenosphere, convection, plates."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

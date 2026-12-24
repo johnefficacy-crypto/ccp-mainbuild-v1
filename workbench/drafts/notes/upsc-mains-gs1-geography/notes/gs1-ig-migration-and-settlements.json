@@ -1,0 +1,340 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-ig-migration-and-settlements",
+  "title": "Migration and settlements: streams, causes, consequences and settlement types",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Physical Geography of India, Human Geography, and Economic Geography",
+    "topic_id": "8be4831e-7647-4927-bc24-11040d38e4df",
+    "microtopic_id": "93668a0a-8cd5-4046-aaad-d8d9d8076c08",
+    "microtopic_name": "Migration and settlements"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, India: People and Economy, Chapter 2 (Migration: Types, Causes and Consequences) and Chapter 4 (Human Settlements)",
+    "Census of India 2011, D-Series migration tables",
+    "Ministry of Housing and Urban Affairs, Report of the Working Group on Migration (2017)",
+    "Ministry of Statistics and Programme Implementation, Migration in India 2020-21 (PLFS)"
+  ],
+  "one_line": "Migration in India is mostly short-distance and female for marriage, but work-led male movement to cities drives urban growth; migrants remain poorly counted and weakly covered by portable entitlements.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "count",
+      "prompt": "How many migrants did Census 2011 record?",
+      "answer": "45.6 crore by place of last residence, about 37 per cent of the population.",
+      "section_key": "core"
+    },
+    {
+      "key": "reason",
+      "prompt": "What are the main reasons for migration by sex?",
+      "answer": "Marriage for women (about two-thirds of female migrants); work and employment for men.",
+      "section_key": "core"
+    },
+    {
+      "key": "stream",
+      "prompt": "Which of the four streams is largest?",
+      "answer": "Rural to rural; rural to urban is the most significant for male workers and for city growth.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "lee",
+      "prompt": "What does Lee's model say?",
+      "answer": "Migration results from push factors at origin, pull factors at destination, intervening obstacles and personal factors (1966).",
+      "section_key": "core"
+    },
+    {
+      "key": "town",
+      "prompt": "How does the census define a census town?",
+      "answer": "Population of at least 5,000, at least 75 per cent of male main workers outside agriculture, and density of at least 400 per sq km.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "rural",
+      "prompt": "Name the four types of rural settlement.",
+      "answer": "Clustered, semi-clustered (fragmented), hamleted and dispersed.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "onorc",
+      "prompt": "What does One Nation One Ration Card do?",
+      "answer": "Lets a beneficiary draw subsidised foodgrain from any fair price shop in the country; all States joined by 2022.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Definitions",
+              "text": "Census counts a migrant by **place of birth** or **place of last residence**; flows are intra-State or inter-State, and rural or urban at each end."
+            },
+            {
+              "label": "Theories",
+              "text": "**Ravenstein's laws (1885)**: most moves are short-distance, by steps, with a counter-stream; **Lee (1966)**; Todaro's expected-income model."
+            },
+            {
+              "label": "Scale",
+              "text": "**45.6 crore** migrants in 2011; PLFS 2020-21 puts the migration rate at 28.9 per cent."
+            },
+            {
+              "label": "Settlements",
+              "text": "Rural (primary activities; four types) and urban (statutory towns and census towns; classes I to VI by size)."
+            },
+            {
+              "label": "Constitutional anchor",
+              "text": "**Article 19(1)(d) and (e)**: free movement and residence anywhere in India."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"the Prelims Economy note on population and demography\" holds census definitions and headline numbers; this sheet keeps only what an answer needs."
+        },
+        {
+          "type": "svg_figure",
+          "key": "lee",
+          "svg": "<svg viewBox=\"0 0 580 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Lee's push-pull model\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker><marker id=\"b\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2b6cb0\"/></marker><marker id=\"c\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#c05621\"/></marker></defs><rect x=\"20\" y=\"40\" width=\"150\" height=\"70\" rx=\"5\" fill=\"#fbeadf\" stroke=\"#555\"/><text x=\"95.0\" y=\"73.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">Origin</text><text x=\"95.0\" y=\"88.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">push: few jobs, drought</text><rect x=\"410\" y=\"40\" width=\"150\" height=\"70\" rx=\"5\" fill=\"#e6eef7\" stroke=\"#555\"/><text x=\"485.0\" y=\"73.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">Destination</text><text x=\"485.0\" y=\"88.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">pull: wages, services</text><line x1=\"172\" y1=\"75\" x2=\"408\" y2=\"75\" stroke=\"#555\" stroke-width=\"2\" marker-end=\"url(#a)\"/><rect x=\"255\" y=\"50\" width=\"70\" height=\"50\" fill=\"#eeeeee\" stroke=\"#555\" opacity=\"1\"/><text x=\"290\" y=\"72\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">Intervening</text><text x=\"290\" y=\"85\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">obstacles</text><text x=\"290\" y=\"28\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">distance, cost, language, laws</text><path d=\"M485,112 L485,135 L95,135 L95,114\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.5\" opacity=\"1\" stroke-dasharray=\"4 3\" marker-end=\"url(#a)\"/><text x=\"290\" y=\"147\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">remittances and return migration</text></svg>",
+          "alt": "Origin box with push factors and destination box with pull factors joined by an arrow that crosses a block of intervening obstacles; a dashed arrow returns remittances.",
+          "caption": "Lee (1966): migration is the net result of pushes, pulls and obstacles in between; remittances flow back."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Streams",
+              "Rural-rural, rural-urban, urban-urban, urban-rural",
+              "Women dominate rural-rural; men dominate rural-urban"
+            ],
+            [
+              "Corridors",
+              "From Uttar Pradesh, Bihar, Odisha to Maharashtra, Delhi, Gujarat, Kerala",
+              "Railway-data estimate of about 9 million inter-State movers a year (Economic Survey 2016-17)"
+            ],
+            [
+              "Economic effects",
+              "Remittances; labour for construction and industry",
+              "India is the largest recipient of international remittances"
+            ],
+            [
+              "Social effects",
+              "'Left-behind' women and elderly; new ideas flow back",
+              "Feminisation of agriculture in source regions"
+            ],
+            [
+              "Rural settlement types",
+              "Shaped by water, relief, security, caste",
+              "Clustered in the Ganga plain; dispersed in Meghalaya and the Himalaya"
+            ],
+            [
+              "Urban system",
+              "Size classes; million-plus cities",
+              "53 million-plus urban agglomerations in 2011; three above 10 million"
+            ],
+            [
+              "Models",
+              "Central place (Christaller, 1933); primate city (Jefferson, 1939)",
+              "Kolkata's primacy in the east; even hierarchy in the south"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Ravenstein's laws",
+              "1885",
+              "Distance decay; step migration"
+            ],
+            [
+              "Inter-State Migrant Workmen Act",
+              "1979",
+              "Registration and allowances; now part of the OSH Code, 2020"
+            ],
+            [
+              "Census migration tables",
+              "2011",
+              "45.6 crore migrants"
+            ],
+            [
+              "Economic Survey",
+              "2016-17",
+              "Mobility is higher than census figures suggest"
+            ],
+            [
+              "Working Group on Migration",
+              "2017",
+              "Portability of benefits; migrant-inclusive city planning"
+            ],
+            [
+              "One Nation One Ration Card",
+              "2019",
+              "Food security made portable"
+            ],
+            [
+              "Lockdown return migration",
+              "2020",
+              "Exposed lack of records, housing and social security"
+            ],
+            [
+              "e-Shram portal",
+              "2021",
+              "National database of unorganised workers"
+            ],
+            [
+              "Shyama Prasad Mukherji Rurban Mission",
+              "2016",
+              "Urban amenities in village clusters"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Invisible workers",
+              "text": "Seasonal and circular migrants are missed by the census and by welfare lists."
+            },
+            {
+              "label": "Portability gaps",
+              "text": "Housing, health, schooling and voting are tied to the home address."
+            },
+            {
+              "label": "Working conditions",
+              "text": "Contractor-led recruitment, wage theft and unsafe sites in construction and brick kilns."
+            },
+            {
+              "label": "Source-area effects",
+              "text": "Loss of young workers; dependence on remittances."
+            },
+            {
+              "label": "Local preference",
+              "text": "Some States reserve private jobs for locals, citing unemployment; opponents cite Article 19 and a single labour market. The Punjab and Haryana High Court struck down Haryana's law in 2023."
+            },
+            {
+              "label": "Unplanned settlements",
+              "text": "Slums and census towns grow without services or municipal status."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "One Nation One Ration Card; e-Shram; Affordable Rental Housing Complexes (2020); four labour codes with a wider definition of migrant worker."
+            },
+            {
+              "label": "Done",
+              "text": "Rurban Mission and PM Gram Sadak Yojana to build amenities and connectivity at source."
+            },
+            {
+              "label": "Working Group (2017)",
+              "text": "Remove domicile conditions for benefits; rental housing; migrant helplines."
+            },
+            {
+              "label": "NITI Aayog draft policy on migrant labour (2021)",
+              "text": "Rights-based approach; inter-State coordination."
+            },
+            {
+              "label": "Election Commission",
+              "text": "Remote voting for domestic migrants, proposed in 2022 and under consultation."
+            },
+            {
+              "label": "Planning",
+              "text": "Count seasonal migrants in Census 2027; regional plans that link villages, census towns and cities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Discuss the causes and consequences of rural-to-urban migration in India. How can the vulnerabilities of migrant workers be reduced? (15 marks)",
+          "steps": [
+            "Intro: 45.6 crore migrants (2011); work-led male movement to cities; draw Lee's model.",
+            "Causes: push (small holdings, drought, low wages), pull (jobs, services), networks; corridors from north and east to west and south.",
+            "Consequences at destination: labour supply, urban growth; slums and pressure on services.",
+            "Consequences at source: remittances, changed gender roles, ageing villages.",
+            "Vulnerabilities: no portable entitlements, informal work, housing; shown in 2020.",
+            "Measures: ONORC, e-Shram, rental housing, labour codes; Working Group 2017 recommendations.",
+            "Conclusion: treat mobility as a right and a development strategy. For 10 marks: causes and consequences in a table, three measures."
+          ],
+          "answer": "Rural-urban migration moves labour to where it is productive and sends income home; making entitlements portable and cities inclusive turns it from distress into opportunity."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: causes and consequences of internal migration; wants push-pull, streams, data."
+            },
+            {
+              "angle": "Examine: vulnerabilities of migrant workers; wants portability, housing, labour protection."
+            },
+            {
+              "angle": "Critically examine: local reservation in private jobs; wants both sides and the constitutional position."
+            },
+            {
+              "angle": "Describe: types and patterns of rural settlements; wants physical and cultural factors with regions."
+            },
+            {
+              "angle": "Analyse: growth of census towns and urban sprawl; wants definition and governance gap."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
