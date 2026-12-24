@@ -1,0 +1,348 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-cul-miscellaneous-cultural-themes",
+  "title": "Miscellaneous cultural themes: philosophy, science heritage, calendars and institutions",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Culture",
+    "topic_id": "32f84035-7aa4-453d-a5fd-e71b653e56fc",
+    "microtopic_id": "390049f6-4415-46da-8f5b-2caba98a1f75",
+    "microtopic_name": "Miscellaneous cultural themes"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, An Introduction to Indian Art, Part I and NCERT Class XII, Themes in Indian History, Part I, Theme 4",
+    "Report of the Calendar Reform Committee (Meghnad Saha), 1955",
+    "UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage, 2003",
+    "Geographical Indications of Goods (Registration and Protection) Act, 1999",
+    "Ministry of Culture, Annual Report 2023-24"
+  ],
+  "one_line": "Answers on culture often need four supports beyond art: the six schools of philosophy, India's scientific heritage, its calendars and eras, and the institutions and conventions that safeguard heritage today.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "six",
+      "prompt": "Name the six orthodox schools and their founders.",
+      "answer": "Samkhya (Kapila), Yoga (Patanjali), Nyaya (Gautama), Vaisheshika (Kanada), Mimamsa (Jaimini), Vedanta (Badarayana).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nastika",
+      "prompt": "Which schools are called heterodox?",
+      "answer": "Charvaka (Lokayata), Ajivika, Buddhism and Jainism: they do not accept the authority of the Vedas.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "calendar",
+      "prompt": "When was the National Calendar adopted and on which era is it based?",
+      "answer": "22 March 1957; the Saka era, which begins in 78 CE.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "aryabhata",
+      "prompt": "What did Aryabhata propose in the Aryabhatiya (499 CE)?",
+      "answer": "That the earth rotates on its axis; a value of pi near 3.1416; sine tables.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "yoga",
+      "prompt": "When is the International Day of Yoga, and since when?",
+      "answer": "21 June; first observed in 2015 after a UN General Assembly resolution of December 2014.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "asi",
+      "prompt": "When was the Archaeological Survey of India founded?",
+      "answer": "1861, with Alexander Cunningham as its first head.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "gi",
+      "prompt": "Which was India's first registered geographical indication?",
+      "answer": "Darjeeling tea, in 2004.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "These themes are rarely asked alone; they supply **value-adds** to answers on heritage, science, education and soft power."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Philosophy",
+              "text": "Six **astika** darshanas and the **nastika** schools; debate was the method."
+            },
+            {
+              "label": "Science",
+              "text": "Mathematics, astronomy, medicine and metallurgy with named texts."
+            },
+            {
+              "label": "Learning",
+              "text": "Residential universities at Takshashila, Nalanda, Vikramashila, Valabhi."
+            },
+            {
+              "label": "Time",
+              "text": "Several eras in use; a civil **National Calendar** since 1957."
+            },
+            {
+              "label": "Living heritage",
+              "text": "Fairs, festivals, crafts and oral traditions."
+            },
+            {
+              "label": "Institutions",
+              "text": "Akademis, ASI, museums, zonal centres, UNESCO conventions."
+            },
+            {
+              "label": "Related note",
+              "text": "the Prelims notes 'Festivals and regional traditions: harvest, new year, tribal and listed traditions' and 'Crafts, textiles and geographical indications' hold the lists."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Theme",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Samkhya and Yoga",
+              "Dualism of purusha and prakriti; discipline of mind and body",
+              "Patanjali's Yoga Sutras"
+            ],
+            [
+              "Nyaya and Vaisheshika",
+              "Logic and valid knowledge; atomism",
+              "Gautama; Kanada"
+            ],
+            [
+              "Mimamsa and Vedanta",
+              "Ritual interpretation; nature of Brahman",
+              "Jaimini; Shankara, Ramanuja, Madhva"
+            ],
+            [
+              "Materialism",
+              "Perception as the only proof; no afterlife",
+              "Charvaka, known mainly from opponents"
+            ],
+            [
+              "Mathematics and astronomy",
+              "Zero, place value, algebra, planetary models",
+              "Aryabhata; Brahmagupta (628 CE); Bhaskara II; Kerala school of Madhava"
+            ],
+            [
+              "Medicine and metallurgy",
+              "Surgery, pharmacology; rust-resistant iron, zinc",
+              "Charaka; Sushruta; Delhi iron pillar; Zawar mines"
+            ],
+            [
+              "Eras",
+              "Vikrama (57 BCE), Saka (78 CE), Gupta (319-20 CE), Hijri (622 CE)",
+              "National Calendar uses Saka; Chaitra 1 falls on 22 March"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Nalanda Mahavihara",
+              "5th to 12th century; inscribed 2016",
+              "Model of the residential university"
+            ],
+            [
+              "Calendar Reform Committee",
+              "1952 to 1955",
+              "Unified civil calendar from some thirty in use"
+            ],
+            [
+              "ASI",
+              "1861",
+              "Custodian of protected monuments"
+            ],
+            [
+              "National Museum",
+              "1949",
+              "Central collection of antiquities"
+            ],
+            [
+              "ICCR",
+              "1950",
+              "Cultural diplomacy"
+            ],
+            [
+              "Sangeet Natak, Lalit Kala, Sahitya Akademis",
+              "1952 to 1954",
+              "National academies for arts and letters"
+            ],
+            [
+              "UNESCO 2003 Convention",
+              "India ratified 2005",
+              "Intangible heritage; Kumbh Mela listed 2017, yoga 2016"
+            ],
+            [
+              "International Day of Yoga",
+              "2015",
+              "Soft power through practice"
+            ],
+            [
+              "GI Act",
+              "1999, in force 2003",
+              "Protects craft and produce names"
+            ],
+            [
+              "Indian Knowledge Systems Division",
+              "2020",
+              "Research and curriculum under the Ministry of Education"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Claims and evidence",
+              "text": "Heritage science is sometimes overstated; credibility needs dated texts and peer review."
+            },
+            {
+              "label": "Attribution",
+              "text": "Indian contributions such as the place-value system were long credited elsewhere."
+            },
+            {
+              "label": "Fragmented custody",
+              "text": "Manuscripts lie uncatalogued in private and temple collections."
+            },
+            {
+              "label": "Craft livelihoods",
+              "text": "GI tags exist, but artisans often lack authorised-user registration and markets."
+            },
+            {
+              "label": "Festival pressure",
+              "text": "Mass gatherings strain rivers and towns."
+            },
+            {
+              "label": "Curriculum debate",
+              "text": "How much traditional knowledge to teach, and how critically."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Gyan Bharatam Mission, 2025",
+              "text": "Survey, conservation and digitisation of manuscripts."
+            },
+            {
+              "label": "IKS Division",
+              "text": "Funded research centres with a requirement of source-based scholarship."
+            },
+            {
+              "label": "National Mission on Cultural Mapping",
+              "text": "Village-level registers of arts and artists."
+            },
+            {
+              "label": "GI support",
+              "text": "Help producer groups register users and build brands."
+            },
+            {
+              "label": "Crowd management",
+              "text": "National Disaster Management Authority guidelines for mass gatherings, 2014."
+            },
+            {
+              "label": "In the answer",
+              "text": "Quote one text, one date and one institution."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Assess the contribution of ancient India to science and mathematics. How is this heritage relevant today? (15 marks)",
+          "steps": [
+            "Intro: a tradition of observation, calculation and debate recorded in dated texts.",
+            "Mathematics: zero and place value; Aryabhata's sine tables; Brahmagupta's rules for zero; Bhaskara II; Kerala school's series.",
+            "Astronomy: earth's rotation; eclipse explanation; calendar computation.",
+            "Medicine and technology: Charaka and Sushruta; iron pillar; zinc distillation; wootz steel.",
+            "Institutions: Nalanda and peers; transmission to the Arab world and Europe.",
+            "Relevance: yoga and Ayurveda in public health; IKS in curricula; caution against unsupported claims.",
+            "Conclusion: a real and datable contribution best honoured by rigorous study.",
+            "For 10 marks: mathematics, medicine, relevance."
+          ],
+          "answer": "Ancient India's science is strongest where it is documented, and its present value lies in method and specific knowledge rather than in pride alone."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Assess: scientific heritage; wants named scholars, texts and dates."
+            },
+            {
+              "angle": "Discuss: schools of Indian philosophy; wants the six and the heterodox with core ideas."
+            },
+            {
+              "angle": "Explain: India's calendars; wants eras and the 1957 reform."
+            },
+            {
+              "angle": "Examine: role of cultural institutions; wants mandate and gaps."
+            },
+            {
+              "angle": "Comment: yoga as soft power; wants UN recognition and limits."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

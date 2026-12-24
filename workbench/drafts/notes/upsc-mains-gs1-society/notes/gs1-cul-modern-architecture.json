@@ -1,0 +1,350 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-cul-modern-architecture",
+  "title": "Modern architecture: colonial styles to post-Independence modernism",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Culture",
+    "topic_id": "32f84035-7aa4-453d-a5fd-e71b653e56fc",
+    "microtopic_id": "60ac06f1-627d-4bb2-949e-ac396ab32266",
+    "microtopic_name": "Modern architecture"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History, Part III, Theme 12: Colonial Cities",
+    "UNESCO World Heritage List: Chhatrapati Shivaji Terminus (2004); Capitol Complex, Chandigarh, in the Architectural Work of Le Corbusier (2016); Victorian Gothic and Art Deco Ensembles of Mumbai (2018)",
+    "Archaeological Survey of India: Churches and Convents of Goa (World Heritage Site, inscribed 1986)",
+    "Ancient Monuments and Archaeological Sites and Remains Act, 1958, section 2 (definition of ancient monument)"
+  ],
+  "one_line": "Modern Indian architecture runs from European colonial styles (Gothic, neo-classical, Indo-Saracenic, Lutyens' Delhi) to post-1947 modernism at Chandigarh and a later search for climate-fit, low-cost Indian forms.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "goa",
+      "prompt": "Which style do the churches of Old Goa show?",
+      "answer": "Portuguese Renaissance and Baroque; Basilica of Bom Jesus (1605), Se Cathedral.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "cst",
+      "prompt": "Who designed Victoria Terminus, Mumbai?",
+      "answer": "F.W. Stevens; completed 1888; Victorian Gothic with Indian detail; World Heritage 2004.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "saracenic",
+      "prompt": "What is Indo-Saracenic architecture?",
+      "answer": "A British hybrid of Gothic structure with Mughal and Rajput domes, arches and chhatris.",
+      "section_key": "core"
+    },
+    {
+      "key": "delhi",
+      "prompt": "Who designed New Delhi and when was it inaugurated?",
+      "answer": "Edwin Lutyens and Herbert Baker; capital shift announced 1911, city inaugurated 1931.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "chandigarh",
+      "prompt": "Who planned Chandigarh?",
+      "answer": "Le Corbusier, from 1951, with Pierre Jeanneret, Maxwell Fry and Jane Drew.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "doshi",
+      "prompt": "Which Indian architect won the Pritzker Prize?",
+      "answer": "Balkrishna Doshi, in 2018; Aranya low-cost housing, Indore.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "hundred",
+      "prompt": "How old must a building be to qualify under the AMASR Act?",
+      "answer": "Not less than one hundred years.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "European building in India begins with the **Portuguese at Goa (16th century)**. British architecture then moves from neo-classical to Gothic Revival to **Indo-Saracenic**, each a statement about how the Raj saw itself."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Portuguese",
+              "text": "Baroque churches with laterite and lime plaster."
+            },
+            {
+              "label": "Neo-classical",
+              "text": "Columns and pediments; authority modelled on Rome."
+            },
+            {
+              "label": "Gothic Revival",
+              "text": "Pointed arches, spires; Bombay's public buildings."
+            },
+            {
+              "label": "Indo-Saracenic",
+              "text": "Indian skyline on a European plan, **after 1858**, to present the Raj as heir to the Mughals."
+            },
+            {
+              "label": "New Delhi",
+              "text": "Classical axis with chhajja, jali, chhatri and a Sanchi-like dome."
+            },
+            {
+              "label": "After 1947",
+              "text": "**Modernism** as the idiom of a new state, then regional and low-cost alternatives."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Patron",
+            "Features",
+            "Example site"
+          ],
+          "rows": [
+            [
+              "Portuguese",
+              "Estado da India, religious orders",
+              "Baroque facades, vaulted naves",
+              "Bom Jesus; Se Cathedral"
+            ],
+            [
+              "Neo-classical",
+              "East India Company",
+              "Porticoes, domes",
+              "Government House, Kolkata (1803)"
+            ],
+            [
+              "Victorian Gothic",
+              "Bombay government, merchants",
+              "Polychrome stone, towers",
+              "Victoria Terminus; Bombay University"
+            ],
+            [
+              "Indo-Saracenic",
+              "Raj and princely states",
+              "Onion domes, cusped arches",
+              "Madras High Court; Victoria Memorial; Mysore Palace"
+            ],
+            [
+              "Imperial Delhi",
+              "Government of India",
+              "Monumental axis, Indian motifs",
+              "Rashtrapati Bhavan; old Parliament House (1927)"
+            ],
+            [
+              "Modernist",
+              "Nehru-era state",
+              "Concrete, sun-breakers, sector plan",
+              "Chandigarh Capitol; IIM Ahmedabad (Louis Kahn)"
+            ],
+            [
+              "Regional modern",
+              "Institutions, housing boards",
+              "Courtyards, brick, climate response",
+              "Doshi, Correa, Laurie Baker, Kanvinde"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Chepauk Palace, Chennai",
+              "1768",
+              "Often cited as the first Indo-Saracenic building"
+            ],
+            [
+              "Victoria Terminus",
+              "1888",
+              "Gothic railway cathedral of commerce"
+            ],
+            [
+              "Gateway of India",
+              "1924",
+              "George Wittet; Gujarat-style arches"
+            ],
+            [
+              "Victoria Memorial",
+              "1921",
+              "William Emerson; Makrana marble"
+            ],
+            [
+              "New Delhi",
+              "1911 to 1931",
+              "Imperial planning; later seat of the republic"
+            ],
+            [
+              "Art Deco, Marine Drive",
+              "1930s",
+              "Indian patrons adopt a global style"
+            ],
+            [
+              "Chandigarh",
+              "1951 onwards",
+              "Nehru: a city 'unfettered by the traditions of the past'"
+            ],
+            [
+              "Charles Correa",
+              "1960s to 1990s",
+              "Gandhi memorial at Sabarmati; Jawahar Kala Kendra"
+            ],
+            [
+              "Laurie Baker",
+              "1960s onwards",
+              "Cost-effective brick building in Kerala"
+            ],
+            [
+              "New Parliament building",
+              "Inaugurated 28 May 2023",
+              "Triangular plan beside the 1927 building"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Hundred-year rule",
+              "text": "Post-1926 buildings fall outside the AMASR Act; the Hall of Nations (1972) was demolished in 2017."
+            },
+            {
+              "label": "Colonial legacy",
+              "text": "Some see these buildings as symbols of subjugation to be renamed or replaced; others as shared heritage to be reused."
+            },
+            {
+              "label": "Central Vista redevelopment",
+              "text": "Supporters cite space and safety needs; critics cite loss of open space and process; the Supreme Court upheld clearances in 2021."
+            },
+            {
+              "label": "Climate misfit",
+              "text": "Glass towers raise cooling loads."
+            },
+            {
+              "label": "Urban pressure",
+              "text": "Redevelopment value of land under old mills, bungalows and stations."
+            },
+            {
+              "label": "Weak local lists",
+              "text": "Few cities enforce heritage regulations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Heritage regulations",
+              "text": "Mumbai's 1995 regulations graded buildings and precincts; a model for other cities."
+            },
+            {
+              "label": "INTACH listings",
+              "text": "A non-statutory inventory of unprotected buildings that urban bodies can notify."
+            },
+            {
+              "label": "World Heritage",
+              "text": "Mumbai's ensembles (2018) and Chandigarh's Capitol (2016) recognise 19th and 20th century work."
+            },
+            {
+              "label": "Adaptive reuse",
+              "text": "Stations, mills and bungalows as museums, offices and hotels."
+            },
+            {
+              "label": "Energy Conservation Building Code, 2017",
+              "text": "Pushes passive, climate-fit design."
+            },
+            {
+              "label": "Smart Cities and HRIDAY (2015)",
+              "text": "Funded heritage precinct works in twelve cities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "How did architecture serve as an instrument of power under colonial rule, and how did independent India respond? (15 marks)",
+          "steps": [
+            "Intro: buildings as political language from Goa to New Delhi.",
+            "Company phase: neo-classical Government House signals Roman-style authority.",
+            "Crown phase: Gothic for civic pride in Bombay; Indo-Saracenic to claim Mughal inheritance after 1858.",
+            "New Delhi: axis from Rashtrapati Bhavan to India Gate; Indian motifs on an imperial plan.",
+            "After 1947: Chandigarh's modernism as a break; then Doshi, Correa and Baker seek Indian climate and cost.",
+            "Conclusion: the same buildings now house democratic institutions; conservation and reuse are the response.",
+            "For 10 marks: three colonial styles in one head; one line on Chandigarh."
+          ],
+          "answer": "The Raj built to look permanent and legitimate; the republic first built to look new, then learned to build for its own climate and means."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: architecture and colonial power; wants style matched to political message."
+            },
+            {
+              "angle": "Examine: Indo-Saracenic as synthesis or strategy; wants both readings."
+            },
+            {
+              "angle": "Evaluate: Chandigarh as a model; wants planning merits and social critique."
+            },
+            {
+              "angle": "Comment: protection of modern heritage; wants the hundred-year gap and city regulations."
+            },
+            {
+              "angle": "Analyse: post-Independence search for an Indian idiom; wants architects with one building each."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

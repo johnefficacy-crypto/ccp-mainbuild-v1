@@ -1,0 +1,351 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-cul-religions-in-india",
+  "title": "Religions in India: plurality, interaction and the constitutional frame",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Culture",
+    "topic_id": "32f84035-7aa4-453d-a5fd-e71b653e56fc",
+    "microtopic_id": "a600c54a-80f5-4bf6-900c-63f10b2b10d8",
+    "microtopic_name": "Religions in India"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Articles 25 to 30",
+    "Census of India 2011: Population by Religious Community (Table C-1)",
+    "NCERT Class XII, Themes in Indian History, Part I, Theme 4 and Part II, Theme 6",
+    "National Commission for Minorities Act, 1992, and notifications of 1993 and 2014",
+    "Supreme Court: Commissioner, Hindu Religious Endowments v. Sri Lakshmindra Thirtha Swamiar of Shirur Mutt (1954); Rev. Stainislaus v. State of Madhya Pradesh (1977)"
+  ],
+  "one_line": "India is the birthplace of Hinduism, Buddhism, Jainism and Sikhism and an old home of Islam, Christianity, Zoroastrianism and Judaism; centuries of interaction produced shared practices, and Articles 25 to 28 protect this plurality.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "art25",
+      "prompt": "What does Article 25 guarantee, and subject to what?",
+      "answer": "Freedom of conscience and to profess, practise and propagate religion; subject to public order, morality, health and other Fundamental Rights.",
+      "section_key": "core"
+    },
+    {
+      "key": "minorities",
+      "prompt": "Which communities are notified national minorities?",
+      "answer": "Muslims, Christians, Sikhs, Buddhists and Parsis (1993), and Jains (2014).",
+      "section_key": "core"
+    },
+    {
+      "key": "census",
+      "prompt": "What are the main religious shares in Census 2011?",
+      "answer": "Hindu 79.8%, Muslim 14.2%, Christian 2.3%, Sikh 1.7%, Buddhist 0.7%, Jain 0.4%.",
+      "section_key": "core"
+    },
+    {
+      "key": "khalsa",
+      "prompt": "When was the Khalsa founded, and by whom?",
+      "answer": "1699, by Guru Gobind Singh at Anandpur Sahib.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "anekanta",
+      "prompt": "What is anekantavada?",
+      "answer": "The Jain doctrine that reality has many aspects and no single view is complete.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "navayana",
+      "prompt": "When did Dr Ambedkar embrace Buddhism?",
+      "answer": "14 October 1956, at Nagpur, with several lakh followers.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "stainislaus",
+      "prompt": "What did Rev. Stainislaus (1977) hold?",
+      "answer": "The right to 'propagate' does not include a right to convert another person.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Religion in India is **plural in origin and in practice**. The useful frame for answers is: core idea, social message, cultural contribution, and present-day issues."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Indic faiths",
+              "text": "Hinduism, Buddhism, Jainism, Sikhism."
+            },
+            {
+              "label": "Faiths that arrived early",
+              "text": "Christianity (tradition of St Thomas, Kerala), Islam (Arab traders on the Malabar coast, 7th century), Zoroastrianism (Parsis in Gujarat), Judaism (Kochi, Konkan)."
+            },
+            {
+              "label": "Tribal faiths",
+              "text": "Nature and ancestor worship, such as Sarna and Donyi-Polo."
+            },
+            {
+              "label": "Freedom of religion",
+              "text": "**Articles 25 to 28**."
+            },
+            {
+              "label": "Minority rights",
+              "text": "**Articles 29 and 30**."
+            },
+            {
+              "label": "Explanation II, Article 25",
+              "text": "'Hindus' includes Sikhs, Jains and Buddhists for social-reform laws."
+            },
+            {
+              "label": "Related note",
+              "text": "the Prelims notes 'Buddhism: life of the Buddha, doctrine, councils and schools' and 'Jainism: tirthankaras, doctrine, councils and sects' hold doctrine and councils."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Religion",
+            "Core idea",
+            "Social message",
+            "Cultural contribution"
+          ],
+          "rows": [
+            [
+              "Hinduism",
+              "Dharma, karma, moksha; many paths (jnana, karma, bhakti)",
+              "Varna order, later challenged by bhakti saints and reformers",
+              "Temples, epics, philosophy, classical arts"
+            ],
+            [
+              "Buddhism",
+              "Four Noble Truths; Eightfold Path; middle way",
+              "Rejected birth-based rank; sangha open to all",
+              "Stupas, caves, Pali literature, universities"
+            ],
+            [
+              "Jainism",
+              "Ahimsa; anekantavada; three jewels",
+              "Asceticism; equality of souls",
+              "Prakrit texts, temples, trade ethics"
+            ],
+            [
+              "Sikhism",
+              "One formless God; nam, kirat, vand",
+              "Langar and sangat against caste and ritual",
+              "Guru Granth Sahib; gurdwara; martial tradition"
+            ],
+            [
+              "Islam",
+              "Tawhid; five pillars",
+              "Brotherhood of believers; Sufi openness",
+              "Indo-Islamic architecture, Urdu, music"
+            ],
+            [
+              "Christianity",
+              "Love of God and neighbour",
+              "Service through schools and hospitals",
+              "Print, education, church architecture"
+            ],
+            [
+              "Zoroastrianism",
+              "Good thoughts, words, deeds",
+              "Philanthropy",
+              "Industry and institutions out of proportion to numbers"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Ashoka's Rock Edict XII",
+              "3rd century BCE",
+              "Honour to all sects; earliest state plea for tolerance"
+            ],
+            [
+              "Akbar's sulh-i-kul",
+              "16th century",
+              "'Peace with all'; Ibadat Khana debates"
+            ],
+            [
+              "Guru Granth Sahib",
+              "Compiled 1604",
+              "Includes verses of Kabir, Farid, Namdev, Ravidas"
+            ],
+            [
+              "Vivekananda at Chicago",
+              "1893",
+              "Acceptance of all religions as true"
+            ],
+            [
+              "Dr Ambedkar's conversion",
+              "1956",
+              "Religion as a path to dignity"
+            ],
+            [
+              "Shirur Mutt case",
+              "1954",
+              "'Essential religious practices' test"
+            ],
+            [
+              "Rev. Stainislaus",
+              "1977",
+              "Upheld State laws regulating conversion"
+            ],
+            [
+              "Jiyo Parsi scheme",
+              "2013",
+              "Support for a shrinking community"
+            ],
+            [
+              "Jharkhand Assembly resolution",
+              "2020",
+              "Sought a separate 'Sarna' code in the Census"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Essential practices",
+              "text": "Courts decide what is essential to a faith; critics say judges should not act as theologians."
+            },
+            {
+              "label": "Conversion laws",
+              "text": "Several States regulate conversion to prevent force or fraud; opponents say the laws burden free choice and inter-faith marriage."
+            },
+            {
+              "label": "Caste within religions",
+              "text": "Caste-like divisions persist among Indian Muslims, Christians and Sikhs; Scheduled Caste status is limited to Hindus, Sikhs and Buddhists."
+            },
+            {
+              "label": "Tribal identity",
+              "text": "Whether Adivasi faiths should be recorded separately in the Census."
+            },
+            {
+              "label": "Commercialisation",
+              "text": "Pilgrimage crowds strain fragile sites."
+            },
+            {
+              "label": "Communal mobilisation",
+              "text": "Religious identity used for political ends."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constitution",
+              "text": "Article 51A(e) asks citizens to promote harmony across religious diversity."
+            },
+            {
+              "label": "Supreme Court",
+              "text": "Review of the essential-practices doctrine is pending before a larger bench since 2019."
+            },
+            {
+              "label": "National Commission for Minorities",
+              "text": "Monitors safeguards; schemes for education and skills."
+            },
+            {
+              "label": "Justice K.G. Balakrishnan Commission, 2022",
+              "text": "Examining Scheduled Caste status for converts to other religions."
+            },
+            {
+              "label": "Education",
+              "text": "Teach about all religions as heritage, as the Kothari Commission urged."
+            },
+            {
+              "label": "Shared sites",
+              "text": "Protect syncretic shrines and festivals as living heritage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "India's religious diversity has been a source of cultural synthesis. Discuss with examples. (15 marks)",
+          "steps": [
+            "Intro: four faiths born here, four arrived early; Census 2011 profile.",
+            "Ideas: Buddhist and Jain ahimsa absorbed widely; bhakti and Sufi devotion meet; Sikhism draws on both.",
+            "Arts: Indo-Islamic architecture, Hindustani music, miniature painting, Urdu.",
+            "Everyday life: shared shrines, festivals, food and dress across communities.",
+            "State tradition: Ashoka, Akbar, and the Constitution's Articles 25 to 30.",
+            "Counterpoint: conflict and mobilisation also exist; synthesis needs protection.",
+            "Conclusion: plurality managed through accommodation is India's civilisational method.",
+            "For 10 marks: ideas, arts, state tradition; one example each."
+          ],
+          "answer": "Religions in India borrowed from each other in thought, art and daily life, and the Constitution turns that habit into a guarantee."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: religious diversity and synthesis; wants examples from ideas, arts, daily life."
+            },
+            {
+              "angle": "Compare: Buddhism and Jainism; wants doctrine, social base, spread, decline."
+            },
+            {
+              "angle": "Examine: freedom of religion and its limits; wants Articles and cases."
+            },
+            {
+              "angle": "Analyse: the social message of Sikhism; wants institutions like langar."
+            },
+            {
+              "angle": "Comment: essential religious practices doctrine; wants origin, use, criticism."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

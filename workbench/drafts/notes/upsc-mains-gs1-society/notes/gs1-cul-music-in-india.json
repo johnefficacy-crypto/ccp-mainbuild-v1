@@ -1,0 +1,358 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-cul-music-in-india",
+  "title": "Music in India: Hindustani, Carnatic and folk streams",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Culture",
+    "topic_id": "32f84035-7aa4-453d-a5fd-e71b653e56fc",
+    "microtopic_id": "e637c3a2-ba32-4ef9-9af7-b7c553eb4cba",
+    "microtopic_name": "Music in India"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Sangeet Natak Akademi: music traditions of India (documentation and awards)",
+    "NCERT Class XI and XII fine-arts textbooks: Hindustani and Carnatic music (theory portions)",
+    "UNESCO: Representative List of the Intangible Cultural Heritage of Humanity; Creative Cities Network (India)",
+    "Ministry of Culture, Annual Report 2023-24"
+  ],
+  "one_line": "Indian classical music rests on raga and tala; from about the 13th century it divides into Hindustani and Carnatic systems, each reshaped in the 20th century by notation, institutions, radio and the concert hall.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "ratnakara",
+      "prompt": "Which text is common to both systems before they diverge?",
+      "answer": "Sarangadeva's Sangita Ratnakara, 13th century, written at the Yadava court of Devagiri.",
+      "section_key": "core"
+    },
+    {
+      "key": "raga",
+      "prompt": "Which text first defines raga?",
+      "answer": "Matanga's Brihaddeshi.",
+      "section_key": "core"
+    },
+    {
+      "key": "dhrupad",
+      "prompt": "Who is linked with the growth of dhrupad?",
+      "answer": "Raja Man Singh Tomar of Gwalior; Tansen and Swami Haridas were masters.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "khayal",
+      "prompt": "Who popularised khayal?",
+      "answer": "Niyamat Khan 'Sadarang' at the court of Muhammad Shah in the 18th century.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "trinity",
+      "prompt": "Name the Carnatic Trinity.",
+      "answer": "Tyagaraja, Muthuswami Dikshitar and Syama Sastri, all born at Tiruvarur in the 18th century.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "melakarta",
+      "prompt": "Who framed the 72 melakarta scheme?",
+      "answer": "Venkatamakhi, in the Chaturdandi Prakashika, 17th century.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "thaat",
+      "prompt": "Who classified Hindustani ragas into ten thaats?",
+      "answer": "V.N. Bhatkhande, in the early 20th century.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Roots lie in **Samavedic chant** and the **Natyashastra**. The basic ideas are **swara** (note), **raga** (melodic frame), **tala** (rhythmic cycle) and **shruti** (microtone)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Common base",
+              "text": "**Sangita Ratnakara**, 13th century."
+            },
+            {
+              "label": "Divergence",
+              "text": "Persian and Central Asian contact in the north; continuity of temple and court in the south."
+            },
+            {
+              "label": "Hindustani",
+              "text": "Improvisation-led; **gharanas**; dhrupad, khayal, thumri, tappa, tarana."
+            },
+            {
+              "label": "Carnatic",
+              "text": "Composition-led; the **kriti**; ragam-tanam-pallavi."
+            },
+            {
+              "label": "Folk",
+              "text": "Region and occupation based: Baul, Bhatiali, Pandavani, Maand, Lavani."
+            },
+            {
+              "label": "Devotional",
+              "text": "Kirtan, bhajan, abhang, qawwali, shabad."
+            },
+            {
+              "label": "Related note",
+              "text": "the Prelims note 'Music traditions and composers: Hindustani, Carnatic and folk' lists forms, instruments and composers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Stream",
+            "Period and patron",
+            "Features",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Dhrupad",
+              "15th to 16th century; Gwalior, Mughal court",
+              "Austere, four-part, with pakhawaj",
+              "Tansen; Dagar tradition"
+            ],
+            [
+              "Khayal",
+              "18th century; Delhi court",
+              "Freer, ornamented; tabla",
+              "Gwalior, Agra, Kirana, Jaipur gharanas"
+            ],
+            [
+              "Light classical",
+              "19th century; Lucknow",
+              "Thumri, dadra, ghazal",
+              "Court of Wajid Ali Shah"
+            ],
+            [
+              "Carnatic kriti",
+              "18th to 19th century; Thanjavur region",
+              "Pallavi, anupallavi, charanam; devotional",
+              "The Trinity; Purandara Dasa earlier"
+            ],
+            [
+              "Sufi and devotional",
+              "13th century onwards",
+              "Qawwali at dargahs; kirtan",
+              "Amir Khusrau; Chaitanya"
+            ],
+            [
+              "Folk and tribal",
+              "Living",
+              "Oral, communal, seasonal",
+              "Baul; Pandavani; Manganiyars"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Hindustani music",
+            "definition": "Northern system; improvisation within the raga; gharanas; khayal and dhrupad."
+          },
+          "b": {
+            "term": "Carnatic music",
+            "definition": "Southern system; fixed compositions (kriti) at the centre; uniform style."
+          },
+          "difference": "Improvisation-led against composition-led.",
+          "test": "Tabla and sarangi suggest Hindustani; mridangam and violin suggest Carnatic.",
+          "common_error": "Saying Carnatic has no improvisation; alapana and swara-kalpana are improvised."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Amir Khusrau",
+              "1253 to 1325",
+              "Qawwali and tarana traditionally credited to him"
+            ],
+            [
+              "Purandara Dasa",
+              "1484 to 1564",
+              "'Pitamaha' of Carnatic music; graded lessons"
+            ],
+            [
+              "Venkatamakhi",
+              "17th century",
+              "Systematic raga classification"
+            ],
+            [
+              "V.D. Paluskar",
+              "1901",
+              "Gandharva Mahavidyalaya, Lahore: music taught in public schools"
+            ],
+            [
+              "V.N. Bhatkhande",
+              "1910s to 1930s",
+              "Notation and thaat system; music conferences"
+            ],
+            [
+              "Madras Music Academy",
+              "1928",
+              "The December season; sabha culture"
+            ],
+            [
+              "All India Radio",
+              "From 1936",
+              "New patron after the princely courts"
+            ],
+            [
+              "Vedic chanting; Baul songs",
+              "Inscribed 2008",
+              "UNESCO intangible heritage"
+            ],
+            [
+              "Creative Cities of Music",
+              "Varanasi 2015, Chennai 2017, Gwalior 2023",
+              "Urban recognition"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Social base",
+              "text": "Critics inside the field say Carnatic concert culture remains caste-narrow; others point to open competitions and a widening pool of performers."
+            },
+            {
+              "label": "Gharana secrecy",
+              "text": "Lineage teaching preserved styles but restricted access, especially for women and outsiders."
+            },
+            {
+              "label": "Hereditary musicians",
+              "text": "Tawaifs, Manganiyars and temple musicians lost standing as music moved to the middle-class stage."
+            },
+            {
+              "label": "Market pull",
+              "text": "Film and fusion draw audiences and funding."
+            },
+            {
+              "label": "Folk erosion",
+              "text": "Occupational songs fade with the occupations."
+            },
+            {
+              "label": "Archives",
+              "text": "Old recordings decay in private hands."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "SNA and Ministry of Culture",
+              "text": "Fellowships, guru-shishya grants, festival support."
+            },
+            {
+              "label": "AIR and Doordarshan archives",
+              "text": "Digitisation and public release of recordings."
+            },
+            {
+              "label": "National Mission on Cultural Mapping",
+              "text": "Register of artists and art forms by village."
+            },
+            {
+              "label": "UNESCO 2003 Convention",
+              "text": "Inventory and safeguarding plans for listed elements."
+            },
+            {
+              "label": "NEP 2020",
+              "text": "Music in the school curriculum; credit for arts."
+            },
+            {
+              "label": "Community institutions",
+              "text": "Support for hereditary folk musicians through cooperatives and festivals."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Compare the Hindustani and Carnatic systems of music. How did the 20th century change both? (15 marks)",
+          "steps": [
+            "Intro: one root in raga and tala; Sangita Ratnakara as common text.",
+            "Hindustani: Persian contact; improvisation; gharanas; dhrupad to khayal.",
+            "Carnatic: kriti-centred; Trinity; melakarta scheme; violin adopted.",
+            "Shared: raga-tala grammar, devotional content, guru-shishya teaching.",
+            "20th century: Bhatkhande and Paluskar's notation and schools; Music Academy; radio; microphone and concert format.",
+            "Effect: wider audience, loss of courtly and hereditary settings.",
+            "Conclusion: two systems, one logic; modern institutions made both public.",
+            "For 10 marks: a comparison table and two lines on change."
+          ],
+          "answer": "Hindustani and Carnatic music are two dialects of the raga-tala language, and both owe their present public form to 20th-century reformers and media."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Compare: the two systems; wants origin, form, improvisation, instruments."
+            },
+            {
+              "angle": "Discuss: role of bhakti and Sufism in music; wants kirtan, kriti, qawwali."
+            },
+            {
+              "angle": "Examine: patronage from court to radio; wants institutions and effects."
+            },
+            {
+              "angle": "Comment: gharana system; wants strengths and exclusions."
+            },
+            {
+              "angle": "Evaluate: protection of folk music; wants UNESCO listing and livelihood."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

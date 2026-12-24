@@ -1,0 +1,420 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-cul-personalities-in-cultural-news",
+  "title": "Personalities in cultural news: writing about a historical figure",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Culture",
+    "topic_id": "32f84035-7aa4-453d-a5fd-e71b653e56fc",
+    "microtopic_id": "3c58c61c-1068-4cec-8965-006582358569",
+    "microtopic_name": "Personalities in cultural news"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Press Information Bureau, Ministry of Culture and Ministry of Tribal Affairs releases, 2024 and 2025 (commemorations)",
+    "NCERT Class VIII, Our Pasts III and Class XII, Themes in Indian History, Parts II and III",
+    "Publications Division, Government of India: Builders of Modern India series",
+    "Ministry of Home Affairs: Bharat Ratna awardees list"
+  ],
+  "one_line": "Anniversaries and awards bring historical figures into the news; a good answer places the person in context, states the contribution in two or three points, and draws a present-day relevance without eulogy.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "birsa",
+      "prompt": "Who was Birsa Munda and what was his movement called?",
+      "answer": "Munda leader (1875 to 1900) of the Ulgulan in Chotanagpur, 1899 to 1900; 15 November is Janjatiya Gaurav Divas.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ahilya",
+      "prompt": "For what is Ahilyabai Holkar remembered?",
+      "answer": "Ruler of Malwa from Maheshwar (1767 to 1795); just administration; rebuilt temples including Kashi Vishwanath (1780).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "rajendra",
+      "prompt": "What did Rajendra Chola I achieve?",
+      "answer": "Reigned 1014 to 1044; campaign to the Ganga; naval expedition to Srivijaya about 1025; built Gangaikondacholapuram.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "tegh",
+      "prompt": "Who was Guru Tegh Bahadur?",
+      "answer": "Ninth Sikh Guru; executed in Delhi in 1675 for defending freedom of conscience.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "patel",
+      "prompt": "What is Sardar Patel's chief contribution after 1947?",
+      "answer": "Integration of over 560 princely states; founding the all-India services.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "phule",
+      "prompt": "What did Jyotirao and Savitribai Phule do?",
+      "answer": "Opened a girls' school in Pune in 1848; Jyotirao founded the Satyashodhak Samaj in 1873.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bankim",
+      "prompt": "Who wrote Vande Mataram and where did it appear?",
+      "answer": "Bankim Chandra Chattopadhyay; composed in the 1870s and included in Anandamath (1882).",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "UPSC asks about personalities as **contribution and relevance**, usually reformers, saints, regional rulers and cultural figures being commemorated. Use the frame: **context, ideas, actions, legacy, critique**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Context",
+              "text": "Period, region, the problem the person faced."
+            },
+            {
+              "label": "Ideas",
+              "text": "One or two core beliefs in their own terms."
+            },
+            {
+              "label": "Actions",
+              "text": "Institutions built, movements led, works written."
+            },
+            {
+              "label": "Legacy",
+              "text": "What outlasted them in law, institution or memory."
+            },
+            {
+              "label": "Critique",
+              "text": "Limits or debates; avoid hagiography."
+            },
+            {
+              "label": "Commemoration",
+              "text": "National committees mark major anniversaries, often over a year or more."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Personality",
+            "Period and region",
+            "Contribution",
+            "Relevance today"
+          ],
+          "rows": [
+            [
+              "Birsa Munda",
+              "1875 to 1900; Chotanagpur",
+              "Ulgulan against landlords and missions; tenancy protection followed in 1908",
+              "Tribal land rights; self-rule"
+            ],
+            [
+              "Ahilyabai Holkar",
+              "1725 to 1795; Malwa",
+              "Welfare-minded rule; roads, ghats, temples across India",
+              "Women in governance; public works"
+            ],
+            [
+              "Rajendra Chola I",
+              "Reigned 1014 to 1044; Tamil country",
+              "Naval power; trade with South-East Asia",
+              "Maritime outlook; cultural links with ASEAN"
+            ],
+            [
+              "Guru Tegh Bahadur",
+              "1621 to 1675; Punjab",
+              "Martyrdom for others' right to their faith",
+              "Freedom of conscience"
+            ],
+            [
+              "Lachit Borphukan",
+              "1622 to 1672; Assam",
+              "Ahom victory at Saraighat, 1671",
+              "Regional heroes in the national story"
+            ],
+            [
+              "Jyotirao and Savitribai Phule",
+              "19th century; Maharashtra",
+              "Girls' and Dalit education; Satyashodhak Samaj",
+              "Social justice; education"
+            ],
+            [
+              "Sardar Vallabhbhai Patel",
+              "1875 to 1950",
+              "Integration of states; civil services",
+              "National unity; cooperative federalism"
+            ],
+            [
+              "Subramania Bharati",
+              "1882 to 1921; Tamil Nadu",
+              "Nationalist and reformist poetry",
+              "Language, women's freedom"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Chotanagpur Tenancy Act",
+              "1908",
+              "Outcome linked to Birsa's movement"
+            ],
+            [
+              "Battle of Saraighat",
+              "1671",
+              "Riverine defence against the Mughals"
+            ],
+            [
+              "Gangaikondacholapuram",
+              "11th century",
+              "Rajendra's capital; World Heritage (2004 extension)"
+            ],
+            [
+              "Gulamgiri",
+              "1873",
+              "Phule's critique of caste"
+            ],
+            [
+              "Anandamath",
+              "1882",
+              "Source of Vande Mataram"
+            ],
+            [
+              "Statue of Unity",
+              "2018",
+              "Commemoration of Patel"
+            ],
+            [
+              "Bharat Ratna",
+              "2024",
+              "Five awardees in one year"
+            ],
+            [
+              "Sri Aurobindo",
+              "150th anniversary 2022",
+              "Nationalism to spirituality"
+            ],
+            [
+              "Sant Mirabai",
+              "525th birth anniversary 2023",
+              "Bhakti and women's voice"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "birsa-150",
+              "claim": "Birsa Munda's 150th birth anniversary",
+              "value": "Marked as Janjatiya Gaurav Varsh from 15 November 2024 to 15 November 2025",
+              "as_of": "2024-11-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Tribal Affairs"
+            },
+            {
+              "key": "ahilya-300",
+              "claim": "Ahilyabai Holkar's 300th birth anniversary",
+              "value": "31 May 2025",
+              "as_of": "2025-05-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Culture"
+            },
+            {
+              "key": "patel-150",
+              "claim": "Sardar Patel's 150th birth anniversary",
+              "value": "31 October 2025; two-year national commemoration, 2024 to 2026",
+              "as_of": "2025-10-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Home Affairs"
+            },
+            {
+              "key": "tegh-350",
+              "claim": "Guru Tegh Bahadur's 350th martyrdom anniversary",
+              "value": "November 2025",
+              "as_of": "2025-11-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Culture"
+            },
+            {
+              "key": "rajendra-1000",
+              "claim": "Rajendra Chola I commemoration",
+              "value": "July 2025 at Gangaikonda Cholapuram: 1,000 years of his maritime expedition",
+              "as_of": "2025-07-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Culture"
+            },
+            {
+              "key": "vande-150",
+              "claim": "150 years of Vande Mataram",
+              "value": "Year-long commemoration from 7 November 2025",
+              "as_of": "2025-11-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Culture"
+            },
+            {
+              "key": "phule-200",
+              "claim": "Jyotirao Phule's 200th birth anniversary",
+              "value": "11 April 2027 (born 11 April 1827)",
+              "as_of": "2026-12-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Culture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Selective memory",
+              "text": "Commemoration is seen by some as overdue recognition of regional and marginalised figures and by others as political choice of icons."
+            },
+            {
+              "label": "Legend and record",
+              "text": "Popular accounts outrun the sources for many early figures."
+            },
+            {
+              "label": "Appropriation",
+              "text": "Rival groups claim the same reformer for opposite causes."
+            },
+            {
+              "label": "Tokenism",
+              "text": "Statues and stamps without attention to the person's ideas."
+            },
+            {
+              "label": "Regional balance",
+              "text": "Southern, eastern and tribal figures were long under-represented in textbooks."
+            },
+            {
+              "label": "Present-mindedness",
+              "text": "Judging the past only by today's standards."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Source-based biographies",
+              "text": "Publications Division and National Archives editions."
+            },
+            {
+              "label": "Curriculum",
+              "text": "Regional and tribal figures in NCERT and State textbooks with primary sources."
+            },
+            {
+              "label": "Museums",
+              "text": "Tribal freedom fighters' museums in several States."
+            },
+            {
+              "label": "Research",
+              "text": "Chairs and digitised papers in universities."
+            },
+            {
+              "label": "Commemoration with content",
+              "text": "Link each anniversary to a live policy theme."
+            },
+            {
+              "label": "In the answer",
+              "text": "Two contributions, one legacy, one relevance, one caveat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Assess the contribution of Birsa Munda to the tribal movement and explain his relevance today. (15 marks)",
+          "steps": [
+            "Intro: born 1875; Munda country under colonial land and forest laws; died 1900 in Ranchi jail.",
+            "Context: khuntkatti rights eroded by landlords, moneylenders, forced labour.",
+            "Movement: religious reform and the Ulgulan of 1899 to 1900; call for Munda Raj.",
+            "Outcome: suppressed; yet survey and the Chotanagpur Tenancy Act 1908 protected tribal land.",
+            "Legacy: symbol of Adivasi assertion; Jharkhand formed on 15 November 2000; Janjatiya Gaurav Divas since 2021.",
+            "Relevance: land alienation, PESA and Forest Rights Act, self-rule.",
+            "Conclusion: his demand for control over land and forest remains the core tribal question.",
+            "For 10 marks: context, movement, outcome, relevance in one line each."
+          ],
+          "answer": "Birsa lost the battle of 1900 but set the terms of tribal politics: land, forest and self-rule."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Assess: contribution and relevance of a named figure; wants context, action, legacy."
+            },
+            {
+              "angle": "Discuss: role of regional rulers in cultural patronage; wants Ahilyabai or the Cholas with examples."
+            },
+            {
+              "angle": "Examine: social reformers and women's education; wants the Phules and outcomes."
+            },
+            {
+              "angle": "Comment: commemoration and public memory; wants both views of anniversary politics."
+            },
+            {
+              "angle": "Compare: two reformers or saints; wants ideas and methods in parallel."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

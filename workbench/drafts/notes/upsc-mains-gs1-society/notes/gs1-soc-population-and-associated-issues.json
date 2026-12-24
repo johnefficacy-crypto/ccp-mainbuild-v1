@@ -1,0 +1,371 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-soc-population-and-associated-issues",
+  "title": "Population and associated issues: size, policy and the control debate",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Society",
+    "topic_id": "0d808c96-7fb1-457b-b1e8-a940b2e8e9d3",
+    "microtopic_id": "8585c562-ebb4-4b53-bbd1-c86e2bbe2aa1",
+    "microtopic_name": "Population and associated issues"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Census of India 2011: Primary Census Abstract",
+    "National Population Policy, 2000",
+    "Ministry of Health and Family Welfare: National Family Health Survey-5 (2019-21), India report",
+    "United Nations, World Population Prospects 2024",
+    "Supreme Court: Javed v. State of Haryana (2003)",
+    "International Conference on Population and Development, Programme of Action, Cairo, 1994"
+  ],
+  "one_line": "India is the world's most populous country, but growth is slowing and fertility is at replacement; the policy question has shifted from numbers to quality, regional balance, ageing and reproductive rights.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "c2011",
+      "prompt": "What were the headline figures of Census 2011?",
+      "answer": "121.09 crore people; decadal growth 17.7%; density 382 per sq km; sex ratio 943.",
+      "section_key": "core"
+    },
+    {
+      "key": "fp",
+      "prompt": "When did India start its family planning programme?",
+      "answer": "1952, the first national programme of its kind.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "npp",
+      "prompt": "What are the three objectives of the National Population Policy, 2000?",
+      "answer": "Immediate: meet unmet need for contraception and health care. Medium: replacement fertility by 2010. Long term: stable population by 2045.",
+      "section_key": "core"
+    },
+    {
+      "key": "cairo",
+      "prompt": "What changed after the Cairo conference, 1994?",
+      "answer": "Shift from demographic targets to reproductive health and rights; India adopted a target-free approach in 1996.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "javed",
+      "prompt": "What did Javed v. State of Haryana (2003) hold?",
+      "answer": "A two-child norm for contesting panchayat elections is constitutionally valid.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "steril",
+      "prompt": "Who bears the burden of sterilisation?",
+      "answer": "Women: female sterilisation 37.9% of married women against male sterilisation 0.3% (NFHS-5).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "unmet",
+      "prompt": "What is the unmet need for family planning?",
+      "answer": "9.4% of currently married women (NFHS-5).",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Population is a **Concurrent List** subject (entry 20A, 'population control and family planning', added in 1976). Policy since 2000 is **voluntary and target-free**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Size",
+              "text": "**121.09 crore** (2011); most populous country since 2023 on UN estimates."
+            },
+            {
+              "label": "Growth",
+              "text": "**17.7%** in 2001 to 2011, the lowest since Independence."
+            },
+            {
+              "label": "Fertility",
+              "text": "**TFR 2.0** (NFHS-5)."
+            },
+            {
+              "label": "Policy",
+              "text": "**National Population Policy 2000**; National Commission on Population."
+            },
+            {
+              "label": "Approach",
+              "text": "Reproductive and child health, informed choice, no coercion."
+            },
+            {
+              "label": "Lens",
+              "text": "Population as resource (human capital) and as pressure (land, water, jobs)."
+            },
+            {
+              "label": "Related note",
+              "text": "'Census and the demographic profile of India' and 'Population projections for India' in the economic and social issues notes hold the numbers."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "wpp",
+              "claim": "India's population, UN World Population Prospects 2024",
+              "value": "About 145 crore in 2024; peak of about 170 crore in the early 2060s",
+              "as_of": "2024-07-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "UN Department of Economic and Social Affairs"
+            },
+            {
+              "key": "census27",
+              "claim": "Next Census",
+              "value": "Population enumeration February 2027; reference date 1 March 2027; digital, with caste",
+              "as_of": "2025-06-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Registrar General and Census Commissioner of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Size and growth",
+              "Momentum continues though fertility is at replacement",
+              "Young age structure; peak expected in the early 2060s (UN, 2024)"
+            ],
+            [
+              "Distribution",
+              "Dense in the Ganga plain and coasts",
+              "Bihar density 1,106; Arunachal Pradesh 17 (2011)"
+            ],
+            [
+              "Sex composition",
+              "Son preference",
+              "Sex ratio 943; child sex ratio 918 (2011)"
+            ],
+            [
+              "Age structure",
+              "Large working-age group; elderly share rising",
+              "60-plus 8.6% (2011)"
+            ],
+            [
+              "Reproductive health",
+              "Contraception rests on women",
+              "Female sterilisation 37.9%, male 0.3%; unmet need 9.4% (NFHS-5)"
+            ],
+            [
+              "Resources and environment",
+              "Pressure on land, water, cities",
+              "Per capita water availability falling towards scarcity levels"
+            ],
+            [
+              "Quality",
+              "Health, education and skills decide whether numbers help",
+              "HDI rank in the medium category"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Thomas Malthus",
+              "1798",
+              "Population outruns food; checks"
+            ],
+            [
+              "Family planning programme",
+              "1952",
+              "Clinic approach, then extension approach"
+            ],
+            [
+              "National Population Policy",
+              "1976",
+              "Emergency-era coercion; backlash"
+            ],
+            [
+              "Entry 20A, Concurrent List",
+              "1976",
+              "42nd Amendment"
+            ],
+            [
+              "Cairo Programme of Action",
+              "1994",
+              "Rights-based approach"
+            ],
+            [
+              "National Population Policy",
+              "2000",
+              "Present framework"
+            ],
+            [
+              "Javed v. State of Haryana",
+              "2003",
+              "Two-child norm for local elections upheld"
+            ],
+            [
+              "Mission Parivar Vikas",
+              "2016",
+              "Focus on high-fertility districts"
+            ],
+            [
+              "Union's affidavit in the Supreme Court",
+              "2020",
+              "Stated it is against coercive family planning"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Two-child laws",
+              "text": "Proponents cite pressure on resources and uneven fertility; opponents cite replacement-level TFR, risk of sex selection and penalties falling on poor women."
+            },
+            {
+              "label": "Burden or dividend",
+              "text": "Malthusian worry against the human-capital view."
+            },
+            {
+              "label": "Regional imbalance",
+              "text": "Fertility above replacement in a few States; several southern States now worry about too few births."
+            },
+            {
+              "label": "Gendered burden",
+              "text": "Sterilisation camps and weak male participation."
+            },
+            {
+              "label": "Data gap",
+              "text": "No census since 2011; planning runs on projections."
+            },
+            {
+              "label": "Ageing and care",
+              "text": "Rising dependency in low-fertility States."
+            },
+            {
+              "label": "Sex selection",
+              "text": "PCPNDT Act 1994 poorly enforced."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "National Population Policy 2000",
+              "text": "Stay with voluntary choice; meet unmet need."
+            },
+            {
+              "label": "Mission Parivar Vikas",
+              "text": "New contraceptives (injectables) and spacing methods in high-fertility districts."
+            },
+            {
+              "label": "Girls' education and later marriage",
+              "text": "The strongest predictors of lower fertility."
+            },
+            {
+              "label": "Male responsibility",
+              "text": "Promote vasectomy and shared decision-making."
+            },
+            {
+              "label": "PCPNDT Act 1994",
+              "text": "Track and prosecute sex determination."
+            },
+            {
+              "label": "Interim Budget 2024-25",
+              "text": "A high-powered committee announced on population growth and demographic change."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Critically examine the case for a coercive population control law in India. (15 marks)",
+          "steps": [
+            "Intro: 121 crore in 2011; most populous since 2023; yet TFR 2.0.",
+            "Case for: pressure on land, water, jobs; high fertility in some States; two-child norms upheld in Javed (2003).",
+            "Case against: fertility already at replacement; growth is from momentum; Emergency experience; sex-selection and exclusion of poor women; Cairo commitments.",
+            "Evidence: Kerala and Tamil Nadu reduced fertility through schooling and health, not penalties.",
+            "Real issues now: regional divergence, ageing, quality of population.",
+            "Way forward: education, contraception choice, male participation, jobs.",
+            "Conclusion: development and women's agency have done what coercion could not.",
+            "For 10 marks: two points each side, one piece of evidence, conclusion."
+          ],
+          "answer": "With fertility at replacement, India's population problem is one of quality and balance, which coercive limits would worsen."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: population control law; wants both sides and evidence from States."
+            },
+            {
+              "angle": "Discuss: population as asset or liability; wants conditions for each."
+            },
+            {
+              "angle": "Evaluate: National Population Policy 2000; wants goals against outcomes."
+            },
+            {
+              "angle": "Analyse: gender dimension of family planning; wants sterilisation data and reasons."
+            },
+            {
+              "angle": "Comment: consequences of declining fertility in southern States; wants ageing, labour, federal effects."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

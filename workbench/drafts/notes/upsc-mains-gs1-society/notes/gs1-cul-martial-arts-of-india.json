@@ -1,0 +1,346 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-cul-martial-arts-of-india",
+  "title": "Martial arts of India: regional traditions, colonial bans and revival",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Culture",
+    "topic_id": "32f84035-7aa4-453d-a5fd-e71b653e56fc",
+    "microtopic_id": "4f0a47c8-166f-4ff1-ac2f-e61fbe0087f5",
+    "microtopic_name": "Martial arts of India"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Youth Affairs and Sports: Khelo India scheme guidelines and Khelo India Youth Games 2021 (indigenous games)",
+    "Sangeet Natak Akademi and Centre for Cultural Resources and Training: resource material on martial art forms",
+    "UNESCO: Representative List of the Intangible Cultural Heritage of Humanity, Chhau dance (2010)",
+    "Indian Arms Act, 1878"
+  ],
+  "one_line": "India's martial arts, from Kalaripayattu to Thang-Ta and Gatka, grew out of regional warfare and ritual, were suppressed under colonial rule, and now survive as sport, performance and heritage.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "kalari",
+      "prompt": "Where is Kalaripayattu practised and what does 'kalari' mean?",
+      "answer": "Kerala; the kalari is the sunken training arena.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "silambam",
+      "prompt": "What is the main weapon of Silambam?",
+      "answer": "A bamboo staff; Tamil Nadu.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "thangta",
+      "prompt": "What do 'thang' and 'ta' mean?",
+      "answer": "Sword and spear; the armed art of Manipur's Meiteis. Sarit Sarak is the unarmed form.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "gatka",
+      "prompt": "With which community is Gatka associated?",
+      "answer": "The Sikhs, especially Nihangs; wooden sticks stand in for swords.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "mallakhamb",
+      "prompt": "What is Mallakhamb?",
+      "answer": "Gymnastics on a pole or rope, from Maharashtra; State sport of Madhya Pradesh since 2013.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "khelo",
+      "prompt": "Which indigenous arts entered the Khelo India Youth Games in 2021?",
+      "answer": "Gatka, Kalaripayattu, Thang-Ta and Mallakhamb.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "paika",
+      "prompt": "Which Odisha militia tradition is linked to an 1817 rebellion?",
+      "answer": "The Paikas of Khurda; Paika akhadas continue the drill.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Dhanurveda, the Agni Purana and Sangam poetry describe combat training. Most surviving forms combine **armed and unarmed technique, body conditioning, healing knowledge and ritual**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Regional roots",
+              "text": "Each form served a local polity: Nair militias, Maratha infantry, Meitei and Sikh armies."
+            },
+            {
+              "label": "Training ground",
+              "text": "Kalari, akhara, taleem; guru lineage."
+            },
+            {
+              "label": "Linked arts",
+              "text": "Kathakali, Chhau and Yakshagana borrow martial movement."
+            },
+            {
+              "label": "Healing",
+              "text": "Marma points and massage in Kalaripayattu."
+            },
+            {
+              "label": "Colonial break",
+              "text": "Disarmament after revolts; the **Arms Act, 1878**."
+            },
+            {
+              "label": "Revival",
+              "text": "20th-century teachers and, later, sports federations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Form",
+            "Region",
+            "Features",
+            "Historical link"
+          ],
+          "rows": [
+            [
+              "Kalaripayattu",
+              "Kerala",
+              "Stages from body exercises to wood, metal, bare hands; flexible sword (urumi)",
+              "Nair warriors; northern ballads"
+            ],
+            [
+              "Silambam",
+              "Tamil Nadu",
+              "Staff work, footwork; also Kuttu Varisai unarmed",
+              "Sangam-era references; poligar wars"
+            ],
+            [
+              "Thang-Ta",
+              "Manipur",
+              "Sword and spear with ritual dance",
+              "Meitei kingdom; banned after 1891"
+            ],
+            [
+              "Gatka",
+              "Punjab",
+              "Stick and shield; displays at Hola Mohalla",
+              "Sikh martial ethos from Guru Hargobind"
+            ],
+            [
+              "Mardani Khel",
+              "Maharashtra",
+              "Pata (gauntlet sword), bamboo, speed",
+              "Maratha armies"
+            ],
+            [
+              "Mallakhamb",
+              "Maharashtra, Madhya Pradesh",
+              "Wrestler's pole and rope",
+              "Revived under the Peshwas"
+            ],
+            [
+              "Pari-khanda and Paika",
+              "Bihar, Jharkhand, Odisha",
+              "Sword and shield drills",
+              "Base of Chhau; Paika militia"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Arms Act",
+              "1878",
+              "Licensing that disarmed Indians"
+            ],
+            [
+              "Pazhassi Raja's revolt",
+              "Suppressed 1805",
+              "Followed by curbs on kalaris in Malabar"
+            ],
+            [
+              "Anglo-Manipur War",
+              "1891",
+              "Thang-Ta driven underground"
+            ],
+            [
+              "C.V. Narayanan Nair",
+              "1920s to 1930s",
+              "Public revival of Kalaripayattu"
+            ],
+            [
+              "Paika Rebellion",
+              "1817",
+              "Odisha's armed rising; martial memory"
+            ],
+            [
+              "Chhau",
+              "Inscribed 2010",
+              "Martial dance on UNESCO's list"
+            ],
+            [
+              "Khelo India Youth Games",
+              "2021 edition",
+              "Four indigenous arts included"
+            ],
+            [
+              "National Games, Gujarat",
+              "2022",
+              "Mallakhamb as a medal sport"
+            ],
+            [
+              "Hola Mohalla, Anandpur Sahib",
+              "Annual",
+              "Living display of Gatka"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Sport or art",
+              "text": "Competition rules standardise forms and may strip ritual and healing knowledge."
+            },
+            {
+              "label": "Few teachers",
+              "text": "Lineages are thin; training is long."
+            },
+            {
+              "label": "Livelihood",
+              "text": "Gurus depend on fees, tourism shows and film choreography."
+            },
+            {
+              "label": "Recognition",
+              "text": "Rival federations delay official status and funding."
+            },
+            {
+              "label": "Gender",
+              "text": "Women's participation is growing but facilities lag."
+            },
+            {
+              "label": "Documentation",
+              "text": "Oral instruction and palm-leaf manuals are unrecorded."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Khelo India",
+              "text": "Indigenous games component funds coaches, equipment and competitions."
+            },
+            {
+              "label": "Sports Authority of India",
+              "text": "Training centres attached to traditional akharas and kalaris."
+            },
+            {
+              "label": "Samagra Shiksha",
+              "text": "Self-defence training for girls in government schools."
+            },
+            {
+              "label": "Ministry of Culture",
+              "text": "Guru-shishya support and festival platforms."
+            },
+            {
+              "label": "State action",
+              "text": "Kerala's Kalaripayattu academy; Madhya Pradesh's Mallakhamb centres."
+            },
+            {
+              "label": "Documentation",
+              "text": "Film and notate techniques with SNA and universities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Discuss the origin and present status of the indigenous martial arts of India. What can be done to preserve them? (15 marks)",
+          "steps": [
+            "Intro: regional combat systems tied to polity, ritual and healing.",
+            "Origins: Kalaripayattu and Nair militias; Thang-Ta and the Meitei state; Gatka and Sikh history; Mardani Khel and the Marathas.",
+            "Suppression: revolts, disarmament, Arms Act 1878; forms survive as dance and ritual.",
+            "Revival: 20th-century gurus; federations; Khelo India 2021; National Games 2022.",
+            "Present problems: few teachers, sportification, funding, documentation.",
+            "Measures: school self-defence, akhara-linked centres, archives, tourism with safeguards.",
+            "Conclusion: preserve them as complete systems, not only as medal events.",
+            "For 10 marks: three forms, suppression in one line, three measures."
+          ],
+          "answer": "The martial arts outlived colonial disarmament by turning into performance; their revival as sport is welcome if the knowledge around the fight is kept."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: origin and status; wants forms with history and present position."
+            },
+            {
+              "angle": "Examine: impact of colonial rule; wants bans and survival strategies."
+            },
+            {
+              "angle": "Comment: martial arts and performing arts; wants Kathakali, Chhau links."
+            },
+            {
+              "angle": "Evaluate: inclusion in national games; wants gains and risks."
+            },
+            {
+              "angle": "Suggest: preservation; wants scheme-based measures."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

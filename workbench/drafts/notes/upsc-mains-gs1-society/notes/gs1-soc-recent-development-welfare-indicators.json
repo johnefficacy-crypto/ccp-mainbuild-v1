@@ -1,0 +1,415 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-soc-recent-development-welfare-indicators",
+  "title": "Recent developments: development and welfare indicators",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Society",
+    "topic_id": "0d808c96-7fb1-457b-b1e8-a940b2e8e9d3",
+    "microtopic_id": "bcda1789-d071-48bf-a8ee-e82702b4bdae",
+    "microtopic_name": "Recent developments: development & welfare indicators"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UNDP: Human Development Report 2025",
+    "NITI Aayog: National Multidimensional Poverty Index, A Progress Review 2023; SDG India Index 2023-24",
+    "Ministry of Statistics and Programme Implementation: Household Consumption Expenditure Survey 2023-24",
+    "Ministry of Health and Family Welfare: National Family Health Survey-5 (2019-21)",
+    "Office of the Registrar General of India: Sample Registration System Statistical Report 2023"
+  ],
+  "one_line": "India's recent indicators show falling poverty and fertility and rising human development, with nutrition, gender and learning lagging; read every number with its source, year and method.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "hdi",
+      "prompt": "What are the three dimensions of the HDI?",
+      "answer": "Long and healthy life, knowledge, decent standard of living (life expectancy, schooling, GNI per capita).",
+      "section_key": "core"
+    },
+    {
+      "key": "mpi",
+      "prompt": "How many indicators does India's National MPI use?",
+      "answer": "Twelve, across health, education and standard of living; the global MPI uses ten.",
+      "section_key": "core"
+    },
+    {
+      "key": "sdg",
+      "prompt": "Who publishes the SDG India Index?",
+      "answer": "NITI Aayog; it scores States and Union Territories on the goals.",
+      "section_key": "core"
+    },
+    {
+      "key": "sources",
+      "prompt": "Which surveys give fertility and mortality?",
+      "answer": "NFHS (household survey, about every five years) and SRS (annual sample registration).",
+      "section_key": "core"
+    },
+    {
+      "key": "hces",
+      "prompt": "What does HCES measure?",
+      "answer": "Household consumption expenditure; basis for poverty and inequality estimates and for CPI weights.",
+      "section_key": "core"
+    },
+    {
+      "key": "ghi",
+      "prompt": "What are the four GHI indicators?",
+      "answer": "Undernourishment, child stunting, child wasting, child mortality.",
+      "section_key": "issues"
+    },
+    {
+      "key": "gggi",
+      "prompt": "What are the four sub-indices of the Global Gender Gap Index?",
+      "answer": "Economic participation, educational attainment, health and survival, political empowerment.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Standing background**: an indicator is only as good as its **source** (survey, registration, administrative data), **reference year** and **method**. Outcome indicators (stunting) matter more than input indicators (toilets built)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Composite indices",
+              "text": "**HDI** (UNDP), **MPI** (NITI Aayog; UNDP-OPHI), **SDG India Index** (NITI Aayog)."
+            },
+            {
+              "label": "National surveys",
+              "text": "**NFHS**, **SRS**, **PLFS**, **HCES**, UDISE+, AISHE."
+            },
+            {
+              "label": "Census",
+              "text": "The base for all denominators; last held 2011, next in 2027."
+            },
+            {
+              "label": "Global rankings",
+              "text": "Useful for comparison; methods often contested."
+            },
+            {
+              "label": "Disaggregation",
+              "text": "By State, caste, tribe, gender and rural-urban location shows who is left behind."
+            },
+            {
+              "label": "Related note",
+              "text": "'Global indices and India's rank' and 'Poverty measurement and multidimensional poverty' in the economic and social issues notes track the same releases."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Domain",
+            "Indicator and source",
+            "Direction",
+            "Caveat"
+          ],
+          "rows": [
+            [
+              "Human development",
+              "HDI, UNDP",
+              "Rising; medium category",
+              "Slow gains in schooling quality not captured"
+            ],
+            [
+              "Poverty",
+              "National MPI; HCES; World Bank line",
+              "Falling fast",
+              "No official consumption line since 2011-12"
+            ],
+            [
+              "Health",
+              "IMR, MMR, TFR from SRS and NFHS",
+              "Improving",
+              "Wide State gaps"
+            ],
+            [
+              "Nutrition",
+              "Stunting, wasting, anaemia from NFHS",
+              "Slow; anaemia worsened",
+              "NFHS-5 fieldwork straddled the pandemic"
+            ],
+            [
+              "Gender",
+              "Female LFPR (PLFS); Global Gender Gap Index",
+              "Participation up; rank low",
+              "Political and economic sub-indices drag the rank"
+            ],
+            [
+              "Education",
+              "GER (AISHE); learning surveys",
+              "Enrolment up; learning weak",
+              "Different surveys, different tests"
+            ],
+            [
+              "SDGs",
+              "SDG India Index",
+              "Composite score rising",
+              "Indicator set changes between editions"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Human Development Report",
+              "Annual",
+              "Rank and trend; inequality-adjusted HDI"
+            ],
+            [
+              "National MPI",
+              "2021; 2023",
+              "State and district deprivation"
+            ],
+            [
+              "SDG India Index",
+              "2018 onwards",
+              "Competitive federalism"
+            ],
+            [
+              "NFHS-5",
+              "2019-21",
+              "Baseline for health and nutrition"
+            ],
+            [
+              "SRS",
+              "Annual",
+              "Birth, death, infant mortality"
+            ],
+            [
+              "HCES",
+              "2022-23; 2023-24",
+              "Consumption after an eleven-year gap"
+            ],
+            [
+              "Aspirational Districts Programme",
+              "2018",
+              "Indicator-based ranking of 112 districts"
+            ],
+            [
+              "Global Hunger Index",
+              "Annual",
+              "Government rejects its methodology"
+            ],
+            [
+              "EAC-PM working papers",
+              "2022 onwards",
+              "Official critique of global indices"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "hdr25",
+              "claim": "India in the Human Development Report 2025 (data for 2023)",
+              "value": "Rank 130 of 193; HDI 0.685",
+              "as_of": "2025-05-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "UNDP"
+            },
+            {
+              "key": "mpi23",
+              "claim": "National MPI head-count",
+              "value": "14.96% in 2019-21; 24.85% in 2015-16",
+              "as_of": "2023-07-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NITI Aayog"
+            },
+            {
+              "key": "sdg-index",
+              "claim": "SDG India Index 2023-24, composite score",
+              "value": "71, up from 66 in 2020-21",
+              "as_of": "2024-07-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NITI Aayog"
+            },
+            {
+              "key": "hces24",
+              "claim": "HCES 2023-24 average monthly per capita consumption",
+              "value": "Rural ₹4,122; urban ₹6,996",
+              "as_of": "2024-12-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Statistics and Programme Implementation"
+            },
+            {
+              "key": "srs23",
+              "claim": "SRS Statistical Report 2023",
+              "value": "Infant mortality rate 25 per 1,000 live births; total fertility rate 1.9",
+              "as_of": "2025-09-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Office of the Registrar General of India"
+            },
+            {
+              "key": "gggi25",
+              "claim": "Global Gender Gap Index 2025",
+              "value": "India 131st of 148",
+              "as_of": "2025-06-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "World Economic Forum"
+            },
+            {
+              "key": "ghi25",
+              "claim": "Global Hunger Index 2025",
+              "value": "India 102nd of 123; score 25.8",
+              "as_of": "2025-10-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Concern Worldwide and Welthungerhilfe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Global indices",
+              "text": "The government argues that several rely on small opinion surveys or unsuitable proxies; their publishers defend the methods and note the use of official data."
+            },
+            {
+              "label": "MPI and poverty line",
+              "text": "One side reads MPI decline as poverty reduction; the other says assets delivered by schemes do not show income adequacy."
+            },
+            {
+              "label": "Data gaps",
+              "text": "Census delay; long intervals between surveys; changed questionnaires."
+            },
+            {
+              "label": "Averages hide gaps",
+              "text": "Bihar and Kerala are decades apart on most measures."
+            },
+            {
+              "label": "Inputs against outcomes",
+              "text": "Counting toilets and accounts instead of use and health."
+            },
+            {
+              "label": "Comparability",
+              "text": "HCES 2022-23 method differs from 2011-12."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Statistical system",
+              "text": "Regular calendars for surveys; Census 2027; release of unit-level data."
+            },
+            {
+              "label": "National Statistical Commission",
+              "text": "Rangarajan Commission (2001) called for statutory independence."
+            },
+            {
+              "label": "Outcome budgeting",
+              "text": "Tie funds to outcome indicators at district level."
+            },
+            {
+              "label": "State capacity",
+              "text": "Strengthen State statistical bureaus; civil registration for real-time vital rates."
+            },
+            {
+              "label": "Global indices",
+              "text": "Engage with publishers on method while publishing national alternatives."
+            },
+            {
+              "label": "In the answer",
+              "text": "Quote indicator, value, source and year together."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "India's development indicators present a mixed picture. Analyse, with attention to the quality of data. (15 marks)",
+          "steps": [
+            "Intro: indicators as evidence; source, year and method.",
+            "Clear gains: multidimensional poverty, fertility, infant and maternal mortality, enrolment, HDI trend.",
+            "Lagging areas: child nutrition and anaemia, learning, women's economic and political share.",
+            "Regional and social gaps: State divergence; Scheduled Tribes and Castes behind the average.",
+            "Data quality: Census delay, survey gaps, method changes, dispute over global indices.",
+            "Way forward: regular statistics, outcome focus, disaggregated targeting.",
+            "Conclusion: progress is real and uneven; better data is itself a development priority.",
+            "For 10 marks: two gains, two lags, two data issues."
+          ],
+          "answer": "The numbers show an India less poor and healthier than a decade ago, but not yet well nourished, equal or well measured."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Analyse: mixed picture of indicators; wants gains, lags and data caveats."
+            },
+            {
+              "angle": "Critically examine: India's ranking in global indices; wants methods and the official objection."
+            },
+            {
+              "angle": "Discuss: multidimensional poverty decline; wants indicators, drivers, critique."
+            },
+            {
+              "angle": "Evaluate: the SDG India Index; wants purpose, findings, limits."
+            },
+            {
+              "angle": "Comment: India's statistical system; wants gaps and reform."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

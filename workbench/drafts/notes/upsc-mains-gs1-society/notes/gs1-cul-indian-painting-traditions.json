@@ -1,0 +1,363 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-cul-indian-painting-traditions",
+  "title": "Indian painting traditions: murals, miniatures, modern and folk",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Culture",
+    "topic_id": "32f84035-7aa4-453d-a5fd-e71b653e56fc",
+    "microtopic_id": "1910984e-7a52-4503-9567-7aeb0acadb57",
+    "microtopic_name": "Indian painting traditions"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, An Introduction to Indian Art, Part I, chapters 1 and 5",
+    "NCERT Class XII, An Introduction to Indian Art, Part II (manuscript, Rajasthani, Mughal, Deccani and Pahari schools; Bengal School; modern Indian art)",
+    "Archaeological Survey of India: Ajanta Caves (World Heritage Site, inscribed 1983)",
+    "National Museum, New Delhi: miniature painting collection catalogue"
+  ],
+  "one_line": "Indian painting moves from cave and temple murals to portable miniatures under Pala, Mughal, Rajput and Pahari patrons, then to a nationalist and modernist art, while folk traditions continue alongside.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "ajanta",
+      "prompt": "What technique was used for the Ajanta murals?",
+      "answer": "Tempera on dry mud-plaster (fresco-secco), not true fresco.",
+      "section_key": "core"
+    },
+    {
+      "key": "pala",
+      "prompt": "What are the earliest Indian miniatures?",
+      "answer": "Pala palm-leaf manuscript illustrations, 11th to 12th century, of Buddhist texts.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "akbar",
+      "prompt": "Which large projects mark Akbar's atelier?",
+      "answer": "The Hamzanama and the Razmnama; painters included Daswanth and Basawan.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "mansur",
+      "prompt": "For what is Ustad Mansur known?",
+      "answer": "Studies of birds, animals and flowers under Jahangir.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "kishangarh",
+      "prompt": "Which painting is the emblem of the Kishangarh school?",
+      "answer": "Bani Thani, by Nihal Chand, under Raja Sawant Singh.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "kangra",
+      "prompt": "Under whom did Kangra painting peak?",
+      "answer": "Raja Sansar Chand, late 18th century.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "pag",
+      "prompt": "When and where was the Progressive Artists' Group formed?",
+      "answer": "Bombay, 1947; Souza, Raza, Husain, Ara, Bakre and Gade.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Chitrasutra** of the Vishnudharmottara Purana and the **six limbs** (shadanga) of painting are the classical theory. Evidence starts with prehistoric shelters and becomes continuous from Ajanta."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Murals",
+              "text": "Large works on walls; Ajanta is **tempera**, 2nd century BCE and 5th century CE."
+            },
+            {
+              "label": "Miniatures",
+              "text": "Small, detailed, for manuscripts and albums; from the **Palas**."
+            },
+            {
+              "label": "Mughal",
+              "text": "Persian technique plus Indian colour and observation; court history and portraits."
+            },
+            {
+              "label": "Rajasthani and Pahari",
+              "text": "Krishna-bhakti, Ragamala, poetry; bold or lyrical by school."
+            },
+            {
+              "label": "Modern",
+              "text": "Ravi Varma's oils, the Bengal School's revival, then modernism."
+            },
+            {
+              "label": "Folk and tribal",
+              "text": "Ritual wall and floor art, now on paper and cloth."
+            },
+            {
+              "label": "Related note",
+              "text": "the Prelims note 'Painting traditions and schools: murals, miniatures, modern and folk' lists schools, painters and places."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "School",
+            "Patron",
+            "Features",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Ajanta, Bagh",
+              "Vakatakas",
+              "Jatakas; modelling by shading; expressive hands",
+              "Padmapani, Cave 1"
+            ],
+            [
+              "Southern murals",
+              "Pallava, Pandya, Chola, Vijayanagara, Kerala rulers",
+              "Temple walls and ceilings",
+              "Sittanavasal; Thanjavur; Lepakshi; Mattancherry"
+            ],
+            [
+              "Pala and Western Indian",
+              "Monasteries; Jain merchants",
+              "Palm leaf, then paper; the protruding further eye in Jain work",
+              "Prajnaparamita; Kalpasutra"
+            ],
+            [
+              "Mughal",
+              "Akbar, Jahangir, Shah Jahan",
+              "Realism, portraiture, fine line, perspective from European prints",
+              "Hamzanama; Mansur's birds"
+            ],
+            [
+              "Rajasthani",
+              "Mewar, Bundi, Kota, Kishangarh, Jaipur",
+              "Flat bright colour; devotional and courtly themes",
+              "Bani Thani; Kota hunts"
+            ],
+            [
+              "Pahari",
+              "Basohli, Guler, Kangra",
+              "Basohli is bold; Kangra is soft and naturalistic",
+              "Gita Govinda series"
+            ],
+            [
+              "Deccani",
+              "Bijapur, Golconda, Ahmadnagar",
+              "Rich colour, elongated figures",
+              "Ibrahim Adil Shah II portraits"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Mughal painting",
+            "definition": "Court art: history, portraits, nature; realistic, finely shaded, secular."
+          },
+          "b": {
+            "term": "Rajasthani painting",
+            "definition": "Court and devotional art: Krishna, Ragamala, poetry; flat bright colour."
+          },
+          "difference": "Mughal records the court; Rajasthani illustrates devotion and poetry.",
+          "test": "A dated portrait or durbar scene suggests Mughal; Radha-Krishna in bold colour suggests Rajasthani.",
+          "common_error": "Treating Rajput schools as mere offshoots; Mewar predates Mughal influence."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Mir Sayyid Ali and Abdus Samad",
+              "1550s",
+              "Persian masters brought by Humayun"
+            ],
+            [
+              "Nainsukh of Guler",
+              "18th century",
+              "Individual hand in Pahari painting"
+            ],
+            [
+              "Company painting",
+              "Late 18th to 19th century",
+              "Indian artists for British patrons; Patna"
+            ],
+            [
+              "Raja Ravi Varma",
+              "1848 to 1906",
+              "Oil and oleograph; mass images of deities"
+            ],
+            [
+              "Abanindranath Tagore",
+              "1905",
+              "'Bharat Mata'; wash technique; swadeshi art"
+            ],
+            [
+              "Nandalal Bose",
+              "1938",
+              "Haripura Congress posters; later decorated the Constitution"
+            ],
+            [
+              "Amrita Sher-Gil",
+              "1930s",
+              "European training turned to Indian subjects"
+            ],
+            [
+              "Progressive Artists' Group",
+              "1947",
+              "Break with revivalism"
+            ],
+            [
+              "Madhubani, Warli, Gond, Pattachitra",
+              "Living",
+              "Folk idioms; several have geographical indications"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Mural decay",
+              "text": "Flaking, humidity and old restoration at Ajanta and temple sites."
+            },
+            {
+              "label": "Dispersed albums",
+              "text": "Many Mughal and Pahari folios are in foreign collections."
+            },
+            {
+              "label": "Revival or modernity",
+              "text": "The Bengal School looked back to Ajanta and Mughal models; the Progressives called it sentimental."
+            },
+            {
+              "label": "Commercial dilution",
+              "text": "Folk motifs mass-printed without benefit to communities."
+            },
+            {
+              "label": "Fakes",
+              "text": "Weak provenance checks in the art market."
+            },
+            {
+              "label": "Artistic freedom",
+              "text": "Disputes over depictions set Article 19(1)(a) against 'reasonable restrictions'; courts have decided case by case."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "ASI Science Branch",
+              "text": "Conservation of murals; controlled lighting at Ajanta."
+            },
+            {
+              "label": "Geographical Indications Act 1999",
+              "text": "Madhubani, Warli and others registered."
+            },
+            {
+              "label": "National Mission for Manuscripts, 2003",
+              "text": "Survey and digitisation of illustrated manuscripts; succeeded by Gyan Bharatam in 2025."
+            },
+            {
+              "label": "Lalit Kala Akademi and NGMA",
+              "text": "Exhibitions, scholarships, acquisitions."
+            },
+            {
+              "label": "Antiquities and Art Treasures Act 1972",
+              "text": "Works of nine named artists declared 'art treasures' not to be exported."
+            },
+            {
+              "label": "In the answer",
+              "text": "Name the painter or patron with each school."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Mughal painting was a synthesis that in turn shaped Rajput and Pahari schools. Discuss. (15 marks)",
+          "steps": [
+            "Intro: atelier founded under Humayun and Akbar; Persian masters with Indian painters.",
+            "Synthesis: Persian line and composition, Indian colour and naturalism, European shading and perspective.",
+            "Phases: Akbar's narrative manuscripts; Jahangir's portraits and nature studies; Shah Jahan's formal splendour.",
+            "Dispersal: patronage shrank under Aurangzeb; painters moved to Rajput and hill courts.",
+            "Result: Mughal finesse with bhakti themes at Kishangarh, Guler and Kangra; yet Mewar and Basohli keep older bold idioms.",
+            "Conclusion: a court art that became a shared visual language.",
+            "For 10 marks: synthesis, one phase, and the dispersal."
+          ],
+          "answer": "The Mughal atelier fused three traditions and, when it dispersed, seeded the regional schools without erasing their character."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: Mughal synthesis and influence; wants elements, phases and dispersal."
+            },
+            {
+              "angle": "Compare: Mughal and Rajput painting; wants theme, patron, style."
+            },
+            {
+              "angle": "Examine: Ajanta murals as a record of their age; wants technique and social detail."
+            },
+            {
+              "angle": "Assess: the Bengal School and nationalism; wants swadeshi context and its critics."
+            },
+            {
+              "angle": "Comment: folk painting today; wants livelihood, GI and dilution."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

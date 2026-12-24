@@ -1,0 +1,353 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-cul-regional-temple-traditions",
+  "title": "Regional temple traditions: Odisha, central and western India, the hills, Bengal and Kerala",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Culture",
+    "topic_id": "32f84035-7aa4-453d-a5fd-e71b653e56fc",
+    "microtopic_id": "d9be9125-85a2-4155-bbd1-526c8a0d31f8",
+    "microtopic_name": "Regional temple traditions"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, An Introduction to Indian Art, Part I, chapter 6: Temple Architecture and Sculpture",
+    "Archaeological Survey of India: Sun Temple, Konarak (World Heritage Site, inscribed 1984)",
+    "Archaeological Survey of India: Khajuraho Group of Monuments (World Heritage Site, inscribed 1986)",
+    "UNESCO World Heritage List: Rani-ki-Vav, Patan (2014); Sacred Ensembles of the Hoysalas (2023)"
+  ],
+  "one_line": "Between the 8th and 17th centuries each region reworked the temple to suit its stone, climate and patrons: Kalinga deuls, Chandela spires, Solanki tanks, Kashmir's pyramidal roofs, Bengal's terracotta and Kerala's sloping roofs.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "deul",
+      "prompt": "What are the three Odisha temple forms?",
+      "answer": "Rekha deul (curved tower over sanctum), pidha deul (stepped hall or jagamohana), khakhara deul (wagon-vault).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "konark",
+      "prompt": "Who built the Konark Sun Temple?",
+      "answer": "Narasimhadeva I of the Eastern Ganga dynasty, about 1250 CE; a chariot with 24 wheels.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "khajuraho",
+      "prompt": "Who built the Khajuraho temples?",
+      "answer": "The Chandelas, about 950 to 1050 CE; sandstone, on high platforms, without enclosure walls.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "martand",
+      "prompt": "Who built the Martand Sun Temple?",
+      "answer": "Lalitaditya Muktapida of the Karkota dynasty, Kashmir, 8th century.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "bengal",
+      "prompt": "What marks the later Bengal temples?",
+      "answer": "Brick and terracotta panels with curved 'chala' roofs taken from the bamboo hut; Bishnupur, Malla kings.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "kerala",
+      "prompt": "What marks Kerala temples?",
+      "answer": "Circular or square shrine (srikovil) with steep tiled or copper roofs, wood and laterite.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "solanki",
+      "prompt": "Which style is called Maru-Gurjara?",
+      "answer": "The Solanki (Chaulukya) style of Gujarat and Rajasthan: Modhera, Dilwara, Rani-ki-Vav.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Regional schools are best explained by three things: **local material**, **climate**, and the **dynasty** that paid. Most are variants of Nagara; Kerala and Bengal adapt house forms."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Kalinga (Odisha)",
+              "text": "**Rekha, pidha, khakhara** deuls; plain interiors, rich exteriors."
+            },
+            {
+              "label": "Central India",
+              "text": "Chandela temples of **Khajuraho** on high jagatis."
+            },
+            {
+              "label": "West",
+              "text": "Solanki **Maru-Gurjara**; carved ceilings, stepwells."
+            },
+            {
+              "label": "Kashmir",
+              "text": "Stone temples with pyramidal roofs and colonnaded courts."
+            },
+            {
+              "label": "East",
+              "text": "Pala brick monasteries; later Bengal **terracotta** temples."
+            },
+            {
+              "label": "Kerala and the hills",
+              "text": "Timber and sloping roofs for heavy rain and snow."
+            },
+            {
+              "label": "Division of labour",
+              "text": "The note on classical temple architecture gives the Nagara, Dravida and Vesara grammar."
+            },
+            {
+              "label": "Related note",
+              "text": "the Prelims note 'Temple architecture: Nagara, Dravida and Vesara styles' has the dynasty-wise table."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Region",
+            "Patron",
+            "Features",
+            "Example site"
+          ],
+          "rows": [
+            [
+              "Odisha",
+              "Somavamshis, Eastern Gangas",
+              "Rekha deul with jagamohana; boundary wall; khakhara for goddess shrines",
+              "Lingaraja; Mukteshvara; Konark; Vaital Deul"
+            ],
+            [
+              "Bundelkhand",
+              "Chandelas",
+              "Clustered spires, three-part hall, sculpture bands",
+              "Kandariya Mahadeva; Lakshmana"
+            ],
+            [
+              "Gujarat and Rajasthan",
+              "Solankis; Jain ministers",
+              "Maru-Gurjara; marble ceilings; stepped tanks",
+              "Modhera; Dilwara; Rani-ki-Vav"
+            ],
+            [
+              "Kashmir",
+              "Karkotas, Utpalas",
+              "Pyramidal roof, trefoil arch, peristyle",
+              "Martand; Avantipur"
+            ],
+            [
+              "Bengal",
+              "Palas; later Mallas",
+              "Brick; terracotta panels; do-chala and char-chala roofs",
+              "Paharpur; Bishnupur"
+            ],
+            [
+              "Assam",
+              "Ahoms",
+              "Beehive tower on older base",
+              "Kamakhya; Sivasagar"
+            ],
+            [
+              "Kerala",
+              "Chera and local rulers",
+              "Srikovil, sloping roofs, wood carving, murals",
+              "Vadakkunnathan, Thrissur"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Mukteshvara, Bhubaneswar",
+              "10th century",
+              "'Gem' of Odisha style; torana gateway"
+            ],
+            [
+              "Lingaraja",
+              "11th century",
+              "Mature rekha deul with four halls in line"
+            ],
+            [
+              "Sun Temple, Konark",
+              "c. 1250; inscribed 1984",
+              "Chariot form; collapsed tower"
+            ],
+            [
+              "Lakshmana, Khajuraho",
+              "c. 954",
+              "Panchayatana on a platform"
+            ],
+            [
+              "Dilwara, Mount Abu",
+              "11th to 13th century",
+              "Jain marble; Vimala Vasahi, Luna Vasahi"
+            ],
+            [
+              "Rani-ki-Vav, Patan",
+              "11th century; inscribed 2014",
+              "Queen Udayamati; stepwell as inverted temple"
+            ],
+            [
+              "Martand",
+              "8th century",
+              "Gandharan and Gupta elements in Kashmir"
+            ],
+            [
+              "Bishnupur temples",
+              "17th century",
+              "Terracotta Krishna-lila; Vaishnava bhakti"
+            ],
+            [
+              "Jageshwar and Baijnath",
+              "7th to 13th century",
+              "Nagara in the Himalaya"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Classification",
+              "text": "Regional names sit awkwardly within the three-order scheme."
+            },
+            {
+              "label": "Erotic sculpture",
+              "text": "Read as tantric symbolism, as auspicious ornament or as social record; no single explanation holds."
+            },
+            {
+              "label": "Structural loss",
+              "text": "Konark's main tower fell; its hall was filled with sand in 1903."
+            },
+            {
+              "label": "Material decay",
+              "text": "Terracotta and brick in humid Bengal; laterite and timber in Kerala."
+            },
+            {
+              "label": "Living use",
+              "text": "Lingaraja and Kamakhya remain in worship, which limits archaeological access."
+            },
+            {
+              "label": "Neglect of lesser sites",
+              "text": "Attention and funds go to listed monuments."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "ASI at Konark",
+              "text": "Structural study before any removal of the sand filling."
+            },
+            {
+              "label": "World Heritage",
+              "text": "Konark (1984), Khajuraho (1986), Rani-ki-Vav (2014) carry management plans."
+            },
+            {
+              "label": "Ekamra Kshetra, Bhubaneswar",
+              "text": "On India's Tentative List; planning controls proposed around Lingaraja."
+            },
+            {
+              "label": "State archaeology departments",
+              "text": "Protect the many temples outside the central list."
+            },
+            {
+              "label": "Craft continuity",
+              "text": "Stone carvers of Odisha and wood carvers of Kerala employed in restoration."
+            },
+            {
+              "label": "In the answer",
+              "text": "Explain each form by its material and climate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Regional variation in temple architecture reflects geography as much as dynasty. Discuss with examples. (15 marks)",
+          "steps": [
+            "Intro: 8th to 17th century; regional schools within and beyond Nagara.",
+            "Material: sandstone at Khajuraho, marble at Dilwara, khondalite at Konark, brick in Bengal, wood and laterite in Kerala.",
+            "Climate: sloping roofs in Kerala and the hills; stepwells in arid Gujarat.",
+            "Dynasty and faith: Eastern Gangas at Konark, Chandelas, Jain merchants at Abu, Vaishnava Mallas at Bishnupur.",
+            "Shared core: sanctum, hall, tower and iconographic programme persist everywhere.",
+            "Conclusion: one sacred plan, many local solutions.",
+            "For 10 marks: three regions, each with material, climate and patron in one line."
+          ],
+          "answer": "Regional temples are local answers in local materials to a common ritual plan; geography sets the form and the dynasty sets the scale."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: geography and regional styles; wants material and climate tied to form."
+            },
+            {
+              "angle": "Describe: Kalinga school; wants three deul types with temples."
+            },
+            {
+              "angle": "Compare: Khajuraho and Bhubaneswar; wants platform, wall, tower, sculpture."
+            },
+            {
+              "angle": "Examine: terracotta temples of Bengal; wants hut-derived roofs and bhakti themes."
+            },
+            {
+              "angle": "Comment: stepwells as architecture; wants Rani-ki-Vav, water and patronage by women."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

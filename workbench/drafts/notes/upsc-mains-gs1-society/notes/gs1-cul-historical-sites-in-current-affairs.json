@@ -1,0 +1,412 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-cul-historical-sites-in-current-affairs",
+  "title": "Historical sites in current affairs: how to read a site in the news",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Culture",
+    "topic_id": "32f84035-7aa4-453d-a5fd-e71b653e56fc",
+    "microtopic_id": "c60416a6-a1a4-4893-9aa3-087cb9866242",
+    "microtopic_name": "Historical sites in current affairs"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Archaeological Survey of India: Indian Archaeology, A Review; World Heritage nomination dossiers (Dholavira 2020; Moidams 2023)",
+    "UNESCO World Heritage Centre: decisions of the 44th to 47th sessions (India)",
+    "Tamil Nadu State Department of Archaeology: Keeladi, An Urban Settlement of Sangam Age on the Banks of River Vaigai (2019); Antiquity of Iron (2025)",
+    "Ancient Monuments and Archaeological Sites and Remains Act, 1958",
+    "Union Budget 2020-21, Budget Speech: five iconic archaeological sites"
+  ],
+  "one_line": "A site enters the news through a new listing, a new excavation date or a conservation dispute; the answer places it in period and region, says why the finding matters and notes what is contested.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "dholavira",
+      "prompt": "Why is Dholavira distinctive?",
+      "answer": "Harappan city in Kutch with a three-part plan, stone construction and reservoirs; World Heritage 2021.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "rakhi",
+      "prompt": "What is Rakhigarhi's importance?",
+      "answer": "Largest Harappan site in India, in Hisar, Haryana; ancient DNA from a burial was published in 2019.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "keeladi",
+      "prompt": "Where is Keeladi and what was found?",
+      "answer": "On the Vaigai near Madurai; brick structures, Tamil-Brahmi potsherds, industry; a Sangam-age urban settlement.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "moidams",
+      "prompt": "What are the Moidams?",
+      "answer": "Burial mounds of the Ahom kings at Charaideo, Assam; World Heritage 2024, the first cultural site from the North-East.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "iconic",
+      "prompt": "Which five 'iconic sites' did Budget 2020-21 name?",
+      "answer": "Rakhigarhi, Hastinapur, Sivasagar, Dholavira and Adichanallur.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "sinauli",
+      "prompt": "What did Sinauli yield in 2018?",
+      "answer": "Burials with wheeled vehicles ('chariots'), coffins and copper weapons, about 2000 to 1800 BCE.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "licence",
+      "prompt": "Who authorises excavation in India?",
+      "answer": "The ASI grants licences under the AMASR Act and Rules; State departments and universities excavate under it.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Three questions for any site: **What period and culture?** **What is new** (date, object, listing)? **What does it change** in the textbook account, and who disputes it?"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Routes into the news",
+              "text": "World Heritage listing; excavation report; scientific date; conservation or development conflict; museum or tourism project."
+            },
+            {
+              "label": "Evidence types",
+              "text": "Stratigraphy, radiocarbon and AMS dates, inscriptions, DNA."
+            },
+            {
+              "label": "Regulator",
+              "text": "**ASI** under the **AMASR Act 1958**; States have parallel Acts and departments."
+            },
+            {
+              "label": "Caution",
+              "text": "A single date or sample does not overturn a chronology; look for publication and peer review."
+            },
+            {
+              "label": "Federal angle",
+              "text": "Centre and State agencies sometimes differ on interpretation."
+            },
+            {
+              "label": "Related note",
+              "text": "the Prelims notes 'Harappan civilisation' and 'UNESCO heritage listings' hold site facts and the list."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Site",
+            "Period and place",
+            "Why in news",
+            "Mains angle"
+          ],
+          "rows": [
+            [
+              "Dholavira",
+              "Harappan; Kutch, Gujarat",
+              "World Heritage 2021",
+              "Water management; urban planning lessons"
+            ],
+            [
+              "Rakhigarhi",
+              "Harappan; Haryana",
+              "DNA study 2019; site museum; iconic-site status",
+              "Population history; conservation against encroachment"
+            ],
+            [
+              "Sinauli",
+              "Late Harappan-contemporary; Uttar Pradesh",
+              "Wheeled-vehicle burials found 2018",
+              "Horse or bull traction is debated"
+            ],
+            [
+              "Keeladi",
+              "Early historic; Tamil Nadu",
+              "State report dates urban phase to the 6th century BCE",
+              "Antiquity of Tamil urbanism; Centre-State difference over the report"
+            ],
+            [
+              "Sivagalai and Adichanallur",
+              "Iron Age; Tamil Nadu",
+              "Early iron dates reported 2025",
+              "Independent origin of iron technology is claimed and awaits wider scrutiny"
+            ],
+            [
+              "Moidams, Charaideo",
+              "Ahom, 13th to 19th century; Assam",
+              "World Heritage 2024",
+              "North-East representation; Tai-Ahom traditions"
+            ],
+            [
+              "Maratha forts",
+              "17th to 19th century; Maharashtra and Tamil Nadu",
+              "World Heritage 2025",
+              "Military landscapes; hill, sea and island forts"
+            ],
+            [
+              "Nalanda",
+              "5th to 12th century; Bihar",
+              "New university campus opened 2024",
+              "Heritage as soft power"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Five iconic sites",
+              "Budget 2020-21",
+              "Site museums and development"
+            ],
+            [
+              "National Maritime Heritage Complex, Lothal",
+              "Under construction",
+              "Harappan dockyard as museum hub"
+            ],
+            [
+              "Ramappa Temple",
+              "Inscribed 2021",
+              "Kakatiya engineering: floating bricks, sandbox foundation"
+            ],
+            [
+              "Santiniketan",
+              "Inscribed 2023",
+              "Twentieth-century educational heritage"
+            ],
+            [
+              "Hoysala ensembles",
+              "Inscribed 2023",
+              "Belur, Halebidu, Somanathapura"
+            ],
+            [
+              "Vadnagar",
+              "Excavations since 2014",
+              "Long continuous habitation claimed for a Gujarat town"
+            ],
+            [
+              "Purana Qila, Delhi",
+              "Excavated again 2023",
+              "Continuous layers from pre-Mauryan times"
+            ],
+            [
+              "AMASR (Amendment) Bill",
+              "2017",
+              "Proposed public works in prohibited areas; lapsed"
+            ],
+            [
+              "National Monuments Authority",
+              "2011",
+              "Heritage bye-laws for each monument"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "moidams",
+              "claim": "Moidams of Charaideo",
+              "value": "Inscribed July 2024 as India's 43rd World Heritage Site",
+              "as_of": "2024-07-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "UNESCO"
+            },
+            {
+              "key": "maratha",
+              "claim": "Maratha Military Landscapes of India",
+              "value": "Inscribed July 2025: eleven forts in Maharashtra and Gingee in Tamil Nadu",
+              "as_of": "2025-07-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "UNESCO"
+            },
+            {
+              "key": "sarnath",
+              "claim": "Ancient Buddhist Site of Sarnath",
+              "value": "Inscribed July 2026 as the 45th site",
+              "as_of": "2026-07-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "UNESCO"
+            },
+            {
+              "key": "keeladi",
+              "claim": "Keeladi dating (State report)",
+              "value": "Urban phase placed in the 6th century BCE by AMS dates published in 2019",
+              "as_of": "2019-09-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Tamil Nadu State Department of Archaeology"
+            },
+            {
+              "key": "iron",
+              "claim": "Early iron dates from Tamil Nadu (State report)",
+              "value": "Dates reaching the fourth millennium BCE reported from Sivagalai in January 2025",
+              "as_of": "2025-01-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Tamil Nadu State Department of Archaeology"
+            },
+            {
+              "key": "nalanda",
+              "claim": "Nalanda University campus, Rajgir",
+              "value": "New campus inaugurated on 19 June 2024",
+              "as_of": "2024-06-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of External Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Dates and claims",
+              "text": "Early dates from Keeladi and Sivagalai are welcomed as correcting a north-centred chronology and questioned by others pending fuller publication."
+            },
+            {
+              "label": "Centre and State",
+              "text": "Disagreement over the Keeladi report shows how archaeology becomes a federal and identity issue."
+            },
+            {
+              "label": "Naming cultures",
+              "text": "Linking sites to texts or communities runs ahead of evidence."
+            },
+            {
+              "label": "Publication lag",
+              "text": "Excavation reports appear years late or never."
+            },
+            {
+              "label": "Development pressure",
+              "text": "Highways, mining and urban growth near sites."
+            },
+            {
+              "label": "Listing skew",
+              "text": "Famous sites get funds; thousands of State-protected sites do not."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "ASI",
+              "text": "Time-bound publication of excavation reports; open data on dates."
+            },
+            {
+              "label": "Scientific protocols",
+              "text": "Multiple laboratories for key dates; joint Centre-State teams."
+            },
+            {
+              "label": "AMASR Act",
+              "text": "Site-specific heritage bye-laws through the National Monuments Authority."
+            },
+            {
+              "label": "Site museums",
+              "text": "Rakhigarhi, Keeladi and Lothal models keep finds near the site."
+            },
+            {
+              "label": "Community",
+              "text": "Local stakeholding in tourism income."
+            },
+            {
+              "label": "In the answer",
+              "text": "State the finding, its significance and the caveat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Recent archaeological discoveries are changing our understanding of early India. Discuss with examples, noting the caution required. (15 marks)",
+          "steps": [
+            "Intro: new excavations and scientific dating since 2015.",
+            "Harappan zone: Rakhigarhi DNA; Dholavira's listing; Sinauli burials.",
+            "South India: Keeladi's urban phase and literacy; early iron dates from Tamil Nadu.",
+            "North-East and medieval: Moidams bring Ahom heritage into the mainstream narrative.",
+            "What changes: wider geography of early urbanism and technology.",
+            "Caution: peer review, replication of dates, avoiding identity-driven readings.",
+            "Conclusion: the map of early India is broadening; method must keep pace with enthusiasm.",
+            "For 10 marks: three sites with finding and significance; one caution."
+          ],
+          "answer": "New sites are widening the story of early India beyond the Indus and Ganga, and each claim is only as strong as its published evidence."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: discoveries and reinterpretation; wants sites, findings, caveats."
+            },
+            {
+              "angle": "Examine: significance of Keeladi; wants finds, dating, the debate."
+            },
+            {
+              "angle": "Comment: science in archaeology; wants DNA and radiocarbon with limits."
+            },
+            {
+              "angle": "Evaluate: site museums and iconic sites; wants policy and outcomes."
+            },
+            {
+              "angle": "Analyse: development against heritage near monuments; wants the Act and cases."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

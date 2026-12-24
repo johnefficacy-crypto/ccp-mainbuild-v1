@@ -1,0 +1,387 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-soc-recent-social-risk-institutional-conditions",
+  "title": "Recent developments: social risks and the institutions that respond",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Society",
+    "topic_id": "0d808c96-7fb1-457b-b1e8-a940b2e8e9d3",
+    "microtopic_id": "83695bd8-b076-41fe-beae-ac618525f864",
+    "microtopic_name": "Recent developments: social risk & institutional conditions"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Bharatiya Nyaya Sanhita, 2023; Bharatiya Nagarik Suraksha Sanhita, 2023; Bharatiya Sakshya Adhiniyam, 2023",
+    "National Crime Records Bureau: Crime in India 2022; Accidental Deaths and Suicides in India 2022",
+    "Mental Healthcare Act, 2017; National Suicide Prevention Strategy, 2022",
+    "Digital Personal Data Protection Act, 2023; Promotion and Regulation of Online Gaming Act, 2025",
+    "Ministry of Social Justice and Empowerment: Magnitude of Substance Use in India, 2019"
+  ],
+  "one_line": "Newer social risks (suicide, substance use, online harm, violence against women and children) are more visible; the response is new criminal codes, data and gaming laws and mental-health services, limited by institutional capacity.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "bns",
+      "prompt": "When did the three new criminal laws come into force?",
+      "answer": "1 July 2024, replacing the IPC, CrPC and Evidence Act.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "lynch",
+      "prompt": "How does the BNS treat mob lynching?",
+      "answer": "Section 103(2): murder by five or more persons on grounds such as race, caste, community or belief is punishable with death or life imprisonment.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "mha",
+      "prompt": "What did the Mental Healthcare Act, 2017 change about attempted suicide?",
+      "answer": "Section 115 presumes severe stress and bars prosecution; the State must provide care.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nsps",
+      "prompt": "What target does the National Suicide Prevention Strategy set?",
+      "answer": "A 10% reduction in suicide mortality by 2030.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "manas",
+      "prompt": "What is Tele-MANAS?",
+      "answer": "A free 24-hour tele-mental-health helpline launched on 10 October 2022.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nmba",
+      "prompt": "What is the Nasha Mukt Bharat Abhiyaan?",
+      "answer": "A 2020 campaign against substance use, begun in 272 vulnerable districts.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "dpdp",
+      "prompt": "What does the DPDP Act require for children's data?",
+      "answer": "Verifiable parental consent for those under 18; no tracking or targeted advertising at children.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Standing background**: a *social risk* is a threat to well-being that arises from social conditions, not individual choice alone. *Institutional conditions* are the capacity and trust of police, courts, schools, health services and local bodies that prevent harm or respond to it."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Risk shift",
+              "text": "From want (hunger, illiteracy) to **stress, isolation, addiction and online harm**, alongside older risks of violence."
+            },
+            {
+              "label": "Evidence",
+              "text": "NCRB reports; NFHS; national substance-use and mental-health surveys."
+            },
+            {
+              "label": "Law",
+              "text": "BNS 2023; POCSO 2012; Mental Healthcare Act 2017; NDPS Act 1985; DPDP Act 2023."
+            },
+            {
+              "label": "Institutions",
+              "text": "Police and courts (State subjects), district mental health programme, schools and colleges, child and women helplines."
+            },
+            {
+              "label": "Principle",
+              "text": "Prevention and care first; punishment where there is exploitation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Risk",
+            "Evidence",
+            "Response",
+            "Institutional gap"
+          ],
+          "rows": [
+            [
+              "Suicide and student distress",
+              "1.71 lakh suicides in 2022; over 13,000 students",
+              "2017 Act; 2022 Strategy; Tele-MANAS; Supreme Court guidelines of 2025",
+              "Few counsellors and psychiatrists; exam pressure"
+            ],
+            [
+              "Violence against women and children",
+              "4.45 lakh and 1.62 lakh cases in 2022",
+              "BNS chapter on these offences; fast-track courts; one-stop centres",
+              "Pendency; low conviction; under-reporting"
+            ],
+            [
+              "Mob violence and hate",
+              "Lynching incidents",
+              "BNS section 103(2); Tehseen Poonawalla (2018)",
+              "Police neutrality; delayed trials"
+            ],
+            [
+              "Substance use",
+              "16 crore alcohol users; 2.3 crore opioid users (2019 survey)",
+              "NDPS Act; Nasha Mukt Bharat Abhiyaan",
+              "Treatment gap; stigma"
+            ],
+            [
+              "Online harm",
+              "Fraud, gaming addiction, child exploitation",
+              "DPDP Act 2023; Online Gaming Act 2025; helpline 1930",
+              "Enforcement across borders; digital literacy"
+            ],
+            [
+              "Ageing alone",
+              "Rising share of elderly living without children",
+              "2007 Act; Elderline 14567",
+              "Tribunals and care services thin"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "National Mental Health Survey",
+              "2015-16",
+              "About one in ten adults with a mental disorder; large treatment gap"
+            ],
+            [
+              "Mental Healthcare Act",
+              "2017",
+              "Right to mental health care"
+            ],
+            [
+              "Magnitude of Substance Use report",
+              "2019",
+              "First national estimates"
+            ],
+            [
+              "Justice Verma Committee",
+              "2013",
+              "Policing and gender justice"
+            ],
+            [
+              "Prakash Singh v. Union of India",
+              "2006",
+              "Police reform directives"
+            ],
+            [
+              "India Justice Report",
+              "Periodic",
+              "Non-official ranking of police, prisons, judiciary, legal aid"
+            ],
+            [
+              "Indian Cyber Crime Coordination Centre",
+              "2020",
+              "National cybercrime hub"
+            ],
+            [
+              "National Task Force on student mental health",
+              "2025",
+              "Set up by the Supreme Court"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "codes-crim",
+              "claim": "New criminal laws (BNS, BNSS, BSA)",
+              "value": "In force from 1 July 2024",
+              "as_of": "2024-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Home Affairs"
+            },
+            {
+              "key": "adsi22",
+              "claim": "Suicides, NCRB ADSI 2022",
+              "value": "1,70,924 suicides; rate 12.4 per lakh; 13,044 students",
+              "as_of": "2023-12-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "National Crime Records Bureau"
+            },
+            {
+              "key": "cii22",
+              "claim": "Crime in India 2022",
+              "value": "Crimes against women 4,45,256 cases; crimes against children 1,62,449 cases",
+              "as_of": "2023-12-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "National Crime Records Bureau"
+            },
+            {
+              "key": "dpdp-rules",
+              "claim": "Digital Personal Data Protection Rules",
+              "value": "Notified in November 2025; phased commencement",
+              "as_of": "2025-11-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Electronics and Information Technology"
+            },
+            {
+              "key": "gaming-act",
+              "claim": "Promotion and Regulation of Online Gaming Act, 2025",
+              "value": "Prohibits online money games; assented August 2025",
+              "as_of": "2025-08-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Electronics and Information Technology"
+            },
+            {
+              "key": "sc-students",
+              "claim": "Supreme Court guidelines on student mental health",
+              "value": "Sukdeb Saha v. State of Andhra Pradesh, 25 July 2025: binding interim guidelines",
+              "as_of": "2025-07-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Supreme Court of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "New criminal codes",
+              "text": "The government presents them as decolonised, victim-centred and technology-enabled; critics point to wider police custody and offences they consider vaguely worded."
+            },
+            {
+              "label": "Online gaming ban",
+              "text": "Defended as protection from addiction and financial ruin; opposed by industry as ending a lawful business and pushing users offshore."
+            },
+            {
+              "label": "Punish or treat",
+              "text": "Drug users treated as offenders under the NDPS Act despite a health-first policy."
+            },
+            {
+              "label": "Capacity",
+              "text": "Vacancies in police, courts, forensic labs and mental-health posts."
+            },
+            {
+              "label": "Data",
+              "text": "NCRB counts registered cases, not incidence; reports appear late."
+            },
+            {
+              "label": "Family and school",
+              "text": "First line of prevention, yet themselves sources of pressure."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "National Suicide Prevention Strategy",
+              "text": "District programmes, school counsellors, limits on access to means."
+            },
+            {
+              "label": "Supreme Court, 2025",
+              "text": "Mental-health policies and grievance systems in every educational and coaching institution."
+            },
+            {
+              "label": "Police reform",
+              "text": "Prakash Singh directives; more women in police; forensic investigation mandated by the BNSS for serious offences."
+            },
+            {
+              "label": "Health-first drug policy",
+              "text": "De-addiction centres; community outreach under the Abhiyaan."
+            },
+            {
+              "label": "Digital safety",
+              "text": "DPDP rules for children; cyber-hygiene in curricula."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "New social risks are testing India's institutions. Discuss with reference to mental health and online harms. (15 marks)",
+          "steps": [
+            "Intro: define social risk and institutional conditions; shift from want to stress.",
+            "Mental health: suicide data; student distress; 2017 Act, 2022 Strategy, Tele-MANAS.",
+            "Online harms: fraud, gaming, children's exposure; DPDP Act 2023; Online Gaming Act 2025.",
+            "Institutional gaps: counsellors, police cyber capacity, courts, regulation of coaching.",
+            "Debates: prohibition against regulation; punishment against care.",
+            "Way forward: prevention in schools and families, health-first approach, capacity and data.",
+            "Conclusion: laws have moved quickly; institutions that deliver care and justice must catch up.",
+            "For 10 marks: one risk each with evidence, response and gap."
+          ],
+          "answer": "India has legislated fast against new social risks, but outcomes depend on counsellors, police, courts and schools that are still thinly staffed."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: new social risks and institutions; wants evidence, law, capacity."
+            },
+            {
+              "angle": "Examine: student suicides; wants data, causes, court directions."
+            },
+            {
+              "angle": "Critically analyse: the new criminal laws; wants changes and concerns."
+            },
+            {
+              "angle": "Evaluate: India's approach to substance abuse; wants law, programme, health-first critique."
+            },
+            {
+              "angle": "Comment: protecting children online; wants the DPDP Act and practical limits."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-cul-indian-cinema",
+  "title": "Indian cinema: mirror of society, industry and regulation",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Culture",
+    "topic_id": "32f84035-7aa4-453d-a5fd-e71b653e56fc",
+    "microtopic_id": "e7a03f6f-5c24-40e7-9bab-96148b883e17",
+    "microtopic_name": "Indian cinema"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Cinematograph Act, 1952, as amended by the Cinematograph (Amendment) Act, 2023",
+    "Supreme Court: K.A. Abbas v. Union of India (1970); S. Rangarajan v. P. Jagjivan Ram (1989)",
+    "Report of the Film Enquiry Committee (S.K. Patil), 1951; Report of the Committee of Experts on film certification (Shyam Benegal), 2016",
+    "Ministry of Information and Broadcasting, Annual Report 2023-24; Directorate of Film Festivals: National Film Awards"
+  ],
+  "one_line": "Indian cinema, beginning with Raja Harishchandra in 1913, has reflected and shaped nationalism, social reform and regional identity; it is regulated by certification under the Cinematograph Act, 1952, as amended in 2023.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "first",
+      "prompt": "Which was India's first full-length feature film?",
+      "answer": "Raja Harishchandra (1913), by Dadasaheb Phalke.",
+      "section_key": "core"
+    },
+    {
+      "key": "talkie",
+      "prompt": "Which was the first Indian talkie?",
+      "answer": "Alam Ara (1931), by Ardeshir Irani.",
+      "section_key": "core"
+    },
+    {
+      "key": "ray",
+      "prompt": "Which film began Satyajit Ray's Apu trilogy?",
+      "answer": "Pather Panchali (1955); it won an award at Cannes in 1956.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "abbas",
+      "prompt": "What did K.A. Abbas (1970) decide?",
+      "answer": "Pre-censorship of films is a valid reasonable restriction under Article 19(2).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "rangarajan",
+      "prompt": "What did S. Rangarajan (1989) hold?",
+      "answer": "A certified film cannot be suppressed because of threats of violence; the State must protect expression.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "amend2023",
+      "prompt": "What did the 2023 amendment change?",
+      "answer": "Age-based UA categories (7+, 13+, 16+), anti-piracy offences, and certificates valid in perpetuity.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "phalke",
+      "prompt": "When was the Dadasaheb Phalke Award instituted?",
+      "answer": "1969; first given to Devika Rani.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Film came to India with the **Lumière screening in Bombay on 7 July 1896**. Cinema is covered by **Article 19(1)(a)**, subject to **Article 19(2)**; the Central Board of Film Certification certifies films for exhibition."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Silent era",
+              "text": "1913 to 1931; mythologicals."
+            },
+            {
+              "label": "Studio era",
+              "text": "1930s and 1940s; social films on caste and widowhood."
+            },
+            {
+              "label": "Golden age",
+              "text": "1950s; Nehruvian themes of nation-building and the city."
+            },
+            {
+              "label": "Parallel cinema",
+              "text": "Late 1960s and 1970s; state-financed realism."
+            },
+            {
+              "label": "Regional industries",
+              "text": "Tamil, Telugu, Malayalam, Bengali, Marathi and others, often larger than Hindi cinema in output."
+            },
+            {
+              "label": "Now",
+              "text": "Multiplex, pan-Indian releases, streaming platforms."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Nationalism",
+              "Films carried reform and patriotic themes under colonial censors",
+              "Mother India (1957) as nation-as-mother"
+            ],
+            [
+              "Social reform",
+              "Caste, land, gender on screen",
+              "Achhut Kanya (1936); Do Bigha Zamin (1953); Ankur (1974)"
+            ],
+            [
+              "Regional identity",
+              "Cinema and politics intertwined in the south",
+              "Parasakthi (1952) and the Dravidian movement"
+            ],
+            [
+              "Soft power",
+              "Audiences across Asia, Africa, the former USSR",
+              "Awaara (1951); recent Oscar wins in 2023"
+            ],
+            [
+              "Economy",
+              "Large employer; industry status in 1998 opened bank finance",
+              "100% FDI permitted"
+            ],
+            [
+              "Gender",
+              "Stereotyped roles and unsafe workplaces",
+              "Justice Hema Committee report, Kerala, released 2024"
+            ],
+            [
+              "Technology",
+              "Digital projection, visual effects, streaming",
+              "IT Rules 2021 cover online curated content"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "S.K. Patil Committee",
+              "1951",
+              "Recommended a film finance body and training institute"
+            ],
+            [
+              "Film Finance Corporation",
+              "1960; NFDC 1975",
+              "State support for new cinema"
+            ],
+            [
+              "FTII, Pune",
+              "1960",
+              "Trained the parallel-cinema generation"
+            ],
+            [
+              "Pather Panchali",
+              "1955",
+              "Indian realism recognised abroad"
+            ],
+            [
+              "Bhuvan Shome; Uski Roti",
+              "1969",
+              "Start of the 'new wave'"
+            ],
+            [
+              "National Film Awards",
+              "From 1954",
+              "State recognition across languages"
+            ],
+            [
+              "Mudgal Committee",
+              "2013",
+              "Review of the Cinematograph Act"
+            ],
+            [
+              "Shyam Benegal Committee",
+              "2016",
+              "'Certify, do not censor'; age categories"
+            ],
+            [
+              "Film Certification Appellate Tribunal",
+              "Abolished 2021",
+              "Appeals now go to High Courts"
+            ],
+            [
+              "National Film Heritage Mission",
+              "Launched 2014",
+              "Restoration and digitisation of film archives"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Censorship",
+              "text": "Filmmakers say cuts and delays chill expression; the Board cites its statutory duty under section 5B."
+            },
+            {
+              "label": "Extra-legal bans",
+              "text": "Protests and State-level suspensions follow certification, despite Rangarajan."
+            },
+            {
+              "label": "Representation",
+              "text": "Critics point to stereotyping of women, minorities and regions; the industry points to audience demand."
+            },
+            {
+              "label": "Piracy",
+              "text": "Camcording and online leaks."
+            },
+            {
+              "label": "Workplace safety",
+              "text": "Harassment and absent complaint committees, as the Hema Committee recorded."
+            },
+            {
+              "label": "Concentration",
+              "text": "Single-screen closures; few distributors control release."
+            },
+            {
+              "label": "OTT regulation",
+              "text": "Self-regulation with government oversight is contested by both platforms and complainants."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Cinematograph (Amendment) Act 2023",
+              "text": "Age-based UA ratings; piracy punishable with imprisonment and fine."
+            },
+            {
+              "label": "Benegal Committee",
+              "text": "Limit the Board to certification; cuts only on Article 19(2) grounds."
+            },
+            {
+              "label": "Supreme Court, Rangarajan",
+              "text": "State must maintain order, not stop the film."
+            },
+            {
+              "label": "POSH Act 2013",
+              "text": "Internal committees for every production house."
+            },
+            {
+              "label": "Single-window clearance",
+              "text": "Film Facilitation Office for shooting permissions."
+            },
+            {
+              "label": "Archives",
+              "text": "Continue the Heritage Mission; merge of film units into NFDC (2022) should not dilute it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Indian cinema has both reflected and shaped social change. Discuss. (15 marks)",
+          "steps": [
+            "Intro: 1913 beginnings; mass reach across literacy and language.",
+            "Reflecting: reform films of the 1930s; 1950s nation-building; 1970s anger at corruption and unemployment; post-1991 diaspora and consumer themes.",
+            "Shaping: fashion, language, attitudes to romance and family; Tamil cinema and politics.",
+            "Parallel and regional cinema: Ray, Benegal, Adoor give voice to village, caste and women.",
+            "Critique: stereotypes, glamourised violence, gender portrayal; Hema Committee on working conditions.",
+            "Regulation: certification, Article 19(2), 2023 amendment.",
+            "Conclusion: a mirror with its own distortions, and a strong socialising force.",
+            "For 10 marks: two eras for 'reflect', two effects for 'shape', one critique."
+          ],
+          "answer": "Cinema follows the public mood closely enough to record it and reaches far enough to change it."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: cinema and social change; wants eras matched to themes."
+            },
+            {
+              "angle": "Critically examine: film certification and free speech; wants cases and committees."
+            },
+            {
+              "angle": "Analyse: portrayal of women in films; wants change over time and evidence."
+            },
+            {
+              "angle": "Comment: cinema as soft power; wants reach and recent recognition."
+            },
+            {
+              "angle": "Evaluate: regulation of streaming content; wants the 2021 Rules and objections."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

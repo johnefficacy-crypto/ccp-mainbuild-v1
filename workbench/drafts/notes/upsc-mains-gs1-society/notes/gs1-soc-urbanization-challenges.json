@@ -1,0 +1,375 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-soc-urbanization-challenges",
+  "title": "Urbanisation challenges: growth without planning or empowered city governments",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Society",
+    "topic_id": "0d808c96-7fb1-457b-b1e8-a940b2e8e9d3",
+    "microtopic_id": "b7deebd7-f749-4bbb-9005-9c15fac2eda9",
+    "microtopic_name": "Urbanization challenges"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Census of India 2011: Primary Census Abstract; Houselisting and Housing Census (slums)",
+    "Constitution (Seventy-fourth Amendment) Act, 1992: Articles 243P to 243ZG; Twelfth Schedule",
+    "Report on Indian Urban Infrastructure and Services, High Powered Expert Committee (Isher Judge Ahluwalia), 2011",
+    "NITI Aayog: Reforms in Urban Planning Capacity in India, 2021",
+    "Reserve Bank of India: Report on Municipal Finances, 2022"
+  ],
+  "one_line": "India is 31% urban (Census 2011) and urbanising steadily, but its cities grow faster than their housing, transport, finances and governance; the 74th Amendment's promise of empowered municipalities remains half kept.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "share",
+      "prompt": "What was India's urban share in 2011?",
+      "answer": "31.16%, about 37.7 crore people; 27.8% in 2001.",
+      "section_key": "core"
+    },
+    {
+      "key": "census-town",
+      "prompt": "How does the Census define a census town?",
+      "answer": "Population of at least 5,000; density of at least 400 per sq km; at least 75% of male main workers in non-farm work.",
+      "section_key": "core"
+    },
+    {
+      "key": "towns",
+      "prompt": "How did the number of census towns change between 2001 and 2011?",
+      "answer": "It rose from 1,362 to 3,894.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "twelfth",
+      "prompt": "What does the Twelfth Schedule contain?",
+      "answer": "Eighteen functions that States may devolve to municipalities, including urban planning and water supply.",
+      "section_key": "core"
+    },
+    {
+      "key": "hpec",
+      "prompt": "What investment did the HPEC (2011) estimate for urban infrastructure?",
+      "answer": "₹39.2 lakh crore over twenty years, at 2009-10 prices.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "master",
+      "prompt": "What did NITI Aayog (2021) find about master plans?",
+      "answer": "About 65% of the 7,933 urban settlements have no master plan.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "olga",
+      "prompt": "What did Olga Tellis (1985) hold?",
+      "answer": "The right to life includes the right to livelihood; pavement dwellers cannot be evicted without due process.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An area is urban if it is a **statutory town** (notified municipality, cantonment) or a **census town** meeting three tests. Urbanisation here is driven as much by **reclassification** of villages and natural increase as by migration."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Level",
+              "text": "**31.16%** (2011)."
+            },
+            {
+              "label": "Top-heavy",
+              "text": "**53 million-plus** urban agglomerations hold over two-fifths of urban population."
+            },
+            {
+              "label": "Governance",
+              "text": "**74th Amendment, 1992**; **Twelfth Schedule**; ward committees; District and Metropolitan Planning Committees (**Articles 243ZD, 243ZE**)."
+            },
+            {
+              "label": "Subject",
+              "text": "Local government and land are **State subjects**."
+            },
+            {
+              "label": "Slums",
+              "text": "About **6.5 crore** people (2011)."
+            },
+            {
+              "label": "Trend",
+              "text": "Growth at the edges (peri-urban) and in census towns."
+            },
+            {
+              "label": "Related note",
+              "text": "'Urban development and the Smart Cities Mission' in the economic and social issues notes covers missions and outlays."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Housing",
+              "Shortage concentrated among the poor; slums and informal rentals",
+              "Slum households 17.4% of urban households (2011)"
+            ],
+            [
+              "Infrastructure",
+              "Water, sewerage, drainage lag behind growth",
+              "HPEC (2011) investment estimate"
+            ],
+            [
+              "Mobility",
+              "Congestion; weak public transport",
+              "Metro Rail Policy 2017; National Urban Transport Policy 2006"
+            ],
+            [
+              "Environment",
+              "Air pollution, floods, heat, waste",
+              "National Clean Air Programme (2019); urban floods in Chennai, Bengaluru, Mumbai"
+            ],
+            [
+              "Finance",
+              "Low own revenue; dependence on grants",
+              "Municipal revenue about 1% of GDP (RBI, 2022)"
+            ],
+            [
+              "Governance",
+              "Parastatals and State control; weak mayors",
+              "Functions in the Twelfth Schedule only partly devolved"
+            ],
+            [
+              "Social",
+              "Informal work, exclusion, safety",
+              "Street Vendors Act 2014; Olga Tellis (1985)"
+            ],
+            [
+              "Planning",
+              "Outdated or absent plans",
+              "65% of settlements without a master plan (NITI, 2021)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "74th Amendment",
+              "1992",
+              "Constitutional status for municipalities"
+            ],
+            [
+              "JNNURM",
+              "2005",
+              "First large urban mission; reform-linked grants"
+            ],
+            [
+              "HPEC, Ahluwalia",
+              "2011",
+              "Investment and governance reform agenda"
+            ],
+            [
+              "Smart Cities Mission; AMRUT",
+              "2015",
+              "Area-based projects; water and sewerage"
+            ],
+            [
+              "PMAY-Urban",
+              "2015; second phase 2024",
+              "Housing for the urban poor"
+            ],
+            [
+              "RERA",
+              "2016",
+              "Regulation of real estate"
+            ],
+            [
+              "World Bank, South Asia urbanisation report",
+              "2015",
+              "'Messy and hidden' urbanisation"
+            ],
+            [
+              "Fifteenth Finance Commission",
+              "2021-26",
+              "Grants tied to property-tax reform and audited accounts"
+            ],
+            [
+              "Urban Challenge Fund",
+              "Budget 2025-26",
+              "₹1 lakh crore for cities as growth hubs"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "scm",
+              "claim": "Smart Cities Mission",
+              "value": "100 cities selected; Mission period ended 31 March 2025",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Housing and Urban Affairs"
+            },
+            {
+              "key": "pmayu2",
+              "claim": "PMAY-Urban 2.0",
+              "value": "One crore additional urban houses over five years; approved August 2024",
+              "as_of": "2024-08-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Housing and Urban Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "How urban is India",
+              "text": "The official 31% is seen as an undercount by those using density or night-light measures; States are slow to notify census towns."
+            },
+            {
+              "label": "Slums",
+              "text": "In-situ upgrading and tenure, favoured by housing-rights groups, against relocation and redevelopment, favoured by many city agencies."
+            },
+            {
+              "label": "Model",
+              "text": "Area-based 'smart' projects against city-wide basic services."
+            },
+            {
+              "label": "Weak municipalities",
+              "text": "Elections delayed; funds, functions and functionaries withheld by States."
+            },
+            {
+              "label": "Finance",
+              "text": "Property tax under-collected; few cities can borrow."
+            },
+            {
+              "label": "Climate risk",
+              "text": "Building on lakes and floodplains; heat islands."
+            },
+            {
+              "label": "Exclusion",
+              "text": "Informal workers and migrants lack housing and voice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "HPEC, 2011",
+              "text": "Raise investment; a municipal finance list; unified metropolitan authorities."
+            },
+            {
+              "label": "NITI Aayog, 2021",
+              "text": "'500 Healthy Cities' programme; fill planner posts; revise town-planning Acts."
+            },
+            {
+              "label": "Second Administrative Reforms Commission, 6th Report (2007)",
+              "text": "Directly elected mayors; devolution."
+            },
+            {
+              "label": "Fifteenth Finance Commission",
+              "text": "Property-tax floors; publish audited accounts to receive grants."
+            },
+            {
+              "label": "Missions",
+              "text": "AMRUT 2.0 and Swachh Bharat Mission-Urban 2.0 (2021) for water and waste."
+            },
+            {
+              "label": "Housing",
+              "text": "Rental housing and in-situ slum redevelopment under PMAY-Urban."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Indian cities are engines of growth but poorly governed. Examine the challenges and suggest reforms. (15 marks)",
+          "steps": [
+            "Intro: 31% urban; cities generate the larger share of GDP; 74th Amendment.",
+            "Nature of urbanisation: top-heavy, peri-urban, census towns; 'messy and hidden'.",
+            "Service deficits: housing and slums, water and sanitation, transport, air and floods.",
+            "Root cause, governance: incomplete devolution, parastatals, weak mayors, missing master plans.",
+            "Root cause, finance: revenue near 1% of GDP; property tax.",
+            "Reforms: HPEC, NITI 2021, ARC; Finance Commission conditions; missions.",
+            "Conclusion: empowered, accountable and solvent city governments are the precondition for every other fix.",
+            "For 10 marks: three deficits, two root causes, three reforms."
+          ],
+          "answer": "India's urban problem is less one of numbers than of institutions: cities lack the plans, money and authority to manage their own growth."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: challenges of urbanisation; wants deficits traced to governance and finance."
+            },
+            {
+              "angle": "Discuss: the 74th Amendment in practice; wants devolution gaps and remedies."
+            },
+            {
+              "angle": "Analyse: slums and housing policy; wants data, schemes and the tenure debate."
+            },
+            {
+              "angle": "Comment: urban floods; wants planning failures and climate."
+            },
+            {
+              "angle": "Evaluate: Smart Cities Mission; wants design, outcomes and critique."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

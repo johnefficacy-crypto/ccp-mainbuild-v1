@@ -1,0 +1,380 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-soc-health-nutrition-and-sanitation",
+  "title": "Health, nutrition and sanitation: the social determinants and the system",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Society",
+    "topic_id": "0d808c96-7fb1-457b-b1e8-a940b2e8e9d3",
+    "microtopic_id": "ad76f979-2c23-45bd-b5ff-771c43bf9b51",
+    "microtopic_name": "Health, nutrition and sanitation"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Health Policy, 2017",
+    "Ministry of Health and Family Welfare: National Family Health Survey-5 (2019-21), India report",
+    "Ministry of Health and Family Welfare: National Health Accounts Estimates for India, 2021-22",
+    "National Food Security Act, 2013",
+    "Report of the Health Survey and Development Committee (Bhore), 1946; High Level Expert Group Report on Universal Health Coverage, Planning Commission, 2011",
+    "Ministry of Jal Shakti: Swachh Bharat Mission (Grameen) Phase II guidelines; Jal Jeevan Mission guidelines"
+  ],
+  "one_line": "India has cut mortality and built toilets and taps at scale, yet stunting (35.5%) and anaemia (57% of women) stay high and families still pay about two-fifths of health costs themselves.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "nhp",
+      "prompt": "What spending target does the National Health Policy 2017 set?",
+      "answer": "Government health spending of 2.5% of GDP by 2025.",
+      "section_key": "core"
+    },
+    {
+      "key": "oop",
+      "prompt": "What share of health spending is out of pocket?",
+      "answer": "39.4% of total health expenditure in 2021-22; government health expenditure was 1.84% of GDP.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "stunting",
+      "prompt": "What were child undernutrition levels in NFHS-5?",
+      "answer": "Stunting 35.5%, wasting 19.3%, underweight 32.1% among children under five.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "anaemia",
+      "prompt": "How common is anaemia?",
+      "answer": "57% of women aged 15 to 49 and 67.1% of children aged 6 to 59 months (NFHS-5).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "odf",
+      "prompt": "When was rural India declared open-defecation free?",
+      "answer": "2 October 2019, under Swachh Bharat Mission (Grameen), launched 2014.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "pmjay",
+      "prompt": "What cover does AB-PMJAY give?",
+      "answer": "₹5 lakh per family a year for hospital care; extended in 2024 to everyone aged 70 and above.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "bhore",
+      "prompt": "What did the Bhore Committee (1946) recommend?",
+      "answer": "A three-tier public system with primary health centres; care regardless of ability to pay.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Health is an outcome of **social determinants**: nutrition, water, sanitation, women's education, income. 'Public health and sanitation' is a **State subject**; the Centre works through missions. Health is read into **Article 21**; **Article 47** is the Directive."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Policy",
+              "text": "**National Health Policy 2017**; universal health coverage."
+            },
+            {
+              "label": "System",
+              "text": "Sub-centre, primary health centre, community health centre, district hospital; National Health Mission (2005, 2013)."
+            },
+            {
+              "label": "Ayushman Bharat (2018)",
+              "text": "Health and wellness centres plus **PM-JAY** insurance."
+            },
+            {
+              "label": "Nutrition",
+              "text": "ICDS (1975), **National Food Security Act 2013**, POSHAN Abhiyaan (2018), PM POSHAN school meals."
+            },
+            {
+              "label": "Sanitation and water",
+              "text": "Swachh Bharat Mission (2014); Jal Jeevan Mission (2019)."
+            },
+            {
+              "label": "Cycle",
+              "text": "Poor sanitation causes infection, which blocks nutrient absorption and causes stunting."
+            },
+            {
+              "label": "Related note",
+              "text": "'National Family Health Survey and key health indicators' and 'Nutrition missions: POSHAN Abhiyaan, Poshan 2.0 and PM POSHAN' in the economic and social issues notes hold indicator and scheme detail."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Financing",
+              "Low public spending; high household burden",
+              "Government health expenditure 1.84% of GDP; out-of-pocket 39.4% (2021-22)"
+            ],
+            [
+              "Mortality",
+              "Large declines",
+              "Maternal mortality ratio 97 per lakh live births (2018-20)"
+            ],
+            [
+              "Child nutrition",
+              "Slow improvement",
+              "Stunting 38.4% (NFHS-4) to 35.5% (NFHS-5)"
+            ],
+            [
+              "Anaemia",
+              "Worsened between surveys",
+              "Women 53.1% to 57.0%"
+            ],
+            [
+              "Disease pattern",
+              "Non-communicable diseases dominate; infections persist",
+              "NCDs 61.8% of deaths in 2016 (India State-Level Disease Burden study)"
+            ],
+            [
+              "Sanitation",
+              "Toilet access near universal; use and waste management uneven",
+              "19% of households had no toilet facility in NFHS-5"
+            ],
+            [
+              "Equity",
+              "Gaps by State, caste, tribe, wealth",
+              "Kerala and Bihar at opposite ends on most indicators"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nha",
+              "claim": "National Health Accounts 2021-22",
+              "value": "Government health expenditure 1.84% of GDP; out-of-pocket 39.4% of total health expenditure",
+              "as_of": "2024-09-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Health and Family Welfare"
+            },
+            {
+              "key": "mmr",
+              "claim": "Maternal mortality ratio (SRS special bulletin)",
+              "value": "97 per lakh live births, 2018-20",
+              "as_of": "2022-11-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Office of the Registrar General of India"
+            },
+            {
+              "key": "jjm",
+              "claim": "Rural households with tap connection, Jal Jeevan Mission",
+              "value": "About 80% of some 19.4 crore rural households",
+              "as_of": "2025-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Jal Shakti"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Bhore Committee",
+              "1946",
+              "Blueprint of the public system"
+            ],
+            [
+              "Alma-Ata Declaration",
+              "1978",
+              "Primary health care; 'Health for All'"
+            ],
+            [
+              "National Rural Health Mission",
+              "2005",
+              "ASHA workers; institutional delivery"
+            ],
+            [
+              "High Level Expert Group (Srinath Reddy)",
+              "2011",
+              "Tax-funded universal coverage; essential drugs free"
+            ],
+            [
+              "National Food Security Act",
+              "2013",
+              "Legal right to subsidised grain; maternity benefit"
+            ],
+            [
+              "Swachh Bharat Mission",
+              "2014; ODF declared 2019",
+              "Over 10 crore rural toilets"
+            ],
+            [
+              "Ayushman Bharat",
+              "2018",
+              "Primary care centres and insurance"
+            ],
+            [
+              "Fifteenth Finance Commission",
+              "2021-26",
+              "Health grants of ₹70,051 crore through local bodies"
+            ],
+            [
+              "Anemia Mukt Bharat",
+              "2018",
+              "Iron-folic acid, deworming, testing"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Public provision or purchase",
+              "text": "One view wants tax-funded public facilities strengthened first; another sees insurance buying care from private hospitals as the faster route."
+            },
+            {
+              "label": "Primary care neglect",
+              "text": "Spending tilts to hospitals; staff vacancies in rural centres."
+            },
+            {
+              "label": "Nutrition paradox",
+              "text": "Food stocks and growth coexist with stunting and anaemia; diet diversity and sanitation matter as much as calories."
+            },
+            {
+              "label": "Global Hunger Index",
+              "text": "The government disputes its method and sample; its authors defend the indicators."
+            },
+            {
+              "label": "ODF claims",
+              "text": "Administrative declaration against survey evidence of continued open defecation."
+            },
+            {
+              "label": "Regulation",
+              "text": "Private sector quality and pricing; Clinical Establishments Act adopted by few States."
+            },
+            {
+              "label": "Emerging loads",
+              "text": "Obesity, mental health, antimicrobial resistance, air pollution."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "National Health Policy 2017",
+              "text": "Two-thirds of spending on primary care; 2.5% of GDP."
+            },
+            {
+              "label": "Ayushman Arogya Mandirs",
+              "text": "Comprehensive primary care with screening for non-communicable diseases."
+            },
+            {
+              "label": "Poshan 2.0 (2021)",
+              "text": "Merges supplementary nutrition; Poshan Tracker for growth monitoring."
+            },
+            {
+              "label": "Swachh Bharat Mission Phase II",
+              "text": "ODF Plus, solid and liquid waste management."
+            },
+            {
+              "label": "Jal Jeevan Mission",
+              "text": "Functional tap connection for every rural household; extended to 2028 in Budget 2025-26."
+            },
+            {
+              "label": "High Level Expert Group",
+              "text": "Free essential medicines and diagnostics; a public health cadre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Malnutrition in India is as much a problem of sanitation and gender as of food. Discuss. (15 marks)",
+          "steps": [
+            "Intro: stunting 35.5%, wasting 19.3%, anaemia 57% (NFHS-5) despite food security law.",
+            "Food: cereal-heavy diets; low protein and micronutrients; role of PDS and school meals.",
+            "Sanitation and water: infection and enteropathy; link to open defecation; SBM and JJM.",
+            "Gender: early marriage, maternal anaemia, low birth weight; women eat last.",
+            "Health system: weak primary care; out-of-pocket costs.",
+            "What works: convergence under POSHAN Abhiyaan; first 1,000 days; women's education.",
+            "Conclusion: nutrition is multi-sectoral; delivery must converge at the anganwadi and village.",
+            "For 10 marks: three causes with one figure each and convergence."
+          ],
+          "answer": "Indian children are short less for want of grain than for want of clean surroundings, diverse diets and healthy, empowered mothers."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: determinants of malnutrition; wants food, sanitation, gender with data."
+            },
+            {
+              "angle": "Examine: universal health coverage in India; wants financing and primary care."
+            },
+            {
+              "angle": "Evaluate: Swachh Bharat Mission; wants coverage, behaviour change and gaps."
+            },
+            {
+              "angle": "Analyse: out-of-pocket health expenditure; wants causes and remedies."
+            },
+            {
+              "angle": "Comment: India's double burden of disease; wants data and system response."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

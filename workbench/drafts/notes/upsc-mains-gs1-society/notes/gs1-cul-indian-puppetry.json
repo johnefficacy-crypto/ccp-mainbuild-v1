@@ -1,0 +1,346 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-cul-indian-puppetry",
+  "title": "Indian puppetry: four techniques and a fragile livelihood",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Culture",
+    "topic_id": "32f84035-7aa4-453d-a5fd-e71b653e56fc",
+    "microtopic_id": "5d67ddfd-05a3-4595-a285-e48e4a395a8c",
+    "microtopic_name": "Indian puppetry"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Centre for Cultural Resources and Training, Ministry of Culture: Puppet Forms of India (resource material)",
+    "Sangeet Natak Akademi: puppetry documentation and awards",
+    "Ministry of Culture, Annual Report 2023-24",
+    "UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage, 2003"
+  ],
+  "one_line": "Indian puppetry has four techniques (string, shadow, rod, glove), each with regional forms that carried the epics to villages; it now survives where it has found new themes, schools and festival stages.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "four",
+      "prompt": "Name the four types of puppetry.",
+      "answer": "String, shadow, rod and glove.",
+      "section_key": "core"
+    },
+    {
+      "key": "kathputli",
+      "prompt": "Which is the string puppet of Rajasthan?",
+      "answer": "Kathputli: carved from one piece of wood, long skirt, no legs; played by the Bhat community.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bommalattam",
+      "prompt": "What is special about Bommalattam of Tamil Nadu?",
+      "answer": "It combines rod and string; the puppets are among the largest and heaviest.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ravan",
+      "prompt": "What marks Ravanachhaya of Odisha?",
+      "answer": "Small one-piece deer-skin shadow puppets without joints; uncoloured, so shadows are opaque.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "thol",
+      "prompt": "Which shadow theatre is performed in Bhadrakali temples of Kerala?",
+      "answer": "Tholpavakoothu, based on the Kamba Ramayana.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sutradhar",
+      "prompt": "What does 'sutradhara' literally mean?",
+      "answer": "Holder of the strings; the term for the stage manager in Sanskrit drama.",
+      "section_key": "core"
+    },
+    {
+      "key": "putul",
+      "prompt": "Which rod puppet tradition belongs to West Bengal?",
+      "answer": "Putul Nach; Bihar's rod form is Yampuri.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Puppetry is among India's oldest performing arts: the **Silappadikaram** and the Mahabharata mention it, and the word **sutradhara** preserves it. It is a composite art of carving, painting, music and narration."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "String",
+              "text": "Jointed limbs moved by threads from above."
+            },
+            {
+              "label": "Shadow",
+              "text": "Flat leather figures pressed against a lit screen."
+            },
+            {
+              "label": "Rod",
+              "text": "Larger figures worked from below with rods."
+            },
+            {
+              "label": "Glove",
+              "text": "Head on the forefinger; hand inside a cloth body."
+            },
+            {
+              "label": "Content",
+              "text": "Ramayana, Mahabharata, Puranas, local legends; comic interludes on current events."
+            },
+            {
+              "label": "Performers",
+              "text": "Hereditary, often itinerant communities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Form and State",
+            "Features",
+            "Theme"
+          ],
+          "rows": [
+            [
+              "String",
+              "Kathputli, Rajasthan",
+              "Wood, bright dress, whistle voice",
+              "Amar Singh Rathore ballad"
+            ],
+            [
+              "String",
+              "Gombeyatta, Karnataka; Kundhei, Odisha",
+              "Styled on Yakshagana; light wood with more joints",
+              "Epics"
+            ],
+            [
+              "String and rod",
+              "Bommalattam, Tamil Nadu",
+              "Strings tied to an iron ring on the head; rods for hands",
+              "Temple festivals"
+            ],
+            [
+              "Shadow, coloured",
+              "Tholu Bommalata, Andhra Pradesh; Togalu Gombeyatta, Karnataka",
+              "Large translucent painted leather",
+              "Ramayana, Mahabharata"
+            ],
+            [
+              "Shadow, opaque",
+              "Ravanachhaya, Odisha; Tholpavakoothu, Kerala",
+              "Black shadows; ritual setting",
+              "Rama story"
+            ],
+            [
+              "Rod",
+              "Putul Nach, West Bengal; Yampuri, Bihar",
+              "Three to four feet; Jatra-style music",
+              "Epics; Yama's court"
+            ],
+            [
+              "Glove",
+              "Pavakoothu, Kerala; Gulabo-Sitabo, Uttar Pradesh",
+              "Kathakali-style faces; domestic satire",
+              "Epics; household quarrels"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Silappadikaram",
+              "Early centuries CE",
+              "Literary reference to puppet play"
+            ],
+            [
+              "Tholu Bommalata",
+              "Andhra Pradesh",
+              "Leather puppetry of Nimmalakunta has a geographical indication"
+            ],
+            [
+              "Darpana Academy, Ahmedabad",
+              "1949",
+              "Meher Contractor's puppet section; modern training"
+            ],
+            [
+              "CCRT",
+              "1979",
+              "Puppetry for teachers as a classroom tool"
+            ],
+            [
+              "Ishara Puppet Theatre Trust",
+              "1986",
+              "International festival in Delhi"
+            ],
+            [
+              "UNIMA",
+              "Founded 1929",
+              "World puppetry body; an Indian chapter exists"
+            ],
+            [
+              "Kathputli Colony, Delhi",
+              "Redevelopment from 2009",
+              "Artists' settlement and the in-situ rehousing dispute"
+            ],
+            [
+              "World Puppetry Day",
+              "21 March",
+              "Advocacy hook"
+            ],
+            [
+              "Social campaigns",
+              "Since the 1950s",
+              "Used for literacy, health and banking awareness"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Lost audience",
+              "text": "Television and phones replaced all-night village shows."
+            },
+            {
+              "label": "Income",
+              "text": "Performers turn to selling puppets as souvenirs or to wage labour."
+            },
+            {
+              "label": "Transmission",
+              "text": "Children of puppeteer families leave the craft."
+            },
+            {
+              "label": "Materials",
+              "text": "Restrictions and cost of hide and seasoned wood."
+            },
+            {
+              "label": "No national listing",
+              "text": "No Indian puppet form is on UNESCO's Representative List."
+            },
+            {
+              "label": "Urban displacement",
+              "text": "Resettlement of artists' colonies breaks troupes and workspaces."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Ministry of Culture",
+              "text": "Guru-shishya and repertory grants extend to puppet troupes."
+            },
+            {
+              "label": "SNA",
+              "text": "Awards for puppetry; festival and documentation support."
+            },
+            {
+              "label": "CCRT",
+              "text": "Teacher training makes schools a new market."
+            },
+            {
+              "label": "GI and craft schemes",
+              "text": "Leather-puppet makers supported as artisans."
+            },
+            {
+              "label": "New content",
+              "text": "Shows on health, environment and rights commissioned by departments and NGOs."
+            },
+            {
+              "label": "Nomination",
+              "text": "Prepare a multi-State UNESCO dossier for shadow puppetry."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Puppetry in India is a dying art that still has contemporary uses. Examine. (15 marks)",
+          "steps": [
+            "Intro: ancient composite art; four techniques.",
+            "Regional wealth: one example per technique with its State and feature.",
+            "Social role: carried epics and news to villages; ritual role in Kerala temples.",
+            "Decline: audience loss, income, transmission, displacement.",
+            "Contemporary uses: classroom teaching (CCRT), public campaigns, therapy, festivals, animation links.",
+            "Support needed: grants, markets, documentation, UNESCO nomination.",
+            "Conclusion: survival depends on new patrons and themes while families still hold the skill.",
+            "For 10 marks: two forms, decline in one head, uses in one head."
+          ],
+          "answer": "The old patron, the village, has gone; puppetry lives where schools, campaigns and festivals have become the new patrons."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: decline and relevance; wants causes and concrete new uses."
+            },
+            {
+              "angle": "Describe: types of puppetry; wants technique, State, feature."
+            },
+            {
+              "angle": "Discuss: puppetry as mass communication; wants campaigns and classroom use."
+            },
+            {
+              "angle": "Compare: shadow traditions of south India and Odisha; wants material, colour, ritual."
+            },
+            {
+              "angle": "Suggest: revival measures; wants scheme-level steps."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

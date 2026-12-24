@@ -1,0 +1,364 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-cul-classical-temple-architecture",
+  "title": "Classical temple architecture: Nagara, Dravida and Vesara",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Culture",
+    "topic_id": "32f84035-7aa4-453d-a5fd-e71b653e56fc",
+    "microtopic_id": "2a964f06-9b59-4139-9e33-2af38ac3ebac",
+    "microtopic_name": "Classical Temple Architecture"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, An Introduction to Indian Art, Part I, chapter 6: Temple Architecture and Sculpture",
+    "Archaeological Survey of India: Great Living Chola Temples (World Heritage Site, inscribed 1987, extended 2004)",
+    "Archaeological Survey of India: Khajuraho Group of Monuments (World Heritage Site, inscribed 1986)",
+    "Archaeological Survey of India: Group of Monuments at Pattadakal (World Heritage Site, inscribed 1987)"
+  ],
+  "one_line": "Indian temples share one grammar (sanctum, hall, tower) and differ by region: Nagara in the north with a curving shikhara, Dravida in the south with a stepped vimana and gopurams, Vesara in the Deccan.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "parts",
+      "prompt": "Name the basic parts of a Hindu temple.",
+      "answer": "Garbhagriha (sanctum), mandapa (hall), shikhara or vimana (tower), vahana and dhvaja before the shrine.",
+      "section_key": "core"
+    },
+    {
+      "key": "shikhara",
+      "prompt": "What does 'shikhara' mean in the two styles?",
+      "answer": "Nagara: the whole curving tower. Dravida: only the crowning cap; the tower is the vimana.",
+      "section_key": "core"
+    },
+    {
+      "key": "nagara-types",
+      "prompt": "Name the three Nagara tower types.",
+      "answer": "Latina or rekha-prasada (curved), phamsana (stepped, for halls), valabhi (wagon-vault).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "brihadeshvara",
+      "prompt": "Who built the Brihadeshvara temple at Thanjavur, and when?",
+      "answer": "Rajaraja I, completed about 1010 CE; its vimana rises about 60 metres.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "pattadakal",
+      "prompt": "Why is Pattadakal important?",
+      "answer": "Nagara and Dravida temples stand side by side there under the Chalukyas of Badami.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "hoysala",
+      "prompt": "Three marks of a Hoysala temple?",
+      "answer": "Star-shaped plan, soapstone carving, raised platform (jagati).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "gopuram",
+      "prompt": "Under whom did the gopuram outgrow the vimana?",
+      "answer": "The later Pandyas, then Vijayanagara and the Nayakas.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The structural temple begins under the **Guptas (5th century CE)** and matures between the 7th and 13th centuries. The Shilpa Shastras name three orders: **Nagara, Dravida, Vesara**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Common grammar",
+              "text": "**Garbhagriha**, mandapa, tower, circumambulation path."
+            },
+            {
+              "label": "Nagara",
+              "text": "Stone platform; **curving shikhara** with amalaka and kalasha; no boundary wall or gateway as a rule."
+            },
+            {
+              "label": "Dravida",
+              "text": "Enclosure wall; **gopuram** gateways; **stepped vimana**; temple tank."
+            },
+            {
+              "label": "Vesara",
+              "text": "Deccan hybrid, from the later Chalukyas to the Hoysalas."
+            },
+            {
+              "label": "Door guardians",
+              "text": "Ganga and Yamuna in the north; dvarapalas in the south."
+            },
+            {
+              "label": "Division of labour",
+              "text": "The note on regional temple traditions covers Odisha, Khajuraho, Bengal, Kashmir and Kerala."
+            },
+            {
+              "label": "Related note",
+              "text": "the Prelims note 'Temple architecture: Nagara, Dravida and Vesara styles' tabulates temples by dynasty."
+            }
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "profiles",
+          "svg": "<svg viewBox=\"0 0 580 225\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Nagara and Dravida temples\"><rect x=\"30\" y=\"180\" width=\"220\" height=\"12\" fill=\"#ccc\" stroke=\"#555\"/><rect x=\"50\" y=\"135\" width=\"70\" height=\"45\" fill=\"#f4f4f4\" stroke=\"#555\"/><polygon points=\"50,135 85,112 120,135\" fill=\"#f4f4f4\" stroke=\"#555\"/><rect x=\"135\" y=\"120\" width=\"70\" height=\"60\" fill=\"#dbe7f1\" stroke=\"#555\"/><path d=\"M135,120 Q142,55 170,34 Q198,55 205,120 Z\" fill=\"#dbe7f1\" stroke=\"#555\"/><ellipse cx=\"170\" cy=\"30\" rx=\"13\" ry=\"5\" fill=\"#2f6f9f\"/><circle cx=\"170\" cy=\"19\" r=\"4\" fill=\"#2f6f9f\"/><text x=\"140\" y=\"214\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">NAGARA</text><text x=\"212\" y=\"80\" font-size=\"10\">curving shikhara</text><text x=\"190\" y=\"24\" font-size=\"10\">amalaka + kalasha</text><text x=\"85\" y=\"160\" font-size=\"10\" text-anchor=\"middle\">mandapa</text><text x=\"170\" y=\"156\" font-size=\"10\" text-anchor=\"middle\">garbhagriha</text><text x=\"260\" y=\"190\" font-size=\"10\">jagati</text><line x1=\"318\" y1=\"192\" x2=\"570\" y2=\"192\" stroke=\"#555\" stroke-width=\"3\"/><polygon points=\"326,192 338,92 368,92 380,192\" fill=\"#f4f4f4\" stroke=\"#555\"/><rect x=\"334\" y=\"82\" width=\"38\" height=\"10\" rx=\"5\" fill=\"#2f6f9f\"/><rect x=\"400\" y=\"150\" width=\"56\" height=\"42\" fill=\"#f4f4f4\" stroke=\"#555\"/><rect x=\"470\" y=\"132\" width=\"84\" height=\"60\" fill=\"#dbe7f1\" stroke=\"#555\"/><rect x=\"477\" y=\"112\" width=\"70\" height=\"20\" fill=\"#dbe7f1\" stroke=\"#555\"/><rect x=\"486\" y=\"94\" width=\"52\" height=\"18\" fill=\"#dbe7f1\" stroke=\"#555\"/><rect x=\"495\" y=\"78\" width=\"34\" height=\"16\" fill=\"#dbe7f1\" stroke=\"#555\"/><path d=\"M499,78 Q512,54 525,78 Z\" fill=\"#2f6f9f\" stroke=\"#555\"/><text x=\"440\" y=\"214\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">DRAVIDA</text><text x=\"353\" y=\"74\" font-size=\"10\" text-anchor=\"middle\">gopuram</text><text x=\"432\" y=\"104\" font-size=\"10\" text-anchor=\"middle\">stepped vimana</text><text x=\"512\" y=\"48\" font-size=\"10\" text-anchor=\"middle\">shikhara = cap only</text><text x=\"444\" y=\"207\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">prakara wall encloses the complex</text></svg>",
+          "alt": "Two temple profiles: on the left a curving tower over the sanctum with a ribbed disc on top and a low hall, on a platform; on the right a stepped pyramidal tower with a small cap, a flat hall and a tall gateway, inside a wall.",
+          "caption": "The curve and the amalaka mark Nagara; the steps, the wall and the gateway mark Dravida."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Style and phase",
+            "Patron",
+            "Features",
+            "Example site"
+          ],
+          "rows": [
+            [
+              "Nagara: early",
+              "Guptas",
+              "Flat roof to low shikhara; panchayatana",
+              "Deogarh; Bhitargaon"
+            ],
+            [
+              "Nagara: mature",
+              "Chandelas, Solankis, Eastern Gangas",
+              "Latina tower with subsidiary spires; phamsana halls",
+              "Kandariya Mahadeva; Modhera; Lingaraja"
+            ],
+            [
+              "Dravida: Pallava",
+              "Mahendravarman I to Rajasimha",
+              "Rock-cut mandapas, monolithic rathas, then structural",
+              "Mamallapuram; Kailasanatha, Kanchi"
+            ],
+            [
+              "Dravida: Chola",
+              "Rajaraja I, Rajendra I",
+              "Tall vimana, granite, bronze icons",
+              "Thanjavur; Gangaikondacholapuram"
+            ],
+            [
+              "Dravida: late",
+              "Pandyas, Vijayanagara, Nayakas",
+              "Huge gopurams, kalyana mandapas, corridors",
+              "Madurai; Hampi Vitthala; Srirangam"
+            ],
+            [
+              "Vesara",
+              "Chalukyas, Hoysalas",
+              "Stellate plan, lathe-turned pillars, low tower",
+              "Pattadakal; Belur; Halebidu"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Nagara",
+            "definition": "Northern style: curving shikhara with amalaka, on a platform, usually without enclosure."
+          },
+          "b": {
+            "term": "Dravida",
+            "definition": "Southern style: stepped vimana, gopurams, enclosure wall and tank."
+          },
+          "difference": "Curved tower and open site against stepped tower and walled site.",
+          "test": "Ask what is tallest: the tower over the sanctum (Nagara, early Dravida) or the gateway (late Dravida).",
+          "common_error": "Using 'shikhara' for the whole Dravida tower; there it is only the cap."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Mayamata and Manasara",
+              "Early medieval",
+              "Southern texts on proportion and plan"
+            ],
+            [
+              "Samarangana Sutradhara",
+              "11th century, Bhoja",
+              "Northern treatise on architecture"
+            ],
+            [
+              "Shore Temple",
+              "c. 700 to 728",
+              "Early structural Dravida"
+            ],
+            [
+              "Virupaksha, Pattadakal",
+              "c. 740",
+              "Built by queen Lokamahadevi; Dravida model for Ellora's Kailasa"
+            ],
+            [
+              "Brihadeshvara, Thanjavur",
+              "c. 1010",
+              "Imperial temple; inscriptions on endowments"
+            ],
+            [
+              "Kandariya Mahadeva",
+              "c. 1030",
+              "Clustered spires rising like a mountain range"
+            ],
+            [
+              "Sun Temple, Modhera",
+              "1026 to 1027",
+              "Solanki style with stepped tank"
+            ],
+            [
+              "Chennakeshava, Belur",
+              "1117",
+              "Hoysala Vishnuvardhana; bracket figures"
+            ],
+            [
+              "Sacred Ensembles of the Hoysalas",
+              "Inscribed 2023",
+              "Belur, Halebidu, Somanathapura"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Neat labels, messy ground",
+              "text": "Styles overlap; Dravida forms occur at Ellora, Nagara forms at Pattadakal."
+            },
+            {
+              "label": "Vesara",
+              "text": "Some scholars treat it as a distinct order, others as Deccan Dravida."
+            },
+            {
+              "label": "Temple as institution",
+              "text": "Landholder, employer and bank; architecture alone misses this."
+            },
+            {
+              "label": "Living temples",
+              "text": "Worship, repainting and additions conflict with conservation norms."
+            },
+            {
+              "label": "Access and control",
+              "text": "State management of temples under endowment laws is debated between those who see protection and those who see interference."
+            },
+            {
+              "label": "Idol theft",
+              "text": "Chola bronzes are a prime target of traffickers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "ASI and State departments",
+              "text": "Shared custody; living temples stay with endowment boards."
+            },
+            {
+              "label": "World Heritage listing",
+              "text": "Chola temples (1987, 2004), Khajuraho (1986), Pattadakal (1987), Hoysala ensembles (2023)."
+            },
+            {
+              "label": "Idol Wing, Tamil Nadu Police",
+              "text": "Specialised unit for tracing stolen bronzes."
+            },
+            {
+              "label": "Antiquities and Art Treasures Act 1972",
+              "text": "Registration; amendment has long been proposed to ease lawful trade and tighten theft penalties."
+            },
+            {
+              "label": "PRASHAD scheme, 2014-15",
+              "text": "Pilgrim amenities around major shrines."
+            },
+            {
+              "label": "In the answer",
+              "text": "Draw the two profiles side by side."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Distinguish the Nagara and Dravida styles of temple architecture. How did regional kingdoms shape them? (15 marks)",
+          "steps": [
+            "Intro: one grammar from the Gupta shrine; three orders in the Shilpa Shastras.",
+            "Nagara: platform, curving shikhara, amalaka; no enclosure; Khajuraho, Bhubaneswar, Modhera.",
+            "Dravida: prakara, gopuram, stepped vimana, tank; Mamallapuram to Thanjavur to Madurai.",
+            "Vesara as meeting ground: Pattadakal, then Hoysala star plans.",
+            "Role of kingdoms: temples as statements of sovereignty (Rajaraja's Thanjavur), economy and legitimacy; regional stone and guilds give sub-styles.",
+            "Conclusion: shared plan, regional skyline; political patronage explains the variety.",
+            "For 10 marks: a comparison table of five rows plus two examples each."
+          ],
+          "answer": "North and south built the same sacred plan under different skylines, and each dynasty turned that skyline into a mark of its rule."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Distinguish: Nagara and Dravida; wants plan, tower, gateway, enclosure, examples."
+            },
+            {
+              "angle": "Discuss: Chola temples as more than places of worship; wants economy, administration, art."
+            },
+            {
+              "angle": "Trace: Pallava rock-cut to Chola structural; wants stages with a site each."
+            },
+            {
+              "angle": "Examine: Vesara as a hybrid; wants Chalukya and Hoysala features."
+            },
+            {
+              "angle": "Comment: temples as sources of history; wants inscriptions, donors, land grants."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

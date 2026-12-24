@@ -1,0 +1,370 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-cul-unesco-world-heritage-sites",
+  "title": "UNESCO World Heritage Sites of India: value, gaps and management",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Culture",
+    "topic_id": "32f84035-7aa4-453d-a5fd-e71b653e56fc",
+    "microtopic_id": "11e59c8c-6291-4428-afac-7f7079138b67",
+    "microtopic_name": "UNESCO World Heritage sites of India"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UNESCO Convention Concerning the Protection of the World Cultural and Natural Heritage, 1972, and its Operational Guidelines",
+    "UNESCO World Heritage Centre: States Parties, India (list of inscribed properties and Tentative List)",
+    "Ancient Monuments and Archaeological Sites and Remains Act, 1958",
+    "Comptroller and Auditor General, Report No. 18 of 2013: Preservation and Conservation of Monuments and Antiquities",
+    "Constitution of India, Articles 49 and 51A(f)"
+  ],
+  "one_line": "World Heritage listing under the 1972 Convention brings prestige and a management duty; India's list is large but skewed by region and type, and inscription has often outrun conservation capacity.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "convention",
+      "prompt": "When was the Convention adopted, and when did India ratify it?",
+      "answer": "Adopted 16 November 1972; India ratified in 1977.",
+      "section_key": "core"
+    },
+    {
+      "key": "criteria",
+      "prompt": "How many criteria define Outstanding Universal Value?",
+      "answer": "Ten: (i) to (vi) cultural, (vii) to (x) natural; a site must meet at least one.",
+      "section_key": "core"
+    },
+    {
+      "key": "first",
+      "prompt": "Which Indian sites were first inscribed?",
+      "answer": "Ajanta, Ellora, Agra Fort and the Taj Mahal, in 1983.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "mixed",
+      "prompt": "Which is India's only mixed site?",
+      "answer": "Khangchendzonga National Park, Sikkim, inscribed 2016.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "bodies",
+      "prompt": "Which bodies evaluate nominations?",
+      "answer": "ICOMOS for cultural sites and IUCN for natural sites; ICCROM advises on conservation.",
+      "section_key": "core"
+    },
+    {
+      "key": "danger",
+      "prompt": "Which Indian sites were once on the 'In Danger' list?",
+      "answer": "Manas (1992 to 2011) and Hampi (1999 to 2006).",
+      "section_key": "issues"
+    },
+    {
+      "key": "host",
+      "prompt": "When did India first host the World Heritage Committee?",
+      "answer": "The 46th session, New Delhi, July 2024.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A World Heritage Site has **Outstanding Universal Value**, meets tests of **integrity** and, for cultural sites, **authenticity**, and has a protection and management system."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Convention",
+              "text": "**1972**; India a party since **1977**."
+            },
+            {
+              "label": "Criteria",
+              "text": "**Ten**; six cultural, four natural."
+            },
+            {
+              "label": "Process",
+              "text": "Tentative List, nomination dossier, evaluation by **ICOMOS or IUCN**, decision by the 21-member Committee."
+            },
+            {
+              "label": "Types",
+              "text": "Cultural, natural, mixed; also serial and transnational listings."
+            },
+            {
+              "label": "Constitution",
+              "text": "**Article 49** (State to protect monuments); **Article 51A(f)** (duty to value composite culture)."
+            },
+            {
+              "label": "Nodal agencies",
+              "text": "ASI for cultural sites; Environment Ministry for natural ones."
+            },
+            {
+              "label": "Related note",
+              "text": "the Prelims note 'UNESCO heritage listings: World Heritage Sites, criteria and India's list' holds the full list and current count."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Cultural diplomacy",
+              "Listing projects soft power",
+              "India hosted the Committee in 2024"
+            ],
+            [
+              "Economy",
+              "Tourism, jobs, local crafts",
+              "Agra, Hampi, Khajuraho circuits"
+            ],
+            [
+              "Conservation",
+              "Forces a management plan and buffer zone",
+              "Operational Guidelines"
+            ],
+            [
+              "Federal",
+              "Site with the Centre, land and tourism with States",
+              "Ahmedabad and Jaipur are city listings"
+            ],
+            [
+              "Community",
+              "Living sites need residents' consent",
+              "Hampi's bazaar evictions, 2011"
+            ],
+            [
+              "Environment",
+              "Natural sites face linear projects and climate stress",
+              "Western Ghats (2012), Sundarbans"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "First inscriptions",
+              "1983",
+              "Ajanta, Ellora, Agra Fort, Taj Mahal"
+            ],
+            [
+              "Mountain Railways of India",
+              "1999, 2005, 2008",
+              "Serial site: Darjeeling, Nilgiri, Kalka-Shimla"
+            ],
+            [
+              "Western Ghats",
+              "2012",
+              "Serial natural site across States"
+            ],
+            [
+              "Capitol Complex, Chandigarh",
+              "2016",
+              "Transnational listing with Le Corbusier's works"
+            ],
+            [
+              "Ahmedabad; Jaipur",
+              "2017; 2019",
+              "Historic cities as sites"
+            ],
+            [
+              "Dholavira; Ramappa Temple",
+              "2021",
+              "Harappan city; Kakatiya temple"
+            ],
+            [
+              "Santiniketan; Hoysala ensembles",
+              "2023",
+              "Recent cultural listings"
+            ],
+            [
+              "Moidams of Charaideo",
+              "2024",
+              "Ahom burial mounds; first cultural site from the North-East"
+            ],
+            [
+              "Maratha Military Landscapes",
+              "2025",
+              "Twelve forts; eleven in Maharashtra, Gingee in Tamil Nadu"
+            ],
+            [
+              "CAG performance audit",
+              "2013",
+              "Gaps in site management and documentation"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "whs-count",
+              "claim": "World Heritage Sites in India",
+              "value": "45: 37 cultural, 7 natural, 1 mixed",
+              "as_of": "2026-07-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "UNESCO World Heritage Centre"
+            },
+            {
+              "key": "whs-latest",
+              "claim": "Most recent Indian inscription",
+              "value": "Ancient Buddhist Site of Sarnath, Uttar Pradesh (2026); before it, Maratha Military Landscapes of India (2025)",
+              "as_of": "2026-07-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "UNESCO World Heritage Centre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Skew",
+              "text": "Cultural sites far outnumber natural; the North-East and many States are thinly represented."
+            },
+            {
+              "label": "Listing over upkeep",
+              "text": "Prestige drives nominations; management plans lag."
+            },
+            {
+              "label": "Tourism pressure",
+              "text": "Crowding and litter at the Taj, Ajanta, Hampi."
+            },
+            {
+              "label": "Development conflict",
+              "text": "Roads, bridges and construction in buffer zones; the Hampi bridge put the site in danger."
+            },
+            {
+              "label": "Living heritage",
+              "text": "Residents and worshippers bear restrictions with little share of revenue."
+            },
+            {
+              "label": "Climate",
+              "text": "Sea-level rise at the Sundarbans and coastal monuments."
+            },
+            {
+              "label": "Coordination",
+              "text": "ASI, State departments, municipalities and trusts overlap."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "AMASR Act 1958, amended 2010",
+              "text": "Statutory prohibited and regulated zones."
+            },
+            {
+              "label": "CAG, 2013",
+              "text": "Site-specific management plans, staffing and an antiquities database."
+            },
+            {
+              "label": "Operational Guidelines",
+              "text": "Periodic reporting every cycle; use it as a real audit."
+            },
+            {
+              "label": "Balanced Tentative List",
+              "text": "Prioritise natural, mixed and under-represented regions."
+            },
+            {
+              "label": "Carrying capacity",
+              "text": "Timed entry and visitor caps, as at the Taj Mahal's main mausoleum."
+            },
+            {
+              "label": "Community benefit",
+              "text": "Local guides, craft markets and revenue sharing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "World Heritage status is an opportunity as well as a burden. Examine with reference to India. (15 marks)",
+          "steps": [
+            "Intro: 1972 Convention; OUV; India a party since 1977 with sites since 1983.",
+            "Opportunity: recognition, tourism income, technical help, soft power (Committee hosted 2024).",
+            "Burden: management plans, buffer limits, reporting; risk of the Danger list (Hampi, Manas).",
+            "Indian gaps: regional and type skew; coordination; CAG 2013 findings.",
+            "People: living sites and livelihoods; Hampi evictions.",
+            "Way forward: balanced nominations, carrying capacity, community share, climate planning.",
+            "Conclusion: the label helps only where conservation capacity follows it.",
+            "For 10 marks: merge gaps and people; keep two examples."
+          ],
+          "answer": "Inscription rewards a site's past; whether it protects its future depends on management that India has not always put in place."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: benefits and burdens of listing; wants examples on both sides."
+            },
+            {
+              "angle": "Discuss: challenges in conserving heritage sites; wants institutional and environmental causes."
+            },
+            {
+              "angle": "Evaluate: India's heritage list for balance; wants type and regional skew."
+            },
+            {
+              "angle": "Comment: heritage and development conflict; wants a case and a principle."
+            },
+            {
+              "angle": "Suggest: community-centred conservation; wants concrete mechanisms."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

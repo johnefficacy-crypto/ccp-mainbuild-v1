@@ -1,0 +1,379 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-soc-poverty-and-development-issues",
+  "title": "Poverty and development issues: measurement, causes and the policy debate",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Society",
+    "topic_id": "0d808c96-7fb1-457b-b1e8-a940b2e8e9d3",
+    "microtopic_id": "ebec1783-9d34-4091-86c2-73b8832e1c26",
+    "microtopic_name": "Poverty and development issues"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Planning Commission: Report of the Expert Group to Review the Methodology for Estimation of Poverty (Tendulkar), 2009; Report of the Expert Group (Rangarajan), 2014",
+    "NITI Aayog: National Multidimensional Poverty Index, A Progress Review 2023",
+    "Ministry of Statistics and Programme Implementation: Household Consumption Expenditure Survey 2023-24",
+    "Economic Survey 2016-17, chapter 9: Universal Basic Income",
+    "National Food Security Act, 2013"
+  ],
+  "one_line": "India's poverty has fallen sharply on every measure, from 21.9% on the Tendulkar line in 2011-12 to about 15% multidimensionally poor in 2019-21, but measurement gaps, inequality and vulnerability keep the debate open.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "tendulkar",
+      "prompt": "What was the Tendulkar poverty estimate for 2011-12?",
+      "answer": "21.9% (rural 25.7%, urban 13.7%), about 27 crore people.",
+      "section_key": "core"
+    },
+    {
+      "key": "rangarajan",
+      "prompt": "What did the Rangarajan group estimate for 2011-12?",
+      "answer": "29.5%; its line was higher than Tendulkar's.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "mpi",
+      "prompt": "What does the National MPI show?",
+      "answer": "Head-count fell from 24.85% (2015-16) to 14.96% (2019-21); about 13.5 crore people moved out.",
+      "section_key": "core"
+    },
+    {
+      "key": "mpi-ind",
+      "prompt": "How is the National MPI built?",
+      "answer": "Three equally weighted dimensions (health, education, standard of living) and 12 indicators; Alkire-Foster method.",
+      "section_key": "core"
+    },
+    {
+      "key": "sdg",
+      "prompt": "Which SDG targets poverty?",
+      "answer": "SDG 1: end poverty in all its forms everywhere by 2030.",
+      "section_key": "core"
+    },
+    {
+      "key": "sen",
+      "prompt": "What is Amartya Sen's view of poverty?",
+      "answer": "Deprivation of basic capabilities, not only low income.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ubi",
+      "prompt": "Which official document proposed a universal basic income?",
+      "answer": "Economic Survey 2016-17.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Absolute poverty** is consumption below a fixed line; **relative poverty** is distance from the average; **multidimensional poverty** counts overlapping deprivations. India has published no official consumption poverty line estimate since 2011-12."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Last official line",
+              "text": "**Tendulkar, 21.9%, 2011-12**."
+            },
+            {
+              "label": "Multidimensional",
+              "text": "**National MPI** by NITI Aayog from NFHS data."
+            },
+            {
+              "label": "Consumption surveys",
+              "text": "HCES 2022-23 and 2023-24 after an eleven-year gap."
+            },
+            {
+              "label": "Global goal",
+              "text": "**SDG 1**."
+            },
+            {
+              "label": "Approaches",
+              "text": "Growth-led, direct programmes (1970s onwards), rights-based laws (2005 to 2013), direct benefit transfer (2013 onwards)."
+            },
+            {
+              "label": "Vulnerability",
+              "text": "Many households sit just above the line and fall back after illness or crop loss."
+            },
+            {
+              "label": "Related note",
+              "text": "'Poverty measurement and multidimensional poverty' in the economic and social issues notes sets out the methods."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "mpi",
+              "claim": "National MPI head-count (NITI Aayog, 2023)",
+              "value": "14.96% in 2019-21; 24.85% in 2015-16",
+              "as_of": "2023-07-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NITI Aayog"
+            },
+            {
+              "key": "hces",
+              "claim": "Average monthly per capita consumption, HCES 2023-24",
+              "value": "Rural ₹4,122; urban ₹6,996",
+              "as_of": "2024-12-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Statistics and Programme Implementation"
+            },
+            {
+              "key": "wb-poverty",
+              "claim": "Extreme poverty at US$3.00 a day, 2022-23 (World Bank, 2025)",
+              "value": "About 5.3%, down from about 27% in 2011-12",
+              "as_of": "2025-06-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "World Bank"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Measurement",
+              "Calorie norm to consumption basket to multidimensional index",
+              "Alagh (1979), Lakdawala (1993), Tendulkar (2009), Rangarajan (2014)"
+            ],
+            [
+              "Spatial",
+              "Concentrated in central and eastern States and tribal belts",
+              "Bihar has the highest MPI head-count"
+            ],
+            [
+              "Social",
+              "Higher among Scheduled Tribes, Scheduled Castes, female-headed and landless households",
+              "National MPI and SECC 2011"
+            ],
+            [
+              "Rural-urban",
+              "Rural poverty larger; urban poverty in informal work and slums",
+              "Tendulkar: 25.7% against 13.7%"
+            ],
+            [
+              "Gender",
+              "'Feminisation of poverty'; women own few assets",
+              "Low female paid work; widowhood"
+            ],
+            [
+              "Health shock",
+              "Illness pushes families into poverty",
+              "Out-of-pocket share of health spending 39.4% (2021-22)"
+            ],
+            [
+              "Inequality",
+              "Consumption inequality has eased on survey data; top income and wealth shares are high on tax-based estimates",
+              "HCES 2023-24; independent studies"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Dadabhai Naoroji",
+              "1901",
+              "Early poverty line in 'Poverty and Un-British Rule'"
+            ],
+            [
+              "Dandekar and Rath",
+              "1971",
+              "Calorie-based line of 2,250 kcal"
+            ],
+            [
+              "Garibi Hatao; Fifth Plan",
+              "1971; 1974",
+              "Direct attack on poverty"
+            ],
+            [
+              "Lakdawala Group",
+              "1993",
+              "State-specific lines"
+            ],
+            [
+              "Tendulkar Group",
+              "2009",
+              "Uniform basket; includes health and education"
+            ],
+            [
+              "Rangarajan Group",
+              "2014",
+              "Higher line; not adopted"
+            ],
+            [
+              "MGNREGA; NFSA",
+              "2005; 2013",
+              "Work and food as legal entitlements"
+            ],
+            [
+              "Aspirational Districts Programme",
+              "2018",
+              "Ranking and convergence in 112 districts"
+            ],
+            [
+              "NITI discussion paper on MPI",
+              "2024",
+              "Estimated 24.82 crore exits between 2013-14 and 2022-23"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Which measure",
+              "text": "Supporters of the MPI value its breadth; critics say it is not a substitute for a consumption line and its indicators favour asset delivery."
+            },
+            {
+              "label": "Data",
+              "text": "Gap between 2011-12 and 2022-23; changed survey method limits comparison."
+            },
+            {
+              "label": "Growth or redistribution",
+              "text": "The Bhagwati view that growth lifts the poor against the Sen view that health and education must come first."
+            },
+            {
+              "label": "Welfare or 'freebies'",
+              "text": "Transfers defended as social protection and criticised as fiscally unsustainable; the line between them is disputed."
+            },
+            {
+              "label": "Inequality",
+              "text": "Official surveys show falling consumption Gini; tax-based studies show concentration at the top."
+            },
+            {
+              "label": "Targeting errors",
+              "text": "Exclusion of the eligible; reliance on dated SECC 2011 lists."
+            },
+            {
+              "label": "Jobs",
+              "text": "Poverty reduction without enough good jobs leaves households vulnerable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rangarajan Group",
+              "text": "Periodic revision of the line; separate use for measurement and for entitlements."
+            },
+            {
+              "label": "Economic Survey 2016-17",
+              "text": "Universal basic income as an alternative to leaky schemes; costs flagged."
+            },
+            {
+              "label": "NFSA 2013",
+              "text": "Free foodgrain to about 81 crore people extended for five years from January 2024."
+            },
+            {
+              "label": "DBT and JAM",
+              "text": "Reduce leakage; protect against exclusion from authentication failure."
+            },
+            {
+              "label": "Human capital",
+              "text": "Health, nutrition and schooling in poorer States; Aspirational Districts and Blocks."
+            },
+            {
+              "label": "Livelihoods",
+              "text": "Self-help groups, skilling, rural non-farm jobs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Has the nature of poverty in India changed? Examine the debate on its measurement. (15 marks)",
+          "steps": [
+            "Intro: 21.9% in 2011-12; MPI 14.96% in 2019-21; sharp fall on all measures.",
+            "Change in nature: from hunger and mass destitution to deprivation in health, learning, housing and secure work; more urban and vulnerable.",
+            "Measurement, income route: Lakdawala, Tendulkar, Rangarajan; no official line since.",
+            "Measurement, multidimensional route: 12 indicators; strengths and limits.",
+            "Open questions: data comparability; inequality; vulnerability to shocks.",
+            "Policy implication: move from line-based targeting to universal basic services with focused transfers.",
+            "Conclusion: fewer Indians are destitute; many remain one shock away, which measurement should capture.",
+            "For 10 marks: change in nature in one head, the two routes, conclusion."
+          ],
+          "answer": "Extreme want has receded, but poverty has become multidimensional and precarious, and India's statistics have only partly kept pace."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: changing nature and measurement; wants committees, MPI and critique."
+            },
+            {
+              "angle": "Discuss: growth and poverty reduction; wants both schools and evidence."
+            },
+            {
+              "angle": "Evaluate: rights-based anti-poverty programmes; wants design and outcomes."
+            },
+            {
+              "angle": "Analyse: poverty and social identity; wants caste, tribe, gender data."
+            },
+            {
+              "angle": "Critically comment: universal basic income; wants the Survey's case and objections."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

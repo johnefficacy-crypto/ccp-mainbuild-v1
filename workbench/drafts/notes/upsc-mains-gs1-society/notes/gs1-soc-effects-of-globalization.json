@@ -1,0 +1,348 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-soc-effects-of-globalization",
+  "title": "Effects of globalisation on Indian society",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Society",
+    "topic_id": "0d808c96-7fb1-457b-b1e8-a940b2e8e9d3",
+    "microtopic_id": "1f074352-90a9-460f-9ec8-dcf193c6198b",
+    "microtopic_name": "Effects of globalization on Indian society"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII Sociology, Social Change and Development in India, chapter 6: Globalisation and Social Change",
+    "NCERT Class XII Political Science, Contemporary World Politics, chapter on Globalisation",
+    "NITI Aayog: India's Booming Gig and Platform Economy, 2022",
+    "Code on Social Security, 2020, sections 2(35), 2(61) and 114",
+    "UNESCO Convention on the Protection and Promotion of the Diversity of Cultural Expressions, 2005"
+  ],
+  "one_line": "Since 1991 globalisation has widened choices, mobility and aspirations in India while deepening inequality and insecurity; culturally it has produced mixing and local revival more than simple Westernisation.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "def",
+      "prompt": "What is globalisation?",
+      "answer": "Growing interdependence of economies and societies through flows of goods, capital, people, information and ideas.",
+      "section_key": "core"
+    },
+    {
+      "key": "start",
+      "prompt": "What marks the start of India's current phase of globalisation?",
+      "answer": "The 1991 reforms: liberalisation, privatisation, globalisation; WTO membership from 1995.",
+      "section_key": "core"
+    },
+    {
+      "key": "glocal",
+      "prompt": "What is glocalisation?",
+      "answer": "Mixing of the global with the local, as when global brands adapt to Indian tastes.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "gig",
+      "prompt": "How many gig workers does NITI Aayog estimate?",
+      "answer": "77 lakh in 2020-21, projected to reach 2.35 crore by 2029-30.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "css",
+      "prompt": "Which law first defines gig and platform workers?",
+      "answer": "The Code on Social Security, 2020.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "mcdon",
+      "prompt": "Who coined 'McDonaldization'?",
+      "answer": "George Ritzer (1993): efficiency, calculability, predictability and control spreading through society.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "scapes",
+      "prompt": "Who described global cultural flows as 'scapes'?",
+      "answer": "Arjun Appadurai (1996): ethnoscapes, mediascapes, technoscapes, financescapes, ideoscapes.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Globalisation is **economic** (trade, capital, supply chains), **technological** (internet, mobile), **cultural** (media, food, language) and **political** (global norms and institutions). Its effects differ by class, gender, region and generation."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Indian phase",
+              "text": "**1991** reforms; **WTO, 1995**."
+            },
+            {
+              "label": "Carriers",
+              "text": "Multinational firms, IT and services exports, media, migration, the smartphone."
+            },
+            {
+              "label": "Cultural outcomes",
+              "text": "**Homogenisation**, **hybridisation (glocalisation)** and **revival** of local identity."
+            },
+            {
+              "label": "Winners",
+              "text": "Skilled, urban, English-educated, connected."
+            },
+            {
+              "label": "Losers",
+              "text": "Small farmers, artisans, informal workers exposed to competition."
+            },
+            {
+              "label": "Lens",
+              "text": "Change in family, work, consumption and identity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section or sphere",
+            "Positive effect",
+            "Negative effect"
+          ],
+          "rows": [
+            [
+              "Family",
+              "Individual choice; nuclear households; diaspora ties",
+              "Weaker elder care; work-life strain"
+            ],
+            [
+              "Women",
+              "Jobs in IT, garments, services; visibility; global rights norms",
+              "Double burden; insecure work; commodification in media"
+            ],
+            [
+              "Youth",
+              "Education and career options; global exposure",
+              "Consumerism; job anxiety; online harms"
+            ],
+            [
+              "Workers",
+              "New sectors; platform work (77 lakh gig workers, NITI 2022)",
+              "Informalisation; weak social security"
+            ],
+            [
+              "Farmers and artisans",
+              "Export markets; GI branding",
+              "Price volatility; competition from imports and machine goods"
+            ],
+            [
+              "Culture and language",
+              "Global reach of yoga, cinema, cuisine; hybrid forms",
+              "English premium; decline of small languages and crafts"
+            ],
+            [
+              "Caste and tribe",
+              "Market opportunities beyond traditional occupation",
+              "Displacement from resource projects; unequal access"
+            ],
+            [
+              "Elderly",
+              "Better medical technology; remittances",
+              "Loneliness as children migrate"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "1991 reforms",
+              "1991",
+              "Start of the current phase"
+            ],
+            [
+              "WTO",
+              "1995",
+              "Trade rules; agriculture and intellectual property debates"
+            ],
+            [
+              "George Ritzer",
+              "1993",
+              "McDonaldization"
+            ],
+            [
+              "Arjun Appadurai",
+              "1996",
+              "Five 'scapes'; disjuncture"
+            ],
+            [
+              "Roland Robertson",
+              "1992",
+              "Glocalisation"
+            ],
+            [
+              "Joseph Stiglitz",
+              "2002",
+              "'Globalization and Its Discontents'"
+            ],
+            [
+              "UNESCO Convention",
+              "2005",
+              "Cultural diversity as policy goal; India ratified in 2006"
+            ],
+            [
+              "NITI Aayog gig report",
+              "2022",
+              "Scale of platform work"
+            ],
+            [
+              "Rajasthan gig workers law",
+              "2023",
+              "First State welfare law for platform workers"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Homogenisation or hybridisation",
+              "text": "Some see a single consumer culture erasing diversity; others show Indian forms absorbing and reshaping global ones."
+            },
+            {
+              "label": "Growth and inequality",
+              "text": "Supporters credit openness with poverty reduction; critics point to jobless growth and wider gaps."
+            },
+            {
+              "label": "Cultural nationalism",
+              "text": "Revival movements defend tradition; others see them as reaction that narrows pluralism."
+            },
+            {
+              "label": "Labour",
+              "text": "Flexibility for firms against security for workers."
+            },
+            {
+              "label": "Digital divide",
+              "text": "Access by gender, class and region decides who benefits."
+            },
+            {
+              "label": "Vulnerability to shocks",
+              "text": "Global crises, pandemics and supply breaks hit local jobs."
+            },
+            {
+              "label": "Deglobalisation",
+              "text": "Tariff wars and visa limits now threaten earlier gains."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Code on Social Security 2020",
+              "text": "Social security schemes for gig and platform workers; registration on e-Shram."
+            },
+            {
+              "label": "Skilling",
+              "text": "Skill India and digital literacy to widen who can use global opportunities."
+            },
+            {
+              "label": "Cultural policy",
+              "text": "GI Act 1999, One District One Product, support for crafts and languages."
+            },
+            {
+              "label": "Data protection",
+              "text": "Digital Personal Data Protection Act 2023."
+            },
+            {
+              "label": "Safety nets",
+              "text": "Health cover, food security and employment programmes to absorb shocks."
+            },
+            {
+              "label": "Elder care",
+              "text": "2007 Act; day-care and community services."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Are we losing our local identity for a global identity? Discuss the cultural impact of globalisation on India. (15 marks)",
+          "steps": [
+            "Intro: define globalisation; 1991; cultural flows through media, market and migration.",
+            "Evidence of homogenisation: global brands, English, fast food, festivals such as Valentine's Day.",
+            "Evidence of hybridisation: Indianised menus, fusion music, regional cinema on global platforms.",
+            "Evidence of revival: yoga, regional festivals, GI crafts, language pride; local identity asserted through global media.",
+            "Who decides: class, age and location shape adoption; rural and small-town India selects and adapts.",
+            "Concerns: language loss, craft decline, consumerism.",
+            "Conclusion: identity is being renegotiated, not replaced; policy should protect diversity while keeping openness.",
+            "For 10 marks: one example each of homogenisation, hybridisation, revival."
+          ],
+          "answer": "Globalisation has not replaced the local with the global in India; it has made the local travel and the global adapt."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: local against global identity; wants homogenisation, hybridisation, revival."
+            },
+            {
+              "angle": "Examine: impact on women; wants gains and new vulnerabilities."
+            },
+            {
+              "angle": "Analyse: impact on the elderly and the family; wants migration and care."
+            },
+            {
+              "angle": "Critically evaluate: globalisation and inequality; wants winners, losers, evidence."
+            },
+            {
+              "angle": "Comment: gig work as a product of globalisation; wants scale, law and gaps."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

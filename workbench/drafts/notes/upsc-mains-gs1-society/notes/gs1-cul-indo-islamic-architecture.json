@@ -1,0 +1,356 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-cul-indo-islamic-architecture",
+  "title": "Indo-Islamic architecture: synthesis of the arch and the beam",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Culture",
+    "topic_id": "32f84035-7aa4-453d-a5fd-e71b653e56fc",
+    "microtopic_id": "0d34dd87-f5ca-4eea-bc48-4bbb4fa5094c",
+    "microtopic_name": "Indo-Islamic architecture"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, An Introduction to Indian Art, Part I, chapter 8: Some Aspects of Indo-Islamic Architecture",
+    "NCERT Class XII, Themes in Indian History, Part II, Theme 8: Kings and Chronicles",
+    "Archaeological Survey of India: Qutb Minar and its Monuments (World Heritage Site, 1993); Humayun's Tomb (1993); Fatehpur Sikri (1986); Taj Mahal (1983)"
+  ],
+  "one_line": "Indo-Islamic architecture joins the arcuate system (arch, dome, mortar) brought by the Turks with Indian trabeate craft; it runs from the Qutb complex through provincial styles to the Mughal garden tomb.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "arcuate",
+      "prompt": "What is the difference between trabeate and arcuate construction?",
+      "answer": "Trabeate spans with beams and lintels; arcuate spans with arches and domes using voussoirs and mortar.",
+      "section_key": "core"
+    },
+    {
+      "key": "true-arch",
+      "prompt": "Where do the first true arch and the first true dome appear in Delhi?",
+      "answer": "True arch: Balban's tomb. True dome: Alai Darwaza, 1311.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "tughlaq",
+      "prompt": "What marks Tughlaq buildings?",
+      "answer": "Sloping (battered) walls, grey stone, austerity; Tughlaqabad and Ghiyasuddin's tomb.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "double-dome",
+      "prompt": "What is a double dome and where is it seen early?",
+      "answer": "Two shells, giving height outside and proportion inside; Sikandar Lodi's tomb, then Humayun's tomb.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "humayun",
+      "prompt": "Why is Humayun's tomb a turning point?",
+      "answer": "First great garden tomb: charbagh, double dome, red sandstone with marble; about 1570.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "pietra",
+      "prompt": "What is pietra dura and where is it first used widely?",
+      "answer": "Inlay of cut semi-precious stones in marble; Itimad-ud-Daulah's tomb, Agra.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "gol",
+      "prompt": "What is special about the Gol Gumbaz?",
+      "answer": "Tomb of Muhammad Adil Shah, Bijapur, 1656; one of the largest single-chamber domes, with a whispering gallery.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "From the **Delhi Sultanate (1206)** builders combined Central Asian and Persian forms with Indian masons and materials. The result is neither imported nor purely local, which is why 'Indo-Islamic' is preferred to 'Islamic'."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Arcuate system",
+              "text": "**True arch, dome, vault**, lime mortar."
+            },
+            {
+              "label": "Ornament",
+              "text": "**Calligraphy, arabesque, geometry**, jali; no figures in religious buildings."
+            },
+            {
+              "label": "Indian inputs",
+              "text": "Lotus, bell and chain, brackets, chhatris, chhajjas, corbelling."
+            },
+            {
+              "label": "Building types",
+              "text": "Mosque, tomb, madrasa, sarai, fort, garden, stepwell."
+            },
+            {
+              "label": "Categories",
+              "text": "Imperial (Sultanate), provincial, Mughal, Deccani."
+            },
+            {
+              "label": "Mughal additions",
+              "text": "**Charbagh**, double dome, pietra dura, white marble."
+            },
+            {
+              "label": "Related note",
+              "text": "the Prelims note 'Indo-Islamic architecture: Sultanate, provincial and Mughal buildings' lists monuments by ruler."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Patron",
+            "Features",
+            "Example site"
+          ],
+          "rows": [
+            [
+              "Mamluk, 1206 to 1290",
+              "Aibak, Iltutmish",
+              "Reused temple pillars, corbelled arches, then true arch",
+              "Quwwat-ul-Islam; Qutb Minar"
+            ],
+            [
+              "Khalji and Tughlaq",
+              "Alauddin; Ghiyasuddin, Firoz",
+              "Red sandstone with marble; later battered walls",
+              "Alai Darwaza; Tughlaqabad"
+            ],
+            [
+              "Sayyid and Lodi",
+              "Sikandar Lodi",
+              "Octagonal tombs; double dome; garden setting",
+              "Lodi Gardens tombs"
+            ],
+            [
+              "Provincial",
+              "Bengal, Jaunpur, Gujarat, Malwa sultans",
+              "Brick and curved roofs; pylon screens; Jain-style carving",
+              "Adina; Atala; Ahmedabad Jama Masjid; Mandu"
+            ],
+            [
+              "Deccan",
+              "Bahmanis, Adil Shahis, Qutb Shahis",
+              "Bulbous domes, stucco",
+              "Gol Gumbaz; Charminar (1591)"
+            ],
+            [
+              "Mughal",
+              "Akbar to Shah Jahan",
+              "Sandstone synthesis, then marble and inlay",
+              "Fatehpur Sikri; Taj Mahal (1632 to 1653)"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Trabeate",
+            "definition": "Horizontal beams and lintels on pillars; corbelled roofs; temple tradition."
+          },
+          "b": {
+            "term": "Arcuate",
+            "definition": "Arches, vaults and domes of wedge-shaped stones in mortar."
+          },
+          "difference": "Beam against arch as the way to span a space.",
+          "test": "A flat lintel or stepped corbel is trabeate; a keystone means arcuate.",
+          "common_error": "Treating the Quwwat-ul-Islam screen as true arches; they are corbelled."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Qutb Minar",
+              "Begun 1199; completed by Iltutmish",
+              "First monumental tower; later repairs by Firoz Tughlaq"
+            ],
+            [
+              "Alai Darwaza",
+              "1311",
+              "First true dome; horseshoe arch"
+            ],
+            [
+              "Sidi Saiyyed mosque jali",
+              "1573",
+              "Gujarat stone tracery"
+            ],
+            [
+              "Sher Shah's tomb, Sasaram",
+              "c. 1545",
+              "Octagonal tomb in a lake; bridge to Mughal style"
+            ],
+            [
+              "Humayun's tomb",
+              "c. 1570",
+              "Persian plan, Indian materials"
+            ],
+            [
+              "Buland Darwaza",
+              "c. 1575 to 1601",
+              "Akbar's victory gateway"
+            ],
+            [
+              "Itimad-ud-Daulah's tomb",
+              "1622 to 1628",
+              "Nur Jahan; all marble with inlay"
+            ],
+            [
+              "Red Fort, Delhi",
+              "1639 to 1648",
+              "Shah Jahan's palace-fort"
+            ],
+            [
+              "Bibi ka Maqbara",
+              "c. 1660",
+              "Decline in scale and material under Aurangzeb"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "The label",
+              "text": "'Islamic', 'Indo-Saracenic' and 'Indo-Islamic' carry different assumptions; the last stresses synthesis."
+            },
+            {
+              "label": "Reuse of materials",
+              "text": "Early mosques used pillars from demolished temples, as their own inscriptions record; whether this was conquest symbolism, expediency or both is debated."
+            },
+            {
+              "label": "Disputed sites",
+              "text": "Claims over some monuments are before courts; the Places of Worship Act 1991 fixes religious character as on 15 August 1947."
+            },
+            {
+              "label": "Pollution",
+              "text": "Yellowing of Taj marble; the Taj Trapezium Zone."
+            },
+            {
+              "label": "Encroachment",
+              "text": "Tughlaqabad and many Delhi tombs."
+            },
+            {
+              "label": "Provincial neglect",
+              "text": "Mandu, Bidar and Gaur get less care than Mughal sites."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Supreme Court, M.C. Mehta v. Union of India (1996)",
+              "text": "Industries in the Taj Trapezium Zone to shift or change fuel."
+            },
+            {
+              "label": "ASI with the Aga Khan Trust for Culture",
+              "text": "Restoration of Humayun's tomb using traditional lime and craftsmen."
+            },
+            {
+              "label": "AMASR Act 1958",
+              "text": "100 and 200 metre zones; National Monuments Authority."
+            },
+            {
+              "label": "World Heritage",
+              "text": "Champaner-Pavagadh (2004) and Ahmedabad (2017) bring provincial styles into view."
+            },
+            {
+              "label": "Adopt a Heritage, 2017",
+              "text": "Private upkeep of amenities, as at the Red Fort."
+            },
+            {
+              "label": "In the answer",
+              "text": "Name the Indian and the imported element in each example."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Indo-Islamic architecture was a synthesis and not a transplant. Elucidate. (15 marks)",
+          "steps": [
+            "Intro: arcuate system arrives with the Sultanate in 1206; Indian masons build it.",
+            "Imported: true arch, dome, minaret, mihrab, calligraphy, charbagh.",
+            "Indian: trabeate brackets, chhatris, lotus and kalasha finials, local stone; Qutb complex shows both.",
+            "Provincial proof: Bengal's curved roof, Gujarat's Jain-style carving, Jaunpur's pylon.",
+            "Mughal peak: Fatehpur Sikri's beam-and-bracket palaces; the Taj's Persian plan in Indian marble with inlay.",
+            "Conclusion: a shared building culture that later fed Rajput palaces and colonial Indo-Saracenic.",
+            "For 10 marks: one Sultanate, one provincial and one Mughal example."
+          ],
+          "answer": "The arch and dome came from outside, the hands and motifs from within; every major monument shows both."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Elucidate: synthesis; wants imported and indigenous elements in named buildings."
+            },
+            {
+              "angle": "Trace: Sultanate to Mughal evolution; wants one innovation per dynasty."
+            },
+            {
+              "angle": "Discuss: provincial styles; wants regional material and local idiom."
+            },
+            {
+              "angle": "Compare: Akbar's and Shah Jahan's buildings; wants sandstone and trabeate against marble and arcuate."
+            },
+            {
+              "angle": "Examine: gardens and tombs as statements of power; wants Humayun's tomb and the Taj."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

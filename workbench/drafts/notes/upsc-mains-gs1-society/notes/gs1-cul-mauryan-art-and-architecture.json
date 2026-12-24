@@ -1,0 +1,343 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-cul-mauryan-art-and-architecture",
+  "title": "Mauryan art and architecture: court art and popular art",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Culture",
+    "topic_id": "32f84035-7aa4-453d-a5fd-e71b653e56fc",
+    "microtopic_id": "121c1c3d-9916-47df-ada5-d850ea820c68",
+    "microtopic_name": "Mauryan art and architecture"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, An Introduction to Indian Art, Part I, chapter 3: Arts of the Mauryan Period",
+    "NCERT Class XII, Themes in Indian History, Part I, Theme 2: Kings, Farmers and Towns",
+    "Archaeological Survey of India: Archaeological Museum, Sarnath",
+    "State Emblem of India (Prohibition of Improper Use) Act, 2005"
+  ],
+  "one_line": "Mauryan art marks India's first large-scale use of stone: polished monolithic pillars and caves made for the court, alongside popular yaksha figures and terracottas.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "stone",
+      "prompt": "What stone are Ashokan pillars made of?",
+      "answer": "Chunar sandstone (some of Mathura stone); a single piece for the shaft, highly polished.",
+      "section_key": "core"
+    },
+    {
+      "key": "emblem",
+      "prompt": "When was the Sarnath lion capital adopted as the State Emblem?",
+      "answer": "26 January 1950.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "abacus",
+      "prompt": "Which animals are on the abacus of the Sarnath capital?",
+      "answer": "Elephant, horse, bull and lion, separated by wheels of 24 spokes.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "barabar",
+      "prompt": "For whom were the Barabar caves cut?",
+      "answer": "The Ajivika sect, by Ashoka; the Nagarjuni caves by his grandson Dasharatha.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "kumrahar",
+      "prompt": "What was found at Kumrahar?",
+      "answer": "Remains of an eighty-pillared hall of the Mauryan palace at Pataliputra.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "yakshi",
+      "prompt": "Where was the chauri-bearing Yakshi found?",
+      "answer": "Didarganj, Patna; polished sandstone; its Mauryan date is debated.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "persian",
+      "prompt": "Name two differences between Mauryan and Achaemenid pillars.",
+      "answer": "Mauryan shafts are monolithic, plain and free-standing; Persian ones are built in segments, fluted and support roofs.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Under the Mauryas (**c. 321 to 185 BCE**) stone replaces wood for the first time on an imperial scale. Niharranjan Ray's distinction is the usual frame: **court art** made by the state and **popular art** made outside it."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Pillars",
+              "text": "Monolithic shaft of **Chunar sandstone**, mirror polish, animal capital on a bell-shaped base; carry edicts."
+            },
+            {
+              "label": "Palace",
+              "text": "Megasthenes describes a wooden palisade and pillared halls at **Pataliputra**."
+            },
+            {
+              "label": "Caves",
+              "text": "**Barabar and Nagarjuni** hills, Bihar; polished interiors."
+            },
+            {
+              "label": "Stupas",
+              "text": "Brick cores at Sanchi, Sarnath, Piprahwa; tradition credits Ashoka with 84,000."
+            },
+            {
+              "label": "Popular art",
+              "text": "Yaksha and yakshi figures, terracottas."
+            },
+            {
+              "label": "Pottery",
+              "text": "Northern Black Polished Ware."
+            },
+            {
+              "label": "Related note",
+              "text": "the Prelims note 'Mauryan empire: rulers, Ashoka's edicts and administration' covers edicts and administration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Form",
+            "Patron",
+            "Features",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Pillar capitals",
+              "Ashoka",
+              "Polished, naturalistic animals; inverted lotus bell",
+              "Sarnath lions; Rampurva bull; Lauriya Nandangarh lion"
+            ],
+            [
+              "Palace",
+              "Chandragupta to Ashoka",
+              "Timber with stone pillars",
+              "Kumrahar eighty-pillared hall"
+            ],
+            [
+              "Rock-cut caves",
+              "Ashoka, Dasharatha",
+              "Barrel vault copied from wood; polish",
+              "Lomas Rishi, Sudama"
+            ],
+            [
+              "Rock sculpture",
+              "Ashoka",
+              "Animal emerging from live rock",
+              "Dhauli elephant, Odisha"
+            ],
+            [
+              "Yaksha and yakshi figures",
+              "Local, non-court",
+              "Massive, frontal, earthy",
+              "Didarganj Yakshi; Parkham Yaksha"
+            ],
+            [
+              "Stupa",
+              "Ashoka",
+              "Brick hemisphere over relics",
+              "Sanchi core; Dharmarajika, Sarnath"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Sarnath lion capital",
+              "c. 250 BCE",
+              "Four addorsed lions; marks the first sermon"
+            ],
+            [
+              "State Emblem",
+              "1950; Act of 2005",
+              "Living use of Mauryan art; motto from Mundaka Upanishad"
+            ],
+            [
+              "Rampurva bull capital",
+              "3rd century BCE",
+              "Naturalism; now at Rashtrapati Bhavan"
+            ],
+            [
+              "Lomas Rishi",
+              "3rd century BCE",
+              "Elephant frieze on a wooden-style doorway"
+            ],
+            [
+              "Megasthenes, Indica",
+              "c. 300 BCE",
+              "Literary evidence of the wooden capital"
+            ],
+            [
+              "Niharranjan Ray",
+              "1945",
+              "Court art as an imposed, short-lived style"
+            ],
+            [
+              "John Marshall",
+              "1920s",
+              "Case for Persian and Hellenistic craftsmen"
+            ],
+            [
+              "Dhauli elephant",
+              "3rd century BCE",
+              "Earliest rock-cut sculpture in Odisha"
+            ],
+            [
+              "Piprahwa",
+              "Excavated 1898",
+              "Relic stupa linked to the Sakyas"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Achaemenid debt",
+              "text": "The bell capital and polish have Persian parallels; the monolithic free-standing pillar and its message do not."
+            },
+            {
+              "label": "Court versus people",
+              "text": "The polished style fades after 185 BCE, which suggests shallow social roots."
+            },
+            {
+              "label": "Dating",
+              "text": "The Didarganj Yakshi is placed anywhere from the 3rd century BCE to the 2nd century CE."
+            },
+            {
+              "label": "Purpose",
+              "text": "Pillars as political messaging, as dhamma, or as older cult posts reused; all three are argued."
+            },
+            {
+              "label": "Loss",
+              "text": "The wooden city of Pataliputra lies under modern Patna and is largely unexcavated."
+            },
+            {
+              "label": "Custody",
+              "text": "Capitals are dispersed between Sarnath, Kolkata, Patna and Delhi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "ASI",
+              "text": "Site museum at Sarnath (1910) keeps the capital near its find-spot."
+            },
+            {
+              "label": "Emblem Act 2005",
+              "text": "Restricts use of the lion capital to prevent misuse."
+            },
+            {
+              "label": "World Heritage",
+              "text": "Sarnath was India's nomination for the 2025-26 cycle; listing requires a buffer zone and management plan."
+            },
+            {
+              "label": "Bihar Museum, Patna",
+              "text": "Conservation-grade display of the Didarganj Yakshi."
+            },
+            {
+              "label": "Research",
+              "text": "Scientific study of the polish and quarry sources at Chunar."
+            },
+            {
+              "label": "In the answer",
+              "text": "Contrast one court object with one popular object."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Mauryan art was a court art with little popular base. Critically examine. (15 marks)",
+          "steps": [
+            "Intro: first imperial stone art, c. 321 to 185 BCE; Ray's court and popular distinction.",
+            "Court art: Chunar pillars, Sarnath capital, Kumrahar hall, Barabar polish; made by state workshops.",
+            "Its sources: Achaemenid parallels, yet monolithic, free-standing and carrying dhamma.",
+            "Popular strand: Parkham Yaksha, Didarganj Yakshi, terracottas; this is the strand that continues at Bharhut and Mathura.",
+            "Assessment: the polish dies with the dynasty; stone-working skill and the stupa and cave types endure.",
+            "Conclusion: a court style in technique, but a lasting contribution in types.",
+            "For 10 marks: drop the palace and fold sources into court art."
+          ],
+          "answer": "The Mauryan polish was courtly and brief, but the pillar, cave and stupa it introduced shaped Indian art for centuries."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: court art thesis; wants Ray's argument and the counter-evidence of yaksha figures."
+            },
+            {
+              "angle": "Discuss: Persian influence; wants similarities and three clear differences."
+            },
+            {
+              "angle": "Explain: significance of Ashokan pillars; wants art, politics and dhamma together."
+            },
+            {
+              "angle": "Compare: Mauryan with post-Mauryan art; wants patron, material and theme."
+            },
+            {
+              "angle": "Comment: the lion capital as national emblem; wants symbolism and why it was chosen."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

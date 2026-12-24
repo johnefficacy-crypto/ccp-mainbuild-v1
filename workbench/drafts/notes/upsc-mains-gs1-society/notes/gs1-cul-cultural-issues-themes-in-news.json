@@ -1,0 +1,409 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-cul-cultural-issues-themes-in-news",
+  "title": "Cultural issues and themes in news: recognition, return and record",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Culture",
+    "topic_id": "32f84035-7aa4-453d-a5fd-e71b653e56fc",
+    "microtopic_id": "a526e177-46ac-41af-bf18-0876bb23173c",
+    "microtopic_name": "Cultural issues/themes in news"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Articles 29, 49 and 51A(f)",
+    "Antiquities and Art Treasures Act, 1972; Ancient Monuments and Archaeological Sites and Remains Act, 1958",
+    "UNESCO Conventions of 1970 (illicit trafficking), 1972 (World Heritage) and 2003 (Intangible Cultural Heritage)",
+    "Press Information Bureau, Ministry of Culture releases, 2024 and 2025 (classical languages; Memory of the World; intangible heritage; Gyan Bharatam Mission)",
+    "Union Budget 2025-26, Budget Speech, paragraph on Gyan Bharatam Mission"
+  ],
+  "one_line": "Cultural news falls into a few recurring themes (international recognition, return of antiquities, language status, digitising the record, managing living heritage), each tied to a standing law or convention that the answer must name.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "art49",
+      "prompt": "What does Article 49 require?",
+      "answer": "The State shall protect monuments and objects of national importance from spoliation, removal or export.",
+      "section_key": "core"
+    },
+    {
+      "key": "c1970",
+      "prompt": "Which convention governs return of stolen cultural property?",
+      "answer": "The UNESCO Convention of 1970; India ratified it in 1977. It does not apply to removals before it came into force.",
+      "section_key": "core"
+    },
+    {
+      "key": "c2003",
+      "prompt": "Which convention covers living traditions?",
+      "answer": "The 2003 Convention for the Safeguarding of the Intangible Cultural Heritage; India ratified in 2005.",
+      "section_key": "core"
+    },
+    {
+      "key": "aata",
+      "prompt": "What does the Antiquities and Art Treasures Act, 1972 regulate?",
+      "answer": "Export, trade and registration of antiquities (objects over 100 years old) and notified art treasures.",
+      "section_key": "core"
+    },
+    {
+      "key": "mow",
+      "prompt": "What is the Memory of the World Programme?",
+      "answer": "A UNESCO programme (1992) to preserve documentary heritage; it keeps an International Register.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "classical",
+      "prompt": "Who decides classical-language status?",
+      "answer": "The Union Cabinet, on the Linguistic Experts Committee's advice; the category dates from 2004.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "nmm",
+      "prompt": "Which mission preceded Gyan Bharatam?",
+      "answer": "The National Mission for Manuscripts, set up in 2003.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Do not memorise headlines; sort each news item into a **theme**, attach the **legal anchor**, and state the **issue** it raises. Developments below carry dates so the reviewer can re-check them."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constitution",
+              "text": "**Article 29** (right to conserve language, script, culture); **Article 49**; **Article 51A(f)**."
+            },
+            {
+              "label": "Domestic law",
+              "text": "**AMASR Act 1958**; **Antiquities and Art Treasures Act 1972**; Indian Treasure Trove Act 1878."
+            },
+            {
+              "label": "International",
+              "text": "UNESCO Conventions of **1970, 1972, 2003**; Memory of the World Programme."
+            },
+            {
+              "label": "Agencies",
+              "text": "Ministry of Culture, ASI, the Akademis, National Archives, IGNCA."
+            },
+            {
+              "label": "Listing logic",
+              "text": "Recognition brings visibility and a duty to safeguard, not funds by itself."
+            },
+            {
+              "label": "Related note",
+              "text": "the Prelims notes 'UNESCO heritage listings' and 'Festivals and regional traditions' hold the lists and counts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Theme",
+            "What recurs in news",
+            "Legal or policy anchor",
+            "Issue to raise"
+          ],
+          "rows": [
+            [
+              "International recognition",
+              "New World Heritage, intangible heritage and Memory of the World entries",
+              "1972 and 2003 Conventions",
+              "Listing outpaces safeguarding"
+            ],
+            [
+              "Return of antiquities",
+              "Objects handed back by the United States, Australia, United Kingdom",
+              "1970 Convention; 1972 Act; bilateral agreements",
+              "Provenance records; colonial-era removals lie outside the Convention"
+            ],
+            [
+              "Language status",
+              "Classical tags; Eighth Schedule demands",
+              "Cabinet criteria; Articles 344 and 351",
+              "Criteria seen as elastic"
+            ],
+            [
+              "Documentary heritage",
+              "Manuscript survey and digitisation",
+              "Gyan Bharatam Mission; National Archives",
+              "Private custody; fragile material"
+            ],
+            [
+              "Living heritage",
+              "Mass festivals, crafts, performing arts",
+              "2003 Convention; GI Act 1999",
+              "Crowd safety; artisans' incomes"
+            ],
+            [
+              "Symbols and commemoration",
+              "Anniversaries, emblems, renaming",
+              "Government notifications",
+              "Competing readings of the past"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "UNESCO 1970 Convention",
+              "India ratified 1977",
+              "Basis for restitution claims"
+            ],
+            [
+              "Antiquities and Art Treasures Act",
+              "1972",
+              "Registration; export ban"
+            ],
+            [
+              "National Mission on Monuments and Antiquities",
+              "2007",
+              "National database of antiquities"
+            ],
+            [
+              "CAG performance audit",
+              "2013",
+              "Poor documentation; few antiquities retrieved until then"
+            ],
+            [
+              "India-United States Cultural Property Agreement",
+              "July 2024",
+              "Import restrictions on Indian antiquities in the US"
+            ],
+            [
+              "World Heritage Committee, 46th session",
+              "July 2024, New Delhi",
+              "India as host"
+            ],
+            [
+              "Kumbh Mela",
+              "Inscribed 2017",
+              "Intangible heritage and mass gathering"
+            ],
+            [
+              "Santiniketan; Hoysala temples",
+              "Inscribed 2023",
+              "Recent cultural listings"
+            ],
+            [
+              "Sengol in the new Parliament",
+              "2023",
+              "Symbols and the debate on their history"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ich-deepavali",
+              "claim": "Latest Indian element on UNESCO's intangible heritage Representative List",
+              "value": "Deepavali, inscribed December 2025 at the 20th Committee session in New Delhi; India's 16th element",
+              "as_of": "2025-12-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "UNESCO"
+            },
+            {
+              "key": "mow-2025",
+              "claim": "Indian additions to the Memory of the World International Register, 2025",
+              "value": "Manuscripts of the Bhagavad Gita and of Bharata's Natyashastra; April 2025",
+              "as_of": "2025-04-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "UNESCO"
+            },
+            {
+              "key": "whs-2025",
+              "claim": "World Heritage inscription, 2025",
+              "value": "Maratha Military Landscapes of India: twelve forts; July 2025",
+              "as_of": "2025-07-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "UNESCO"
+            },
+            {
+              "key": "classical-11",
+              "claim": "Classical languages",
+              "value": "11; Marathi, Pali, Prakrit, Assamese and Bengali approved on 3 October 2024",
+              "as_of": "2024-10-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Union Cabinet"
+            },
+            {
+              "key": "gyan-bharatam",
+              "claim": "Gyan Bharatam Mission",
+              "value": "Announced in Budget 2025-26 to survey and conserve over one crore manuscripts",
+              "as_of": "2025-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Culture"
+            },
+            {
+              "key": "piprahwa",
+              "claim": "Piprahwa relics",
+              "value": "Gems associated with the Buddha's relics returned to India in July 2025 after an auction was halted",
+              "as_of": "2025-07-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Culture"
+            },
+            {
+              "key": "us-297",
+              "claim": "Antiquities returned by the United States",
+              "value": "297 objects handed over in September 2024",
+              "as_of": "2024-09-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of External Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Listing as an end",
+              "text": "Nominations multiply; site and element safeguarding plans lag."
+            },
+            {
+              "label": "Provenance",
+              "text": "Without a complete national inventory, stolen objects are hard to claim."
+            },
+            {
+              "label": "Colonial-era objects",
+              "text": "The 1970 Convention is not retrospective; return depends on diplomacy and museum policy."
+            },
+            {
+              "label": "Elastic criteria",
+              "text": "Each classical-language decision prompts new claims; critics ask what the tag delivers."
+            },
+            {
+              "label": "Heritage and history",
+              "text": "Commemorations are read by some as recovery of neglected figures and by others as selective memory."
+            },
+            {
+              "label": "Capacity",
+              "text": "Too few conservators, epigraphists and manuscript specialists."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Antiquities Act",
+              "text": "Long-pending amendment to simplify registration and strengthen penalties."
+            },
+            {
+              "label": "CAG, 2013",
+              "text": "Complete the antiquities database; fix responsibility for retrieval."
+            },
+            {
+              "label": "Bilateral agreements",
+              "text": "Extend the 2024 US model to other market countries."
+            },
+            {
+              "label": "Gyan Bharatam",
+              "text": "Survey, conserve and digitise manuscripts with open access."
+            },
+            {
+              "label": "Intangible heritage",
+              "text": "National inventory with community consent; link to livelihoods."
+            },
+            {
+              "label": "In the answer",
+              "text": "Theme, anchor, issue, measure; one dated example."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Recognition of India's heritage by UNESCO has grown faster than its protection at home. Comment. (15 marks)",
+          "steps": [
+            "Intro: three UNESCO routes (World Heritage, intangible heritage, Memory of the World); recent Indian entries.",
+            "What recognition brings: visibility, tourism, a reporting duty.",
+            "Protection gaps: CAG 2013 on documentation and staffing; encroachment; theft; fragile manuscripts.",
+            "Living heritage: practitioners' incomes and transmission matter more than the tag.",
+            "Positive steps: repatriation drive, 2024 US agreement, Gyan Bharatam, classical language centres.",
+            "Way forward: inventory, law reform, community role, trained cadre.",
+            "Conclusion: a listing is a promise; domestic institutions must keep it.",
+            "For 10 marks: benefits in one head, gaps in one, three measures."
+          ],
+          "answer": "International lists have recognised India's heritage generously; domestic law, records and staffing decide whether it survives."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Comment: recognition against protection; wants conventions, audit findings, measures."
+            },
+            {
+              "angle": "Discuss: repatriation of antiquities; wants law, recent returns, limits."
+            },
+            {
+              "angle": "Examine: classical language status; wants criteria, benefits and criticism."
+            },
+            {
+              "angle": "Evaluate: safeguarding intangible heritage; wants the 2003 Convention and community role."
+            },
+            {
+              "angle": "Suggest: reform of antiquities law; wants registration, trade and penalties."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

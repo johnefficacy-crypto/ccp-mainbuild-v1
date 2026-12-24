@@ -1,0 +1,350 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-cul-prehistoric-rock-art-and-pottery",
+  "title": "Prehistoric rock art and pottery: Bhimbetka to the Chalcolithic",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Culture",
+    "topic_id": "32f84035-7aa4-453d-a5fd-e71b653e56fc",
+    "microtopic_id": "4fba29f1-599e-4217-bedc-25e497161589",
+    "microtopic_name": "Prehistoric rock art and pottery"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, An Introduction to Indian Art, Part I, chapter 1: Prehistoric Rock Paintings",
+    "NCERT Class VI, Our Pasts I, chapters on hunter-gatherers and early farmers",
+    "Archaeological Survey of India: Rock Shelters of Bhimbetka (World Heritage Site, inscribed 2003), nomination dossier",
+    "Indira Gandhi National Centre for the Arts: Adi Drishya (rock art) documentation project"
+  ],
+  "one_line": "Rock paintings, richest in the Mesolithic at Bhimbetka, and the hand-made to painted pottery of Neolithic and Chalcolithic villages are the only direct record of how India's pre-literate communities lived and thought.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "first",
+      "prompt": "Who first found rock paintings in India, and when?",
+      "answer": "Archibald Carlleyle, 1867 to 1868, in the Mirzapur area; twelve years before Altamira.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "wakankar",
+      "prompt": "Who discovered Bhimbetka?",
+      "answer": "V.S. Wakankar, in 1957; Raisen district, Madhya Pradesh; World Heritage 2003.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "periods",
+      "prompt": "Which period has the most paintings at Bhimbetka?",
+      "answer": "The Mesolithic: small figures, hunting, dancing, gathering.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "colours",
+      "prompt": "What pigments were used?",
+      "answer": "Red from haematite (geru), white from limestone, green from chalcedony; mixed with water and perhaps fat or gum.",
+      "section_key": "core"
+    },
+    {
+      "key": "lakhudiyar",
+      "prompt": "Where is Lakhudiyar and what is painted there?",
+      "answer": "On the Suyal river near Almora, Uttarakhand; hand-linked dancing figures, animals and geometric patterns.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "burzahom",
+      "prompt": "What marks Neolithic Burzahom?",
+      "answer": "Pit dwellings, coarse hand-made grey ware, bone tools, and dogs buried with people.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "jorwe",
+      "prompt": "What is Jorwe ware?",
+      "answer": "Black-on-red painted, wheel-made Chalcolithic pottery of Maharashtra; Daimabad, Inamgaon.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Rock art in India spans the **Upper Palaeolithic to the historic period**; the same shelters were repainted for millennia. Pottery begins with **Neolithic** farming and becomes painted and wheel-made in the **Chalcolithic**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Where",
+              "text": "Vindhya and Satpura sandstone shelters, Kaimur hills, Kumaon, Deccan granite, Kerala."
+            },
+            {
+              "label": "Pigments",
+              "text": "**Haematite red** and **limestone white** dominate."
+            },
+            {
+              "label": "Subjects",
+              "text": "Animals, hunts, dance, honey collection, later riders and processions."
+            },
+            {
+              "label": "Superimposition",
+              "text": "Layers of paint give a relative sequence."
+            },
+            {
+              "label": "Neolithic pottery",
+              "text": "Hand-made, cord-impressed or burnished."
+            },
+            {
+              "label": "Chalcolithic pottery",
+              "text": "Painted **black-on-red**, some wheel-made."
+            },
+            {
+              "label": "Related note",
+              "text": "the Prelims note 'Human evolution and prehistory: stone ages and key Indian sites' lists sites and tools."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Features",
+            "Example site",
+            "What it tells us"
+          ],
+          "rows": [
+            [
+              "Upper Palaeolithic art",
+              "Large linear animals in green and dark red",
+              "Bhimbetka",
+              "Awe of big game"
+            ],
+            [
+              "Mesolithic art",
+              "Small lively figures; group hunts; women and children",
+              "Bhimbetka; Adamgarh",
+              "Band life, division of labour"
+            ],
+            [
+              "Chalcolithic and later art",
+              "Pottery designs, cattle, riders, weapons",
+              "Bhimbetka; Kupgallu",
+              "Contact with farmers and states"
+            ],
+            [
+              "Northern Neolithic",
+              "Pit houses; grey ware",
+              "Burzahom",
+              "Adaptation to cold"
+            ],
+            [
+              "Eastern and Vindhyan Neolithic",
+              "Cord-impressed ware; rice",
+              "Koldihwa; Chirand; Daojali Hading",
+              "Early rice farming"
+            ],
+            [
+              "Southern Neolithic",
+              "Burnished grey ware; ashmounds",
+              "Sanganakallu; Piklihal",
+              "Cattle keeping"
+            ],
+            [
+              "Chalcolithic cultures",
+              "Painted wares; spouted jars",
+              "Ahar; Kayatha; Malwa; Jorwe",
+              "Villages using copper"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Carlleyle's finds",
+              "1867 to 1868",
+              "Priority of Indian discovery"
+            ],
+            [
+              "Bhimbetka",
+              "1957; inscribed 2003",
+              "About 750 shelters, some 500 painted"
+            ],
+            [
+              "Lakhudiyar",
+              "Kumaon",
+              "Three colour phases; dancing rows"
+            ],
+            [
+              "Edakkal, Wayanad",
+              "Kerala",
+              "Engravings rather than paintings"
+            ],
+            [
+              "Konkan geoglyphs",
+              "Tentative List 2022",
+              "Laterite carvings of Ratnagiri and Goa"
+            ],
+            [
+              "Mehrgarh",
+              "7th millennium BCE",
+              "Early farming and pottery in the north-west"
+            ],
+            [
+              "Inamgaon",
+              "Excavated 1968 to 1983",
+              "Best-studied Jorwe village"
+            ],
+            [
+              "Daimabad",
+              "Late Harappan to Jorwe",
+              "Sequence linking cultures"
+            ],
+            [
+              "Yashodhar Mathpal",
+              "1970s onwards",
+              "Copied and classified Bhimbetka paintings"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Dating",
+              "text": "Pigments rarely contain datable carbon; sequences rest on overlap and style."
+            },
+            {
+              "label": "Meaning",
+              "text": "Hunting magic, record, ritual or play; none can be proved."
+            },
+            {
+              "label": "Vandalism",
+              "text": "Graffiti, soot from fires and touching."
+            },
+            {
+              "label": "Quarrying and encroachment",
+              "text": "Especially in the Vindhyas and Deccan."
+            },
+            {
+              "label": "Forest jurisdiction",
+              "text": "Bhimbetka lies in the Ratapani sanctuary; two agencies manage one site."
+            },
+            {
+              "label": "Fragmented record",
+              "text": "Many shelters are undocumented."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "World Heritage management plan",
+              "text": "Core and buffer zones at Bhimbetka, with the villages around."
+            },
+            {
+              "label": "IGNCA Adi Drishya",
+              "text": "National documentation and digital archive of rock art."
+            },
+            {
+              "label": "ASI Prehistory Branch, Nagpur",
+              "text": "Systematic survey and excavation."
+            },
+            {
+              "label": "Scientific dating",
+              "text": "Uranium-series on mineral crusts and AMS on organic binders."
+            },
+            {
+              "label": "Community guards",
+              "text": "Local Adivasi communities as custodians and guides."
+            },
+            {
+              "label": "In the answer",
+              "text": "Tie each inference to a painted scene or a ware."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "What do the rock paintings of Bhimbetka reveal about prehistoric life? How reliable are such inferences? (15 marks)",
+          "steps": [
+            "Intro: Wakankar 1957; World Heritage 2003; painting from Upper Palaeolithic to historic times.",
+            "Subsistence: hunts with barbed spears and bows, trapping, fishing, honey gathering.",
+            "Society: group dances, women grinding and gathering, children; community life.",
+            "Mind: masked figures, pattern-filled animals; sense of ritual and design.",
+            "Change: later layers show cattle, riders and pottery motifs.",
+            "Reliability: undated layers, selective subjects, modern reading-in.",
+            "Conclusion: best read with excavated tools and bones from the same shelters.",
+            "For 10 marks: three inferences with a scene each, one limit."
+          ],
+          "answer": "Bhimbetka shows a cooperative foraging life with ritual and art, but each reading needs support from excavation."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: rock art as a source; wants inference and its limits."
+            },
+            {
+              "angle": "Describe: features of Mesolithic painting; wants themes, colours, style."
+            },
+            {
+              "angle": "Discuss: Neolithic regional cultures; wants pottery and subsistence by region."
+            },
+            {
+              "angle": "Compare: Neolithic and Chalcolithic pottery; wants technique and decoration."
+            },
+            {
+              "angle": "Suggest: conservation of rock art; wants threats and specific measures."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

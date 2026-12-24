@@ -1,0 +1,358 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-cul-early-buddhist-cave-architecture",
+  "title": "Early Buddhist cave architecture: chaityas and viharas of the Deccan",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Culture",
+    "topic_id": "32f84035-7aa4-453d-a5fd-e71b653e56fc",
+    "microtopic_id": "400279fd-f995-4dc7-82a9-f74875c0888e",
+    "microtopic_name": "Early Buddhist cave architecture"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, An Introduction to Indian Art, Part I, chapters 4 and 5",
+    "NCERT Class XII, Themes in Indian History, Part I, Theme 4: Thinkers, Beliefs and Buildings",
+    "Archaeological Survey of India: Ajanta Caves (World Heritage Site, inscribed 1983)",
+    "Archaeological Survey of India, Mumbai and Aurangabad Circles: protected monuments, Karle, Bhaja, Nasik, Kanheri"
+  ],
+  "one_line": "Early Buddhist caves, cut into the Western Ghats from the 2nd century BCE, are prayer halls (chaityas) and monasteries (viharas) paid for by traders along the routes to the coast.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "chaitya",
+      "prompt": "What is a chaitya hall?",
+      "answer": "An apsidal prayer hall with nave, side aisles and a stupa at the far end.",
+      "section_key": "core"
+    },
+    {
+      "key": "vihara",
+      "prompt": "What is a vihara?",
+      "answer": "A monastery: a hall with small cells cut into its walls for monks.",
+      "section_key": "core"
+    },
+    {
+      "key": "bhaja",
+      "prompt": "Which are among the earliest caves of the Western Deccan?",
+      "answer": "Bhaja, Kondane, Pitalkhora and Ajanta 9 and 10, 2nd to 1st century BCE.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "karle",
+      "prompt": "Which is the largest early chaitya hall?",
+      "answer": "Karle, near Lonavala, about 1st century CE; original wooden ribs survive in the vault.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "nasik",
+      "prompt": "Whose inscriptions are found in the Nasik caves?",
+      "answer": "Gautami Balashri (for Gautamiputra Satakarni) and the Kshatrapa Ushavadata.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "phases",
+      "prompt": "What are the two phases of excavation at Ajanta?",
+      "answer": "An early phase about 2nd to 1st century BCE and a later phase in the 5th century CE under the Vakatakas.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "first",
+      "prompt": "Which were the first rock-cut caves in India?",
+      "answer": "Barabar caves, Bihar, 3rd century BCE, made for the Ajivikas.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Over a thousand caves were cut in India, most of them in the **basalt of Maharashtra**, which is soft to cut and hard on exposure. Monks needed rain-retreat shelters; merchants needed merit and rest-houses."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Chaitya",
+              "text": "Apsidal **prayer hall**; vaulted roof with ribs; horseshoe **chaitya window**."
+            },
+            {
+              "label": "Vihara",
+              "text": "**Monastery**; square hall with cells, rock-cut beds."
+            },
+            {
+              "label": "Precedent",
+              "text": "**Barabar**, 3rd century BCE, for Ajivikas."
+            },
+            {
+              "label": "Early (Hinayana) phase",
+              "text": "No Buddha image; the stupa is the focus."
+            },
+            {
+              "label": "Later (Mahayana) phase",
+              "text": "Buddha images in the stupa and shrine; painting."
+            },
+            {
+              "label": "Location",
+              "text": "At passes of the Sahyadri on routes from the Deccan to Sopara and Kalyan."
+            },
+            {
+              "label": "Related note",
+              "text": "the Prelims note 'Buddhist and Jain rock-cut architecture: chaityas, viharas, Ajanta, Ellora and stupas' lists caves by number."
+            }
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "plans",
+          "svg": "<svg viewBox=\"0 0 620 175\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Chaitya and vihara plans\"><path d=\"M40,45 L300,45 A45,45 0 0 1 300,135 L40,135 Z\" fill=\"#f4f4f4\" stroke=\"#555\" stroke-width=\"2\"/><circle cx=\"62\" cy=\"63\" r=\"4\" fill=\"#555\"/><circle cx=\"62\" cy=\"117\" r=\"4\" fill=\"#555\"/><circle cx=\"96\" cy=\"63\" r=\"4\" fill=\"#555\"/><circle cx=\"96\" cy=\"117\" r=\"4\" fill=\"#555\"/><circle cx=\"130\" cy=\"63\" r=\"4\" fill=\"#555\"/><circle cx=\"130\" cy=\"117\" r=\"4\" fill=\"#555\"/><circle cx=\"164\" cy=\"63\" r=\"4\" fill=\"#555\"/><circle cx=\"164\" cy=\"117\" r=\"4\" fill=\"#555\"/><circle cx=\"198\" cy=\"63\" r=\"4\" fill=\"#555\"/><circle cx=\"198\" cy=\"117\" r=\"4\" fill=\"#555\"/><circle cx=\"232\" cy=\"63\" r=\"4\" fill=\"#555\"/><circle cx=\"232\" cy=\"117\" r=\"4\" fill=\"#555\"/><circle cx=\"266\" cy=\"63\" r=\"4\" fill=\"#555\"/><circle cx=\"266\" cy=\"117\" r=\"4\" fill=\"#555\"/><circle cx=\"323\" cy=\"72\" r=\"4\" fill=\"#555\"/><circle cx=\"332\" cy=\"90\" r=\"4\" fill=\"#555\"/><circle cx=\"323\" cy=\"108\" r=\"4\" fill=\"#555\"/><circle cx=\"296\" cy=\"90\" r=\"12\" fill=\"#2f6f9f\"/><text x=\"170\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">CHAITYA: prayer hall</text><text x=\"150\" y=\"94\" font-size=\"11\" text-anchor=\"middle\">nave</text><text x=\"150\" y=\"58\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">aisle</text><text x=\"296\" y=\"158\" font-size=\"11\" text-anchor=\"middle\">stupa in apse</text><text x=\"40\" y=\"158\" font-size=\"10\" fill=\"#555\">entrance, arched window above</text><rect x=\"450\" y=\"45\" width=\"110\" height=\"90\" fill=\"#f4f4f4\" stroke=\"#555\" stroke-width=\"2\"/><rect x=\"450\" y=\"27\" width=\"26\" height=\"18\" fill=\"#dbe7f1\" stroke=\"#555\"/><rect x=\"450\" y=\"135\" width=\"26\" height=\"18\" fill=\"#dbe7f1\" stroke=\"#555\"/><rect x=\"478\" y=\"27\" width=\"26\" height=\"18\" fill=\"#dbe7f1\" stroke=\"#555\"/><rect x=\"478\" y=\"135\" width=\"26\" height=\"18\" fill=\"#dbe7f1\" stroke=\"#555\"/><rect x=\"506\" y=\"27\" width=\"26\" height=\"18\" fill=\"#dbe7f1\" stroke=\"#555\"/><rect x=\"506\" y=\"135\" width=\"26\" height=\"18\" fill=\"#dbe7f1\" stroke=\"#555\"/><rect x=\"534\" y=\"27\" width=\"26\" height=\"18\" fill=\"#dbe7f1\" stroke=\"#555\"/><rect x=\"534\" y=\"135\" width=\"26\" height=\"18\" fill=\"#dbe7f1\" stroke=\"#555\"/><rect x=\"560\" y=\"47\" width=\"18\" height=\"26\" fill=\"#dbe7f1\" stroke=\"#555\"/><rect x=\"560\" y=\"77\" width=\"18\" height=\"26\" fill=\"#dbe7f1\" stroke=\"#555\"/><rect x=\"560\" y=\"107\" width=\"18\" height=\"26\" fill=\"#dbe7f1\" stroke=\"#555\"/><text x=\"505\" y=\"18\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">VIHARA: monastery</text><text x=\"505\" y=\"94\" font-size=\"11\" text-anchor=\"middle\">hall</text><text x=\"505\" y=\"170\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">cells on three sides</text></svg>",
+          "alt": "Two ground plans: a long hall with a rounded end, two rows of pillars and a stupa at the rounded end; and a square hall with small cells on three sides.",
+          "caption": "Chaitya is long and apsidal with a stupa; vihara is square with cells."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Patron",
+            "Features",
+            "Example site"
+          ],
+          "rows": [
+            [
+              "Precursor, 3rd century BCE",
+              "Ashoka, Dasharatha",
+              "Polished cells copying wooden huts",
+              "Barabar, Nagarjuni"
+            ],
+            [
+              "Early Deccan, 2nd to 1st century BCE",
+              "Satavahana-era traders, monks",
+              "Plain octagonal pillars, wooden ribs and screens, stupa focus",
+              "Bhaja, Kondane, Pitalkhora, Ajanta 10"
+            ],
+            [
+              "Mature early, 1st to 2nd century CE",
+              "Satavahanas, Kshatrapas, guilds",
+              "Carved pillar capitals, sculpted facade, large scale",
+              "Karle, Nasik, Bedsa, Kanheri, Junnar"
+            ],
+            [
+              "Mahayana, 5th to 6th century CE",
+              "Vakatakas",
+              "Shrine with Buddha in the vihara; murals",
+              "Ajanta 1, 2, 16, 17, 19, 26; Bagh"
+            ],
+            [
+              "Late, 6th to 8th century CE",
+              "Kalachuris, Chalukyas",
+              "Multi-storeyed viharas",
+              "Ellora 10 (Vishvakarma), 11, 12"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Chaitya",
+            "definition": "Prayer hall: apsidal plan, nave and aisles, stupa at the end."
+          },
+          "b": {
+            "term": "Vihara",
+            "definition": "Residence: square hall ringed by monks' cells; later holds a shrine."
+          },
+          "difference": "One is for worship, the other for living.",
+          "test": "A stupa at the end of a long hall means chaitya; cells in the walls mean vihara.",
+          "common_error": "Assuming viharas never have images; Mahayana viharas at Ajanta have a Buddha shrine."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Bhaja",
+              "2nd century BCE",
+              "Early chaitya; wooden beams once fixed in stone"
+            ],
+            [
+              "Karle chaitya",
+              "c. 1st century CE",
+              "Scale; Yavana and merchant donors"
+            ],
+            [
+              "Nasik Cave 3",
+              "2nd century CE",
+              "Gautami Balashri's prashasti of her son"
+            ],
+            [
+              "Nanaghat",
+              "1st century BCE",
+              "Pass with Naganika's inscription; trade link"
+            ],
+            [
+              "Kanheri",
+              "1st to 10th century CE",
+              "Over a hundred caves; water cisterns"
+            ],
+            [
+              "Ajanta",
+              "World Heritage 1983",
+              "Both phases; Harishena's court as patron"
+            ],
+            [
+              "Junnar",
+              "1st century BCE onwards",
+              "Largest cluster; guild donations"
+            ],
+            [
+              "Guntupalli",
+              "2nd century BCE",
+              "Rock-cut tradition in Andhra"
+            ],
+            [
+              "Udayagiri-Khandagiri",
+              "1st century BCE",
+              "Jain caves of Kharavela; contrast case"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Hinayana and Mahayana labels",
+              "text": "Convenient for dating but the monks did not divide so neatly."
+            },
+            {
+              "label": "Royal or popular",
+              "text": "Kings gave land and villages; most cutting was paid for by small collective gifts."
+            },
+            {
+              "label": "Wood in stone",
+              "text": "Ribs at Karle carry no load, which shows conservatism of form."
+            },
+            {
+              "label": "Mural decay",
+              "text": "Humidity, light and past chemical cleaning have damaged Ajanta paintings."
+            },
+            {
+              "label": "Visitor pressure",
+              "text": "Breath and dust in closed halls."
+            },
+            {
+              "label": "Urban edge",
+              "text": "Kanheri sits inside a city national park; Karle has a busy shrine at its door."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "ASI Science Branch",
+              "text": "Monitoring of humidity and light in painted caves."
+            },
+            {
+              "label": "Ajanta-Ellora Conservation and Tourism Development Project",
+              "text": "Visitor centre and shuttle from a distance, with Japanese assistance."
+            },
+            {
+              "label": "AMASR Act 1958",
+              "text": "Prohibited and regulated zones around each cave group."
+            },
+            {
+              "label": "Documentation",
+              "text": "Photogrammetry and digital copies of murals before further loss."
+            },
+            {
+              "label": "Epigraphy",
+              "text": "Publish donor inscriptions as a database of early trade and guilds."
+            },
+            {
+              "label": "In the answer",
+              "text": "Sketch the apsidal plan beside the vihara plan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "How do the rock-cut caves of the Western Deccan reflect the link between Buddhism and trade? Discuss. (15 marks)",
+          "steps": [
+            "Intro: over a thousand caves, mostly in Maharashtra, from the 2nd century BCE.",
+            "Geography: caves sit at Sahyadri passes (Nanaghat, Bhor Ghat) on routes to Sopara and Kalyan.",
+            "Donors: inscriptions of merchants, guilds, Yavanas at Karle, Nasik, Junnar; rulers add land grants.",
+            "Form follows need: vihara for the rain retreat, chaitya for worship, cisterns for travellers.",
+            "Change over time: Roman trade peak matches Karle's scale; Vakataka court patronage brings images and murals at Ajanta.",
+            "Conclusion: the sangha and the trader supported each other; caves are the record.",
+            "For 10 marks: geography, donors and one line on form."
+          ],
+          "answer": "The caves stand where the trade routes cross the Ghats and carry traders' names: the monastery and the market grew together."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: Buddhism and trade; wants route geography and donor inscriptions."
+            },
+            {
+              "angle": "Distinguish: chaitya and vihara; wants plan, function and an example of each."
+            },
+            {
+              "angle": "Trace: evolution from Barabar to Ajanta; wants phases with one change at each step."
+            },
+            {
+              "angle": "Examine: why the Western Deccan; wants basalt, passes, ports and patrons."
+            },
+            {
+              "angle": "Evaluate: conservation of painted caves; wants threats and specific measures."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

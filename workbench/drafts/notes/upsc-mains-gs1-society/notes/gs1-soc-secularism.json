@@ -1,0 +1,361 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-soc-secularism",
+  "title": "Secularism: the Indian model, its critics and the courts",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Indian Society",
+    "topic_id": "0d808c96-7fb1-457b-b1e8-a940b2e8e9d3",
+    "microtopic_id": "591d0f76-0890-43fe-8595-05fba92819c7",
+    "microtopic_name": "Secularism"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Preamble (as amended by the 42nd Amendment, 1976); Articles 14 to 16, 25 to 30, 44, 51A(e)",
+    "Supreme Court: Kesavananda Bharati v. State of Kerala (1973); S.R. Bommai v. Union of India (1994); Balram Singh v. Union of India (2024)",
+    "Supreme Court: Commissioner, Hindu Religious Endowments v. Shirur Mutt (1954); Indian Young Lawyers Association v. State of Kerala (2018); Shayara Bano v. Union of India (2017)",
+    "NCERT Class XI Political Science, Political Theory, chapter 8: Secularism"
+  ],
+  "one_line": "Indian secularism is not a wall between State and religion but equal respect for all faiths with principled State intervention for reform; it is part of the basic structure and is criticised from several directions.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "preamble",
+      "prompt": "When was 'secular' added to the Preamble?",
+      "answer": "By the 42nd Amendment, 1976; the Supreme Court declined to strike it down in Balram Singh (2024).",
+      "section_key": "core"
+    },
+    {
+      "key": "basic",
+      "prompt": "Which cases make secularism part of the basic structure?",
+      "answer": "Kesavananda Bharati (1973) and S.R. Bommai (1994).",
+      "section_key": "core"
+    },
+    {
+      "key": "art25",
+      "prompt": "What reform power does Article 25(2) give the State?",
+      "answer": "To regulate secular activity linked to religion and to make laws for social welfare and reform, including opening Hindu temples to all.",
+      "section_key": "core"
+    },
+    {
+      "key": "art27",
+      "prompt": "What do Articles 27 and 28 provide?",
+      "answer": "No tax for promoting any religion; no religious instruction in wholly State-funded institutions.",
+      "section_key": "core"
+    },
+    {
+      "key": "distance",
+      "prompt": "Who described the Indian model as 'principled distance'?",
+      "answer": "Rajeev Bhargava: the State may engage or disengage with religion to advance equality and liberty.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "erp",
+      "prompt": "Where does the 'essential religious practices' test come from?",
+      "answer": "The Shirur Mutt case, 1954.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "art44",
+      "prompt": "What does Article 44 say?",
+      "answer": "The State shall endeavour to secure a uniform civil code for citizens throughout India.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Two models are usually compared. **Western (American and French)**: strict separation, religion a private matter. **Indian**: no State religion, **equal respect** (sarva dharma sambhava), and **intervention** to end practices such as untouchability."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "No State religion",
+              "text": "The State is neither theocratic nor anti-religious."
+            },
+            {
+              "label": "Individual freedom",
+              "text": "**Article 25**, subject to public order, morality, health."
+            },
+            {
+              "label": "Group freedom",
+              "text": "**Article 26** (denominations); **Articles 29 and 30** (minorities)."
+            },
+            {
+              "label": "State restraint",
+              "text": "**Articles 27 and 28**."
+            },
+            {
+              "label": "State reform",
+              "text": "**Article 25(2)**; **Article 17**."
+            },
+            {
+              "label": "Status",
+              "text": "'Secular' in the **Preamble** since 1976; **basic structure**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Philosophical",
+              "Equal respect, not exclusion of religion",
+              "Gandhi's sarva dharma sambhava; Nehru's dharma nirapekshata"
+            ],
+            [
+              "Constitutional",
+              "Rights plus reform power",
+              "Articles 25 to 30; Article 25(2)(b)"
+            ],
+            [
+              "Judicial",
+              "Courts define the line between religion and secular activity",
+              "Shirur Mutt (1954); Bommai (1994)"
+            ],
+            [
+              "Political",
+              "Parties accuse each other of misusing religion",
+              "Section 123(3), Representation of the People Act"
+            ],
+            [
+              "Personal law",
+              "Separate family laws by religion; Article 44 is a Directive",
+              "Shah Bano (1985); Shayara Bano (2017)"
+            ],
+            [
+              "Institutional",
+              "State manages many Hindu temples; aids minority institutions",
+              "State endowment Acts; Article 30(2)"
+            ],
+            [
+              "Comparative",
+              "France bans conspicuous religious symbols in State schools; India accommodates",
+              "French law of 1905; 2004 law on symbols"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Western secularism",
+            "definition": "Strict separation: the State stays out of religion and religion out of the State."
+          },
+          "b": {
+            "term": "Indian secularism",
+            "definition": "Equal respect for all faiths; the State may intervene for reform and aid all evenly."
+          },
+          "difference": "Separation against principled engagement.",
+          "test": "If the State can open temples to all castes or fund minority schools, it is the Indian model.",
+          "common_error": "Equating secularism with atheism or with hostility to religion."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Constituent Assembly",
+              "1948-49",
+              "Chose not to insert 'secular' in 1950; K.T. Shah's amendment failed"
+            ],
+            [
+              "42nd Amendment",
+              "1976",
+              "'Socialist' and 'secular' added"
+            ],
+            [
+              "Kesavananda Bharati",
+              "1973",
+              "Secular character among basic features"
+            ],
+            [
+              "S.R. Bommai",
+              "1994",
+              "Religion cannot be mixed with State power"
+            ],
+            [
+              "Ismail Faruqui v. Union of India",
+              "1994",
+              "State may acquire places of worship for public purpose"
+            ],
+            [
+              "Aruna Roy v. Union of India",
+              "2002",
+              "Teaching about religions is not religious instruction"
+            ],
+            [
+              "Shayara Bano",
+              "2017",
+              "Instant triple talaq invalid"
+            ],
+            [
+              "Sabarimala judgment",
+              "2018",
+              "Entry of women upheld 4:1; review referred to a larger bench"
+            ],
+            [
+              "Balram Singh",
+              "2024",
+              "Challenge to the 1976 Preamble words rejected"
+            ],
+            [
+              "Rajeev Bhargava",
+              "1998",
+              "'Principled distance'"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Appeasement critique",
+              "text": "Critics say the State intervenes in the majority's institutions and laws while leaving minority personal laws alone ('pseudo-secularism')."
+            },
+            {
+              "label": "Majoritarian critique",
+              "text": "Others say State symbols and policy increasingly favour the majority faith and minorities feel insecure."
+            },
+            {
+              "label": "Anti-secular critique",
+              "text": "T.N. Madan and Ashis Nandy called secularism an imported idea ill-suited to a religious society; defenders reply that the Indian version is home-grown."
+            },
+            {
+              "label": "Essential practices",
+              "text": "Judges deciding theology; pending before a nine-judge bench."
+            },
+            {
+              "label": "Uniform civil code",
+              "text": "Equality argument against diversity and consent argument."
+            },
+            {
+              "label": "Temple control",
+              "text": "Demands to free Hindu temples from State boards, opposed by those who cite accountability and reform."
+            },
+            {
+              "label": "Dress and symbols",
+              "text": "Hijab in classrooms produced a split verdict in 2022."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Supreme Court, Bommai",
+              "text": "Secularism as a positive concept of equal treatment; misuse of religion by governments is unconstitutional."
+            },
+            {
+              "label": "Law Commission, 2018 Consultation Paper",
+              "text": "Reform each personal law for gender justice; a uniform code was 'neither necessary nor desirable at this stage'."
+            },
+            {
+              "label": "Courts",
+              "text": "A settled test to replace or refine essential practices, expected from the larger bench."
+            },
+            {
+              "label": "Election law",
+              "text": "Enforce section 123(3) as read in Abhiram Singh (2017)."
+            },
+            {
+              "label": "Education",
+              "text": "Teach about all religions, as Aruna Roy permits."
+            },
+            {
+              "label": "Fraternity",
+              "text": "Article 51A(e) as a civic duty."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "How does Indian secularism differ from the Western model? Is it under strain? (15 marks)",
+          "steps": [
+            "Intro: 'secular' in the Preamble (1976); basic structure (Bommai).",
+            "Western model: wall of separation (United States), laïcité (France); religion kept private.",
+            "Indian model: equal respect, group rights, State reform; Articles 25 to 30; principled distance.",
+            "Why different: deep religiosity, plural faiths, need to reform caste and gender practices.",
+            "Strains: three critiques (appeasement, majoritarian, anti-secular); essential practices; civil code; symbols.",
+            "Way forward: consistent principle of intervention, gender-just reform of all personal laws, election-law enforcement.",
+            "Conclusion: the model endures if the State applies one standard to every faith.",
+            "For 10 marks: a comparison table and two strains."
+          ],
+          "answer": "India chose engagement over separation; the model holds only when the State's distance from every religion is equal and principled."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Compare: Indian and Western secularism; wants models, articles, reasons."
+            },
+            {
+              "angle": "Critically examine: is secularism under threat; wants critiques from more than one side."
+            },
+            {
+              "angle": "Discuss: judiciary and religious freedom; wants essential practices and key cases."
+            },
+            {
+              "angle": "Analyse: uniform civil code and secularism; wants Article 44, cases, both positions."
+            },
+            {
+              "angle": "Comment: State regulation of religious institutions; wants Article 25(2) and the debate."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
