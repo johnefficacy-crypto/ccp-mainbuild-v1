@@ -220,6 +220,7 @@ REGISTRY: tuple[Entry, ...] = (
     Entry("user_exam_calibration", ("user_id",), DELETE, "profile"),
     Entry("user_exam_electives", ("user_id",), DELETE, "profile"),
     Entry("user_exam_goals", ("user_id",), DELETE, "profile"),
+    Entry("user_exam_target_dates", ("user_id",), DELETE, "profile"),
     Entry("user_recruitment_applications", ("user_id",), DELETE, "eligibility"),
     Entry("user_recruitment_feedback", ("user_id",), DELETE, "eligibility"),
     Entry("user_signal_events", ("user_id",), DELETE, "activity"),

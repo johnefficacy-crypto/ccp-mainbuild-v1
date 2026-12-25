@@ -74,7 +74,7 @@ def test_projection_from_the_last_28_days():
     )
     assert out == {
         "status": "projected", "finish_date": (TODAY + timedelta(days=35)).isoformat(),
-        "after_exam": False, "per_week": 2.0,
+        "after_exam": False, "per_week": 2.0, "needed_per_week": None,
     }
 
 
@@ -93,12 +93,28 @@ def test_projection_needs_two_weeks_of_activity():
     assert J.project_finish(first_activity=None, **kwargs)["status"] == "not_enough_data"
 
 
-def test_projection_past_the_exam_is_flagged():
-    out = J.project_finish(
-        first_study_days=[_d(2)], total_units=20, covered_units=1, first_activity=_d(30),
-        today=TODAY, exam_day=TODAY + timedelta(days=10),
-    )
-    assert out["status"] == "projected" and out["after_exam"] is True
+def _slow(exam_day, *, total=20):
+    # One unit in 28 days → 0.25 a week.
+    return J.project_finish(first_study_days=[_d(2)], total_units=total, covered_units=1,
+                            first_activity=_d(30), today=TODAY, exam_day=exam_day)
+
+
+def test_projection_past_the_exam_gives_the_pace_needed_not_a_date():
+    out = _slow(TODAY + timedelta(days=70))
+    assert out["status"] == "too_slow" and out["after_exam"] is True and out["finish_date"] is None
+    assert out["needed_per_week"] == 2  # 19 left over 10 weeks, rounded up
+    assert _slow(TODAY + timedelta(days=2))["needed_per_week"] == 19  # never more than what is left
+
+
+def test_projection_is_capped_at_24_months():
+    # 0.25 a week: 26 units left is exactly 728 days, 27 is 756.
+    assert _slow(None, total=27)["finish_date"] == (TODAY + timedelta(days=728)).isoformat()
+    capped = _slow(None, total=28)
+    assert capped["status"] == "too_slow" and capped["finish_date"] is None
+    assert capped["after_exam"] is False and capped["needed_per_week"] is None
+    # Finishing before a target that is itself over 2 years away is not "too late".
+    far = _slow(TODAY + timedelta(days=1000), total=28)
+    assert far["after_exam"] is False and far["finish_date"] is None
 
 
 def test_projection_done_when_nothing_is_left():
@@ -304,7 +320,7 @@ def _roadmap_for(exam_id: str) -> dict[str, Any]:
     return {"inputs": inputs, "groups": groups, "rollup": roadmap.exam_rollup(groups)}
 
 
-def _verdict(sb, user_id, *, today=None, exam=None):
+def _verdict(sb, user_id, *, today=None, exam=None, target=None):
     return {"status": "not_enough_data", "label": "Not enough data", "next_step": "x", "exam_name": exam["name"],
             "reasons": ["no_cutoff"], "mocks_used": 0, "cutoff": None, "note": "n", "avg_pct": None,
             "cutoff_pct": None, "gap_points": None, "days_left": None, "weakest_subject": None}
@@ -326,7 +342,12 @@ def world(monkeypatch):
 
     monkeypatch.setattr(J, "tracked_exams", lambda sb, uid: list(state["exams"]))
     monkeypatch.setattr(J.exam_availability, "build_availability", availability)
-    monkeypatch.setattr(J, "_exam_date", lambda sb, eid, today: (dates[eid], (dates[eid] - today).days))
+    state["source"] = "official"
+    state["learner"] = None
+    monkeypatch.setattr(J.learner_target, "resolve", lambda sb, uid, eid, *, today: {
+        "date": dates[eid], "date_source": state["source"], "days_left": (dates[eid] - today).days,
+        "target_phase_slug": None, "learner_date": state["learner"],
+    })
     monkeypatch.setattr(J, "_exam_roadmap", exam_roadmap)
     monkeypatch.setattr(J.cutoff_compare, "verdict", _verdict)
     monkeypatch.setattr(J, "_revision_rows", lambda sb, uid: [
@@ -380,6 +401,17 @@ def test_focus_detail_sections(world):
     assert [a["kind"] for a in focus["actions"]["items"]] == ["due_revision", "neglected_subject", "next_topic"]
     assert focus["verdict"]["available"] is True and focus["verdict"]["exam_name"] == "SBI PO"
     assert focus["trend"] == {"available": True, "mode": "full", "items": []}
+
+
+def test_the_date_source_reaches_the_card_pace_and_timeline(world):
+    world.update(source="estimate", learner=TODAY + timedelta(days=9))
+    out = _build()
+    card, focus = out["exams"]["items"][0], out["focus"]
+    assert card["date_source"] == focus["pace"]["date_source"] == focus["timeline"]["date_source"] == "estimate"
+    assert focus["target"] == {"exam_date": card["exam_date"], "days_left": 60, "date_source": "estimate",
+                               "learner_date": (TODAY + timedelta(days=9)).isoformat()}
+    assert focus["pace"]["status"] and len(focus["timeline"]["phases"]) == 5
+    assert out["clashes"] == []
 
 
 def test_a_non_primary_exam_has_no_plan_phases(world):
@@ -504,7 +536,7 @@ def test_cut_1_verdict_accepts_an_explicit_exam(monkeypatch):
         raise AssertionError("the target exam must not be resolved when one is given")
 
     monkeypatch.setattr(planner, "_resolve_target_exam", never)
-    monkeypatch.setattr(cutoff_compare, "_days_left", lambda sb, eid, today: (12, None))
+    monkeypatch.setattr(cutoff_compare, "_target", lambda sb, uid, eid, today: {"days_left": 12, "date_source": "official"})
     monkeypatch.setattr(cutoff_compare, "_full_mocks_for_exam", lambda sb, uid, eid: [])
     monkeypatch.setattr(cutoff_compare, "_phase_slugs", lambda sb, ids: {})
     monkeypatch.setattr(cutoff_compare, "learner_category", lambda sb, uid: None)

@@ -53,8 +53,8 @@ export function OnTrackVerdictView({ data }) {
             <dd className="font-semibold">{fmtNum(data.cutoff_pct)}%</dd>
           </div>
           <div>
-            <dt className="text-slate-500">Days left</dt>
-            <dd className="font-semibold">{fmtNum(data.days_left)}</dd>
+            <dt className="text-slate-500">{data.date_source === "estimate" ? "Time left" : "Days left"}</dt>
+            <dd className="font-semibold">{data.date_source === "estimate" ? data.time_left : fmtNum(data.days_left)}</dd>
           </div>
         </dl>
       ) : null}

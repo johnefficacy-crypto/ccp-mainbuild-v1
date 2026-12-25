@@ -26,9 +26,10 @@ generated against.
 from __future__ import annotations
 
 import logging
-from datetime import date
+from datetime import date, datetime
 from decimal import Decimal
 from typing import Any, Callable, Iterable
+from zoneinfo import ZoneInfo
 
 from app.eligibility.engine import _canonical_category
 from app.exam_intelligence.competition import (
@@ -38,9 +39,12 @@ from app.exam_intelligence.competition import (
     _load_metrics,
     _load_phases,
 )
+from app.study_os import learner_target
 from app.study_os.mock_trend_mode import MODE_FULL, attempt_mode, effective_mode
 
 logger = logging.getLogger(__name__)
+
+IST = ZoneInfo("Asia/Kolkata")
 
 GENERAL = "general"
 GENERAL_LABEL = "UR/General"
@@ -331,10 +335,20 @@ def _fmt(points: float) -> str:
     return f"{value} point" if value == 1 else f"{value} points"
 
 
+def time_left(days_left: int | None, date_source: str | None) -> str | None:
+    """Days left; for an estimated date (JOURNEY-2) months only, marked so."""
+    if days_left is None:
+        return None
+    if date_source != learner_target.ESTIMATE:
+        return _plural(days_left, "day")
+    months = round(days_left / 30.44)
+    return f"about {_plural(months, 'month')} (estimated)" if months else "under a month (estimated)"
+
+
 def next_step(status: str, gap: float | None, days_left: int | None, weak: str | None,
-              reasons: list[str], mocks_found: int) -> str:
+              reasons: list[str], mocks_found: int, date_source: str | None = None) -> str:
     focus = f"your weakest subject ({weak})" if weak else "your weakest subject"
-    days = _plural(days_left, "day") if days_left is not None else None
+    days = time_left(days_left, date_source)
     if status == ON_TRACK:
         tail = f" and keep {weak} sharp" if weak else ""
         return (f"On track: about {_fmt(gap)} above the last cutoff with {days} left — "
@@ -356,13 +370,10 @@ def next_step(status: str, gap: float | None, days_left: int | None, weak: str |
     return "Not enough data: no published cutoff for this exam yet — keep tracking your full-mock scores."
 
 
-def _days_left(sb: Any, exam_id: str, today: date | None) -> tuple[int | None, str | None]:
-    """``(days_left, target_phase_slug)`` from the existing target-window resolver."""
-    from app.study_os.exam_target_window import resolve_exam_target_window
-
-    window = _safe(lambda: resolve_exam_target_window(sb, exam_id=exam_id, today=today), default=None) or {}
-    days = window.get("days_remaining")
-    return days if isinstance(days, int) and days >= 0 else None, window.get("target_phase_slug")
+def _target(sb: Any, user_id: str, exam_id: str, today: date | None) -> dict[str, Any]:
+    """The learner's target date for the exam: official, their own or estimated."""
+    day = today or datetime.now(IST).date()
+    return _safe(lambda: learner_target.resolve(sb, user_id, exam_id, today=day), default=None) or {}
 
 
 def _full_mocks_for_exam(sb: Any, user_id: str, exam_id: str) -> list[dict[str, Any]]:
@@ -385,12 +396,15 @@ def _full_mocks_for_exam(sb: Any, user_id: str, exam_id: str) -> list[dict[str, 
 
 
 def verdict(
-    sb: Any, user_id: str, *, today: date | None = None, exam: dict[str, Any] | None = None
+    sb: Any, user_id: str, *, today: date | None = None, exam: dict[str, Any] | None = None,
+    target: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     """The learner's one "on track?" verdict. Deterministic; never AI.
 
     ``exam`` (an ``exams`` row with ``id`` and ``name``) asks for the same
     verdict on another tracked exam (JOURNEY-1); omitted, it is the target exam.
+    ``target`` is that exam's ``learner_target.resolve`` result when the caller
+    already has it.
     """
     from app.study_os.planner import _resolve_target_exam
 
@@ -398,14 +412,15 @@ def verdict(
     if exam is None:
         exam = _safe(lambda: _resolve_target_exam(sb, user_id), default=None) or {}
     exam_id = exam.get("id")
-    days_left = None
-    target_phase_slug = None
+    days_left = date_source = target_phase_slug = None
     mocks: list[dict[str, Any]] = []
     cutoff = None
     if not exam_id:
         reasons.append("no_target_exam")
     else:
-        days_left, target_phase_slug = _days_left(sb, exam_id, today)
+        target = target if target is not None else _target(sb, user_id, exam_id, today)
+        days_left, date_source = target.get("days_left"), target.get("date_source")
+        target_phase_slug = target.get("target_phase_slug")
         if days_left is None:
             reasons.append("no_target_date")
         all_mocks = _full_mocks_for_exam(sb, user_id, exam_id)
@@ -446,7 +461,9 @@ def verdict(
         "cutoff_pct": cutoff_pct,
         "gap_points": gap,
         "days_left": days_left,
-        "next_step": next_step(status, gap, days_left, weak, reasons, len(mocks)),
+        "date_source": date_source,
+        "time_left": time_left(days_left, date_source),
+        "next_step": next_step(status, gap, days_left, weak, reasons, len(mocks), date_source),
         "reasons": reasons,
         "mocks_used": len(mocks),
         "weakest_subject": weak,

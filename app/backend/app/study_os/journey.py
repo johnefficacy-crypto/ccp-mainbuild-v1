@@ -4,7 +4,7 @@ Read-only and derived at read time; nothing here writes and no state is
 stored. It composes what already exists rather than rebuilding it:
 
     syllabus     ``roadmap`` (universe, states, pct_covered / pct_mastered)
-    exam date    ``exam_target_window.resolve_exam_target_window``
+    exam date    ``learner_target.resolve`` (official, learner's own or estimate)
     verdict      ``cutoff_compare.verdict`` (CUT-1)
     trend        ``mock_trend_mode.trend_items`` (TREND-1)
     phases       ``plan_timeline._build_phase_bands`` (the planner's bands)
@@ -20,8 +20,10 @@ FORMULAS (locked, JOURNEY-1)
     Projection   rate = units first studied in the last 28 days / 4 (per week).
                  finish = today + ceil(remaining units / rate × 7) days.
                  "Not enough data yet" with under 14 days since the first
-                 activity, or a zero rate. A finish after the exam date is
-                 flagged ``after_exam``. Units are the roadmap's countable
+                 activity, or a zero rate. A finish after the target date, or
+                 more than 24 months away, is ``too_slow``: no date is given,
+                 only the units a week needed to finish by the target
+                 (JOURNEY-2, D4). Units are the roadmap's countable
                  units (``roadmap.macro_units``).
     Revision     A topic's revision count = the number of practice / revision
                  days after its first-study day, each at least
@@ -51,9 +53,8 @@ from zoneinfo import ZoneInfo
 
 from cachetools import TTLCache
 
-from app.study_os import cutoff_compare, exam_availability, roadmap, shared_core
+from app.study_os import cutoff_compare, exam_availability, learner_target, roadmap, shared_core
 from app.study_os import roadmap_thresholds as T
-from app.study_os.exam_target_window import resolve_exam_target_window
 from app.study_os.mock_trend_mode import MODE_FULL, trend_items
 from app.study_os.plan_timeline import _build_phase_bands
 
@@ -64,6 +65,7 @@ IST = ZoneInfo("Asia/Kolkata")
 PACE_BAND_POINTS = 5.0
 PROJECTION_WINDOW_DAYS = 28
 MIN_ACTIVITY_DAYS = 14
+PROJECTION_MAX_YEARS = 2
 NEGLECTED_AFTER_DAYS = 21
 CLASH_WITHIN_DAYS = 21
 MOCK_GAP_DAYS = 14
@@ -87,6 +89,12 @@ UNAVAILABLE: dict[str, Any] = {"available": False}
 def clear_cache() -> None:
     with _cache_lock:
         _cache.clear()
+
+
+def clear_user_cache(user_id: str) -> None:
+    with _cache_lock:
+        for key in [k for k in _cache if k[0] == str(user_id)]:
+            _cache.pop(key, None)
 
 
 # ─── pure helpers ───────────────────────────────────────────────────────────
@@ -137,21 +145,30 @@ def project_finish(
     today: date,
     exam_day: date | None,
 ) -> dict[str, Any]:
-    """Projected syllabus finish at the last 28 days' pace."""
+    """Projected syllabus finish at the last 28 days' pace. A finish after the
+    target or beyond PROJECTION_MAX_YEARS is never given as a date."""
+    empty = {"finish_date": None, "after_exam": False, "per_week": None, "needed_per_week": None}
     remaining = max(total_units - covered_units, 0)
     if total_units and remaining == 0:
-        return {"status": "done", "finish_date": None, "after_exam": False, "per_week": None}
+        return {"status": "done", **empty}
     since = today - timedelta(days=PROJECTION_WINDOW_DAYS)
     recent = sum(1 for d in first_study_days if since < d <= today)
     per_week = recent / (PROJECTION_WINDOW_DAYS / 7)
     if first_activity is None or (today - first_activity).days < MIN_ACTIVITY_DAYS or per_week <= 0:
-        return {"status": "not_enough_data", "finish_date": None, "after_exam": False, "per_week": None}
+        return {"status": "not_enough_data", **empty}
     finish = today + timedelta(days=math.ceil(remaining / per_week * 7))
+    after_exam = bool(exam_day and finish > exam_day)
+    too_slow = after_exam or finish > learner_target.add_years(today, PROJECTION_MAX_YEARS)
+    needed = None
+    if after_exam:
+        # Under a week to go, the whole remainder is this week's.
+        needed = math.ceil(remaining / max((exam_day - today).days / 7, 1))
     return {
-        "status": "projected",
-        "finish_date": finish.isoformat(),
-        "after_exam": bool(exam_day and finish > exam_day),
+        "status": "too_slow" if too_slow else "projected",
+        "finish_date": None if too_slow else finish.isoformat(),
+        "after_exam": after_exam,
         "per_week": round(per_week, 1),
+        "needed_per_week": needed,
     }
 
 
@@ -193,8 +210,12 @@ def round_label(n: int | None) -> str:
 
 
 def clashes(cards: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    """Pairs of tracked exams whose dates fall within CLASH_WITHIN_DAYS."""
-    dated = [(c, date.fromisoformat(c["exam_date"])) for c in cards if c.get("exam_date")]
+    """Pairs of tracked exams whose dates fall within CLASH_WITHIN_DAYS. An
+    estimated date is only good to the month, so it never makes a clash."""
+    dated = [
+        (c, date.fromisoformat(c["exam_date"])) for c in cards
+        if c.get("exam_date") and c.get("date_source") != learner_target.ESTIMATE
+    ]
     out = []
     for i, (a, da) in enumerate(dated):
         for b, db in dated[i + 1:]:
@@ -260,7 +281,7 @@ def next_actions(
         s = neglected[0]
         out.append({
             "kind": "neglected_subject", "name": s["name"], "group_key": s["group_key"],
-            "days": s.get("days_since_touched"),
+            "days": s.get("days_since_touched"), "started": s.get("round") is not None,
         })
     if weak_topics:
         w = weak_topics[0]
@@ -442,14 +463,6 @@ def tracked_exams(sb: Any, user_id: str) -> list[dict[str, Any]]:
     ]
 
 
-def _exam_date(sb: Any, exam_id: str, today: date) -> tuple[date | None, int | None]:
-    window = resolve_exam_target_window(sb, exam_id=exam_id, today=today) or {}
-    day = india_day(window.get("target_date"))
-    if day is None or day < today:
-        return None, None
-    return day, (day - today).days
-
-
 def _active_plan(sb: Any, user_id: str) -> dict[str, Any] | None:
     rows = _rows(lambda: sb.table("study_plans").select("id, exam_id, start_date, end_date, created_at")
                  .eq("user_id", user_id).eq("status", "active")
@@ -512,16 +525,22 @@ def _card(
         "exam_id": exam_id, "slug": exam.get("slug"), "name": exam.get("name"),
         "is_primary": bool(exam.get("is_primary")),
         "planner_ready": False, "has_pyqs": False, "has_mocks": False,
-        "exam_date": None, "days_left": None,
+        "exam_date": None, "days_left": None, "date_source": None, "learner_date": None,
         "pct_covered": None, "pct_mastered": None, "verdict": None,
     }
     avail = exam_availability.build_availability(
         sb, exam.get("slug") or "", locked_counts=locked_counts, is_planner_ready=is_planner_ready
     )
     card.update({k: bool(avail.get(k)) for k in ("planner_ready", "has_pyqs", "has_mocks")})
+    target = None
     try:
-        day, left = _exam_date(sb, exam_id, today)
-        card["exam_date"], card["days_left"] = (day.isoformat() if day else None), left
+        target = learner_target.resolve(sb, user_id, exam_id, today=today)
+        card.update({
+            "exam_date": target["date"].isoformat() if target["date"] else None,
+            "days_left": target["days_left"],
+            "date_source": target["date_source"],
+            "learner_date": target["learner_date"].isoformat() if target["learner_date"] else None,
+        })
     except Exception:  # noqa: BLE001
         logger.exception("journey exam date failed for %s", exam_id)
     if card["planner_ready"]:
@@ -532,7 +551,7 @@ def _card(
         except Exception:  # noqa: BLE001
             logger.exception("journey roadmap failed for %s", exam_id)
     try:
-        v = cutoff_compare.verdict(sb, user_id, today=today, exam=exam)
+        v = cutoff_compare.verdict(sb, user_id, today=today, exam=exam, target=target)
         card["verdict"] = {"status": v["status"], "label": v["label"]}
         card["_verdict"] = v
     except Exception:  # noqa: BLE001
@@ -584,7 +603,10 @@ def _focus_detail(
 ) -> dict[str, Any]:
     exam_id = card["exam_id"]
     exam_day = date.fromisoformat(card["exam_date"]) if card.get("exam_date") else None
-    detail: dict[str, Any] = {"exam_id": exam_id, "slug": card["slug"], "name": card["name"]}
+    detail: dict[str, Any] = {
+        "exam_id": exam_id, "slug": card["slug"], "name": card["name"],
+        "target": {k: card.get(k) for k in ("exam_date", "days_left", "date_source", "learner_date")},
+    }
 
     shared: dict[str, Any] = {}
 
@@ -613,6 +635,7 @@ def _focus_detail(
         dated, covered, total = unit_first_days(rm["groups"], c["first"])
         out: dict[str, Any] = {
             "available": True,
+            "date_source": card.get("date_source"),
             "pct_covered": rm["rollup"]["pct_covered"],
             "pct_time": None, "status": None, "label": None,
             "projection": project_finish(
@@ -653,6 +676,7 @@ def _focus_detail(
             "start": c["start"].isoformat() if c["start"] else None,
             "today": today.isoformat(),
             "exam_date": card.get("exam_date"),
+            "date_source": card.get("date_source"),
             "phases": phases,
             "milestones": {
                 "mocks_taken": len(exam_mocks),

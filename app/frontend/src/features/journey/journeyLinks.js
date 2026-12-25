@@ -25,6 +25,12 @@ export function topicHref(topicId) {
 
 const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
 
+function neglectedLabel({ name, days, started }) {
+  if (days) return `Pick up ${name} — untouched for ${plural(days, "day")}`;
+  // Studied, but with no dated activity to count from.
+  return started ? `Pick up ${name}` : `Start ${name} — not started`;
+}
+
 // One server action → { label, to }. Unknown kinds give null and are skipped.
 export function actionLink(action) {
   switch (action?.kind) {
@@ -32,9 +38,7 @@ export function actionLink(action) {
       return { label: `Revise ${plural(action.count, "item")} due today`, to: REVISION_PATH };
     case "neglected_subject":
       return {
-        label: action.days
-          ? `Pick up ${action.name} — untouched for ${action.days} days`
-          : `Start ${action.name}`,
+        label: neglectedLabel(action),
         to: roadmapSubjectHref(action.group_key),
       };
     case "weak_topics":
@@ -68,6 +72,24 @@ export function formatDay(iso) {
   const d = new Date(`${iso}T00:00:00`);
   if (Number.isNaN(d.getTime())) return iso;
   return d.toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
+}
+
+export function formatMonth(iso) {
+  if (!iso) return "";
+  const d = new Date(`${iso}T00:00:00`);
+  if (Number.isNaN(d.getTime())) return iso;
+  return d.toLocaleDateString("en-IN", { month: "short", year: "numeric" });
+}
+
+// JOURNEY-2: where a target date came from. An estimate is good to the month
+// only, so its day is never shown.
+export const isEstimate = (t) => t?.date_source === "estimate";
+
+export const estimateText = (iso) => `Expected around ${formatMonth(iso)} — based on past years (estimate)`;
+
+export function rangeText(start, end, estimated) {
+  const fmt = estimated ? formatMonth : formatDay;
+  return fmt(start) === fmt(end) ? fmt(start) : `${fmt(start)} – ${fmt(end)}`;
 }
 
 export const pct = (v) => (typeof v === "number" ? `${Math.round(v)}%` : "—");

@@ -4,7 +4,8 @@
  * One read (GET /api/study/journey) answers four questions for the focused
  * exam — will I finish the syllabus, where am I, how many times have I
  * revised, what have I neglected — and shows a card for every tracked exam.
- * Read-only: every action is a link to a screen that already exists.
+ * Every action is a link to a screen that already exists; the one thing
+ * saved here is the learner's own target date (JOURNEY-2).
  */
 import React, { Suspense, lazy } from "react";
 import PropTypes from "prop-types";
@@ -14,6 +15,7 @@ import { PLAN_PATH } from "../../features/journey/journeyLinks";
 import { worksTodayLinks } from "../../features/study/components/ExamNotReady";
 import { OnTrackVerdictView } from "../../features/on-track/OnTrackCard";
 import ExamStrip from "./components/journey/ExamStrip";
+import TargetDate from "./components/journey/TargetDate";
 import PaceBar from "./components/journey/PaceBar";
 import JourneyTimeline from "./components/journey/JourneyTimeline";
 import SubjectTable from "./components/journey/SubjectTable";
@@ -56,7 +58,7 @@ function NotReady({ card }) {
 }
 NotReady.propTypes = { card: PropTypes.object.isRequired };
 
-export function JourneyView({ data, onFocus }) {
+export function JourneyView({ data, onFocus, onChanged }) {
   const exams = data.exams?.available ? data.exams.items || [] : [];
   const focus = data.focus;
   if (!data.exams?.available) {
@@ -88,6 +90,9 @@ export function JourneyView({ data, onFocus }) {
       ))}
       <SharedTopics shared={data.shared} />
       <h3 className="font-heading text-lg font-semibold" data-testid="journey-focus-name">{focus.name}</h3>
+      {focus.target ? (
+        <TargetDate key={focus.exam_id} examId={focus.exam_id} target={focus.target} today={data.today} onSaved={onChanged} />
+      ) : null}
       {!focus.planner_ready ? <NotReady card={card} /> : null}
       {focus.planner_ready ? (
         <>
@@ -120,7 +125,7 @@ export function JourneyView({ data, onFocus }) {
     </div>
   );
 }
-JourneyView.propTypes = { data: PropTypes.object.isRequired, onFocus: PropTypes.func.isRequired };
+JourneyView.propTypes = { data: PropTypes.object.isRequired, onFocus: PropTypes.func.isRequired, onChanged: PropTypes.func };
 
 export default function Journey() {
   const [params, setParams] = useSearchParams();
@@ -141,7 +146,7 @@ export default function Journey() {
           </button>
         </div>
       ) : null}
-      {data && status !== "error" ? <JourneyView data={data} onFocus={onFocus} /> : null}
+      {data && status !== "error" ? <JourneyView data={data} onFocus={onFocus} onChanged={retry} /> : null}
     </section>
   );
 }

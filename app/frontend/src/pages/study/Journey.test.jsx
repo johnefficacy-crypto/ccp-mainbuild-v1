@@ -10,7 +10,7 @@ jest.mock("../../shared/config/env", () => ({
   SUBSCRIPTIONS_ENABLED: false,
   default: { BACKEND_URL: "http://localhost" },
 }));
-jest.mock("../../lib/api", () => ({ api: { get: jest.fn() } }));
+jest.mock("../../lib/api", () => ({ api: { get: jest.fn(), put: jest.fn(), delete: jest.fn() } }));
 jest.mock("../../features/study/hooks/useExamAvailability", () => () => ({ status: "ready", data: null }));
 jest.mock("../../features/study/hooks/useSwitchPrimaryExam", () => () => ({}));
 jest.mock("./components/reports/ScoreTrendChart", () => ({
@@ -23,6 +23,7 @@ import { api } from "../../lib/api";
 import Journey, { JourneyView, clashText } from "./Journey";
 import { actionLink } from "../../features/journey/journeyLinks";
 import { projectionText } from "./components/journey/PaceBar";
+import { formatTimeUsed } from "./components/reports/shared/TooltipFormatter";
 /* eslint-enable import/first */
 
 const card = (slug, name, extra = {}) => ({
@@ -85,7 +86,7 @@ const RBI = card("rbi-grade-b", "RBI Grade B", { planner_ready: false, pct_cover
 const view = (data, onFocus = jest.fn()) =>
   render(<MemoryRouter><JourneyView data={data} onFocus={onFocus} /></MemoryRouter>);
 
-beforeEach(() => api.get.mockReset());
+beforeEach(() => [api.get, api.put, api.delete].forEach((m) => m.mockReset()));
 
 test("the strip with one exam: one card, no shared panel, no clash, no Pro tile", () => {
   view(payload({ exams: [SBI], focusOf: focus("sbi-po", "SBI PO") }));
@@ -150,14 +151,17 @@ test.each([
   expect(screen.getByTestId("journey-pace-time")).toHaveTextContent("50%");
 });
 
-test("the projection never shows a date past the exam without saying so", () => {
-  expect(projectionText({ status: "projected", finish_date: "2027-02-01", after_exam: true })).toMatch(/after your exam\.$/);
-  expect(projectionText({ status: "projected", finish_date: "2026-12-01", after_exam: false })).not.toMatch(/after your exam/);
+test("a finish past the exam or over 2 years out is a message, never a date", () => {
+  const late = { status: "too_slow", finish_date: null, after_exam: true, per_week: 0.5, needed_per_week: 7 };
+  expect(projectionText(late)).toBe("At this pace you won't finish before the exam — about 7 topics/week needed.");
+  expect(projectionText({ ...late, needed_per_week: 1 })).toMatch(/about 1 topic\/week needed/);
+  expect(projectionText({ ...late, after_exam: false, needed_per_week: null })).toBe("At this pace the syllabus takes more than 2 years.");
+  expect(projectionText({ status: "projected", finish_date: "2026-12-01" })).toMatch(/finish the syllabus on 1 Dec 2026\.$/);
   expect(projectionText({ status: "not_enough_data" })).toBe("Not enough data yet to project a finish date.");
   const f = focus("sbi-po", "SBI PO");
-  f.pace.projection = { status: "projected", finish_date: "2027-02-01", after_exam: true };
+  f.pace.projection = late;
   view(payload({ exams: [SBI], focusOf: f }));
-  expect(screen.getByTestId("journey-projection")).toHaveTextContent("after your exam");
+  expect(screen.getByTestId("journey-projection")).toHaveTextContent("won't finish before the exam");
 });
 
 test("the timeline with phases marks where you are", () => {
@@ -281,4 +285,92 @@ test("load failure offers a retry; no tracked exam points to the Plan page", asy
 
 test("clash text for the same day", () => {
   expect(clashText({ exams: ["A", "B"], days_apart: 0 })).toBe("A and B are on the same day. Your plan follows your primary exam.");
+});
+
+// ─── JOURNEY-2: estimate, own target date, official replacement ─────────────
+
+function withTarget(target) {
+  const f = focus("rbi-grade-b", "RBI Grade B", { target });
+  Object.assign(f.timeline, { exam_date: target.exam_date, date_source: target.date_source });
+  f.pace.date_source = target.date_source;
+  return payload({ exams: [card("rbi-grade-b", "RBI Grade B", target)], focusOf: f });
+}
+
+const ESTIMATED = { exam_date: "2027-10-17", days_left: 340, date_source: "estimate", learner_date: null };
+const OWN = { exam_date: "2027-08-01", days_left: 263, date_source: "learner", learner_date: "2027-08-01" };
+const REPLACED = { exam_date: "2027-10-12", days_left: 335, date_source: "official", learner_date: "2027-08-01" };
+
+test("an estimate is a month marked as an estimate, never a day or a day count", () => {
+  view(withTarget(ESTIMATED));
+  const text = "Expected around Oct 2027 — based on past years (estimate)";
+  expect(screen.getByTestId("journey-target-text")).toHaveTextContent(text);
+  expect(screen.getByTestId("journey-card-date-rbi-grade-b")).toHaveTextContent(text);
+  expect(screen.getByTestId("journey-stop-exam")).toHaveTextContent("Around Oct 2027 (estimated)");
+  expect(screen.getByTestId("journey-stop-phase-Coverage")).toHaveTextContent("Nov 2026");
+  expect(screen.getByTestId("journey-phases-estimated")).toBeInTheDocument();
+  expect(screen.getByTestId("journey-pace-label")).toHaveTextContent("Behind (estimated)");
+  const page = screen.getByTestId("journey-strip").parentElement;
+  expect(page).not.toHaveTextContent("17 Oct 2027");
+  expect(page).not.toHaveTextContent("340");
+});
+
+test("the learner sets a target date, and the page re-reads", async () => {
+  api.get.mockResolvedValueOnce(withTarget(ESTIMATED)).mockResolvedValueOnce(withTarget(OWN));
+  api.put.mockResolvedValueOnce({});
+  render(<MemoryRouter><Journey /></MemoryRouter>);
+  fireEvent.click(await screen.findByTestId("journey-target-open"));
+  const input = screen.getByLabelText("My target date");
+  expect(input).toHaveAttribute("min", "2026-11-12");
+  expect(input).toHaveAttribute("max", "2029-11-11");
+  fireEvent.change(input, { target: { value: "2027-08-01" } });
+  fireEvent.click(screen.getByTestId("journey-target-save"));
+  await waitFor(() => expect(screen.getByTestId("journey-target-text")).toHaveTextContent("Your target date: 1 Aug 2027"));
+  expect(api.put).toHaveBeenCalledWith("/api/study/journey/e-rbi-grade-b/target-date", { target_date: "2027-08-01" });
+  expect(screen.queryByTestId("journey-target-form")).toBeNull();
+  expect(screen.getByTestId("journey-stop-exam")).toHaveTextContent("1 Aug 2027 (your target)");
+  expect(screen.queryByTestId("journey-phases-estimated")).toBeNull();
+});
+
+test("the learner clears their target date", async () => {
+  api.get.mockResolvedValueOnce(withTarget(OWN)).mockResolvedValueOnce(withTarget(ESTIMATED));
+  api.delete.mockResolvedValueOnce({});
+  render(<MemoryRouter><Journey /></MemoryRouter>);
+  fireEvent.click(await screen.findByTestId("journey-target-clear"));
+  await waitFor(() => expect(screen.getByTestId("journey-target-text")).toHaveTextContent("Expected around"));
+  expect(api.delete).toHaveBeenCalledWith("/api/study/journey/e-rbi-grade-b/target-date");
+});
+
+test("a refused date says why and keeps the form open", async () => {
+  api.put.mockRejectedValueOnce({ status: 422, detail: { message: "Choose a date within the next 3 years." } });
+  view(withTarget(ESTIMATED));
+  fireEvent.click(screen.getByTestId("journey-target-open"));
+  fireEvent.change(screen.getByTestId("journey-target-input"), { target: { value: "2029-01-01" } });
+  fireEvent.click(screen.getByTestId("journey-target-save"));
+  expect(await screen.findByTestId("journey-target-error")).toHaveTextContent("Choose a date within the next 3 years.");
+  expect(screen.getByTestId("journey-target-form")).toBeInTheDocument();
+});
+
+test("an official date replaces the learner's target and says so", () => {
+  const { unmount } = view(withTarget(REPLACED));
+  expect(screen.getByTestId("journey-target-replaced")).toHaveTextContent(
+    "Official date announced: 12 Oct 2027 — your target was replaced.",
+  );
+  expect(screen.queryByTestId("journey-target-open")).toBeNull();
+  unmount();
+  view(withTarget({ ...REPLACED, learner_date: null }));
+  expect(screen.queryByTestId("journey-target-replaced")).toBeNull();
+  expect(screen.getByTestId("journey-target-text")).toHaveTextContent("Exam date: 12 Oct 2027");
+});
+
+test("a neglected subject shows its days, or that it is not started", () => {
+  const label = (extra) => actionLink({ kind: "neglected_subject", name: "Economy", group_key: "eco", ...extra }).label;
+  expect(label({ days: 30, started: true })).toBe("Pick up Economy — untouched for 30 days");
+  expect(label({ days: null, started: false })).toBe("Start Economy — not started");
+  expect(label({ days: null, started: true })).toBe("Pick up Economy");
+});
+
+test("an attempt with no recorded time shows a dash", () => {
+  expect(formatTimeUsed(0)).toBe("—");
+  expect(formatTimeUsed(undefined)).toBe("—");
+  expect(formatTimeUsed(125)).toBe("2m 5s");
 });
