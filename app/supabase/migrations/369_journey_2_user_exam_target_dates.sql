@@ -1,4 +1,4 @@
--- 368_journey_2_user_exam_target_dates.sql
+-- 369_journey_2_user_exam_target_dates.sql
 -- JOURNEY-2 — the learner's own target date, one per learner per exam.
 --
 -- Used by "My preparation" and the on-track verdict when the exam has no
