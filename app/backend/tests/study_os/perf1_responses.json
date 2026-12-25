@@ -1,0 +1,274 @@
+{
+ "roadmap": {
+  "status": 200,
+  "body": {
+   "exam_id": "11111111-1111-1111-1111-111111111111",
+   "thresholds": {
+    "weak_below": 50.0,
+    "mastered_at": 75.0,
+    "min_attempts": 2,
+    "revise_after_days": 14
+   },
+   "rollup": {
+    "pct_covered": 100.0,
+    "pct_mastered": 0.0
+   },
+   "subjects": [
+    {
+     "group_key": "section:gs",
+     "group_type": "section",
+     "group_label": "gs",
+     "subject_id": "sub-gs",
+     "name": "gs",
+     "rollup": {
+      "not_started": 0,
+      "studied": 2,
+      "mastered": 0,
+      "weak_count": 0,
+      "revise_count": 0,
+      "pct_mastered": 0.0,
+      "pct_covered": 100.0
+     },
+     "macros": [
+      {
+       "topic_id": "aaaaaaaa-0000-0000-0000-000000000001",
+       "name": "Puzzles",
+       "level": "topic",
+       "state": "studied",
+       "studied": true,
+       "studied_sources": [
+        "task"
+       ],
+       "self_marked": false,
+       "score": 82.0,
+       "attempts": 0,
+       "last_practiced": null,
+       "weak": false,
+       "revise": false,
+       "history": [],
+       "completed_tasks": 1,
+       "children": [
+        {
+         "topic_id": "aaaaaaaa-0000-0000-0000-000000000002",
+         "name": "Seating",
+         "level": "microtopic",
+         "state": "studied",
+         "studied": true,
+         "studied_sources": [
+          "pyq"
+         ],
+         "self_marked": false,
+         "completed_tasks": 0,
+         "is_high_yield": false,
+         "predictability_band": null,
+         "children": [
+          {
+           "topic_id": "aaaaaaaa-0000-0000-0000-000000000003",
+           "name": "Circular seating",
+           "level": "concept",
+           "state": "studied",
+           "studied": true,
+           "studied_sources": [
+            "mock"
+           ],
+           "self_marked": false,
+           "completed_tasks": 0,
+           "is_high_yield": false,
+           "predictability_band": null,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "subject_id": "sub-gs"
+      },
+      {
+       "topic_id": "aaaaaaaa-0000-0000-0000-000000000004",
+       "name": "Syllogism",
+       "level": "topic",
+       "state": "studied",
+       "studied": true,
+       "studied_sources": [
+        "mock",
+        "self"
+       ],
+       "self_marked": true,
+       "score": 35.0,
+       "attempts": 0,
+       "last_practiced": null,
+       "weak": false,
+       "revise": false,
+       "history": [],
+       "completed_tasks": 0,
+       "children": [],
+       "subject_id": "sub-gs"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "note_macro": {
+  "status": 200,
+  "body": {
+   "exam_id": "11111111-1111-1111-1111-111111111111",
+   "topic": {
+    "id": "aaaaaaaa-0000-0000-0000-000000000001",
+    "name": "Puzzles",
+    "level": "topic",
+    "parent": null,
+    "subject": {
+     "id": "sub-gs",
+     "name": "Reasoning"
+    },
+    "children": [
+     {
+      "id": "aaaaaaaa-0000-0000-0000-000000000002",
+      "name": "Seating",
+      "level": "microtopic"
+     }
+    ]
+   },
+   "state": {
+    "kind": "macro",
+    "state": "studied",
+    "weak": false,
+    "revise": false,
+    "score": 82.0,
+    "attempts": 0,
+    "last_practiced": null
+   },
+   "view": "learn",
+   "views_available": [],
+   "notes": [],
+   "practice": {
+    "kind": "none",
+    "reason": "not_practicable"
+   }
+  }
+ },
+ "note_micro": {
+  "status": 200,
+  "body": {
+   "exam_id": "11111111-1111-1111-1111-111111111111",
+   "topic": {
+    "id": "aaaaaaaa-0000-0000-0000-000000000002",
+    "name": "Seating",
+    "level": "microtopic",
+    "parent": {
+     "id": "aaaaaaaa-0000-0000-0000-000000000001",
+     "name": "Puzzles"
+    },
+    "subject": {
+     "id": "sub-gs",
+     "name": "Reasoning"
+    },
+    "children": [
+     {
+      "id": "aaaaaaaa-0000-0000-0000-000000000003",
+      "name": "Circular seating",
+      "level": "concept"
+     }
+    ]
+   },
+   "state": {
+    "kind": "micro",
+    "state": "studied",
+    "completed_tasks": 0
+   },
+   "view": "learn",
+   "views_available": [],
+   "notes": [],
+   "practice": {
+    "kind": "none",
+    "reason": "not_practicable"
+   }
+  }
+ },
+ "note_out_of_plan": {
+  "status": 404,
+  "body": {
+   "detail": {
+    "reason": "topic_not_in_plan_coverage"
+   }
+  }
+ },
+ "subjects": {
+  "status": 200,
+  "body": {
+   "items": [
+    {
+     "subject_id": "sub-gs",
+     "subject": "Reasoning",
+     "progress": 58,
+     "trend": "flat",
+     "weak_count": 1,
+     "locked_topics": 3,
+     "group_key": "section:gs",
+     "group_type": "section",
+     "group_label": "gs",
+     "practice": {
+      "available": false,
+      "modes": []
+     }
+    }
+   ],
+   "count": 1
+  }
+ },
+ "subject_topics": {
+  "status": 200,
+  "body": {
+   "subject_id": "sub-gs",
+   "subject": "Reasoning",
+   "subject_group": null,
+   "exam_id": "11111111-1111-1111-1111-111111111111",
+   "trust_status": "locked",
+   "topics": [
+    {
+     "topic_id": "aaaaaaaa-0000-0000-0000-000000000004",
+     "name": "Syllogism",
+     "slug": null,
+     "level": "topic",
+     "parent_topic_id": null,
+     "evidence_count": 1,
+     "is_rollup_zero_evidence": false,
+     "coverage": {
+      "exam_priority_score": 70.0,
+      "is_high_yield": false
+     },
+     "children": []
+    },
+    {
+     "topic_id": "aaaaaaaa-0000-0000-0000-000000000001",
+     "name": "Puzzles",
+     "slug": null,
+     "level": "topic",
+     "parent_topic_id": null,
+     "evidence_count": 0,
+     "is_rollup_zero_evidence": true,
+     "coverage": {
+      "exam_priority_score": 70.0,
+      "is_high_yield": false
+     },
+     "children": [
+      {
+       "topic_id": "aaaaaaaa-0000-0000-0000-000000000002",
+       "name": "Seating",
+       "slug": null,
+       "level": "microtopic",
+       "parent_topic_id": "aaaaaaaa-0000-0000-0000-000000000001",
+       "evidence_count": 2,
+       "is_rollup_zero_evidence": false,
+       "coverage": {
+        "exam_priority_score": 70.0,
+        "is_high_yield": false
+       },
+       "children": []
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

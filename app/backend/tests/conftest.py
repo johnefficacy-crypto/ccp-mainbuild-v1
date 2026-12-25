@@ -85,6 +85,16 @@ def _reset_planner_cache():
 
 
 @pytest.fixture(autouse=True)
+def _reset_learner_cache():
+    """PERF-1: exam structure and learner evidence are cached per process for 60 s."""
+    from app.study_os import learner_cache
+
+    learner_cache.clear()
+    yield
+    learner_cache.clear()
+
+
+@pytest.fixture(autouse=True)
 def _reset_practiceable_cache():
     """PERF-SUBJ-1: ``practiceable_topic_ids`` caches per process for 300 s,
     keyed on (exam, topics, limit). Tests reuse those keys over different seeds."""

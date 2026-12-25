@@ -11,7 +11,6 @@ exam never appear.
 from __future__ import annotations
 
 import logging
-from concurrent.futures import ThreadPoolExecutor
 from typing import Any, Callable
 
 from app.study_os.planner import (  # type: ignore  # private helpers reused intentionally
@@ -20,12 +19,18 @@ from app.study_os.planner import (  # type: ignore  # private helpers reused int
     _load_user_signals,
     resolve_target_exam_or_none,
 )
-from app.exam_intelligence.coverage import verified_pyq_topic_counts
+from app.exam_intelligence.coverage import verified_pyq_topic_counts, verified_pyq_topic_counts_agg
+from app.study_os import learner_cache
 from app.study_os import paper_groups as PG
 from app.study_os.roadmap import _read_all as _roadmap_read_all
 from app.study_os.roadmap import active_plan_exam_ids
 from app.current_affairs.bundles import resolve_eligible_bundle
-from app.study_os.pyq_practice import PRACTICE_BANDS, practiceable_topic_bands, practiceable_topic_ids
+from app.study_os.pyq_practice import (
+    PRACTICE_BANDS,
+    exam_authored_scope,
+    practiceable_topic_bands,
+    practiceable_topic_ids,
+)
 from app.study_os.subject_runtime_policy import (
     CURRENT_AFFAIRS_VIRTUAL_SUBJECT_ID,
     InventoryContext,
@@ -92,33 +97,18 @@ def _classify_trend(this_avg: float | None, prev_avg: float | None) -> str:
     return "flat"
 
 
-def _previous_review_mastery_by_subject(
-    supabase: Any, user_id: str
-) -> dict[str, float]:
-    """Best-effort prior-week mastery per subject id.
+def _pyq_counts(supabase: Any, exam_id: str) -> dict[str, int]:
+    """Verified primary PYQ tags per topic: one aggregate call, cached with the
+    exam's structure. Falls back to the row-by-row count of the same contract
+    when the aggregate is unavailable, then to ``{}``."""
 
-    Reads the most recent ``weekly_reviews`` row's snapshot, if present,
-    so the trend can compare against persisted history without recomputing.
-    Returns an empty mapping when no prior snapshot exists — tests treat
-    this as a clean "flat" trend.
-    """
-    rows = _safe(
-        lambda: (
-            supabase.table("weekly_reviews")
-            .select("computed_at")
-            .eq("user_id", user_id)
-            .order("week_start", desc=True)
-            .limit(1)
-            .execute()
-        ),
-        default=None,
-    )
-    # The trend channel intentionally stays flat for now — surfacing a
-    # weekly delta requires persisting per-subject mastery snapshots, which
-    # is its own feature. Keeping this seam in place means we can light it
-    # up later without changing the public contract.
-    _ = rows
-    return {}
+    def _load() -> tuple[dict[str, int], bool]:
+        counts = _safe(lambda: verified_pyq_topic_counts_agg(supabase, exam_id))
+        if counts is None:
+            counts = _safe(lambda: verified_pyq_topic_counts(supabase, exam_id))
+        return (counts or {}), counts is not None
+
+    return learner_cache.exam_value(exam_id, "pyq_counts", supabase, _load)
 
 
 def locked_topic_ids_for_subject(
@@ -145,6 +135,16 @@ def locked_topic_ids_for_subject(
         for c in coverage
         if c.get("topic_id") and str(c.get("subject_id")) == str(subject_id)
     }
+
+
+def _coverage_for_practice(supabase: Any, user_id: str | None, exam_id: str) -> list[dict[str, Any]]:
+    """Scoped coverage, with the exam's authored scope read alongside it into
+    the exam cache: the readiness probe and the launch need both (PERF-1)."""
+    coverage, _ = learner_cache.run_reads(
+        lambda: load_scoped_coverage(supabase, user_id, exam_id),
+        lambda: _safe(lambda: exam_authored_scope(supabase, exam_id)),
+    )
+    return coverage or []
 
 
 def resolve_subject_family(
@@ -178,7 +178,7 @@ def resolve_subject_family(
     # weekly-bundle resolution inside the handler is the real availability authority.
     if str(subject_id) == CURRENT_AFFAIRS_VIRTUAL_SUBJECT_ID:
         return FAMILY_GENERAL_AWARENESS, True
-    coverage = load_scoped_coverage(supabase, user_id, exam_id) or []
+    coverage = _coverage_for_practice(supabase, user_id, exam_id)
     row = next(
         (c for c in coverage if str(c.get("subject_id")) == str(subject_id)), None
     )
@@ -215,33 +215,38 @@ def list_subjects(supabase: Any, user_id: str) -> list[dict[str, Any]]:
     if not exam_id:
         return []
 
-    coverage = load_scoped_coverage(supabase, user_id, exam_id)
+    coverage = _coverage_for_practice(supabase, user_id, exam_id)
     if not coverage:
         return []
 
-    # PERF-SUBJ-1: the practice-readiness probe needs only the covered topic
-    # ids, so it starts now and overlaps the reads below instead of following
-    # them. Same call, same fail-closed default; joined where it is used.
-    all_topic_ids = [c.get("topic_id") for c in coverage if c.get("topic_id")]
-    background = ThreadPoolExecutor(max_workers=1, thread_name_prefix="subjects-practiceable")
-    pyq_topics_future = background.submit(
-        _safe,
-        lambda: practiceable_topic_ids(supabase, exam_id=exam_id, topic_ids=all_topic_ids),
-        set(),
-    )
-    background.shutdown(wait=False)
-
-    mastery, error_topics = _load_user_signals(supabase, user_id, exam_id)
-
-    # SYL-GROUP-1: the exam paper (section) each covered topic is shown under,
-    # the same rule as the roadmap. A failed paper read degrades to today's
+    # PERF-SUBJ-1 / PERF-1: everything below needs only the coverage, so it is
+    # read together. Same calls, same fail-soft defaults.
+    # SYL-GROUP-1: ``sections`` is the exam paper each covered topic is shown
+    # under, the same rule as the roadmap. A failed paper read degrades to
     # subject grouping rather than hiding the hub.
-    sections = _safe(
-        lambda: PG.load_section_info(
-            _roadmap_read_all, supabase, (c.get("section_id") for c in coverage)
+    all_topic_ids = [c.get("topic_id") for c in coverage if c.get("topic_id")]
+    covered_subject_ids = list(dict.fromkeys(c["subject_id"] for c in coverage if c.get("subject_id")))
+    pyq_topic_ids, (mastery, error_topics), sections, eng_subject_ids, ca_bundle = learner_cache.run_reads(
+        lambda: _safe(
+            lambda: practiceable_topic_ids(supabase, exam_id=exam_id, topic_ids=all_topic_ids),
+            set(),
+        ) or set(),
+        lambda: _load_user_signals(supabase, user_id, exam_id),
+        lambda: _safe(
+            lambda: PG.load_section_info(
+                _roadmap_read_all, supabase, (c.get("section_id") for c in coverage)
+            ),
+            default={},
+        ) or {},
+        lambda: _safe(
+            lambda: available_writing_subject_ids(supabase, covered_subject_ids, exam_id=exam_id),
+            default=set(),
+        ) or set(),
+        lambda: _safe(
+            lambda: resolve_eligible_bundle(supabase, exam_id=exam_id, cadence="weekly"),
+            default=None,
         ),
-        default={},
-    ) or {}
+    )
     prefix_phase = PG.spans_phases(coverage, sections)
 
     # Bucket coverage rows by (paper, subject).
@@ -277,22 +282,8 @@ def list_subjects(supabase: Any, user_id: str) -> list[dict[str, Any]]:
         if (mast is not None and mast < 50) or tid in error_topics:
             bucket["weak_count"] += 1
 
-    prev_by_subject = _previous_review_mastery_by_subject(supabase, user_id)
-
-    subject_ids = [b["subject_id"] for b in buckets.values() if b.get("subject_id")]
-    eng_subject_ids = _safe(
-        lambda: available_writing_subject_ids(supabase, subject_ids, exam_id=exam_id),
-        default=set(),
-    ) or set()
-    # Read before joining the readiness probe, so it overlaps the probe too.
-    ca_bundle = _safe(
-        lambda: resolve_eligible_bundle(supabase, exam_id=exam_id, cadence="weekly"),
-        default=None,
-    )
-    pyq_topic_ids = pyq_topics_future.result() or set()
-
     items: list[dict[str, Any]] = []
-    for (_, sid), bucket in buckets.items():
+    for bucket in buckets.values():
         tids = [t for t in bucket["topic_ids"] if t]
         masts = [mastery.get(t) for t in tids if mastery.get(t) is not None]
         avg = round(sum(masts) / len(masts)) if masts else 0
@@ -301,7 +292,8 @@ def list_subjects(supabase: Any, user_id: str) -> list[dict[str, Any]]:
                 "subject_id": bucket["subject_id"],
                 "subject": bucket["subject"],
                 "progress": int(avg),
-                "trend": _classify_trend(avg, prev_by_subject.get(sid)),
+                # Flat until per-subject weekly snapshots exist to compare with.
+                "trend": _classify_trend(avg, None),
                 "weak_count": int(bucket["weak_count"]),
                 "locked_topics": len(tids),
                 "group_key": bucket["group"].key,
@@ -417,16 +409,36 @@ def subject_topic_tree(
     if not subject_id:
         return None
 
-    subject_rows = _safe(
-        lambda: (
-            supabase.table("subjects")
-            .select("id, name, slug, subject_group")
-            .eq("id", subject_id)
-            .limit(1)
-            .execute()
-            .data
+    # Four independent reads (PERF-1). A failed plan read raises (the route
+    # answers 500) rather than falling open to the whole taxonomy.
+    subject_rows, plan_exams, target, all_topic_rows = learner_cache.run_reads(
+        lambda: _safe(
+            lambda: (
+                supabase.table("subjects")
+                .select("id, name, slug, subject_group")
+                .eq("id", subject_id)
+                .limit(1)
+                .execute()
+                .data
+            ),
+            default=None,
         ),
-        default=None,
+        lambda: active_plan_exam_ids(supabase, user_id),
+        lambda: None if exam_id else resolve_target_exam_or_none(
+            supabase, user_id, surface="subject_tree"
+        ),
+        lambda: _safe(
+            lambda: (
+                supabase.table("topics")
+                .select("id, name, slug, level, parent_topic_id, is_active")
+                .eq("subject_id", subject_id)
+                .in_("level", ["topic", "microtopic"])
+                .limit(5000)
+                .execute()
+                .data
+            ),
+            default=[],
+        ) or [],
     )
     if not subject_rows:
         # Distinguish "no such subject" (404) from "subject exists, no topics"
@@ -435,9 +447,7 @@ def subject_topic_tree(
         return None
     subject = subject_rows[0]
 
-    # GATE — exams on the user's active plans. A failed read raises (the route
-    # answers 500) rather than falling open to the whole taxonomy.
-    plan_exams = active_plan_exam_ids(supabase, user_id)
+    # GATE — exams on the user's active plans.
     if exam_id:
         gate_exams = sorted({str(exam_id)} & plan_exams)
     else:
@@ -445,7 +455,6 @@ def subject_topic_tree(
     priority_exam: str | None = None
     if gate_exams:
         if not exam_id:
-            target = resolve_target_exam_or_none(supabase, user_id, surface="subject_tree")
             target_id = str(target.get("id")) if target and target.get("id") else None
             priority_exam = target_id if target_id in gate_exams else gate_exams[0]
         else:
@@ -468,8 +477,12 @@ def subject_topic_tree(
     # gate (any plan exam); ``coverage_by_topic`` the priority exam's rows.
     in_scope: set[str] = set()
     coverage_by_topic: dict[str, dict[str, Any]] = {}
-    for gate_exam in gate_exams:
-        for c in load_scoped_coverage(supabase, user_id, gate_exam) or []:
+    evidence_by_topic, *coverages = learner_cache.run_reads(
+        lambda: _pyq_counts(supabase, priority_exam),
+        *(lambda e=e: load_scoped_coverage(supabase, user_id, e) or [] for e in gate_exams),
+    )
+    for gate_exam, coverage in zip(gate_exams, coverages):
+        for c in coverage:
             tid = c.get("topic_id")
             if not tid or str(c.get("subject_id")) != str(subject_id):
                 continue
@@ -481,19 +494,7 @@ def subject_topic_tree(
 
     # STRUCTURE — macro + microtopic rows under the subject, from topics, kept
     # only when in scope or an ancestor of an in-scope topic.
-    topic_rows = _safe(
-        lambda: (
-            supabase.table("topics")
-            .select("id, name, slug, level, parent_topic_id, is_active")
-            .eq("subject_id", subject_id)
-            .in_("level", ["topic", "microtopic"])
-            .limit(5000)
-            .execute()
-            .data
-        ),
-        default=[],
-    ) or []
-    topic_rows = [t for t in topic_rows if t.get("is_active") is not False]
+    topic_rows = [t for t in all_topic_rows if t.get("is_active") is not False]
     by_id = {str(t["id"]): t for t in topic_rows if t.get("id")}
     keep: set[str] = set()
     for tid in in_scope:
@@ -504,9 +505,6 @@ def subject_topic_tree(
             cur = str(parent) if parent else None
     topic_rows = [t for t in topic_rows if str(t.get("id")) in keep]
 
-    evidence_by_topic: dict[str, int] = _safe(
-        lambda: verified_pyq_topic_counts(supabase, priority_exam), default={}
-    ) or {}
 
     def _node(t: dict[str, Any]) -> dict[str, Any]:
         tid = t.get("id")
@@ -650,7 +648,7 @@ def subject_practice_availability(
     starts and which difficulty bands it can serve."""
     if not exam_id or not subject_id:
         return None
-    coverage = load_scoped_coverage(supabase, user_id, exam_id) or []
+    coverage = _coverage_for_practice(supabase, user_id, exam_id)
     mine = [
         str(c.get("topic_id")) for c in coverage
         if c.get("topic_id") and str(c.get("subject_id")) == str(subject_id)
@@ -658,15 +656,22 @@ def subject_practice_availability(
     if not mine:
         return None
     all_topic_ids = [c.get("topic_id") for c in coverage if c.get("topic_id")]
-    ready = _safe(
-        lambda: practiceable_topic_ids(supabase, exam_id=exam_id, topic_ids=all_topic_ids),
-        set(),
-    ) or set()
-    bands = _safe(
-        lambda: practiceable_topic_bands(supabase, exam_id=exam_id, topic_ids=all_topic_ids),
-        {},
-    ) or {}
-    mastery, error_topics = _load_user_signals(supabase, user_id, exam_id)
+
+    def _readiness() -> tuple[set[str], dict[str, tuple[str, ...]]]:
+        # One probe: the bands come from the entry the first call cached.
+        ready = _safe(
+            lambda: practiceable_topic_ids(supabase, exam_id=exam_id, topic_ids=all_topic_ids),
+            set(),
+        ) or set()
+        bands = _safe(
+            lambda: practiceable_topic_bands(supabase, exam_id=exam_id, topic_ids=all_topic_ids),
+            {},
+        ) or {}
+        return ready, bands
+
+    (ready, bands), (mastery, error_topics) = learner_cache.run_reads(
+        _readiness, lambda: _load_user_signals(supabase, user_id, exam_id)
+    )
     mine = list(dict.fromkeys(mine))
     practicable = [t for t in mine if t in ready]
     order = [str(t) for t in weakest_first(practicable, mastery, error_topics)]

@@ -68,7 +68,7 @@ def load_section_info(
         sections += read_all(
             lambda a, b, c=chunk: (
                 supabase.table("exam_phase_sections")
-                .select("id, exam_phase_id, section_label, sort_order")
+                .select("id, exam_phase_id, section_label, sort_order", count="exact")
                 .in_("id", c)
                 .order("id")
                 .range(a, b)
@@ -82,7 +82,7 @@ def load_section_info(
         for p in read_all(
             lambda a, b, c=chunk: (
                 supabase.table("exam_phases")
-                .select("id, phase_name, phase_order")
+                .select("id, phase_name, phase_order", count="exact")
                 .in_("id", c)
                 .order("id")
                 .range(a, b)

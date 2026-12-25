@@ -8,6 +8,7 @@ from typing import Any, Literal
 from uuid import uuid4
 
 from app.db.utils import execute_or_raise
+from app.study_os import learner_cache
 from app.study_os.attempt_classification_readiness import check_classification_readiness
 from app.study_os.attempt_evidence import load_mock_attempt_evidence
 from app.study_os.mastery_engine import derive_from_analytics
@@ -532,6 +533,7 @@ class MasteryWriter:
             data = getattr(res, "data", None)
             if isinstance(data, list):
                 data = data[0] if data else None
+            learner_cache.invalidate_user(d.user_id)
             if isinstance(data, dict) and data.get("applied") is False:
                 already += 1
         return already
@@ -649,6 +651,7 @@ class MasteryWriter:
                     "p_reason": "mock_submit",
                 },
             ).execute()
+            learner_cache.invalidate_user(d.user_id)
 
     def _apply_error_patterns(self, signals: list[Any]) -> None:
         # Schema: user_topic_error_patterns (migration 033).

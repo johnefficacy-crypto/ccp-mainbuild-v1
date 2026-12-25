@@ -75,7 +75,7 @@ _EVIDENCE = {"t-micro-a": 7, "t-micro-b": 0, "t-macro": 0, "t-rollup": 0}
 @pytest.fixture(autouse=True)
 def _patch_evidence(monkeypatch):
     monkeypatch.setattr(
-        subjects_service, "verified_pyq_topic_counts", lambda sb, exam_id: dict(_EVIDENCE)
+        subjects_service, "verified_pyq_topic_counts_agg", lambda sb, exam_id: dict(_EVIDENCE)
     )
 
 

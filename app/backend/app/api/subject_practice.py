@@ -25,7 +25,7 @@ from __future__ import annotations
 import logging
 from uuid import UUID
 
-from fastapi import APIRouter, Depends, HTTPException
+from fastapi import APIRouter, BackgroundTasks, Depends, HTTPException
 from pydantic import BaseModel
 
 from app.analytics.events import record as record_event, slug as analytics_slug
@@ -122,6 +122,7 @@ class StartSubjectPracticeRequest(BaseModel):
 def start_subject_practice(
     subject_id: UUID,
     body: StartSubjectPracticeRequest,
+    background: BackgroundTasks,
     user: dict = Depends(get_current_user),
 ) -> dict:
     user_id = user.get("id")
@@ -195,7 +196,10 @@ def start_subject_practice(
         topic_id=str(body.topic_id) if body.topic_id else None, exam_id=exam_id, **extra,
     )
     if isinstance(outcome, dict) and outcome.get("route"):  # something actually started
-        record_event(supabase, user_id, "practice_started", {"kind": analytics_slug(body.mode)})
+        # After the response (PERF-1): the learner never waits for analytics.
+        background.add_task(
+            record_event, supabase, user_id, "practice_started", {"kind": analytics_slug(body.mode)}
+        )
     return outcome
 
 

@@ -7,7 +7,7 @@ import { useAuth } from "../lib/authContext";
 import { SUBSCRIPTIONS_ENABLED } from "../shared/config/env";
 import { UpgradePromptHost } from "../shared/billing/UpgradePrompt";
 import SidebarPlanCard from "../shared/billing/SidebarPlanCard";
-import { api } from "../lib/api";
+import useUnreadCount from "../features/notifications/hooks/useUnreadCount";
 import AppSidebar from "../shared/layouts/AppSidebar";
 import useSidebarCollapsed from "../shared/layouts/useSidebarCollapsed";
 import TopBar from "../shared/layouts/TopBar";
@@ -95,12 +95,11 @@ export default function DashShell() {
   useDocumentHead({ title: appTitleFor(pathname) || undefined });
   const auth = useAuth();
   const [sidebarOpen, setSidebarOpen] = useState(false);
-  const [unreadCount, setUnreadCount] = useState(0);
+  const unreadCount = useUnreadCount(auth.user?.id);
   // SIDEBAR-1: desktop only — the mobile drawer below always opens expanded.
   const [navCollapsed, toggleNavCollapsed] = useSidebarCollapsed();
 
   useEffect(() => { setSidebarOpen(false); }, [pathname]);
-  useEffect(() => { api.get("/api/notifications/me/unread-count").then((d) => setUnreadCount(Number(d?.count || 0))).catch(() => setUnreadCount(0)); }, [pathname]);
 
   return (
     <BreadcrumbLeafProvider>

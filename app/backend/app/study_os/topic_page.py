@@ -35,6 +35,7 @@ import logging
 from typing import Any
 
 from app.exam_intelligence.coverage import verified_pyq_topic_counts_agg
+from app.study_os import learner_cache
 from app.study_os import roadmap as R
 from app.study_os import topic_notes
 from app.study_os.pyq_practice import practiceable_rollup_topic_ids, practiceable_topic_ids
@@ -127,6 +128,23 @@ def topic_payload(inputs: R.RoadmapInputs, topic_id: str) -> dict[str, Any]:
     }
 
 
+def _exam_heat(supabase: Any, exam_id: str) -> dict[str, int]:
+    """Verified PYQ count per topic, cached with the exam's structure. A failed
+    read degrades to authored order and is not cached; it never fails the page."""
+
+    def _load() -> tuple[dict[str, int], bool]:
+        try:
+            counts = verified_pyq_topic_counts_agg(supabase, exam_id)
+        except Exception:  # noqa: BLE001
+            counts = None
+        if counts is None:
+            logger.warning("topic page: PYQ counts unavailable for exam %s; authored order", exam_id)
+            return {}, False
+        return counts, True
+
+    return learner_cache.exam_value(exam_id, "pyq_counts", supabase, _load)
+
+
 def build_topic_page(
     supabase: Any,
     user_id: str,
@@ -145,17 +163,13 @@ def build_topic_page(
         return None
     entry, is_macro = found
 
-    try:
-        heat = verified_pyq_topic_counts_agg(supabase, exam_id)
-    except Exception:  # noqa: BLE001 — order degrades to authored, never fails the page
-        heat = None
-    if heat is None:
-        logger.warning("topic page: PYQ counts unavailable for exam %s; authored order", exam_id)
-        heat = {}
-
-    notes = topic_notes.notes_for_topic(
-        supabase, R.subtree_ids(inputs.nodes, topic_id), heat, now.date()
+    # Independent reads, run together (PERF-1).
+    heat, cards, practice = learner_cache.run_reads(
+        lambda: _exam_heat(supabase, exam_id),
+        lambda: topic_notes.eligible_cards(supabase, R.subtree_ids(inputs.nodes, topic_id)),
+        lambda: practice_payload(supabase, inputs, exam_id, topic_id),
     )
+    notes = topic_notes.note_dtos(cards, heat, now.date())
     return {
         "exam_id": exam_id,
         "topic": topic_payload(inputs, topic_id),
@@ -163,5 +177,5 @@ def build_topic_page(
         "view": VIEW_LEARN,
         "views_available": [VIEW_LEARN] if notes else [],
         "notes": notes,
-        "practice": practice_payload(supabase, inputs, exam_id, topic_id),
+        "practice": practice,
     }

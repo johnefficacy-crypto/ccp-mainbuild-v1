@@ -60,6 +60,13 @@ SYL-1 (L1, L3, L4)
     Covered    Unit = each leaf under a macro (the macro itself when it has no
                children). pct_covered = units studied-or-mastered / units.
 
+READS (PERF-1)
+    The syllabus structure (coverage, topics, sections) is one read per table
+    for the whole exam, shared by every learner through the exam cache.
+    The learner's evidence is one read per table for the whole user, whatever
+    the exam, kept 60 s and dropped by every write to it. The tree is derived
+    from both on every request.
+
 FAILURE
     Any read that fails raises :class:`RoadmapReadError`; the endpoint answers
     503. A partial tree is never rendered as complete.
@@ -68,9 +75,10 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field, replace
 from datetime import datetime, timedelta, timezone
-from typing import Any, Callable
+from typing import Any, Callable, Iterable
 
 from app.common.pagination import paginate
+from app.study_os import learner_cache
 from app.study_os import paper_groups as PG
 from app.study_os import roadmap_thresholds as T
 from app.study_os.planner import load_scoped_coverage_checked
@@ -166,8 +174,11 @@ def _priority_key(row: dict[str, Any]) -> float:
 
 def load_roadmap_inputs(supabase: Any, user_id: str, exam_id: str) -> RoadmapInputs:
     """Read the node universe and the user's evidence on it. Raises on any failure."""
-    universe = _load_universe(supabase, exam_id=exam_id, user_id=user_id)
-    return _with_evidence(supabase, user_id, universe, sorted(universe.nodes))
+    universe, evidence = learner_cache.run_reads(
+        lambda: _load_universe(supabase, exam_id=exam_id, user_id=user_id),
+        lambda: user_evidence(supabase, user_id),
+    )
+    return _with_evidence(universe, evidence, set(universe.nodes))
 
 
 def load_topic_inputs(
@@ -175,17 +186,20 @@ def load_topic_inputs(
 ) -> RoadmapInputs | None:
     """NOTES-3 single-topic loader: the same universe as :func:`load_roadmap_inputs`
     (so the coverage gate and the macro/child split are identical), but the
-    user's evidence is read only for ``topic_id`` and its descendants.
+    user's evidence is kept only for ``topic_id`` and its descendants.
 
     ``None`` when the topic is not in the user's scoped locked-coverage universe
     (the route answers 404). :func:`derive_roadmap` over the result yields the
     same entry for ``topic_id`` as the full roadmap: a node's state reads only
     its own evidence and its descendants'. Raises :class:`RoadmapReadError`.
     """
-    universe = _load_universe(supabase, exam_id=exam_id, user_id=user_id)
+    universe, evidence = learner_cache.run_reads(
+        lambda: _load_universe(supabase, exam_id=exam_id, user_id=user_id),
+        lambda: user_evidence(supabase, user_id),
+    )
     if topic_id not in universe.nodes:
         return None
-    return _with_evidence(supabase, user_id, universe, subtree_ids(universe.nodes, topic_id))
+    return _with_evidence(universe, evidence, set(subtree_ids(universe.nodes, topic_id)))
 
 
 def subtree_ids(nodes: dict[str, dict[str, Any]], topic_id: str) -> list[str]:
@@ -221,6 +235,44 @@ def find_entry(
                     return node, False
                 stack.extend(node.get("children") or [])
     return None
+
+
+def _subject_topics(
+    supabase: Any, exam_id: str, subject_ids: list[str]
+) -> list[dict[str, Any]]:
+    """Every ``topics`` row under ``subject_ids``, by id; cached with the exam's
+    structure. Raises on any failure."""
+
+    def _load() -> tuple[list[dict[str, Any]], bool]:
+        rows: list[dict[str, Any]] = []
+        for chunk in _chunks(subject_ids):
+            rows += _read_all(
+                lambda a, b, ids=chunk: (
+                    supabase.table("topics")
+                    .select("id, name, subject_id, parent_topic_id, level, is_active", count="exact")
+                    .in_("subject_id", ids)
+                    .order("id")
+                    .range(a, b)
+                    .execute()
+                ),
+                op="roadmap.subject_topics",
+            )
+        return rows, True
+
+    if not subject_ids:
+        return []
+    return learner_cache.exam_value(exam_id, ("topics", *subject_ids), supabase, _load)
+
+
+def _section_info(
+    supabase: Any, exam_id: str, section_ids: Iterable[Any]
+) -> dict[str, PG.SectionInfo]:
+    """:func:`paper_groups.load_section_info`, cached with the exam's structure."""
+    ids = sorted({str(s) for s in section_ids if s})
+    return learner_cache.exam_value(
+        exam_id, ("sections", *ids), supabase,
+        lambda: (PG.load_section_info(_read_all, supabase, ids), True),
+    )
 
 
 def _load_universe(supabase: Any, *, exam_id: str, user_id: str) -> RoadmapInputs:
@@ -277,28 +329,24 @@ def _load_universe(supabase: Any, *, exam_id: str, user_id: str) -> RoadmapInput
         }
         return True
 
+    topic_rows, sections = learner_cache.run_reads(
+        lambda: _subject_topics(supabase, exam_id, subject_ids),
+        lambda: _section_info(
+            supabase, exam_id, (r.get("section_id") for r in coverage_by_topic.values())
+        ),
+    )
+    by_id = {str(t["id"]): t for t in topic_rows if t.get("id")}
+    children_of: dict[str, list[str]] = {}
+    for tid, t in by_id.items():
+        if t.get("parent_topic_id"):
+            children_of.setdefault(str(t["parent_topic_id"]), []).append(tid)
+
     # Ancestors: walk up until every parent is in the universe (or inactive).
     for _ in range(_MAX_DEPTH):
         parent_ids = sorted(
             {n["parent_topic_id"] for n in nodes.values() if n["parent_topic_id"]} - set(nodes)
         )
-        added = False
-        for chunk in _chunks(parent_ids):
-            rows = _read_all(
-                lambda a, b, ids=chunk: (
-                    supabase.table("topics")
-                    .select("id, name, subject_id, parent_topic_id, level, is_active")
-                    .in_("id", ids)
-                    .in_("subject_id", subject_ids)
-                    .order("id")
-                    .range(a, b)
-                    .execute()
-                ),
-                op="roadmap.parent_topics",
-            )
-            for t in rows:
-                added = _add_topic(t) or added
-        if not added:
+        if not any([_add_topic(by_id[pid]) for pid in parent_ids if pid in by_id]):
             break
 
     # Descendants of covered nodes, any depth (SYL-1 L1). Only below covered
@@ -307,104 +355,116 @@ def _load_universe(supabase: Any, *, exam_id: str, user_id: str) -> RoadmapInput
     for _ in range(_MAX_DEPTH):
         if not frontier:
             break
-        found: list[str] = []
-        for chunk in _chunks(frontier):
-            rows = _read_all(
-                lambda a, b, ids=chunk: (
-                    supabase.table("topics")
-                    .select("id, name, subject_id, parent_topic_id, level, is_active")
-                    .in_("parent_topic_id", ids)
-                    .in_("subject_id", subject_ids)
-                    .order("id")
-                    .range(a, b)
-                    .execute()
-                ),
-                op="roadmap.child_topics",
-            )
-            for t in rows:
-                if _add_topic(t):
-                    found.append(str(t["id"]))
-        frontier = sorted(found)
+        found = {c for tid in frontier for c in children_of.get(tid, ())}
+        frontier = [cid for cid in sorted(found) if _add_topic(by_id[cid])]
 
     return RoadmapInputs(
         nodes=nodes,
         coverage_by_topic=coverage_by_topic,
         subject_names=subject_names,
-        sections=PG.load_section_info(
-            _read_all, supabase, (r.get("section_id") for r in coverage_by_topic.values())
-        ),
+        sections=sections,
     )
 
 
-def _with_evidence(
-    supabase: Any, user_id: str, universe: RoadmapInputs, topic_ids: list[str]
-) -> RoadmapInputs:
-    """``universe`` plus the user's evidence on ``topic_ids``. Raises on any failure."""
-    subject_ids = sorted(universe.subject_names)
-    mastery_rows: list[dict[str, Any]] = []
-    audit_rows: list[dict[str, Any]] = []
-    task_rows: list[dict[str, Any]] = []
-    self_rows: list[dict[str, Any]] = []
-    for chunk in _chunks(topic_ids):
-        mastery_rows += _read_all(
-            lambda a, b, ids=chunk: (
+@dataclass(frozen=True)
+class UserEvidence:
+    """One learner's study evidence across every exam. Shared by concurrent
+    requests through the user cache: never mutate it."""
+
+    mastery_rows: list[dict[str, Any]]
+    audit_rows: list[dict[str, Any]]
+    task_rows: list[dict[str, Any]]
+    self_rows: list[dict[str, Any]]
+    practice_sources: dict[str, set[str]]
+
+
+def user_evidence(supabase: Any, user_id: str) -> UserEvidence:
+    """The learner's evidence, one read per table, kept 60 s and dropped by
+    :func:`learner_cache.invalidate_user`. Raises on any failure."""
+    return learner_cache.user_value(
+        user_id, "evidence", supabase, lambda: (_load_evidence(supabase, user_id), True)
+    )
+
+
+def _load_evidence(supabase: Any, user_id: str) -> UserEvidence:
+    mastery, audit, tasks, self_marks, answered, logged = learner_cache.run_reads(
+        lambda: _read_all(
+            lambda a, b: (
                 supabase.table("user_topic_mastery")
-                .select("id, topic_id, exam_id, mastery_score, updated_at")
+                .select("id, topic_id, exam_id, mastery_score, updated_at", count="exact")
                 .eq("user_id", user_id)
-                .in_("topic_id", ids)
                 .order("id")
                 .range(a, b)
                 .execute()
             ),
             op="roadmap.user_topic_mastery",
-        )
-        audit_rows += _read_all(
-            lambda a, b, ids=chunk: (
+        ),
+        lambda: _read_all(
+            lambda a, b: (
                 supabase.table("user_topic_mastery_audit")
-                .select("id, topic_id, attempt_id, after_mastery_db, at")
+                .select("id, topic_id, attempt_id, after_mastery_db, at", count="exact")
                 .eq("user_id", user_id)
-                .in_("topic_id", ids)
                 .order("id")
                 .range(a, b)
                 .execute()
             ),
             op="roadmap.user_topic_mastery_audit",
-        )
-        task_rows += _read_all(
-            lambda a, b, ids=chunk: (
+        ),
+        lambda: _read_all(
+            lambda a, b: (
                 supabase.table("study_tasks")
-                .select("id, topic_id, subject_id, status, completed_at")
+                .select("id, topic_id, subject_id, status, completed_at", count="exact")
                 .eq("user_id", user_id)
                 .eq("status", TASK_COMPLETED)
-                .in_("topic_id", ids)
-                .in_("subject_id", subject_ids)
                 .order("id")
                 .range(a, b)
                 .execute()
             ),
             op="roadmap.study_tasks",
-        )
-        self_rows += _read_all(
-            lambda a, b, ids=chunk: (
+        ),
+        lambda: _read_all(
+            lambda a, b: (
                 supabase.table("user_topic_self_marks")
-                .select("topic_id, marked_at")
+                .select("topic_id, marked_at", count="exact")
                 .eq("user_id", user_id)
-                .in_("topic_id", ids)
                 .order("topic_id")
                 .range(a, b)
                 .execute()
             ),
             op="roadmap.user_topic_self_marks",
-        )
+        ),
+        lambda: _answered_topics(supabase, user_id),
+        lambda: _logged_mock_topics(supabase, user_id),
+    )
+    sources = {tid: set(kinds) for tid, kinds in answered.items()}
+    for tid in logged:
+        sources.setdefault(tid, set()).add(SOURCE_MOCK)
+    return UserEvidence(mastery, audit, tasks, self_marks, sources)
 
+
+def _with_evidence(
+    universe: RoadmapInputs, evidence: UserEvidence, topic_ids: set[str]
+) -> RoadmapInputs:
+    """``universe`` plus the user's evidence on ``topic_ids``. Pure."""
+
+    def _mine(rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
+        return [r for r in rows if str(r.get("topic_id") or "") in topic_ids]
+
+    self_rows = _mine(evidence.self_rows)
     return replace(
         universe,
-        mastery_rows=mastery_rows,
-        audit_rows=audit_rows,
-        task_rows=task_rows,
-        practice_sources=load_practice_sources(supabase, user_id, set(topic_ids)),
-        self_marked={str(r["topic_id"]) for r in self_rows if r.get("topic_id")},
-        self_marked_at={str(r["topic_id"]): r.get("marked_at") for r in self_rows if r.get("topic_id")},
+        mastery_rows=_mine(evidence.mastery_rows),
+        audit_rows=_mine(evidence.audit_rows),
+        # A task counts only under the subject the roadmap shows its topic in.
+        task_rows=[
+            r for r in _mine(evidence.task_rows)
+            if str(r.get("subject_id") or "") in universe.subject_names
+        ],
+        practice_sources={
+            tid: kinds for tid, kinds in evidence.practice_sources.items() if tid in topic_ids
+        },
+        self_marked={str(r["topic_id"]) for r in self_rows},
+        self_marked_at={str(r["topic_id"]): r.get("marked_at") for r in self_rows},
     )
 
 
@@ -429,21 +489,17 @@ def _response_topic_ids(row: dict[str, Any]) -> set[str]:
     return out
 
 
-def load_practice_sources(
-    supabase: Any, user_id: str, universe: set[str]
-) -> dict[str, set[str]]:
+def _answered_topics(supabase: Any, user_id: str) -> dict[str, set[str]]:
     """``{topic_id: {"pyq"|"mock"}}`` from the user's answered responses.
 
-    Reads attempts → their blueprint source (the mode column) → responses.
-    Only answered responses count; only topic ids inside ``universe`` are kept.
+    Reads attempts, then together their blueprint source (the mode column) and
+    their responses. Only answered responses count.
     Raises :class:`RoadmapReadError` on any failed read.
     """
-    if not universe:
-        return {}
     attempts = _read_all(
         lambda a, b: (
             supabase.table("mock_attempts")
-            .select("id, template_id, generated_blueprint_id")
+            .select("id, template_id, generated_blueprint_id", count="exact")
             .eq("user_id", user_id)
             .order("id")
             .range(a, b)
@@ -454,22 +510,52 @@ def load_practice_sources(
     blueprint_ids = sorted(
         {str(r["generated_blueprint_id"]) for r in attempts if r.get("generated_blueprint_id")}
     )
-    source_of_blueprint: dict[str, str] = {}
-    for chunk in _chunks(blueprint_ids):
-        for r in _read_all(
-            lambda a, b, ids=chunk: (
+    attempt_ids = sorted(
+        str(r["id"]) for r in attempts
+        if r.get("id") and (r.get("generated_blueprint_id") or r.get("template_id"))
+    )
+
+    def _blueprints(ids: list[str]) -> list[dict[str, Any]]:
+        return _read_all(
+            lambda a, b: (
                 supabase.table("mock_generated_blueprints")
-                .select("id, source")
+                .select("id, source", count="exact")
                 .in_("id", ids)
                 .order("id")
                 .range(a, b)
                 .execute()
             ),
             op="roadmap.mock_generated_blueprints",
-        ):
-            kind = _BLUEPRINT_SOURCE.get(str(r.get("source") or ""))
-            if kind and r.get("id"):
-                source_of_blueprint[str(r["id"])] = kind
+        )
+
+    def _responses(ids: list[str]) -> list[dict[str, Any]]:
+        return _read_all(
+            lambda a, b: (
+                supabase.table("mock_attempt_responses")
+                .select(
+                    f"id, attempt_id, {ANSWER_COLUMNS}, answer_text, "
+                    "snap_topic_id:question_snapshot->>topic_id, "
+                    "snap_microtopic_id:question_snapshot->>microtopic_id",
+                    count="exact",
+                )
+                .in_("attempt_id", ids)
+                .order("id")
+                .range(a, b)
+                .execute()
+            ),
+            op="roadmap.mock_attempt_responses",
+        )
+
+    blueprint_chunks = _chunks(blueprint_ids)
+    parts = learner_cache.run_reads(
+        *(lambda c=c: _blueprints(c) for c in blueprint_chunks),
+        *(lambda c=c: _responses(c) for c in _chunks(attempt_ids)),
+    )
+    source_of_blueprint: dict[str, str] = {}
+    for r in (r for part in parts[: len(blueprint_chunks)] for r in part):
+        kind = _BLUEPRINT_SOURCE.get(str(r.get("source") or ""))
+        if kind and r.get("id"):
+            source_of_blueprint[str(r["id"])] = kind
 
     source_of_attempt: dict[str, str] = {}
     for r in attempts:
@@ -483,30 +569,12 @@ def load_practice_sources(
         elif r.get("template_id"):
             source_of_attempt[str(r["id"])] = SOURCE_MOCK
     out: dict[str, set[str]] = {}
-    for tid in load_logged_mock_topics(supabase, user_id, universe):
-        out.setdefault(tid, set()).add(SOURCE_MOCK)
-    for chunk in _chunks(sorted(source_of_attempt)):
-        responses = _read_all(
-            lambda a, b, ids=chunk: (
-                supabase.table("mock_attempt_responses")
-                .select(
-                    f"id, attempt_id, {ANSWER_COLUMNS}, answer_text, "
-                    "snap_topic_id:question_snapshot->>topic_id, "
-                    "snap_microtopic_id:question_snapshot->>microtopic_id"
-                )
-                .in_("attempt_id", ids)
-                .order("id")
-                .range(a, b)
-                .execute()
-            ),
-            op="roadmap.mock_attempt_responses",
-        )
-        for r in responses:
-            kind = source_of_attempt.get(str(r.get("attempt_id")))
-            if not kind or not _answered(r):
-                continue
-            for tid in _response_topic_ids(r) & universe:
-                out.setdefault(tid, set()).add(kind)
+    for r in (r for part in parts[len(blueprint_chunks) :] for r in part):
+        kind = source_of_attempt.get(str(r.get("attempt_id")))
+        if not kind or not _answered(r):
+            continue
+        for tid in _response_topic_ids(r):
+            out.setdefault(tid, set()).add(kind)
     return out
 
 
@@ -515,7 +583,7 @@ def _num_or_zero(value: Any) -> float:
     return n if n is not None else 0.0
 
 
-def load_logged_mock_topics(supabase: Any, user_id: str, universe: set[str]) -> set[str]:
+def _logged_mock_topics(supabase: Any, user_id: str) -> set[str]:
     """Topics with >=1 answered question in the user's LOGGED mock reviews.
 
     SYL-1-FIX2. Logged mocks are ``mock_tests`` rows the user entered by hand
@@ -528,12 +596,10 @@ def load_logged_mock_topics(supabase: Any, user_id: str, universe: set[str]) -> 
     One read for the user's logged mocks, then their breakdowns in id chunks.
     Raises :class:`RoadmapReadError` on any failed read.
     """
-    if not universe:
-        return set()
     mocks = _read_all(
         lambda a, b: (
             supabase.table("mock_tests")
-            .select("id")
+            .select("id", count="exact")
             .eq("user_id", user_id)
             .in_("source_type", list(LOGGED_MOCK_SOURCE_TYPES))
             .order("id")
@@ -548,7 +614,7 @@ def load_logged_mock_topics(supabase: Any, user_id: str, universe: set[str]) -> 
         rows = _read_all(
             lambda a, b, ids=chunk: (
                 supabase.table("mock_topic_breakdowns")
-                .select("id, mock_test_id, topic_id, correct_answers, wrong_answers")
+                .select("id, mock_test_id, topic_id, correct_answers, wrong_answers", count="exact")
                 .in_("mock_test_id", ids)
                 .order("id")
                 .range(a, b)
@@ -558,9 +624,7 @@ def load_logged_mock_topics(supabase: Any, user_id: str, universe: set[str]) -> 
         )
         for r in rows:
             tid = str(r.get("topic_id") or "")
-            if tid not in universe:
-                continue
-            if _num_or_zero(r.get("correct_answers")) + _num_or_zero(r.get("wrong_answers")) >= 1:
+            if tid and _num_or_zero(r.get("correct_answers")) + _num_or_zero(r.get("wrong_answers")) >= 1:
                 out.add(tid)
     return out
 
@@ -923,7 +987,7 @@ def active_plan_exam_ids(supabase: Any, user_id: str) -> set[str]:
     rows = _read_all(
         lambda a, b: (
             supabase.table("study_plans")
-            .select("id, exam_id")
+            .select("id, exam_id", count="exact")
             .eq("user_id", user_id)
             .eq("status", "active")
             .order("id")
@@ -1002,6 +1066,8 @@ def set_self_mark(supabase: Any, user_id: str, topic_id: str) -> None:
         ).execute()
     except Exception as exc:  # noqa: BLE001
         raise RoadmapReadError("self_mark.upsert") from exc
+    finally:
+        learner_cache.invalidate_user(user_id)
 
 
 def clear_self_mark(supabase: Any, user_id: str, topic_id: str) -> None:
@@ -1016,3 +1082,5 @@ def clear_self_mark(supabase: Any, user_id: str, topic_id: str) -> None:
         )
     except Exception as exc:  # noqa: BLE001
         raise RoadmapReadError("self_mark.delete") from exc
+    finally:
+        learner_cache.invalidate_user(user_id)

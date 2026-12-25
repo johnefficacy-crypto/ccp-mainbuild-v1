@@ -31,6 +31,7 @@ from app.study_os.plan_preferences import get_plan_preferences, upsert_plan_pref
 from app.study_os.mastery_writer import get_mastery_write_flag
 from app.study_os.planner import apply_plan, compute_draft_plan, generate_plan
 from app.study_os import calibration
+from app.study_os import learner_cache
 from app.study_os import exam_availability as exam_availability_service
 from app.study_os import mocks as mocks_service
 from app.study_os.mock_trend_mode import parse_trend_mode, trend_items
@@ -41,6 +42,7 @@ from app.study_os import subjects as subjects_service
 from app.study_os import weekly_review as weekly_review_service
 from app.study_os import report_cards as report_cards_service
 from app.study_os import roadmap as roadmap_service
+from app.study_os.pyq_practice import exam_authored_scope
 from app.study_os import topic_page as topic_page_service
 from app.study_os.improvement_lab import build_feed as _build_improvement_lab_feed
 
@@ -1494,7 +1496,7 @@ async def reports_subject_mastery(user: dict = Depends(get_current_user)) -> dic
 
 # ─────────────────────────── My preparation ─────────────────────────────────
 @router.get("/journey")
-async def my_preparation(
+def my_preparation(
     exam: str | None = None,
     user: dict = Depends(get_current_user),
 ) -> dict[str, Any]:
@@ -1522,7 +1524,7 @@ async def my_preparation(
 
 # ─────────────────────────── Syllabus roadmap ───────────────────────────────
 @router.get("/progress/roadmap")
-async def progress_roadmap(
+def progress_roadmap(
     exam_id: UUID,
     user: dict = Depends(get_current_user),
 ) -> dict[str, Any]:
@@ -1537,30 +1539,36 @@ async def progress_roadmap(
     supabase = get_supabase_admin()
     exam_key = str(exam_id)
 
-    exam_rows = _safe(
-        lambda: (
-            supabase.table("exams")
-            .select("id,is_active")
-            .eq("id", exam_key)
-            .limit(1)
-            .execute()
-            .data
+    def _build() -> dict[str, Any] | None:
+        try:
+            return roadmap_service.build_roadmap(supabase, user_id, exam_key)
+        except roadmap_service.RoadmapReadError:
+            logger.exception("roadmap read failed for %s / %s", user_id, exam_key)
+            return None
+
+    # Read together (PERF-1); the readiness checks still decide the answer first.
+    exam_rows, counts, tree = learner_cache.run_reads(
+        lambda: _safe(
+            lambda: (
+                supabase.table("exams")
+                .select("id,is_active")
+                .eq("id", exam_key)
+                .limit(1)
+                .execute()
+                .data
+            ),
+            default=None,
         ),
-        default=None,
+        lambda: _locked_coverage_counts(supabase, [exam_key]),
+        _build,
     )
-    if exam_rows is None:
-        raise HTTPException(status_code=503, detail={"reason": "roadmap_read_failed"})
-    counts = _locked_coverage_counts(supabase, [exam_key])
-    if counts is None:
+    if exam_rows is None or counts is None:
         raise HTTPException(status_code=503, detail={"reason": "roadmap_read_failed"})
     if not exam_rows or not _is_planner_ready(exam_rows[0], counts):
         raise HTTPException(status_code=409, detail={"reason": "not_planner_ready"})
-
-    try:
-        return roadmap_service.build_roadmap(supabase, user_id, exam_key)
-    except roadmap_service.RoadmapReadError:
-        logger.exception("roadmap read failed for %s / %s", user_id, exam_key)
+    if tree is None:
         raise HTTPException(status_code=503, detail={"reason": "roadmap_read_failed"})
+    return tree
 
 
 def _self_mark_scope_or_raise(supabase: Any, user_id: str, topic_key: str) -> None:
@@ -1574,7 +1582,7 @@ def _self_mark_scope_or_raise(supabase: Any, user_id: str, topic_key: str) -> No
 
 
 @router.put("/roadmap/topics/{topic_id}/self-mark", dependencies=[Depends(limit_user("learner.write"))])
-async def put_self_mark(
+def put_self_mark(
     topic_id: UUID,
     user: dict = Depends(get_current_user),
 ) -> dict[str, Any]:
@@ -1597,7 +1605,7 @@ async def put_self_mark(
 
 
 @router.delete("/roadmap/topics/{topic_id}/self-mark", dependencies=[Depends(limit_user("learner.write"))])
-async def delete_self_mark(
+def delete_self_mark(
     topic_id: UUID,
     user: dict = Depends(get_current_user),
 ) -> dict[str, Any]:
@@ -1615,24 +1623,34 @@ async def delete_self_mark(
 
 
 # ─────────────────────────── Topic page (NOTES-3) ───────────────────────────
-def _topic_page_exam_or_raise(supabase: Any, user_id: str) -> str:
-    """The caller's planner-ready target exam id, or the topic page's 404/409/503."""
+def _topic_page_exam(supabase: Any, user_id: str) -> dict[str, Any]:
+    """The caller's target exam row, or the topic page's 404."""
     from app.study_os.planner import resolve_target_exam_or_none
 
     exam = resolve_target_exam_or_none(supabase, user_id, surface="topic_page")
     if not exam or not exam.get("id"):
         raise HTTPException(status_code=404, detail={"reason": "topic_not_in_plan_coverage"})
-    exam_key = str(exam["id"])
-    counts = _locked_coverage_counts(supabase, [exam_key])
+    return exam
+
+
+def _raise_unless_topic_page_ready(exam: dict[str, Any], counts: dict[str, int] | None) -> None:
+    """The topic page's 503 (failed read) / 409 (exam not planner-ready)."""
     if counts is None:
         raise HTTPException(status_code=503, detail={"reason": "topic_page_read_failed"})
     if not _is_planner_ready(exam, counts):
         raise HTTPException(status_code=409, detail={"reason": "not_planner_ready"})
+
+
+def _topic_page_exam_or_raise(supabase: Any, user_id: str) -> str:
+    """The caller's planner-ready target exam id, or the topic page's 404/409/503."""
+    exam = _topic_page_exam(supabase, user_id)
+    exam_key = str(exam["id"])
+    _raise_unless_topic_page_ready(exam, _locked_coverage_counts(supabase, [exam_key]))
     return exam_key
 
 
 @router.get("/topics/{topic_id}/note")
-async def get_topic_note(
+def get_topic_note(
     topic_id: UUID,
     view: str | None = None,
     user: dict = Depends(get_current_user),
@@ -1651,12 +1669,31 @@ async def get_topic_note(
     supabase = get_supabase_admin()
     topic_key = str(topic_id)
 
-    exam_key = _topic_page_exam_or_raise(supabase, user_id)
+    # PERF-1: the learner's evidence does not depend on the exam, so it starts
+    # with the exam lookup; the page is built alongside the readiness check,
+    # which still decides the answer first. A failed warm-up is retried inside
+    # the build, which reports it.
+    exam, _ = learner_cache.run_reads(
+        lambda: _topic_page_exam(supabase, user_id),
+        lambda: _safe(lambda: roadmap_service.user_evidence(supabase, user_id), default=None),
+    )
+    exam_key = str(exam["id"])
 
-    try:
-        page = topic_page_service.build_topic_page(supabase, user_id, exam_key, topic_key)
-    except roadmap_service.RoadmapReadError:
-        logger.exception("topic page read failed for %s / %s", user_id, topic_key)
+    def _build() -> tuple[dict[str, Any] | None, bool]:
+        try:
+            return topic_page_service.build_topic_page(supabase, user_id, exam_key, topic_key), True
+        except roadmap_service.RoadmapReadError:
+            logger.exception("topic page read failed for %s / %s", user_id, topic_key)
+            return None, False
+
+    counts, (page, built), _ = learner_cache.run_reads(
+        lambda: _locked_coverage_counts(supabase, [exam_key]),
+        _build,
+        # Shared exam reads the page's practice state needs; warmed, not awaited in turn.
+        lambda: exam_authored_scope(supabase, exam_key),
+    )
+    _raise_unless_topic_page_ready(exam, counts)
+    if not built:
         raise HTTPException(status_code=503, detail={"reason": "topic_page_read_failed"})
     if page is None:
         raise HTTPException(status_code=404, detail={"reason": "topic_not_in_plan_coverage"})
@@ -1664,7 +1701,7 @@ async def get_topic_note(
 
 
 @router.get("/topics/{topic_id}/note/media/{card_code}/{image_key}")
-async def get_topic_note_image(
+def get_topic_note_image(
     topic_id: UUID,
     card_code: str,
     image_key: str,
@@ -1698,7 +1735,7 @@ async def get_topic_note_image(
 
 # ───────────────────────────── Subjects ─────────────────────────────────────
 @router.get("/subjects")
-async def list_subjects(user: dict = Depends(get_current_user)) -> dict[str, Any]:
+def list_subjects(user: dict = Depends(get_current_user)) -> dict[str, Any]:
     """Per-subject progress for the user's target exam (verified topics only)."""
     try:
         items = subjects_service.list_subjects(get_supabase_admin(), user.get("id"))
@@ -1710,7 +1747,7 @@ async def list_subjects(user: dict = Depends(get_current_user)) -> dict[str, Any
 
 # ─────────────────────── Subject topic/microtopic tree ──────────────────────
 @router.get("/subjects/{subject_id}/topics")
-async def subject_topic_tree(
+def subject_topic_tree(
     subject_id: str,
     exam_id: str | None = None,
     user: dict = Depends(get_current_user),

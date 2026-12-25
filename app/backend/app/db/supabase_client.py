@@ -26,6 +26,7 @@ from supabase import AsyncClient, Client, acreate_client, create_client
 from supabase.lib.client_options import AsyncClientOptions, SyncClientOptions
 
 from app.core.config import get_settings
+from app.core.request_timing import TimedCall
 
 logger = logging.getLogger("career_copilot.db.supabase_client")
 settings = get_settings()
@@ -62,6 +63,15 @@ def _log_keepalive(client: Client) -> None:
         logger.warning("could not introspect supabase keepalive: %r", e)
 
 
+class _TimedClient(httpx.Client):
+    """Counts each call, body included, into the current request's
+    ``Server-Timing`` stats (PERF-1). Outside a timed request it only sends."""
+
+    def send(self, request: httpx.Request, **kwargs) -> httpx.Response:
+        with TimedCall():
+            return super().send(request, **kwargs)
+
+
 def _sync_options() -> SyncClientOptions:
     # HTTP/2 is disabled on the sync client only. httpcore's sync HTTP/2 stream
     # cleanup has a stream-state race that raises ``KeyError: <stream_id>`` from
@@ -73,7 +83,7 @@ def _sync_options() -> SyncClientOptions:
     # ~10-15% more latency per request from losing multiplexing, an acceptable
     # trade for eliminating the 500s. The async client keeps HTTP/2.
     return SyncClientOptions(
-        httpx_client=httpx.Client(
+        httpx_client=_TimedClient(
             limits=_LIMITS,
             http2=False,
             timeout=httpx.Timeout(30.0),

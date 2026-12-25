@@ -38,7 +38,7 @@ from app.exam_intelligence.lookup import (
     resolve_exam_by_slug,
 )
 from app.exam_intelligence.score_snapshots import locked_score_snapshots
-from app.study_os import calibration
+from app.study_os import calibration, learner_cache
 from app.study_os.competition_context import competition_context
 from app.study_os.exam_target_window import resolve_exam_target_window
 from app.study_os.plan_preferences import focus_weights, get_plan_preferences
@@ -284,6 +284,10 @@ def _paginate_all(
     ``build_query(from_n, to_n)`` MUST carry a stable ``.order(...)`` or the
     pages can overlap and drop rows.
 
+    A query that asks for ``count="exact"`` should return the response itself,
+    not ``.data``: the count ends the walk, which otherwise costs one more
+    request per read to see an empty page (PERF-1).
+
     Returns ``(rows, complete)``. ``complete`` is False when a page read failed,
     so the rows are a PREFIX rather than the result. Callers that degrade
     gracefully ignore it; callers with a fail-closed contract (calibration's
@@ -347,7 +351,6 @@ def _load_locked_coverage_checked(
             .order("id")
             .range(from_n, to_n)
             .execute()
-            .data
         ),
         op=f"exam_topic_coverage.locked(exam={exam_id})",
     )
@@ -357,9 +360,10 @@ def _load_locked_coverage_checked(
         return [], reads_ok
     topic_rows: list[dict[str, Any]] = []
     # ``.in_()`` with thousands of ids overflows the PostgREST URL, so chunk the
-    # id list as well as paginating each chunk's result.
-    for chunk in _chunked(topic_ids, _IN_CHUNK):
-        chunk_rows, chunk_ok = _paginate_all(
+    # id list as well as paginating each chunk's result. The chunks are
+    # independent, so they are read together.
+    for chunk_rows, chunk_ok in learner_cache.run_reads(*(
+        lambda chunk=chunk: _paginate_all(
             lambda from_n, to_n, ids=chunk: (
                 supabase.table("topics")
                 # Include ``parent_topic_id`` + ``level`` so callers (e.g.
@@ -373,10 +377,11 @@ def _load_locked_coverage_checked(
                 .order("id")
                 .range(from_n, to_n)
                 .execute()
-                .data
             ),
             op="topics.by_id",
         )
+        for chunk in _chunked(topic_ids, _IN_CHUNK)
+    )):
         topic_rows.extend(chunk_rows)
         reads_ok = reads_ok and chunk_ok
     topics_by_id = {t["id"]: t for t in topic_rows if t.get("id")}
@@ -395,7 +400,6 @@ def _load_locked_coverage_checked(
                     .order("id")
                     .range(from_n, to_n)
                     .execute()
-                    .data
                 ),
                 op="subjects.by_id",
             )
@@ -468,7 +472,6 @@ def _exam_phase_rows(
             .order("id")
             .range(from_n, to_n)
             .execute()
-            .data
         ),
         op=f"exam_phases(exam={exam_id})",
     )
@@ -561,11 +564,44 @@ def _is_study_choice_elective(section: dict[str, Any]) -> bool:
     return not (isinstance(meta, dict) and meta.get("elective_choice") == "per_mock")
 
 
+def _phase_section_rows(
+    supabase: Any, exam_id: str, phase_rows: list[dict[str, Any]]
+) -> tuple[list[dict[str, Any]], bool]:
+    """``exam_phase_sections`` under ``phase_rows``: ``(rows, complete)``.
+
+    exam_phase_sections keys on exam_phase_id, not exam_id, so scope through
+    this exam's phases. Without that the read would classify sections from
+    every other exam and one unrelated elective would switch scoping on here.
+    """
+    sections: list[dict[str, Any]] = []
+    complete = True
+    phase_ids = [str(p["id"]) for p in phase_rows if p.get("id")]
+    for chunk in _chunked(phase_ids, _IN_CHUNK):
+        rows, ok = _paginate_all(
+            lambda from_n, to_n, ids=chunk: (
+                supabase.table("exam_phase_sections")
+                .select(
+                    "id, subject_id, selection_kind, elective_group, exam_phase_id, metadata",
+                    count="exact",
+                )
+                .in_("exam_phase_id", ids)
+                .order("id")
+                .range(from_n, to_n)
+                .execute()
+            ),
+            op=f"exam_phase_sections(exam={exam_id})",
+        )
+        sections.extend(rows)
+        complete = complete and ok
+    return sections, complete
+
+
 def _in_scope_section_ids(
     supabase: Any,
     user_id: str | None,
     exam_id: str,
     phase_rows: list[dict[str, Any]] | None = None,
+    sections: list[dict[str, Any]] | None = None,
 ) -> set[str] | None:
     """Section ids this user studies, or ``None`` meaning "no scoping applies".
 
@@ -577,34 +613,10 @@ def _in_scope_section_ids(
     subject the user actually chose. GS needs no special case — it is in scope
     because it is compulsory, not because it is GS.
     """
-    # exam_phase_sections keys on exam_phase_id, not exam_id, so scope through
-    # this exam's phases. Without that the read would classify sections from
-    # every other exam and one unrelated elective would switch scoping on here.
-    if phase_rows is None:
-        phase_rows = _exam_phase_rows(supabase, exam_id)[0]
-    phase_ids = [str(p["id"]) for p in phase_rows if p.get("id")]
-    if not phase_ids:
-        return None
-
-    sections: list[dict[str, Any]] = []
-    for chunk in _chunked(phase_ids, _IN_CHUNK):
-        sections.extend(
-            _paginate_all(
-                lambda from_n, to_n, ids=chunk: (
-                    supabase.table("exam_phase_sections")
-                    .select(
-                        "id, subject_id, selection_kind, elective_group, exam_phase_id, metadata",
-                        count="exact",
-                    )
-                    .in_("exam_phase_id", ids)
-                    .order("id")
-                    .range(from_n, to_n)
-                    .execute()
-                    .data
-                ),
-                op=f"exam_phase_sections(exam={exam_id})",
-            )[0]
-        )
+    if sections is None:
+        if phase_rows is None:
+            phase_rows = _exam_phase_rows(supabase, exam_id)[0]
+        sections = _phase_section_rows(supabase, exam_id, phase_rows)[0]
     # PACK-SEL-1 (E6): a pattern-pack elective (metadata.elective_choice =
     # 'per_mock', migration 364) is chosen at mock start, not recorded as a
     # study choice — every section of its group stays in scope, exactly as if
@@ -629,7 +641,6 @@ def _in_scope_section_ids(
             .order("elective_group")
             .range(from_n, to_n)
             .execute()
-            .data
         ),
         op=f"user_exam_electives(user={user_id})",
     )[0] if user_id else []
@@ -709,18 +720,45 @@ def coverage_for_target_phase(
     ]
 
 
+def _exam_coverage_structure(supabase: Any, exam_id: str) -> tuple[Any, bool]:
+    """Everything :func:`_load_scoped_coverage_rows` reads that is the same for
+    every learner: ``((coverage, reads_ok, phase_rows, phases_ok, sections), complete)``."""
+
+    def _phases_then_sections():
+        phase_rows, phases_ok = _exam_phase_rows(supabase, exam_id)
+        return phase_rows, phases_ok, *_phase_section_rows(supabase, exam_id, phase_rows)
+
+    (coverage, reads_ok), (phase_rows, phases_ok, sections, sections_ok) = learner_cache.run_reads(
+        lambda: _load_locked_coverage_checked(supabase, exam_id), _phases_then_sections
+    )
+    return (
+        (coverage, reads_ok, phase_rows, phases_ok, sections),
+        reads_ok and phases_ok and sections_ok,
+    )
+
+
 def _load_scoped_coverage_rows(
-    supabase: Any, user_id: str | None, exam_id: str
+    supabase: Any, user_id: str | None, exam_id: str, *, cached: bool = False
 ) -> tuple[list[dict[str, Any]], list[dict[str, Any]], bool, bool]:
     """Scoped locked coverage BEFORE the one-row-per-topic rule:
     ``(rows, phase_rows, reads_ok, phases_ok)``. Plan generation narrows these
-    to the target phase first; every other read canonicalises them as-is."""
-    coverage, reads_ok = _load_locked_coverage_checked(supabase, exam_id)
+    to the target phase first; every other read canonicalises them as-is.
+
+    ``cached`` serves the exam's structure from the exam cache (PERF-1).
+    Plan generation persists its result, so it always reads live. The user's
+    elective choice is read live either way."""
+    structure = (
+        learner_cache.exam_value(
+            exam_id, "coverage", supabase, lambda: _exam_coverage_structure(supabase, exam_id)
+        )
+        if cached
+        else _exam_coverage_structure(supabase, exam_id)[0]
+    )
+    coverage, reads_ok, phase_rows, phases_ok, sections = structure
     if not coverage:
-        return coverage, [], reads_ok, True
-    phase_rows, phases_ok = _exam_phase_rows(supabase, exam_id)
+        return [], [], reads_ok, True
     scope = _in_scope_section_ids(
-        supabase, user_id, exam_id, phase_rows=phase_rows
+        supabase, user_id, exam_id, phase_rows=phase_rows, sections=sections
     )
     if scope is not None:
         coverage = [
@@ -731,32 +769,34 @@ def _load_scoped_coverage_rows(
 
 
 def load_scoped_coverage_checked(
-    supabase: Any, user_id: str | None, exam_id: str
+    supabase: Any, user_id: str | None, exam_id: str, *, cached: bool = True
 ) -> tuple[list[dict[str, Any]], bool]:
     """:func:`load_scoped_coverage` plus the read-health flag.
 
     Calibration derives its required-subject set from this and must fail CLOSED:
     a failed read has to read as UNKNOWN, never as "nothing to calibrate". The
     graceful wrapper above drops the flag for callers that degrade instead.
+    Calibration also stores a hash of that set, so it passes ``cached=False``.
 
     A coverage row with no section_id cannot be attributed to a compulsory or
     elective section, so elective scoping keeps it: unclassified content stays
     visible rather than vanishing from a learner's plan without explanation.
     """
     coverage, phase_rows, reads_ok, phases_ok = _load_scoped_coverage_rows(
-        supabase, user_id, exam_id
+        supabase, user_id, exam_id, cached=cached
     )
     if not coverage:
-        return coverage, reads_ok
+        return [], reads_ok
+    # Copies: the rows behind them are shared by every request of this exam.
     if not phases_ok:
         # A partial phase list would rank a cycle-attached phase as a template
         # and keep the wrong row of a duplicated pair. Leave the duplicates —
         # visibly wrong beats silently wrong — and say the read was unhealthy.
-        return coverage, False
+        return [dict(c) for c in coverage], False
     # COV-PHASE-01. Deliberately NOT re-running attach_comparable_priority:
     # the percentile is a standing within the exam-wide set by design, and the
     # rows removed here are exact-score duplicates, so no order changes.
-    return _canonical_coverage_rows(coverage, phase_rows), reads_ok
+    return [dict(c) for c in _canonical_coverage_rows(coverage, phase_rows)], reads_ok
 
 
 def _load_prerequisites(
@@ -815,16 +855,29 @@ def _load_user_signals_ex(
     ``_load_user_signals`` is the back-compatible 2-tuple wrapper kept for the
     several existing callers that don't need the read-health flag.
     """
-    mastery_rows = _safe(
-        lambda: (
-            supabase.table("user_topic_mastery")
-            .select("topic_id, exam_id, mastery_score")
-            .eq("user_id", user_id)
-            .limit(5000)
-            .execute()
-            .data
+    mastery_rows, error_rows = learner_cache.run_reads(
+        lambda: _safe(
+            lambda: (
+                supabase.table("user_topic_mastery")
+                .select("topic_id, exam_id, mastery_score")
+                .eq("user_id", user_id)
+                .limit(5000)
+                .execute()
+                .data
+            ),
+            default=_READ_FAILED,
         ),
-        default=_READ_FAILED,
+        lambda: _safe(
+            lambda: (
+                supabase.table("user_topic_error_patterns")
+                .select("topic_id")
+                .eq("user_id", user_id)
+                .limit(5000)
+                .execute()
+                .data
+            ),
+            default=[],
+        ) or [],
     )
     mastery_ok = mastery_rows is not _READ_FAILED
     if not mastery_ok or mastery_rows is None:
@@ -842,20 +895,6 @@ def _load_user_signals_ex(
         if is_exam:
             exam_scoped.add(tid)
 
-    error_rows = (
-        _safe(
-            lambda: (
-                supabase.table("user_topic_error_patterns")
-                .select("topic_id")
-                .eq("user_id", user_id)
-                .limit(5000)
-                .execute()
-                .data
-            ),
-            default=[],
-        )
-        or []
-    )
     error_topics = {r.get("topic_id") for r in error_rows if r.get("topic_id")}
     return mastery, error_topics, mastery_ok
 
