@@ -1,4 +1,4 @@
-# SOCIAL-FIX-1 — real Community spaces and partner matching (migration 367)
+# SOCIAL-FIX-1 — real Community spaces and partner matching (migration 368)
 
 Reusable procedure. Record each execution as an evidence file and link it from
 the `social-fix-1` gate in `docs/operator-validation/registry.json`.
@@ -21,7 +21,7 @@ the `social-fix-1` gate in `docs/operator-validation/registry.json`.
 
 ## Steps
 
-1. Open `app/supabase/migrations/367_social_fix_1_spaces_and_partner_matching.sql`,
+1. Open `app/supabase/migrations/368_social_fix_1_spaces_and_partner_matching.sql`,
    paste the whole file into the SQL editor and run it.
    - Expected: success, with the notice
      `social-fix-1 self-check: passed (7 spaces, 26 channels)`.

@@ -1015,14 +1015,14 @@
         },
         {
           "id": "social-fix-1",
-          "title": "SOCIAL-FIX-1 real Community spaces and partner matching (migration 367)",
+          "title": "SOCIAL-FIX-1 real Community spaces and partner matching (migration 368)",
           "status": "operator_pending",
-          "summary": "SOCIAL-FIX-1 removes sample people from every social screen. Migration 367 seeds seven active Community spaces with 26 channels (no posts, no users) and adds partner_match_preferences (RLS on, owner SELECT only, FastAPI writes). The partner wizard now saves to the server, and GET /api/community/partner/candidates lists up to 10 opted-in learners for the same exam. Code landed; not yet applied on production.",
+          "summary": "SOCIAL-FIX-1 removes sample people from every social screen. Migration 368 seeds seven active Community spaces with 26 channels (no posts, no users) and adds partner_match_preferences (RLS on, owner SELECT only, FastAPI writes). The partner wizard now saves to the server, and GET /api/community/partner/candidates lists up to 10 opted-in learners for the same exam. Code landed; not yet applied on production.",
           "updated_at": "2026-12-24",
           "review_by": "2027-01-07T18:00:00Z",
-          "next_action": "Apply migration 367 in the SQL editor (self-check passed, 7 spaces, 26 channels), deploy, then follow docs/runbooks/social-fix-1.md with two test learners and record one evidence file.",
+          "next_action": "Apply migration 368 in the SQL editor (self-check passed, 7 spaces, 26 channels), deploy, then follow docs/runbooks/social-fix-1.md with two test learners and record one evidence file.",
           "implementation_refs": [
-            "app/supabase/migrations/367_social_fix_1_spaces_and_partner_matching.sql",
+            "app/supabase/migrations/368_social_fix_1_spaces_and_partner_matching.sql",
             "app/backend/app/api/community_runtime.py",
             "app/backend/tests/test_social_fix_1.py",
             "app/frontend/src/features/community/socialFix1.test.jsx"
@@ -1041,7 +1041,7 @@
           ],
           "defects_fixed": [],
           "blockers": [
-            "Production apply of migration 367 and the two-learner smoke test are operator-only."
+            "Production apply of migration 368 and the two-learner smoke test are operator-only."
           ],
           "depends_on": []
         }

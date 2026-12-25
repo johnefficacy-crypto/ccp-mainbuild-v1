@@ -1,4 +1,4 @@
--- Migration 367: SOCIAL-FIX-1 — real Community spaces and partner matching.
+-- Migration 368: SOCIAL-FIX-1 — real Community spaces and partner matching.
 --
 -- Locked by John, 2026-12-24 (D1, D3).
 --

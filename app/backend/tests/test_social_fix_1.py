@@ -8,7 +8,7 @@
 * Incoming invites are listed on /api/community/partner.
 * Groups carry the founder's display name.
 * The routes are rate-limited.
-* Migration 367 applies twice on real Postgres without duplicates, and the
+* Migration 368 applies twice on real Postgres without duplicates, and the
   new table refuses client writes (EWP_PG_DSN; skipped otherwise).
 """
 from __future__ import annotations
@@ -303,9 +303,9 @@ def test_partner_routes_are_rate_limited(method, path, expected):
     assert expected[1] in rate_limit._ROUTE_CONFIG
 
 
-# ── Migration 367 ───────────────────────────────────────────────────────────
+# ── Migration 368 ───────────────────────────────────────────────────────────
 
-_MIG = pathlib.Path(__file__).resolve().parents[2] / "supabase" / "migrations" / "367_social_fix_1_spaces_and_partner_matching.sql"
+_MIG = pathlib.Path(__file__).resolve().parents[2] / "supabase" / "migrations" / "368_social_fix_1_spaces_and_partner_matching.sql"
 SQL = _MIG.read_text(encoding="utf-8")
 BODY = re.sub(r"\s+", " ", "\n".join(line.split("--", 1)[0] for line in SQL.lower().splitlines())).strip()
 
@@ -313,7 +313,7 @@ SPACES = ["upsc-state-psc", "ssc", "banking-insurance", "railways", "regulatory"
 
 
 def test_migration_number_is_unique():
-    assert [p.name for p in _MIG.parent.glob("367_*.sql")] == [_MIG.name]
+    assert [p.name for p in _MIG.parent.glob("368_*.sql")] == [_MIG.name]
 
 
 def test_migration_seeds_spaces_only_no_people_or_posts():
@@ -334,7 +334,7 @@ def test_new_table_is_rls_on_owner_select_only():
 
 _DSN = os.environ.get("EWP_PG_DSN")
 _PSQL = shutil.which("psql")
-_DB = "social_fix_1_367"
+_DB = "social_fix_1_368"
 
 _SETUP = r"""
 DO $$ BEGIN CREATE ROLE authenticated NOLOGIN; EXCEPTION WHEN duplicate_object THEN NULL; END $$;

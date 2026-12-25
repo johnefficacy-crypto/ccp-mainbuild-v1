@@ -1157,7 +1157,7 @@ async def end_partnership(user: dict = Depends(get_current_user)):
 
 
 # SOCIAL-FIX-1 (D3) — partner matching. The wizard's answers live in
-# partner_match_preferences (migration 367); only opted-in learners are offered.
+# partner_match_preferences (migration 368); only opted-in learners are offered.
 
 PARTNER_STAGES = ("Just starting", "Mid preparation", "Revision", "Final stretch")
 PARTNER_CHECKINS = ("Morning", "Evening", "Flexible")
