@@ -221,6 +221,8 @@ GROUP_ROUTES = [
     ("community.vote", 10, "POST", f"/api/community/channels/{ID}/threads/{ID}/vote", BAD),
     ("community.report", 10, "POST", f"/api/community/channels/{ID}/threads/{ID}/report", BAD),
     ("community.member", 10, "POST", "/api/community/partner/invite", BAD),
+    ("community.member", 10, "PUT", "/api/community/partner/preferences", BAD),
+    ("community.partner_match", 30, "GET", "/api/community/partner/candidates", None),
     ("mock.start", 10, "POST", "/api/study/mocks/attempts/start", BAD),
     ("mock.answer", 120, "POST", f"/api/study/mocks/attempts/{ID}/answer", BAD),
     ("mock.submit", 10, "POST", f"/api/study/current-affairs/attempts/{ID}/submit", BAD),

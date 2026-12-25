@@ -4,6 +4,7 @@ import { api } from "../../lib/api";
 import { useAuth } from "../../lib/authContext";
 import useApiAction from "../../lib/hooks/useApiAction";
 import { useBreadcrumbLeaf } from "../../shared/navigation/BreadcrumbLeafContext";
+import { ENABLE_DEMO_DATA } from "../../shared/config/env";
 import CommunityModuleHeader from "./CommunityModuleHeader";
 import ReportEntityButton from "./ReportEntityButton";
 import { communityErrorMessage } from "./communityErrors";
@@ -31,6 +32,16 @@ import {
   FieldTextarea,
   FieldVoteColumn,
 } from "./ui";
+
+// SOCIAL-FIX-1 (D2): the sample spaces, people and threads in ./data are for
+// demo builds and tests only. A real build starts empty and loads from the API.
+const INITIAL_SPACES = ENABLE_DEMO_DATA ? SEED_SPACES : [];
+const INITIAL_USERS = ENABLE_DEMO_DATA ? SEED_USERS : {};
+const INITIAL_THREADS = ENABLE_DEMO_DATA ? SEED_THREADS : {};
+
+function authorOf(users, id, name) {
+  return users[id] || { name: name || "Member" };
+}
 
 function parseTime(s) {
   if (!s) return 0;
@@ -99,26 +110,35 @@ export default function CommunityScreen() {
   // COMM-1: any signed-in learner on a permanent account may create a channel.
   const canCreate = Boolean(user?.id) && !user?.is_anonymous;
 
-  const [spaces, setSpaces] = useState(SEED_SPACES);
-  const [users, setUsers] = useState(SEED_USERS);
-  const [threadsByChannel, setThreadsByChannel] = useState(SEED_THREADS);
+  const [spaces, setSpaces] = useState(INITIAL_SPACES);
+  const [users, setUsers] = useState(INITIAL_USERS);
+  const [threadsByChannel, setThreadsByChannel] = useState(INITIAL_THREADS);
+  // "loading" | "ready" | "error" — for the space list.
+  const [spacesStatus, setSpacesStatus] = useState("loading");
+  // channel id → "loading" | "ready" | "error" — for each channel's threads.
+  const [threadStatus, setThreadStatus] = useState({});
   const [newChannelOpen, setNewChannelOpen] = useState(false);
   const [editingChannel, setEditingChannel] = useState(null);
 
-  const [spaceId, setSpaceId] = useState(params.spaceId || SEED_SPACES[0].id);
-  const [channelId, setChannelId] = useState(params.channelId || SEED_SPACES[0].channels[0].id);
+  const [spaceId, setSpaceId] = useState(params.spaceId || null);
+  const [channelId, setChannelId] = useState(params.channelId || null);
   const threadId = params.threadId || null;
   const [sort, setSort] = useState("hot");
   const [composerOpen, setComposerOpen] = useState(false);
 
   const refreshSpaces = useCallback(async () => {
+    setSpacesStatus("loading");
     try {
       const d = await api.get("/api/community/spaces");
-      if (!d) return;
-      if (Array.isArray(d.spaces) && d.spaces.length) setSpaces(d.spaces);
-      if (d.users && typeof d.users === "object") setUsers((prev) => ({ ...prev, ...d.users }));
-      if (d.threads && typeof d.threads === "object") setThreadsByChannel((prev) => ({ ...prev, ...d.threads }));
-    } catch {}
+      const list = Array.isArray(d?.spaces) ? d.spaces : [];
+      // A demo build keeps its sample spaces when the API has none.
+      if (list.length || !ENABLE_DEMO_DATA) setSpaces(list);
+      if (d?.users && typeof d.users === "object") setUsers((prev) => ({ ...prev, ...d.users }));
+      if (d?.threads && typeof d.threads === "object") setThreadsByChannel((prev) => ({ ...prev, ...d.threads }));
+      setSpacesStatus("ready");
+    } catch {
+      setSpacesStatus("error");
+    }
   }, []);
 
   useEffect(() => {
@@ -127,23 +147,29 @@ export default function CommunityScreen() {
 
   const refreshChannelThreads = useCallback(async (cid, sortKey = "hot") => {
     if (!cid) return;
+    setThreadStatus((prev) => ({ ...prev, [cid]: "loading" }));
     try {
       const d = await api.get(`/api/community/channels/${cid}/threads?sort=${encodeURIComponent(sortKey)}`);
-      if (Array.isArray(d?.items)) {
-        setThreadsByChannel((prev) => ({ ...prev, [cid]: d.items }));
+      const items = Array.isArray(d?.items) ? d.items : [];
+      if (items.length || !ENABLE_DEMO_DATA) {
+        setThreadsByChannel((prev) => ({ ...prev, [cid]: items }));
       }
-    } catch {}
+      setThreadStatus((prev) => ({ ...prev, [cid]: "ready" }));
+    } catch {
+      setThreadStatus((prev) => ({ ...prev, [cid]: "error" }));
+    }
   }, []);
-
-  useEffect(() => {
-    if (channelId) refreshChannelThreads(channelId, sort);
-  }, [channelId, sort, refreshChannelThreads]);
 
   const space = useMemo(() => spaces.find((s) => s.id === spaceId) || spaces[0], [spaces, spaceId]);
   const channel = useMemo(
     () => space?.channels.find((c) => c.id === channelId) || space?.channels[0],
     [space, channelId],
   );
+  const activeChannelId = channel?.id || null;
+
+  useEffect(() => {
+    if (activeChannelId) refreshChannelThreads(activeChannelId, sort);
+  }, [activeChannelId, sort, refreshChannelThreads]);
   const threads = useMemo(() => threadsByChannel[channel?.id] || [], [threadsByChannel, channel]);
   const thread = useMemo(() => (threadId ? threads.find((t) => t.id === threadId) : null), [threadId, threads]);
 
@@ -172,9 +198,21 @@ export default function CommunityScreen() {
   else if (params.spaceId) breadcrumbLabel = space?.name || null;
   useBreadcrumbLeaf(breadcrumbLabel);
 
+  if (spaces.length === 0) {
+    return (
+      <div data-testid="community-page" className="text-field-ink">
+        <CommunityModuleHeader />
+        <CommunitySpacesState status={spacesStatus} onRetry={refreshSpaces} />
+      </div>
+    );
+  }
+
+  const channelThreadStatus = (channel && threadStatus[channel.id]) || "ready";
+
   return (
     <div data-testid="community-page" className="text-field-ink">
       <CommunityModuleHeader />
+      {spacesStatus === "error" ? <LoadError what="the latest spaces" onRetry={refreshSpaces} /> : null}
       <div
         className="flex min-h-[680px] max-h-none flex-col overflow-hidden rounded-2xl border border-border bg-field-paper shadow-sm lg:max-h-[calc(100vh-210px)] lg:flex-row"
       >
@@ -224,7 +262,13 @@ export default function CommunityScreen() {
               <ThreadToolbar sort={sort} onSort={setSort} channel={channel} count={threads.length} />
               <div className="flex-1 overflow-auto">
                 <div className="px-6 py-5 max-w-[1100px]">
-                  {sortedThreads.length === 0 ? (
+                  {channelThreadStatus === "error" ? (
+                    <LoadError what="the threads in this channel" onRetry={() => refreshChannelThreads(channel.id, sort)} />
+                  ) : channelThreadStatus === "loading" && sortedThreads.length === 0 ? (
+                    <div role="status" className="py-10 text-center text-[13px] text-field-ink-muted" data-testid="community-threads-loading">
+                      Loading threads…
+                    </div>
+                  ) : sortedThreads.length === 0 ? (
                     <FieldEmpty
                       icon="◌"
                       title="No threads yet in this channel."
@@ -285,6 +329,43 @@ export default function CommunityScreen() {
           />
         ) : null}
       </div>
+    </div>
+  );
+}
+
+/* ─── Load states ──────────────────────────────────────────────────────── */
+
+function LoadError({ what, onRetry }) {
+  return (
+    <div
+      role="alert"
+      data-testid="community-load-error"
+      className="mb-4 flex flex-wrap items-center justify-between gap-3 rounded-md border border-field-danger/40 bg-field-danger/10 px-4 py-3 text-[13px] text-field-danger"
+    >
+      <span>Couldn't load {what}. Check your connection and try again.</span>
+      <FieldButton variant="ghost" size="sm" onClick={onRetry} data-testid="community-retry">
+        Retry
+      </FieldButton>
+    </div>
+  );
+}
+
+function CommunitySpacesState({ status, onRetry }) {
+  if (status === "error") return <LoadError what="Community" onRetry={onRetry} />;
+  if (status === "loading") {
+    return (
+      <div role="status" className="rounded-2xl border border-border bg-field-paper px-6 py-16 text-center text-[13px] text-field-ink-muted" data-testid="community-loading">
+        Loading Community…
+      </div>
+    );
+  }
+  return (
+    <div data-testid="community-empty">
+      <FieldEmpty
+        icon="◌"
+        title="Community spaces aren't open yet."
+        body="Spaces for each exam group will appear here once they're set up."
+      />
     </div>
   );
 }
@@ -566,7 +647,7 @@ function ThreadToolbar({ sort, onSort, channel, count }) {
 /* ─── Thread card ──────────────────────────────────────────────────────── */
 
 function ThreadCard({ thread, users, channelId, onOpen, onVoted }) {
-  const u = users[thread.author] || { name: thread.author };
+  const u = authorOf(users, thread.author, thread.authorName);
   const isOfficial = u?.role === "admin";
   const flair = FLAIRS[thread.flair];
   const [localVote, setLocalVote] = useState(thread.youVoted || 0);
@@ -690,7 +771,7 @@ function ThreadCard({ thread, users, channelId, onOpen, onVoted }) {
 /* ─── Thread detail ────────────────────────────────────────────────────── */
 
 function ThreadDetail({ thread, channel, users, onBack, onChanged }) {
-  const u = users[thread.author] || { name: thread.author };
+  const u = authorOf(users, thread.author, thread.authorName);
   const flair = FLAIRS[thread.flair];
   const [liveThread, setLiveThread] = useState(thread);
   const replies = liveThread.topReplies || thread.topReplies || [];
@@ -879,7 +960,7 @@ function ReplySection({ replies, thread, channel, users, onChanged }) {
 }
 
 function ReplyItem({ reply, users, channelId, threadId, isFirst, onChanged }) {
-  const u = users[reply.author] || { name: reply.author };
+  const u = authorOf(users, reply.author, reply.authorName);
   const isVerified = u?.badge && (u.badge.kind === "topper" || u.badge.kind === "officer");
   const [vote, setVote] = useState(reply.youVoted || 0);
   const [net, setNet] = useState(reply.netVotes != null ? reply.netVotes : reply.upvotes || 0);

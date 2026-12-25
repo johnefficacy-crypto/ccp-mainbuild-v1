@@ -54,6 +54,8 @@ LEARNER_TABLES = frozenset({
     # DB-TIDY-1 (361)
     "study_nudge_dismissals", "user_study_plan_preferences",
     "user_topic_error_patterns",
+    # SOCIAL-FIX-1 (368)
+    "partner_match_preferences",
 })
 
 # Client write policies that may exist on a learner table: (table, policy),

@@ -721,9 +721,11 @@ def _shape_group(
     member_count: int = 0,
     uid: str | None = None,
     exam_labels: dict[str, str] | None = None,
+    founder_names: dict[str, str] | None = None,
 ) -> dict[str, Any]:
     visibility = row.get("visibility", "private")
     exam_id = row.get("exam_id")
+    founder_id = row.get("created_by")
     return {
         "id": row.get("id"),
         "name": row.get("name"),
@@ -739,7 +741,22 @@ def _shape_group(
         "isOwner": bool(uid and row.get("created_by") == uid),
         "youRequested": False,
         "nextSession": row.get("next_session"),
+        # SOCIAL-FIX-1 (D5): the founder's display name, never a raw id.
+        "founder": founder_id,
+        "founderName": (founder_names or {}).get(str(founder_id)) if founder_id else None,
     }
+
+
+def _founder_names(sb, groups: list[dict[str, Any]]) -> dict[str, str]:
+    """Display names of the groups' founders. Only ``display_name``: the
+    public handle, never ``full_name``. A founder without one, or an erased
+    account, shows as "Member" / DELETED_USER_LABEL."""
+    ids = sorted({str(g["created_by"]) for g in groups if g.get("created_by")})
+    if not ids:
+        return {}
+    rows = _safe(lambda: _rows(sb.table("profiles").select("id, display_name").in_("id", ids)), default=[]) or []
+    names = {str(r.get("id")): (r.get("display_name") or "Member") for r in rows}
+    return {i: names.get(i, DELETED_USER_LABEL) for i in ids}
 
 
 def _exam_labels(sb, groups: list[dict[str, Any]]) -> dict[str, str]:
@@ -767,8 +784,12 @@ async def list_groups(user: dict | None = Depends(get_optional_user)):
         if g.get("visibility") != "invite" or g.get("id") in joined or (uid and g.get("created_by") == uid)
     ]
     labels = _exam_labels(sb, groups)
+    founders = _founder_names(sb, groups)
     return {
-        "items": [_shape_group(g, g.get("id") in joined, counts.get(str(g.get("id")), 0), uid, labels) for g in groups],
+        "items": [
+            _shape_group(g, g.get("id") in joined, counts.get(str(g.get("id")), 0), uid, labels, founders)
+            for g in groups
+        ],
         "total": len(groups),
     }
 
@@ -840,7 +861,7 @@ async def create_group(payload: GroupCreate, user: dict = Depends(get_current_us
         raise HTTPException(status_code=500, detail="Could not create group") from exc
     _event(sb, user["id"], "study_group.created", {"group_id": group["id"]})
     labels = {str(exam_id): exam.get("name")} if exam and exam.get("name") else {}
-    return {"group": _shape_group(group, True, 1, user["id"], labels)}
+    return {"group": _shape_group(group, True, 1, user["id"], labels, _founder_names(sb, [group]))}
 
 
 @router.patch("/community/groups/{group_id}", dependencies=[Depends(limit_user("community.member"))])
@@ -875,7 +896,7 @@ async def update_group(group_id: str, payload: OwnedUpdate, user: dict = Depends
         _audit(sb, user, "community.group.update", "study_group", group["id"], update)
     _event(sb, user["id"], "study_group.archived" if payload.archive else "study_group.updated", {"group_id": group["id"]})
     row = rows[0] if rows else {**group, **update}
-    return {"group": _shape_group(row, True, 0, user["id"], _exam_labels(sb, [row]))}
+    return {"group": _shape_group(row, True, 0, user["id"], _exam_labels(sb, [row]), _founder_names(sb, [row]))}
 
 
 @router.get("/community/groups/{group_id}", dependencies=[Depends(limit_user_or_ip("public.read.community"))])
@@ -896,7 +917,10 @@ async def group_detail(group_id: str, user: dict | None = Depends(get_optional_u
         .limit(30)
     )
     return {
-        "group": _shape_group(group, any(m.get("user_id") == uid for m in members), len(members), uid, _exam_labels(sb, [group])),
+        "group": _shape_group(
+            group, any(m.get("user_id") == uid for m in members), len(members), uid,
+            _exam_labels(sb, [group]), _founder_names(sb, [group]),
+        ),
         "members": [{"user": {"id": m.get("user_id"), "name": m.get("user_id")}, "joinedAt": m.get("joined_at"), "role": m.get("role")} for m in members],
         "checkins": [{"id": c.get("id"), "u": c.get("user_id"), **(c.get("metadata") or {}), "at": c.get("created_at")} for c in checkins if (c.get("metadata") or {}).get("group_id") == group_id],
         "sessionLog": [],
@@ -1012,6 +1036,22 @@ async def partner_state(user: dict = Depends(get_current_user)):
     partner_row = _first(sb.table("profiles").select("id, display_name, exam_focus").eq("id", partner_id)) if partner_id else None
     partner = published_partner(partner_row)
     requests = _rows(sb.table("accountability_partner_requests").select("*").eq("requester_id", user["id"]).order("created_at", desc=True).limit(10))
+    # SOCIAL-FIX-1: invites waiting for this learner's answer, so the Partners
+    # page can accept or decline them (POST .../requests/{id}/respond).
+    incoming = _rows(
+        sb.table("accountability_partner_requests")
+        .select("id, requester_id, created_at, status")
+        .eq("partner_id", user["id"])
+        .eq("status", "pending")
+        .order("created_at", desc=True)
+        .limit(10)
+    )
+    requester_ids = sorted({r["requester_id"] for r in incoming if r.get("requester_id")})
+    requester_rows = (
+        _rows(sb.table("profiles").select("id, display_name, exam_focus").in_("id", requester_ids)) if requester_ids else []
+    )
+    requesters = {r.get("id"): published_partner(r) for r in requester_rows}
+    me = _first(sb.table("profiles").select("id, display_name, exam_focus").eq("id", user["id"]))
     checkins = _rows(
         sb.table("user_events")
         .select("id, metadata, created_at")
@@ -1021,9 +1061,14 @@ async def partner_state(user: dict = Depends(get_current_user)):
         .limit(14)
     )
     return {
-        "you": {"id": user["id"], "name": user.get("name") or user.get("email")},
+        "you": published_partner(me) or {"id": user["id"], "name": "You", "exam": None},
         "partner": partner,
         "partnership": pair,
+        "incoming": [
+            {"id": r.get("id"), "from": requesters.get(r.get("requester_id")) or {"id": r.get("requester_id"), "name": "Aspirant", "exam": None},
+             "at": r.get("created_at")}
+            for r in incoming
+        ],
         "recentCheckIns": [{"date": c.get("created_at"), **(c.get("metadata") or {})} for c in checkins],
         "candidates": [{"id": r.get("partner_id"), "match": 0, "why": "Pending invite", "invited": True} for r in requests],
         "thisWeek": {},
@@ -1109,6 +1154,210 @@ async def end_partnership(user: dict = Depends(get_current_user)):
         sb.table("accountability_pairs").update({"status": "ended"}).eq("id", pair["id"]).execute()
         _audit(sb, user, "partner.end", "accountability_pairs", pair["id"], {"status": "ended"})
     return {"ended": bool(pairs), "userId": user["id"], "at": _now_iso()}
+
+
+# SOCIAL-FIX-1 (D3) — partner matching. The wizard's answers live in
+# partner_match_preferences (migration 368); only opted-in learners are offered.
+
+PARTNER_STAGES = ("Just starting", "Mid preparation", "Revision", "Final stretch")
+PARTNER_CHECKINS = ("Morning", "Evening", "Flexible")
+PARTNER_STYLES = ("Gentle nudges", "Strict / no excuses", "Data-driven")
+PARTNER_AVAILABILITY = ("Weekday evenings", "Weekday mornings", "Weekends", "Anytime")
+PARTNER_LANGUAGES = ("English", "Hindi", "Bilingual")
+PARTNER_CANDIDATE_LIMIT = 10
+_PARTNER_PREF_COLUMNS = "user_id, exam_id, stage, checkin, style, availability, language, opted_in, updated_at"
+
+
+class PartnerPreferences(BaseModel):
+    exam: str | None = Field(default=None, max_length=120)  # exam slug or id from the exam list
+    stage: str | None = None
+    checkin: str | None = None
+    style: str | None = None
+    availability: str | None = None
+    language: str | None = None
+    opted_in: bool = False
+
+
+def _choice(value: str | None, allowed: tuple[str, ...], field: str) -> str | None:
+    if value in (None, ""):
+        return None
+    if value not in allowed:
+        raise _coded(422, f"invalid_{field}", f"Choose one of: {', '.join(allowed)}.")
+    return value
+
+
+def _active_exam(sb, ref: str | None) -> dict[str, Any] | None:
+    if not ref:
+        return None
+    key = "id" if _is_uuid(ref) else "slug"
+    return _first(
+        sb.table("exams").select("id, slug, name, exam_family_id").eq(key, ref).eq("is_active", True)
+    )
+
+
+def _shape_preferences(row: dict[str, Any] | None, exam: dict[str, Any] | None) -> dict[str, Any] | None:
+    if not row:
+        return None
+    return {
+        "exam": (exam or {}).get("slug"),
+        "examName": (exam or {}).get("name"),
+        "stage": row.get("stage"),
+        "checkin": row.get("checkin"),
+        "style": row.get("style"),
+        "availability": row.get("availability"),
+        "language": row.get("language"),
+        "optedIn": bool(row.get("opted_in")),
+        "updatedAt": row.get("updated_at"),
+    }
+
+
+def _my_preferences(sb, uid: str) -> tuple[dict[str, Any] | None, dict[str, Any] | None]:
+    row = _first(sb.table("partner_match_preferences").select(_PARTNER_PREF_COLUMNS).eq("user_id", uid))
+    exam = _active_exam(sb, row.get("exam_id")) if row and row.get("exam_id") else None
+    return row, exam
+
+
+@router.get("/community/partner/preferences")
+async def get_partner_preferences(user: dict = Depends(get_current_user)):
+    sb = get_supabase_admin()
+    row, exam = _my_preferences(sb, user["id"])
+    return {"preferences": _shape_preferences(row, exam)}
+
+
+@router.put("/community/partner/preferences", dependencies=[Depends(limit_user("community.member"))])
+async def save_partner_preferences(payload: PartnerPreferences, user: dict = Depends(get_current_user)):
+    """Save the wizard's answers. ``opted_in=false`` takes the learner out of
+    every candidate list at once; the answers are kept for next time."""
+    sb = get_supabase_admin()
+    exam = _active_exam(sb, (payload.exam or "").strip() or None)
+    if payload.exam and not exam:
+        raise _coded(422, "unknown_exam", "Pick your target exam from the list.")
+    if payload.opted_in:
+        _require_permanent_account(user)
+        if not exam:
+            raise _coded(422, "exam_required", "Pick your target exam so we can match you with someone preparing for it.")
+    row = {
+        "user_id": user["id"],
+        "exam_id": (exam or {}).get("id"),
+        "stage": _choice(payload.stage, PARTNER_STAGES, "stage"),
+        "checkin": _choice(payload.checkin, PARTNER_CHECKINS, "checkin"),
+        "style": _choice(payload.style, PARTNER_STYLES, "style"),
+        "availability": _choice(payload.availability, PARTNER_AVAILABILITY, "availability"),
+        "language": _choice(payload.language, PARTNER_LANGUAGES, "language"),
+        "opted_in": bool(payload.opted_in),
+        "updated_at": _now_iso(),
+    }
+    saved = _rows(sb.table("partner_match_preferences").upsert(row, on_conflict="user_id"))
+    _event(sb, user["id"], "partner.preferences_saved", {"opted_in": row["opted_in"]})
+    return {"preferences": _shape_preferences(saved[0] if saved else row, exam)}
+
+
+def _languages_match(a: str | None, b: str | None) -> bool:
+    if not a or not b:
+        return False
+    return a == b or "Bilingual" in (a, b)
+
+
+@router.get("/community/partner/candidates", dependencies=[Depends(limit_user("community.partner_match"))])
+async def partner_candidates(user: dict = Depends(get_current_user)):
+    """Up to 10 opted-in learners preparing for the same exam (then the same
+    exam family) who have no active partner and are not blocked from pairing
+    with this learner. Ranked by same exam, language, check-in time, stage.
+
+    Each item carries only the display name, exam, stage, check-in slot and
+    language, plus the opaque id the invite needs. Never a phone number,
+    email, full name or city.
+    """
+    sb = get_supabase_admin()
+    uid = user["id"]
+    mine, exam = _my_preferences(sb, uid)
+    base = {"optedIn": bool(mine and mine.get("opted_in")), "exam": (exam or {}).get("slug"), "examName": (exam or {}).get("name")}
+    if not mine or not mine.get("opted_in") or not exam:
+        return {**base, "items": []}
+
+    family_id = exam.get("exam_family_id")
+    exams = {str(exam["id"]): exam}
+    if family_id:
+        for e in _rows(sb.table("exams").select("id, slug, name, exam_family_id").eq("exam_family_id", family_id).eq("is_active", True)):
+            exams[str(e.get("id"))] = e
+    pool = [
+        r for r in _rows(
+            sb.table("partner_match_preferences")
+            .select(_PARTNER_PREF_COLUMNS)
+            .eq("opted_in", True)
+            .in_("exam_id", sorted(exams))
+            .neq("user_id", uid)
+            .order("updated_at", desc=True)
+            .limit(200)
+        )
+        if r.get("user_id") and r.get("user_id") != uid
+    ]
+    ids = sorted({str(r["user_id"]) for r in pool})
+    if not ids:
+        return {**base, "items": []}
+
+    id_list = ",".join(ids)
+    paired: set[str] = set()
+    for p in _rows(
+        sb.table("accountability_pairs").select("user_a, user_b").eq("status", "active")
+        .or_(f"user_a.in.({id_list}),user_b.in.({id_list})")
+    ):
+        paired.update({str(p.get("user_a")), str(p.get("user_b"))})
+    blocked: set[str] = set()
+    for b in _rows(sb.table("partner_rematch_blocks").select("user_a, user_b").or_(f"user_a.eq.{uid},user_b.eq.{uid}")):
+        blocked.update({str(b.get("user_a")), str(b.get("user_b"))})
+    blocked.discard(str(uid))
+
+    eligible = [r for r in pool if str(r["user_id"]) not in paired and str(r["user_id"]) not in blocked]
+    if not eligible:
+        return {**base, "items": []}
+    profiles = {
+        str(p.get("id")): p
+        for p in _rows(
+            sb.table("profiles").select("id, display_name, is_anonymous, deletion_scheduled_at")
+            .in_("id", sorted({str(r["user_id"]) for r in eligible}))
+        )
+    }
+    # Guest sessions and accounts waiting for erasure are never offered.
+    eligible = [
+        r for r in eligible
+        if str(r["user_id"]) in profiles
+        and not profiles[str(r["user_id"])].get("is_anonymous")
+        and not profiles[str(r["user_id"])].get("deletion_scheduled_at")
+    ]
+
+    def rank(r: dict[str, Any]) -> tuple[int, int, int, int]:
+        return (
+            int(str(r.get("exam_id")) == str(exam["id"])),
+            int(_languages_match(r.get("language"), mine.get("language"))),
+            int(bool(r.get("checkin")) and r.get("checkin") == mine.get("checkin")),
+            int(bool(r.get("stage")) and r.get("stage") == mine.get("stage")),
+        )
+
+    eligible.sort(key=rank, reverse=True)  # stable: newest update first within a rank
+    top = eligible[:PARTNER_CANDIDATE_LIMIT]
+    invited = {
+        str(r.get("partner_id"))
+        for r in _rows(
+            sb.table("accountability_partner_requests").select("partner_id")
+            .eq("requester_id", uid).eq("status", "pending")
+        )
+    }
+    return {
+        **base,
+        "items": [
+            {
+                "id": r["user_id"],
+                "name": profiles[str(r["user_id"])].get("display_name") or "Aspirant",
+                "exam": (exams.get(str(r.get("exam_id"))) or {}).get("name"),
+                "stage": r.get("stage"),
+                "checkin": r.get("checkin"),
+                "language": r.get("language"),
+                "invited": str(r["user_id"]) in invited,
+            }
+            for r in top
+        ],
+    }
 
 
 # Mentors

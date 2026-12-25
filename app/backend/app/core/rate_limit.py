@@ -50,6 +50,7 @@ _ROUTE_CONFIG: dict[str, tuple[int, int]] = {
     "public.read.health": (60, 60),
     # ── RATE-1, by analogy (not in the locked list; see the PR's route table) ─
     "community.member": (10, 10),    # join, RSVP, check-in, partner, bookings
+    "community.partner_match": (30, 30),  # SOCIAL-FIX-1: partner candidate list reads
     "compute": (10, 10),             # plan generation, report and review compute
     "payments.write": (10, 10),
     "account.write": (10, 10),
