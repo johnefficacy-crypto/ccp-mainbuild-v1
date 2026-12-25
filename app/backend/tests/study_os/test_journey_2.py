@@ -280,6 +280,14 @@ def test_time_left_never_counts_days_to_an_estimate(days, source, expected):
     assert cutoff_compare.time_left(days, source) == expected
 
 
+def test_the_next_step_reads_naturally_for_both_kinds_of_date():
+    def step(source):
+        return cutoff_compare.next_step("close", 0.2, 196, "Finance", [], 3, source)
+
+    assert "with about 6 months left (estimated) — take" in step("estimate")
+    assert "with 196 days left — take" in step("official")
+
+
 def test_the_verdict_uses_the_learners_target(monkeypatch):
     monkeypatch.setattr(cutoff_compare, "_full_mocks_for_exam", lambda sb, uid, eid: [])
     monkeypatch.setattr(cutoff_compare, "_phase_slugs", lambda sb, ids: {})

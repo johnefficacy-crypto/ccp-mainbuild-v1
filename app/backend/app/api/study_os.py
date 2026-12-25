@@ -1538,7 +1538,7 @@ def _tracked_exam_or_404(supabase: Any, user_id: str, exam_id: UUID) -> str:
     return str(exam_id)
 
 
-@router.put("/journey/{exam_id}/target-date")
+@router.put("/journey/{exam_id}/target-date", dependencies=[Depends(limit_user("learner.write"))])
 async def put_learner_target_date(
     exam_id: UUID,
     body: LearnerTargetDateBody,
@@ -1568,7 +1568,7 @@ async def put_learner_target_date(
     return {"exam_id": exam_key, "learner_date": body.target_date.isoformat()}
 
 
-@router.delete("/journey/{exam_id}/target-date")
+@router.delete("/journey/{exam_id}/target-date", dependencies=[Depends(limit_user("learner.write"))])
 async def delete_learner_target_date(
     exam_id: UUID,
     user: dict = Depends(get_current_user),

@@ -349,16 +349,18 @@ def next_step(status: str, gap: float | None, days_left: int | None, weak: str |
               reasons: list[str], mocks_found: int, date_source: str | None = None) -> str:
     focus = f"your weakest subject ({weak})" if weak else "your weakest subject"
     days = time_left(days_left, date_source)
+    # "about 6 months left (estimated)", with the mark after the time.
+    left = days.replace(" (estimated)", " left (estimated)") if days and " (est" in days else f"{days} left"
     if status == ON_TRACK:
         tail = f" and keep {weak} sharp" if weak else ""
-        return (f"On track: about {_fmt(gap)} above the last cutoff with {days} left — "
+        return (f"On track: about {_fmt(gap)} above the last cutoff with {left} — "
                 f"keep one full mock a week{tail}.")
     if status == CLOSE:
         where = "above" if gap > 0 else "below"
         lead = "right at the last cutoff" if round(abs(gap)) == 0 else f"about {_fmt(gap)} {where} the last cutoff"
-        return f"Close: {lead} with {days} left — take 2 sectional mocks this week in {focus}."
+        return f"Close: {lead} with {left} — take 2 sectional mocks this week in {focus}."
     if status == BEHIND:
-        return (f"Behind: about {_fmt(gap)} below the last cutoff with {days} left — "
+        return (f"Behind: about {_fmt(gap)} below the last cutoff with {left} — "
                 f"take 2 sectional mocks this week in {focus}.")
     if "no_target_exam" in reasons:
         return "Not enough data: pick a target exam in your profile to get a verdict."
