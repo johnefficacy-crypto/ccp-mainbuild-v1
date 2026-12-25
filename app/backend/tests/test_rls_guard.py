@@ -54,7 +54,7 @@ LEARNER_TABLES = frozenset({
     # DB-TIDY-1 (361)
     "study_nudge_dismissals", "user_study_plan_preferences",
     "user_topic_error_patterns",
-    # JOURNEY-2 (369)
+    # JOURNEY-2 (368)
     "user_exam_target_dates",
 })
 

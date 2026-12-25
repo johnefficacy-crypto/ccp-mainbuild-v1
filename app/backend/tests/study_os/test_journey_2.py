@@ -326,12 +326,12 @@ def test_the_planner_does_not_read_the_learners_target():
     assert "learner_target" not in source and "user_exam_target_dates" not in source
 
 
-# ─── migration 369 ──────────────────────────────────────────────────────────
+# ─── migration 368 ──────────────────────────────────────────────────────────
 
 
 def test_migration_is_owner_select_and_service_role_writes_only():
     sql = (pathlib.Path(__file__).resolve().parents[3] / "supabase" / "migrations"
-           / "369_journey_2_user_exam_target_dates.sql").read_text()
+           / "368_journey_2_user_exam_target_dates.sql").read_text()
     assert sql.count("CREATE POLICY") == 1 and "FOR SELECT TO authenticated" in sql
     assert "USING (auth.uid() = user_id)" in sql
     assert "ENABLE ROW LEVEL SECURITY" in sql
