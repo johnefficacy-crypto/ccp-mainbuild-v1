@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import logging
 import os
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from typing import Annotated, Any, Callable
 from uuid import UUID
 
@@ -1518,6 +1518,72 @@ async def my_preparation(
         locked_counts=_locked_coverage_counts,
         is_planner_ready=_is_planner_ready,
     )
+
+
+class LearnerTargetDateBody(BaseModel):
+    target_date: date
+
+
+def _tracked_exam_or_404(supabase: Any, user_id: str, exam_id: UUID) -> str:
+    """The exam's id when the learner tracks it."""
+    from app.study_os import journey as journey_service
+
+    try:
+        tracked = journey_service.tracked_exams(supabase, user_id)
+    except Exception:  # noqa: BLE001
+        logger.exception("tracked exams read failed for %s", user_id)
+        raise HTTPException(status_code=503, detail={"reason": "target_date_failed"})
+    if str(exam_id) not in {str(e.get("id")) for e in tracked}:
+        raise HTTPException(status_code=404, detail={"reason": "exam_not_tracked"})
+    return str(exam_id)
+
+
+@router.put("/journey/{exam_id}/target-date", dependencies=[Depends(limit_user("learner.write"))])
+async def put_learner_target_date(
+    exam_id: UUID,
+    body: LearnerTargetDateBody,
+    user: dict = Depends(get_current_user),
+) -> dict[str, Any]:
+    """JOURNEY-2 — save the learner's own target date for a tracked exam.
+
+    In the future and within 3 years (422 otherwise). An announced official
+    date still takes precedence when the page is read. Never touches the plan.
+    """
+    from app.study_os import journey as journey_service, learner_target
+
+    user_id, supabase = user.get("id"), get_supabase_admin()
+    exam_key = _tracked_exam_or_404(supabase, user_id, exam_id)
+    now = datetime.now(timezone.utc)
+    try:
+        learner_target.set_learner_date(
+            supabase, user_id, exam_key, body.target_date,
+            today=now.astimezone(journey_service.IST).date(), now_iso=now.isoformat(),
+        )
+    except learner_target.InvalidTargetDate as exc:
+        raise HTTPException(status_code=422, detail={"reason": "invalid_target_date", "message": str(exc)})
+    except Exception:  # noqa: BLE001
+        logger.exception("target date save failed for %s", user_id)
+        raise HTTPException(status_code=503, detail={"reason": "target_date_failed"})
+    journey_service.clear_user_cache(user_id)
+    return {"exam_id": exam_key, "learner_date": body.target_date.isoformat()}
+
+
+@router.delete("/journey/{exam_id}/target-date", dependencies=[Depends(limit_user("learner.write"))])
+async def delete_learner_target_date(
+    exam_id: UUID,
+    user: dict = Depends(get_current_user),
+) -> dict[str, Any]:
+    """JOURNEY-2 — clear the learner's own target date. Idempotent."""
+    from app.study_os import journey as journey_service, learner_target
+
+    user_id = user.get("id")
+    try:
+        learner_target.clear_learner_date(get_supabase_admin(), user_id, str(exam_id))
+    except Exception:  # noqa: BLE001
+        logger.exception("target date clear failed for %s", user_id)
+        raise HTTPException(status_code=503, detail={"reason": "target_date_failed"})
+    journey_service.clear_user_cache(user_id)
+    return {"exam_id": str(exam_id), "learner_date": None}
 
 
 # ─────────────────────────── Syllabus roadmap ───────────────────────────────

@@ -1,6 +1,13 @@
 import React from "react";
 import PropTypes from "prop-types";
-import { formatDay } from "../../../../features/journey/journeyLinks";
+import { formatDay, formatMonth, isEstimate, rangeText } from "../../../../features/journey/journeyLinks";
+
+function examDay(timeline) {
+  if (!timeline.exam_date) return "Date not announced";
+  if (isEstimate(timeline)) return `Around ${formatMonth(timeline.exam_date)} (estimated)`;
+  const day = formatDay(timeline.exam_date);
+  return timeline.date_source === "learner" ? `${day} (your target)` : day;
+}
 
 function stops(timeline) {
   const out = [];
@@ -11,7 +18,7 @@ function stops(timeline) {
       out.push({
         key: `phase-${p.name}`,
         name: p.name,
-        when: `${formatDay(p.start)} – ${formatDay(p.end)}`,
+        when: rangeText(p.start, p.end, isEstimate(timeline)),
         here: !!p.current,
       }),
     );
@@ -21,7 +28,7 @@ function stops(timeline) {
   out.push({
     key: "exam",
     name: "Exam day",
-    when: timeline.exam_date ? formatDay(timeline.exam_date) : "Date not announced",
+    when: examDay(timeline),
   });
   return out;
 }
@@ -61,6 +68,11 @@ export default function JourneyTimeline({ timeline }) {
           </li>
         ))}
       </ol>
+      {isEstimate(timeline) && (timeline.phases || []).length ? (
+        <p className="text-xs text-slate-600" data-testid="journey-phases-estimated">
+          Phases are estimated from past years&apos; exam dates.
+        </p>
+      ) : null}
       <dl className="flex flex-wrap gap-x-6 gap-y-1 text-sm text-slate-700" data-testid="journey-milestones">
         <div className="flex gap-1.5">
           <dt>Mocks taken:</dt>

@@ -2,13 +2,15 @@ import React from "react";
 import PropTypes from "prop-types";
 import { Link } from "react-router-dom";
 import VerdictBadge from "../../../../features/on-track/VerdictBadge";
-import { PRICING_PATH, formatDay, pct } from "../../../../features/journey/journeyLinks";
+import { PRICING_PATH, estimateText, formatDay, isEstimate, pct } from "../../../../features/journey/journeyLinks";
 
 function daysLine(card) {
   if (!card.exam_date) return "Date not announced";
+  if (isEstimate(card)) return estimateText(card.exam_date);
   const n = card.days_left;
   const left = n === 0 ? "today" : `${n} day${n === 1 ? "" : "s"} left`;
-  return `${formatDay(card.exam_date)} · ${left}`;
+  const day = formatDay(card.exam_date);
+  return `${card.date_source === "learner" ? `Your target: ${day}` : day} · ${left}`;
 }
 
 // One card per tracked exam, primary first. Scrolls sideways on a phone.

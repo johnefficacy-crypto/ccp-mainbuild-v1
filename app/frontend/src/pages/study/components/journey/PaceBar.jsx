@@ -1,6 +1,6 @@
 import React from "react";
 import PropTypes from "prop-types";
-import { formatDay, pct } from "../../../../features/journey/journeyLinks";
+import { formatDay, isEstimate, pct } from "../../../../features/journey/journeyLinks";
 
 const TONE = {
   ahead: "bg-emerald-50 text-emerald-800 border-emerald-300",
@@ -11,11 +11,14 @@ const TONE = {
 export function projectionText(projection) {
   if (!projection) return "";
   if (projection.status === "done") return "You have covered the whole syllabus.";
+  if (projection.status === "too_slow") {
+    if (!projection.after_exam) return "At this pace the syllabus takes more than 2 years.";
+    return `At this pace you won't finish before the exam — about ${projection.needed_per_week} topic${
+      projection.needed_per_week === 1 ? "" : "s"
+    }/week needed.`;
+  }
   if (projection.status !== "projected") return "Not enough data yet to project a finish date.";
-  const when = formatDay(projection.finish_date);
-  return projection.after_exam
-    ? `At your last 4 weeks' pace you finish the syllabus on ${when} — after your exam.`
-    : `At your last 4 weeks' pace you finish the syllabus on ${when}.`;
+  return `At your last 4 weeks' pace you finish the syllabus on ${formatDay(projection.finish_date)}.`;
 }
 
 function Bar({ label, value, tone, testId }) {
@@ -52,7 +55,8 @@ export default function PaceBar({ pace }) {
       </p>
     );
   }
-  const late = pace.projection?.status === "projected" && pace.projection.after_exam;
+  const late = pace.projection?.status === "too_slow";
+  const estimated = isEstimate(pace);
   return (
     <div className="space-y-3" data-testid="journey-pace">
       {pace.status ? (
@@ -60,16 +64,16 @@ export default function PaceBar({ pace }) {
           className={`inline-flex rounded-full border px-2.5 py-0.5 text-xs font-semibold ${TONE[pace.status] || TONE.on_pace}`}
           data-testid="journey-pace-label"
         >
-          {pace.label}
+          {pace.label}{estimated ? " (estimated)" : ""}
         </span>
       ) : (
         <p className="text-xs text-slate-600" data-testid="journey-pace-no-date">
-          Pace against time appears once the exam date is announced and you have started.
+          Pace against time appears once you have a target date and have started.
         </p>
       )}
       <Bar label="Syllabus covered" value={pace.pct_covered} tone="bg-emerald-600" testId="journey-pace-covered" />
       {pace.pct_time != null ? (
-        <Bar label="Time used" value={pace.pct_time} tone="bg-slate-500" testId="journey-pace-time" />
+        <Bar label={estimated ? "Time used (estimated)" : "Time used"} value={pace.pct_time} tone="bg-slate-500" testId="journey-pace-time" />
       ) : null}
       <p className={`text-sm ${late ? "font-semibold text-rose-800" : "text-slate-700"}`} data-testid="journey-projection">
         {projectionText(pace.projection)}
