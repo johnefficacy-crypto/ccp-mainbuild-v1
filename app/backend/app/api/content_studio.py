@@ -622,6 +622,66 @@ def bulk_upsert_writing_prompts(
     return {"ok": True, "result": _rpc_row(result)}
 
 
+def _review_prompt(supabase, admin: dict, prompt_id: str, *, expected_status: str,
+                   expected_updated_at: str, status: str, reason: str,
+                   reviewer_notes: str | None = None) -> dict:
+    """The ONE review path, shared by the single and bulk endpoints (WRITE-BULK-1).
+
+    Guards the transition against the status the CLIENT saw, then calls
+    ``cms_review_writing_prompt``, which re-checks expected_status +
+    expected_updated_at under the row lock and writes the ``admin_audit_logs``
+    row. Raises HTTPException (422 bad transition; RPC errors via _map_rpc_error).
+    """
+    if status not in _TARGET_STATUSES:
+        raise HTTPException(status_code=422, detail=f"status must be one of {sorted(_TARGET_STATUSES)}")
+    # Guard the transition against the status the CLIENT actually saw (not a fresh
+    # server read) so a reviewer can't verify content that changed under them; the
+    # RPC re-checks expected_status + expected_updated_at under the row lock.
+    if status not in _TRANSITIONS.get(expected_status, ()):
+        raise HTTPException(status_code=422, detail=(
+            f"Transition '{expected_status}' → '{status}' is not allowed. "
+            f"Allowed: {list(_TRANSITIONS.get(expected_status, ()))}"))
+    try:
+        result = supabase.rpc("cms_review_writing_prompt", {
+            "p_prompt_id": str(prompt_id),
+            "p_expected_status": expected_status,
+            "p_expected_updated_at": expected_updated_at,
+            "p_new_status": status,
+            "p_reason": reason,
+            "p_reviewer_notes": reviewer_notes,
+            "p_actor_user_id": admin.get("id"),
+            "p_actor_email": admin.get("email"),
+        }).execute()
+    except Exception as exc:  # noqa: BLE001
+        raise _map_rpc_error(exc, "review_writing_prompt") from exc
+    return _rpc_row(result)
+
+
+def _activate_prompt(supabase, admin: dict, prompt_id: str, *, expected_updated_at: str,
+                     reason: str) -> dict:
+    """The ONE activation path, shared by the single and bulk endpoints.
+
+    ``cms_activate_writing_prompt`` is the sole eligibility authority: a blocked
+    activation is a normal answer ``{eligible:false, blockers}``; success flips
+    is_active and writes the audit row. CAS mismatch → 409 via _map_rpc_error.
+    """
+    try:
+        result = supabase.rpc("cms_activate_writing_prompt", {
+            "p_prompt_id": str(prompt_id),
+            # CLIENT's token — never a server-minted fresh read — so a stale
+            # activation loses with 409.
+            "p_expected_updated_at": expected_updated_at,
+            "p_reason": reason,
+            # Runtime-readiness allowlist stays SERVER-OWNED (migration 224); the
+            # API never widens it, so this optional narrowing param is omitted.
+            "p_actor_user_id": admin.get("id"),
+            "p_actor_email": admin.get("email"),
+        }).execute()
+    except Exception as exc:  # noqa: BLE001
+        raise _map_rpc_error(exc, "activate_writing_prompt") from exc
+    return _rpc_row(result)
+
+
 @router.post("/writing-prompts/{prompt_id}/review")
 def review_writing_prompt(
     prompt_id: UUID,
@@ -629,30 +689,12 @@ def review_writing_prompt(
     admin: dict = Depends(require_permission(PERM_REVIEW)),
     __: None = Depends(_flag_enabled),
 ) -> dict[str, Any]:
-    if body.status not in _TARGET_STATUSES:
-        raise HTTPException(status_code=422, detail=f"status must be one of {sorted(_TARGET_STATUSES)}")
-    # Guard the transition against the status the CLIENT actually saw (not a fresh
-    # server read) so a reviewer can't verify content that changed under them; the
-    # RPC re-checks expected_status + expected_updated_at under the row lock.
-    if body.status not in _TRANSITIONS.get(body.expected_status, ()):
-        raise HTTPException(status_code=422, detail=(
-            f"Transition '{body.expected_status}' → '{body.status}' is not allowed. "
-            f"Allowed: {list(_TRANSITIONS.get(body.expected_status, ()))}"))
-    supabase = get_supabase_admin()
-    try:
-        result = supabase.rpc("cms_review_writing_prompt", {
-            "p_prompt_id": str(prompt_id),
-            "p_expected_status": body.expected_status,
-            "p_expected_updated_at": body.expected_updated_at,
-            "p_new_status": body.status,
-            "p_reason": body.reason,
-            "p_reviewer_notes": body.reviewer_notes,
-            "p_actor_user_id": admin.get("id"),
-            "p_actor_email": admin.get("email"),
-        }).execute()
-    except Exception as exc:  # noqa: BLE001
-        raise _map_rpc_error(exc, "review_writing_prompt") from exc
-    return {"ok": True, "result": _rpc_row(result)}
+    result = _review_prompt(
+        get_supabase_admin(), admin, str(prompt_id),
+        expected_status=body.expected_status, expected_updated_at=body.expected_updated_at,
+        status=body.status, reason=body.reason, reviewer_notes=body.reviewer_notes,
+    )
+    return {"ok": True, "result": result}
 
 
 # ── Activation lifecycle (is_active) — content_studio.activate authority ────
@@ -670,22 +712,128 @@ def activate_writing_prompt(
     admin: dict = Depends(require_permission(PERM_ACTIVATE)),
     __: None = Depends(_flag_enabled),
 ) -> dict[str, Any]:
-    supabase = get_supabase_admin()
+    result = _activate_prompt(
+        get_supabase_admin(), admin, str(prompt_id),
+        expected_updated_at=body.expected_updated_at, reason=body.reason,
+    )
+    return {"ok": True, "result": result}
+
+
+# ── Bulk review (WRITE-BULK-1) ───────────────────────────────────────────────
+#
+# Removes the clicking, not the judgement: the admin still chooses every row.
+# Each row goes through exactly the same helpers as the single endpoints, so the
+# same transition guard, CAS tokens, RPCs and audit rows apply. Rows are
+# independent — one row failing never undoes or blocks another — and each RPC
+# is atomic on its own. "verify_activate" is two RPCs per row: if activation is
+# refused (e.g. no active applicability target), the verify stays and the row
+# reports the blockers, exactly as doing the two clicks by hand would.
+
+BULK_REVIEW_MAX = 200
+_BULK_ACTIONS = ("verify_activate", "verify", "reject")
+
+
+class WritingPromptBulkReviewBody(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    ids: list[UUID] = Field(..., min_length=1)
+    action: Literal["verify_activate", "verify", "reject"]
+    reason: str = Field(..., min_length=8, max_length=500)
+    # The updated_at each row had when the admin read it (CAS token), keyed by id.
+    expected_updated_at: dict[str, str] = Field(...)
+
+    @field_validator("ids")
+    @classmethod
+    def _cap_and_dedupe(cls, ids: list[UUID]) -> list[UUID]:
+        if len(ids) > BULK_REVIEW_MAX:
+            raise ValueError(f"at most {BULK_REVIEW_MAX} prompts per action")
+        if len(set(ids)) != len(ids):
+            raise ValueError("ids must be unique")
+        return ids
+
+    @model_validator(mode="after")
+    def _token_per_id(self):
+        missing = [str(i) for i in self.ids if str(i) not in self.expected_updated_at]
+        if missing:
+            raise ValueError(f"expected_updated_at is missing for {len(missing)} id(s)")
+        return self
+
+
+def _http_error_text(exc: HTTPException) -> str:
+    detail = exc.detail
+    if isinstance(detail, dict):
+        return str(detail.get("message") or detail.get("error") or detail)
+    return str(detail)
+
+
+def _bulk_row(supabase, admin: dict, pid: str, row: dict | None, body) -> dict:
+    out: dict[str, Any] = {"id": pid, "ok": False}
+    if row is None:
+        return {**out, "error": "not_found"}
+    token = body.expected_updated_at[pid]
+    current = row.get("reviewer_status")
     try:
-        result = supabase.rpc("cms_activate_writing_prompt", {
-            "p_prompt_id": str(prompt_id),
-            # CLIENT's token — never a server-minted fresh read — so a stale
-            # activation loses with 409.
-            "p_expected_updated_at": body.expected_updated_at,
-            "p_reason": body.reason,
-            # Runtime-readiness allowlist stays SERVER-OWNED (migration 224); the
-            # API never widens it, so this optional narrowing param is omitted.
-            "p_actor_user_id": admin.get("id"),
-            "p_actor_email": admin.get("email"),
-        }).execute()
-    except Exception as exc:  # noqa: BLE001
-        raise _map_rpc_error(exc, "activate_writing_prompt") from exc
-    return {"ok": True, "result": _rpc_row(result)}
+        if body.action == "reject":
+            _review_prompt(supabase, admin, pid, expected_status=current,
+                           expected_updated_at=token, status="rejected", reason=body.reason)
+            return {**out, "ok": True, "reviewer_status": "rejected", "is_active": False}
+        if body.action == "verify" or current != "verified":
+            # verify_activate on an already-verified prompt skips straight to
+            # activation (verified → verified is not a transition).
+            _review_prompt(supabase, admin, pid, expected_status=current,
+                           expected_updated_at=token, status="verified", reason=body.reason)
+            if body.action == "verify_activate":
+                # The review moved updated_at and its RPC does not return it. The
+                # admin's own CAS token was spent on the review; a verified prompt
+                # is edit-locked (prompt_verified_locked), so re-reading here
+                # yields the token of the write this request just made.
+                token = _fresh_token(supabase, pid)
+        if body.action == "verify":
+            return {**out, "ok": True, "reviewer_status": "verified", "is_active": bool(row.get("is_active"))}
+        activated = _activate_prompt(supabase, admin, pid, expected_updated_at=token, reason=body.reason)
+    except HTTPException as exc:
+        return {**out, "status_code": exc.status_code, "error": _http_error_text(exc)}
+    if activated.get("eligible") is False:
+        # Verified, but the activation RPC refused: report its blockers verbatim.
+        return {**out, "reviewer_status": "verified", "is_active": False,
+                "error": "not_activated", "blockers": list(activated.get("blockers") or [])}
+    return {**out, "ok": True, "reviewer_status": "verified", "is_active": True}
+
+
+def _fresh_token(supabase, pid: str) -> str:
+    res = supabase.table("writing_prompts").select("updated_at").eq("id", pid).execute()
+    return str(((res.data or [{}])[0] or {}).get("updated_at") or "")
+
+
+@router.post("/writing-prompts/bulk-review")
+def bulk_review_writing_prompts(
+    body: WritingPromptBulkReviewBody,
+    admin: dict = Depends(require_permission(PERM_REVIEW)),
+    __: None = Depends(_flag_enabled),
+) -> dict[str, Any]:
+    """Verify + activate, verify only, or reject up to 200 prompts in one call.
+
+    Needs content_studio.review; "verify_activate" also needs
+    content_studio.activate (checked up front, so the whole call is refused,
+    not half-applied). Answers 200 with one result per id, in request order.
+    """
+    if body.action == "verify_activate" and admin.get("role") != "super_admin" \
+            and PERM_ACTIVATE not in set(admin.get("permissions") or []):
+        raise HTTPException(status_code=403, detail=f"Missing permission: {PERM_ACTIVATE}")
+    supabase = get_supabase_admin()
+    ids = [str(i) for i in body.ids]
+    rows = {str(r["id"]): r for r in in_chunks(
+        ids, lambda batch: supabase.table("writing_prompts")
+        .select("id,reviewer_status,is_active,updated_at").in_("id", batch).execute())}
+    results = [_bulk_row(supabase, admin, pid, rows.get(pid), body) for pid in ids]
+    succeeded = sum(1 for r in results if r["ok"])
+    return {
+        "ok": True,
+        "action": body.action,
+        "requested": len(ids),
+        "succeeded": succeeded,
+        "failed": len(ids) - succeeded,
+        "results": results,
+    }
 
 
 @router.post("/writing-prompts/{prompt_id}/deactivate")

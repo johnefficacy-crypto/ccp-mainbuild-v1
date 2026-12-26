@@ -382,7 +382,8 @@ _TOPIC_HANDLERS = (_handle_topic_pyq, _handle_timed_practice, _handle_interactiv
 
 def _launch_english(supabase, *, user_id, subject_id, topic_id, exam_id):
     prompt_id = resolve_launch_prompt_id(
-        supabase, subject_id=subject_id, topic_id=topic_id, exam_id=exam_id, exam_phase_id=None
+        supabase, subject_id=subject_id, topic_id=topic_id, exam_id=exam_id, exam_phase_id=None,
+        user_id=user_id,
     )
     if prompt_id is None:
         raise HTTPException(status_code=409, detail="no_eligible_prompt")

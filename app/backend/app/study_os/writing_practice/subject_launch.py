@@ -60,12 +60,51 @@ def _applicable(supabase: Any, prompt_ids: list[str], *, exam_id, exam_phase_id)
         return set()
 
 
+def pick_least_recent(supabase: Any, prompt_ids: list[str], *, user_id: str | None) -> str | None:
+    """WRITE-BULK-1: choose which of the surviving prompts to launch next.
+
+    One writing session holds one prompt (``ewp_create_writing_session``), so a
+    run of practice is a run of sessions. Picking the smallest id every time
+    served the same prompt on every launch however many were live. Instead:
+    a prompt the learner has never started comes first, then the one they
+    started longest ago; ties go to the smallest id, so the choice stays
+    deterministic. Successive launches therefore walk through every live
+    prompt before any repeats. Without a user (or if the history read fails)
+    this falls back to the smallest id, the old behaviour.
+    """
+    ids = sorted({str(p) for p in prompt_ids if p})
+    if not ids:
+        return None
+    if not user_id or len(ids) == 1:
+        return ids[0]
+    last_started: dict[str, str] = {}
+    try:
+        rows = (
+            supabase.table("writing_sessions")
+            .select("prompt_id,started_at")
+            .eq("user_id", str(user_id))
+            .in_("prompt_id", ids)
+            .execute()
+        ).data or []
+    except Exception:  # noqa: BLE001 — history is a preference, never a gate
+        logger.warning("writing_sessions history read failed; using smallest prompt id")
+        return ids[0]
+    for row in rows:
+        pid, started = str(row.get("prompt_id") or ""), str(row.get("started_at") or "")
+        if pid in ids and started > last_started.get(pid, ""):
+            last_started[pid] = started
+    # "" sorts before any timestamp, so never-started prompts come first.
+    return min(ids, key=lambda pid: (last_started.get(pid, ""), pid))
+
+
 def resolve_launch_prompt_id(
-    supabase: Any, *, subject_id: str | None, topic_id: str | None, exam_id: str | None, exam_phase_id: str | None
+    supabase: Any, *, subject_id: str | None, topic_id: str | None, exam_id: str | None,
+    exam_phase_id: str | None, user_id: str | None = None,
 ) -> str | None:
-    """Deterministically select ONE launchable prompt for a subject (+optional
-    topic) in the given exam context, or None. verified+active by subject_id ->
-    runtime-ready allowlist -> DEFAULT-DENY applicability -> smallest id (stable)."""
+    """Select ONE launchable prompt for a subject (+optional topic) in the given
+    exam context, or None. verified+active by subject_id -> runtime-ready
+    allowlist -> DEFAULT-DENY applicability -> the learner's least-recently
+    started prompt (``pick_least_recent``; smallest id without a user)."""
     if not subject_id:
         return None
     rows = _verified_active_prompts(supabase, subject_ids=[str(subject_id)], topic_id=topic_id)
@@ -75,7 +114,7 @@ def resolve_launch_prompt_id(
         return None
     eligible = _applicable(supabase, ready_ids, exam_id=exam_id, exam_phase_id=exam_phase_id)
     surviving = [pid for pid in ready_ids if pid in eligible]
-    return sorted(surviving)[0] if surviving else None
+    return pick_least_recent(supabase, surviving, user_id=user_id)
 
 
 def available_writing_subject_ids(

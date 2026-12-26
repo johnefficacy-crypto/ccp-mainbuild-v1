@@ -30,6 +30,7 @@ from app.study_os.writing_practice import deterministic as det
 from app.study_os.writing_practice import session_state as st
 from app.study_os.writing_practice.constraints import validate_unit_constraints
 from app.study_os.writing_practice.content_hash import compute_content_hash
+from app.study_os.writing_practice.subject_launch import pick_least_recent
 
 logger = logging.getLogger("career_copilot.api.writing_practice")
 
@@ -387,7 +388,8 @@ def _english_subject_id(supabase: Any, task: dict) -> str | None:
 
 
 def _select_launch_prompt(
-    supabase: Any, task: dict, *, exam_id: str | None, exam_phase_id: str | None
+    supabase: Any, task: dict, *, exam_id: str | None, exam_phase_id: str | None,
+    user_id: str | None = None,
 ) -> str | None:
     """Deterministically select ONE launchable prompt for a task, or None.
 
@@ -395,9 +397,12 @@ def _select_launch_prompt(
     to the task's topic scope (when the task pins a ``topic_id``). Candidates then
     pass BOTH gates (defense in depth): the runtime-readiness allowlist AND the
     DEFAULT-DENY applicability resolver for the task's pinned exam context. From
-    the surviving set the prompt with the lexicographically-smallest id is chosen
-    — a stable, content-independent order so the SAME task always launches the
-    SAME prompt. NO arbitrary fallback: an empty surviving set returns None.
+    the surviving set the learner's least-recently started prompt is chosen
+    (``subject_launch.pick_least_recent``: never-started first, then oldest, ties
+    to the smallest id), so successive tasks rotate through every live prompt.
+    Re-launching the SAME task stays stable: ``launch_writing`` reuses the task's
+    live session before ever calling this. NO arbitrary fallback: an empty
+    surviving set returns None.
     """
     query = (
         supabase.table("writing_prompts")
@@ -441,7 +446,7 @@ def _select_launch_prompt(
     surviving = [pid for pid in ready_ids if pid in eligible]
     if not surviving:
         return None
-    return sorted(surviving)[0]
+    return pick_least_recent(supabase, surviving, user_id=user_id)
 
 
 def _mark_task_started(supabase: Any, study_task_id: str, user_id: str) -> None:
@@ -504,7 +509,7 @@ def launch_writing(study_task_id: UUID, user: dict = Depends(get_current_user)) 
         return _launch_response(chosen.get("id"))
 
     prompt_id = _select_launch_prompt(
-        supabase, task, exam_id=exam_id, exam_phase_id=exam_phase_id
+        supabase, task, exam_id=exam_id, exam_phase_id=exam_phase_id, user_id=user_id
     )
     if prompt_id is None:
         # No verified+active+applicable+runtime-ready prompt for this task's

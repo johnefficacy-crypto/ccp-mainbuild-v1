@@ -9,13 +9,23 @@
  * reviewer never verifies content they could not see. Only legal transitions are
  * offered (REVIEW_TRANSITIONS); rejected is terminal. Verifying never activates —
  * activation is migration-gated.
+ *
+ * WRITE-BULK-1: filters (exercise type, subject, difficulty), a readable preview
+ * in every row (full prompt text, required words, word limits), row selection
+ * (this page, or every filtered prompt up to 200) and three bulk actions —
+ * Verify + activate, Verify only, Reject — through PromptBulkReview.
  */
 import React, { useEffect, useMemo, useRef, useState } from "react";
+import PropTypes from "prop-types";
 import useApiCollection from "../../../lib/hooks/useApiCollection";
 import useApiAction from "../../../lib/hooks/useApiAction";
 import { getApiErrorMessage } from "../../../lib/api";
 import { ErrorState, EmptyState } from "../../../shared/ui/core";
-import { contentStudioApi, REVIEW_TRANSITIONS, isValidReason } from "./contentStudioApi";
+import {
+  contentStudioApi, REVIEW_TRANSITIONS, isValidReason, EXERCISE_TYPES, BULK_REVIEW_MAX,
+} from "./contentStudioApi";
+import { SubjectSelect } from "./selectors";
+import { BulkActionBar, BulkConfirmDialog } from "./PromptBulkReview";
 
 const QUEUE_STATUSES = ["pending", "needs_correction", "verified"];
 const PAGE_SIZE = 50;
@@ -36,6 +46,41 @@ const SNAPSHOT_ROWS = [
   ["Rubric", "rubric_name", "rubric_id"],
   ["Source document", "source_document_title", "source_document_id"],
 ];
+
+const DIFFICULTIES = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+
+// The fields a bulk-review row keeps once selected (it may be on another page).
+function pickRow(p) {
+  return { id: p.id, updated_at: p.updated_at, prompt_text: p.prompt_text, reviewer_status: p.reviewer_status };
+}
+
+export function wordLimits(p) {
+  const { min_words: lo, max_words: hi } = p || {};
+  if (lo && hi) return `${lo}–${hi} words`;
+  if (lo) return `at least ${lo} words`;
+  if (hi) return `up to ${hi} words`;
+  return null;
+}
+
+function RowPreview({ p }) {
+  const words = Array.isArray(p.required_words) ? p.required_words.filter(Boolean) : [];
+  const limits = wordLimits(p);
+  return (
+    <div style={{ maxWidth: 520 }}>
+      <div style={{ fontSize: 13, whiteSpace: "pre-wrap" }} data-testid={`review-row-text-${p.id}`}>{p.prompt_text}</div>
+      {words.length || limits || p.required_sentence_count ? (
+        <div style={{ fontSize: 11.5, opacity: 0.8, marginTop: 3 }} data-testid={`review-row-constraints-${p.id}`}>
+          {words.length ? <>Use: <strong>{words.join(", ")}</strong></> : null}
+          {words.length && (limits || p.required_sentence_count) ? " · " : null}
+          {p.required_sentence_count ? `${p.required_sentence_count} sentence${p.required_sentence_count === 1 ? "" : "s"}` : null}
+          {p.required_sentence_count && limits ? " · " : null}
+          {limits}
+        </div>
+      ) : null}
+    </div>
+  );
+}
+RowPreview.propTypes = { p: PropTypes.object.isRequired };
 
 function fmt(v) {
   if (v === null || v === undefined || v === "") return "—";
@@ -218,20 +263,71 @@ function ReviewDialog({ promptRow, onClose, onDone }) {
 
 export default function PromptReviewQueue({ perms }) {
   const [statusFilter, setStatusFilter] = useState("pending");
+  const [exerciseType, setExerciseType] = useState("");
+  const [subjectId, setSubjectId] = useState("");
+  const [difficulty, setDifficulty] = useState("");
   const [offset, setOffset] = useState(0);
   const [reviewing, setReviewing] = useState(null);
+  // Selected rows, by id, kept across pages of the same filter.
+  const [selected, setSelected] = useState({});
+  const [bulkAction, setBulkAction] = useState(null);
+  const [selectAllNote, setSelectAllNote] = useState("");
 
-  const params = useMemo(
-    () => ({ reviewer_status: statusFilter, limit: PAGE_SIZE, offset }),
-    [statusFilter, offset],
-  );
+  const filters = useMemo(() => {
+    const f = { reviewer_status: statusFilter };
+    if (exerciseType) f.exercise_type = exerciseType;
+    if (subjectId) f.subject_id = subjectId;
+    if (difficulty) f.difficulty_level = Number(difficulty);
+    return f;
+  }, [statusFilter, exerciseType, subjectId, difficulty]);
+  const params = useMemo(() => ({ ...filters, limit: PAGE_SIZE, offset }), [filters, offset]);
   const { items, status, total, refresh } = useApiCollection(
     "/api/admin/content-studio/writing-prompts",
     [],
     { params },
   );
 
-  const setQueue = (s) => { setOffset(0); setStatusFilter(s); };
+  // Any filter change starts again at page 1 with nothing selected, so an
+  // action never reaches a prompt the current filter hides.
+  const changeFilter = (setter) => (value) => {
+    setOffset(0); setSelected({}); setSelectAllNote(""); setter(value);
+  };
+  const setQueue = changeFilter(setStatusFilter);
+  const canBulk = !!perms.canReview;
+  const selectable = (p) => (REVIEW_TRANSITIONS[p.reviewer_status] || []).length > 0;
+  const pageRows = status === "live" ? items.filter(selectable) : [];
+  const selectedCount = Object.keys(selected).length;
+  const pageAllSelected = pageRows.length > 0 && pageRows.every((p) => selected[p.id]);
+
+  const toggleRow = (p) => setSelected((cur) => {
+    const next = { ...cur };
+    if (next[p.id]) delete next[p.id];
+    else if (Object.keys(next).length < BULK_REVIEW_MAX) next[p.id] = pickRow(p);
+    return next;
+  });
+  const togglePage = () => setSelected((cur) => {
+    const next = { ...cur };
+    if (pageAllSelected) pageRows.forEach((p) => { delete next[p.id]; });
+    else pageRows.forEach((p) => { if (Object.keys(next).length < BULK_REVIEW_MAX) next[p.id] = pickRow(p); });
+    return next;
+  });
+  const selectAllFiltered = async () => {
+    setSelectAllNote("");
+    try {
+      const res = await contentStudioApi.listPrompts({ ...filters, limit: BULK_REVIEW_MAX, offset: 0 });
+      const rows = (res?.items || []).filter(selectable).slice(0, BULK_REVIEW_MAX);
+      setSelected(Object.fromEntries(rows.map((p) => [p.id, pickRow(p)])));
+      const all = res?.total ?? rows.length;
+      if (all > BULK_REVIEW_MAX) {
+        setSelectAllNote(`Selected the first ${BULK_REVIEW_MAX} of ${all}. Run the action, then select again for the rest.`);
+      }
+    } catch (e) {
+      setSelectAllNote(`Could not select all: ${getApiErrorMessage(e)}`);
+    }
+  };
+  const selectAllLabel = total !== null
+    ? `Select all ${Math.min(total, BULK_REVIEW_MAX)}${total > BULK_REVIEW_MAX ? ` of ${total}` : ""} filtered`
+    : "Select all filtered";
   const hasNext =
     total !== null ? offset + PAGE_SIZE < total : status === "live" && items.length === PAGE_SIZE;
 
@@ -244,12 +340,44 @@ export default function PromptReviewQueue({ perms }) {
             {QUEUE_STATUSES.map((s) => <option key={s} value={s}>{s.replaceAll("_", " ")}</option>)}
           </select>
         </label>
+        <label style={{ fontSize: 12 }}>
+          Exercise type
+          <select className="input" value={exerciseType} onChange={(e) => changeFilter(setExerciseType)(e.target.value)} data-testid="review-filter-exercise-type">
+            <option value="">All types</option>
+            {EXERCISE_TYPES.map((t) => <option key={t} value={t}>{t.replaceAll("_", " ")}</option>)}
+          </select>
+        </label>
+        <label style={{ fontSize: 12 }}>
+          Subject
+          <SubjectSelect value={subjectId} onChange={changeFilter(setSubjectId)} testId="review-filter-subject" />
+        </label>
+        <label style={{ fontSize: 12 }}>
+          Difficulty
+          <select className="input" value={difficulty} onChange={(e) => changeFilter(setDifficulty)(e.target.value)} data-testid="review-filter-difficulty">
+            <option value="">Any</option>
+            {DIFFICULTIES.map((d) => <option key={d} value={d}>{d}/10</option>)}
+          </select>
+        </label>
         {!perms.canReview ? (
           <span style={{ fontSize: 12, opacity: 0.7 }}>
             Read-only — reviewing requires content_studio.review.
           </span>
         ) : null}
       </div>
+
+      {canBulk && (status === "live" || selectedCount > 0) ? (
+        <BulkActionBar
+          count={selectedCount}
+          canActivate={!!perms.canActivate}
+          onAction={setBulkAction}
+          onClear={() => { setSelected({}); setSelectAllNote(""); }}
+          onSelectAllFiltered={status === "live" ? selectAllFiltered : undefined}
+          selectAllLabel={selectAllLabel}
+        />
+      ) : null}
+      {selectAllNote ? (
+        <div style={{ fontSize: 12, marginBottom: 8 }} role="status" data-testid="bulk-select-note">{selectAllNote}</div>
+      ) : null}
 
       {status === "loading" ? <div style={{ padding: "2rem", opacity: 0.7 }}>Loading queue…</div> : null}
       {status === "error" ? <ErrorState message="Could not load the review queue." onRetry={refresh} /> : null}
@@ -260,6 +388,17 @@ export default function PromptReviewQueue({ perms }) {
           <table className="data-table" data-testid="review-queue-table">
             <thead>
               <tr>
+                {canBulk ? (
+                  <th style={{ width: 34 }}>
+                    <input
+                      type="checkbox"
+                      aria-label="Select every prompt on this page"
+                      checked={pageAllSelected}
+                      onChange={togglePage}
+                      data-testid="bulk-select-page"
+                    />
+                  </th>
+                ) : null}
                 <th>Prompt</th>
                 <th>Subject / Topic</th>
                 <th>Exercise type</th>
@@ -271,10 +410,21 @@ export default function PromptReviewQueue({ perms }) {
             <tbody>
               {items.map((p) => (
                 <tr key={p.id}>
+                  {canBulk ? (
+                    <td>
+                      {selectable(p) ? (
+                        <input
+                          type="checkbox"
+                          aria-label={`Select prompt: ${(p.prompt_text || "").slice(0, 60)}`}
+                          checked={!!selected[p.id]}
+                          onChange={() => toggleRow(p)}
+                          data-testid={`bulk-select-${p.id}`}
+                        />
+                      ) : null}
+                    </td>
+                  ) : null}
                   <td>
-                    <span style={{ display: "block", maxWidth: 380, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", fontSize: 13 }}>
-                      {p.prompt_text}
-                    </span>
+                    <RowPreview p={p} />
                   </td>
                   <td style={{ fontSize: 12, opacity: 0.85 }} data-testid={`review-taxonomy-${p.id}`}>
                     {/* Backend-resolved labels (batched, id fallback) so the queue
@@ -319,6 +469,20 @@ export default function PromptReviewQueue({ perms }) {
         ) : null}
       </div>
 
+      {bulkAction ? (
+        <BulkConfirmDialog
+          action={bulkAction}
+          rows={Object.values(selected)}
+          onClose={() => setBulkAction(null)}
+          onDone={(result) => {
+            // Keep only the rows that did not go through, so a retry is one click.
+            const failed = new Set((result?.results || []).filter((r) => !r.ok).map((r) => r.id));
+            setSelected((cur) => Object.fromEntries(Object.entries(cur).filter(([id]) => failed.has(id))));
+            refresh();
+          }}
+        />
+      ) : null}
+
       {reviewing ? (
         <ReviewDialog
           promptRow={reviewing}
@@ -332,3 +496,7 @@ export default function PromptReviewQueue({ perms }) {
     </div>
   );
 }
+
+PromptReviewQueue.propTypes = {
+  perms: PropTypes.shape({ canReview: PropTypes.bool, canActivate: PropTypes.bool }).isRequired,
+};
