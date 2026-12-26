@@ -64,6 +64,12 @@ export const contentStudioApi = {
       ...(reviewer_notes ? { reviewer_notes } : {}),
     }),
 
+  // Bulk review (WRITE-BULK-1): up to 200 ids per call; action is one of
+  // BULK_ACTIONS. The server runs each row through the same review/activate
+  // path as the single calls and answers 200 with one result per id.
+  bulkReviewPrompts: ({ ids, action, reason, expected_updated_at }) =>
+    api.post(`${BASE}/writing-prompts/bulk-review`, { ids, action, reason, expected_updated_at }),
+
   // Activation lifecycle (is_active) — content_studio.activate authority (EWP-SP2).
   // CAS token (expected_updated_at) is passed through UNCHANGED (no pre-write
   // refetch), mirroring PATCH/review. activate resolves the RPC verdict:
@@ -184,6 +190,14 @@ export const REVIEW_TRANSITIONS = {
   needs_correction: ["verified", "rejected", "pending"],
   verified: ["rejected", "needs_correction"],
   rejected: [],
+};
+
+// WRITE-BULK-1: the three bulk actions and the per-call cap (mirrors the backend).
+export const BULK_REVIEW_MAX = 200;
+export const BULK_ACTIONS = {
+  verify_activate: { label: "Verify + activate", needsActivate: true },
+  verify: { label: "Verify only", needsActivate: false },
+  reject: { label: "Reject", needsActivate: false },
 };
 
 export function isValidReason(reason) {
